@@ -1,7 +1,76 @@
 {
- "updated": "2026-11-29 06:50",
- "updated_iso": "2026-11-29T06:50+08:00",
+ "updated": "2026-11-29 11:47",
+ "updated_iso": "2026-11-29T11:47+08:00",
  "items": [
+  {
+   "kw": "蔣萬安染髮",
+   "traffic": "5000+",
+   "start": "2026-11-29T10:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm4AuXkCtS580VsyJBmG0F9riaJG7QDCEfnRoypRVDTA0up8v-eFWALSFhBkY",
+   "news": [
+    {
+     "t": "快訊／蔣萬安染亮銀髮！兌現勝選承諾",
+     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%94%A3%E8%90%AC%E5%AE%89%E6%9F%93%E4%BA%AE%E9%8A%80%E9%AB%AE-%E5%85%8C%E7%8F%BE%E5%8B%9D%E9%81%B8%E6%89%BF%E8%AB%BE-023218839.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "說到做到！蔣萬安頂「銀白髮」謝票 自評蠻像AI影片",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5657268",
+     "s": "自由時報"
+    },
+    {
+     "t": "快訊／兌現承諾！蔣萬安勝選「銀白髮」現身：我說到做到| 政治",
+     "u": "https://www.setn.com/news/1946683",
+     "s": "三立新聞"
+    }
+   ]
+  },
+  {
+   "kw": "吳沛憶",
+   "traffic": "2000+",
+   "start": "2026-11-29T09:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG79MtfgGoaKIfgGlL9WhHPUVeg_Y2v5Le57GTXZ-tuYzSIvVoyOhBxFTK78c",
+   "news": [
+    {
+     "t": "沈伯洋展開「洋流感謝祭」！談下一步：現在位置最好",
+     "u": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%B1%95%E9%96%8B-%E6%B4%8B%E6%B5%81%E6%84%9F%E8%AC%9D%E7%A5%AD-%E8%AB%87%E4%B8%8B-%E6%AD%A5-%E7%8F%BE%E5%9C%A8%E4%BD%8D%E7%BD%AE%E6%9C%80%E5%A5%BD-024400126.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "不斷更新／台北市長選戰！蔣萬安對決沈伯洋",
+     "u": "https://news.ebc.net.tw/news/politics/582686",
+     "s": "東森新聞"
+    },
+    {
+     "t": "沈伯洋車掃捕捉野生正妹！竟是百萬網拍女神「本人現身親自認證」",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5655963",
+     "s": "自由娛樂"
+    }
+   ]
+  },
+  {
+   "kw": "火箭 對 76人",
+   "traffic": "2000+",
+   "start": "2026-11-29T08:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyAcizQg2a16xqToEOxQGoarZNmI7ebEX0Ut_Ihbh-_JjyuvPBDwberVE64mQ",
+   "news": [
+    {
+     "t": "申京：得分固然有意思 但传球永远不会令我厌倦",
+     "u": "https://lq.7m.com.cn/news/20261126/284537.shtml",
+     "s": "7M体育"
+    },
+    {
+     "t": "火箭队利好消息！申京在NBA MVP榜单中跻身第五",
+     "u": "https://m.sohu.com/a/1107808306_121953301?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "Sohu"
+    },
+    {
+     "t": "乌度卡：申京投篮进步了 发起进攻压力减轻&处理球更从容了",
+     "u": "https://news.zhibo8.com/nba/2026-11-29/6b0b713748548native.htm",
+     "s": "直播吧"
+    }
+   ]
+  },
   {
    "kw": "man utd vs brentford",
    "traffic": "2000+",
@@ -31,6 +100,29 @@
    "start": "2026-11-28T14:40+08:00",
    "pic": "",
    "news": []
+  },
+  {
+   "kw": "公鹿 對 雷霆",
+   "traffic": "1000+",
+   "start": "2026-11-29T08:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQClzXvOZQ3XSJigX6Q2huGOe4Xs2drZUFmehJAYr6Lt7J6Rhyowsxn115esKE",
+   "news": [
+    {
+     "t": "NBA》公鹿主場戰雷霆！誰能率先終結連敗低潮？明早9點準時開戰",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E5%85%AC%E9%B9%BF%E4%B8%BB%E5%A0%B4%E6%88%B0%E9%9B%B7%E9%9C%86-%E8%AA%B0%E8%83%BD%E7%8E%87%E5%85%88%E7%B5%82%E7%B5%90%E9%80%A3%E6%95%97%E4%BD%8E%E6%BD%AE-%E6%98%8E%E6%97%A99%E9%BB%9E%E6%BA%96%E6%99%82%E9%96%8B%E6%88%B0-122024313.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "看不到詹皇大戰KD了　詹姆斯、恩比德、布朗對火箭全休兵",
+     "u": "https://sports.ettoday.net/news/3280347",
+     "s": "ETtoday運動雲"
+    },
+    {
+     "t": "[2026/11/29 雷霆 @ 公鹿] Kel'el Ware 轟下30分 公鹿主場逆轉擊敗雷霆",
+     "u": "https://www.juksy.com/article/156092",
+     "s": "JUKSY 街星"
+    }
+   ]
   },
   {
    "kw": "thứ hạng của man utd gặp brentford",
@@ -162,25 +254,94 @@
    "news": []
   },
   {
-   "kw": "退休",
-   "traffic": "500+",
-   "start": "2026-11-28T07:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbYcjZA6g8rOhx-1u8SCjRsNsFSwwO43JnZM_tKAIBJyOJgvQwQvINE8B9POE",
+   "kw": "小笠原欣幸",
+   "traffic": "200+",
+   "start": "2026-11-29T11:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Qc3EEO47_Vf70zDYGBZOleLAJmCU5kc_0ZIwrGAePr1jJidXnUb0OxWlTSU",
    "news": [
     {
-     "t": "勞退金勞保給付不一樣 採一次領月領想清楚",
-     "u": "https://www.cardu.com.tw/news/detail.php?66874",
-     "s": "卡優新聞網"
+     "t": "「洋流」未能翻轉台北 小笠原欣幸分析：沉默螺旋助蔣萬安連任",
+     "u": "https://tw.news.yahoo.com/%E3%80%8C%E6%B4%8B%E6%B5%81%E3%80%8D%E6%9C%AA%E8%83%BD%E7%BF%BB%E8%BD%89%E5%8F%B0%E5%8C%97-%E5%B0%8F%E7%AC%A0%E5%8E%9F%E6%AC%A3%E5%B9%B8%E5%88%86%E6%9E%90%EF%BC%9A%E6%B2%89%E9%BB%98%E8%9E%BA%E6%97%8B%E5%8A%A9%E8%94%A3%E8%90%AC%E5%AE%89%E9%80%A3%E4%BB%BB-014559796.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "注意！　勞退金不同月份請領竟差7.2萬",
-     "u": "https://finance.ettoday.net/news/3279198",
-     "s": "ETtoday財經雲"
+     "t": "【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央",
+     "u": "https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view",
+     "s": "報導者The Reporter"
     },
     {
-     "t": "台灣人退休金領多少？「1年齡層」領最多　最新統計曝光",
-     "u": "https://www.setn.com/news/1945259",
-     "s": "三立新聞"
+     "t": "野島剛：沈伯洋受歡迎的祕密 台灣人的「我的推」",
+     "u": "https://www.cw.com.tw/article/5143941",
+     "s": "天下雜誌"
+    }
+   ]
+  },
+  {
+   "kw": "rockets vs 76ers",
+   "traffic": "200+",
+   "start": "2026-11-29T10:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcyk1KL7YE-z9_pZgUa2-tnQX1TNQrw2Ji2pjvw04S342-u-XPURtXdwuYVg8",
+   "news": [
+    {
+     "t": "76ers Will Benefit in 3 Ways vs. Rockets Despite Being Shorthanded",
+     "u": "https://sports.yahoo.com/nba/articles/76ers-benefit-3-ways-vs-200002808.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Licensable video: The Toyota Center in Houston is ready for the NBA matchup between the Rockets and the 76ers",
+     "u": "https://www.reutersconnect.com/item/the-toyota-center-in-houston-is-ready-for-the-nba-matchup-between-the-rockets-and-the-76ers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMTMyNjY1MDAx",
+     "s": "Reuters Connect"
+    },
+    {
+     "t": "Rockets' top-ranked offense puts Sixers' dominant road start at risk",
+     "u": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-rockets-preview-tyrese-maxey-road-record/4504288/",
+     "s": "NBC10 Philadelphia"
+    }
+   ]
+  },
+  {
+   "kw": "肯塔維奧斯·卡德維爾-波普",
+   "traffic": "200+",
+   "start": "2026-11-29T10:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKfCQNseZDWYJeKDHblrWe7EY_AXaOkSbh7uaw4e92vbscKke11FoI-6T1tpw",
+   "news": [
+    {
+     "t": "Kentavious Caldwell-Pope is available for the Sixers …",
+     "u": "https://sports.yahoo.com/nba/articles/kentavious-caldwell-pope-available-sixers-011256605.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "PHI starts Maxey, Edgecombe, KCP, Walker, Bona",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/phi-starts-maxey-edgecombe-kcp-walker-bona",
+     "s": "NBC Sports"
+    },
+    {
+     "t": "Caldwell-Pope Joins 76ers Starting Lineup Against Rockets",
+     "u": "https://bsinews.id/en/caldwell-pope-76ers-rockets-starter",
+     "s": "bsinews.id"
+    }
+   ]
+  },
+  {
+   "kw": "今周刊",
+   "traffic": "200+",
+   "start": "2026-11-29T09:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDjfgW1Lev4GBkzppIJ1556b_qoO8qezFldnouLNBHUNm9kSJ_Sd-eUJ0lhKM",
+   "news": [
+    {
+     "t": "兒女送醫美讓72歲喪偶嬤變開朗、愛上健身！林靜芸揭熟齡微整關鍵：只變年輕不變臉",
+     "u": "https://tw.news.yahoo.com/%E5%85%92%E5%A5%B3%E9%80%81%E9%86%AB%E7%BE%8E%E8%AE%9372%E6%AD%B2%E5%96%AA%E5%81%B6%E5%AC%A4%E8%AE%8A%E9%96%8B%E6%9C%97-%E6%84%9B%E4%B8%8A%E5%81%A5%E8%BA%AB-%E6%9E%97%E9%9D%9C%E8%8A%B8%E6%8F%AD%E7%86%9F%E9%BD%A1%E5%BE%AE%E6%95%B4%E9%97%9C%E9%8D%B5-%E5%8F%AA%E8%AE%8A%E5%B9%B4%E8%BC%95%E4%B8%8D%E8%AE%8A%E8%87%89-010001377.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台股何時值得再加碼？名家拆解落底訊號從融資、外資、台積電找線索- 證券",
+     "u": "https://www.ctee.com.tw/news/20261128700010-430201",
+     "s": "工商時報"
+    },
+    {
+     "t": "台股週一開盤變數多！李其展曝4大訊號",
+     "u": "https://www.mirrormedia.mg/external/setn_1943374",
+     "s": "鏡週刊Mirror Media"
     }
    ]
   },
@@ -440,139 +601,26 @@
      "s": "LINE TODAY"
     }
    ]
-  },
-  {
-   "kw": "投票日上班薪水",
-   "traffic": "200+",
-   "start": "2026-11-28T07:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4O0gjuwPbJHu1HYXLyfJek810QUFRhawgMJNZYQYHQxwXP_UvkYjwbJxEwIo",
-   "news": [
-    {
-     "t": "投票日上班領雙倍薪！勞動部揭放假規定　雇主不得調移",
-     "u": "https://finance.ettoday.net/news/3278848",
-     "s": "ETtoday財經雲"
-    },
-    {
-     "t": "九合一大選11/28投票 勞動部：具投票權勞工放假1日",
-     "u": "https://www.cna.com.tw/news/ahel/202611270063.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "11月28日投票日上班怎麼算加班費？月薪族、打工族這樣給薪- 要聞",
-     "u": "https://www.ctee.com.tw/news/20261126701477-430104",
-     "s": "工商時報"
-    }
-   ]
-  },
-  {
-   "kw": "大乐透",
-   "traffic": "200+",
-   "start": "2026-11-28T07:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjj-ftimf8UQ7WdpV6glOGu2hj8-4zq0OEr5bwj6bSi_34Ql36IvPYPYWILSA",
-   "news": [
-    {
-     "t": "1126 權傾多空",
-     "u": "https://money.udn.com/money/story/5739/9904559",
-     "s": "經濟日報"
-    },
-    {
-     "t": "大樂透第115109期開獎",
-     "u": "https://news.wearn.com/c2155864.html",
-     "s": "聚財網"
-    },
-    {
-     "t": "大樂透頭獎保證1億！3生肖財運飆升 意外之財擋不住",
-     "u": "https://tw.news.yahoo.com/%E5%A4%A7%E6%A8%82%E9%80%8F%E9%A0%AD%E7%8D%8E%E4%BF%9D%E8%AD%891%E5%84%84-3%E7%94%9F%E8%82%96%E8%B2%A1%E9%81%8B%E9%A3%86%E5%8D%87-%E6%84%8F%E5%A4%96%E4%B9%8B%E8%B2%A1%E6%93%8B%E4%B8%8D%E4%BD%8F-080157734.html",
-     "s": "Yahoo新聞"
-    }
-   ]
-  },
-  {
-   "kw": "klasemen nottingham forest vs chelsea",
-   "traffic": "200+",
-   "start": "2026-11-28T07:00+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "real madrid đấu với alavés",
-   "traffic": "100+",
-   "start": "2026-11-29T06:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSotnttylAdCMXMik166KLvionl-MLzAyP9Hn1aCTzj1k4qnGkWA_IiVQpDuE",
-   "news": [
-    {
-     "t": "Video bóng đá Real Madrid - Alaves: Thẻ đỏ & kịch bản khó tin (La Liga)",
-     "u": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-alaves-kich-ban-kho-tin-tren-bernabeu-la-liga-c48a1814904.html",
-     "s": "Tin tức 24h"
-    },
-    {
-     "t": "TRỰC TIẾPTrực tiếp Real Madrid vs Alaves: Hết hiệp 1, Alaves dẫn 1-0",
-     "u": "https://twaslnews1.twaslnews.com/8458070/",
-     "s": "شبكة تواصل الإخبارية"
-    },
-    {
-     "t": "Nhận định bóng đá Real Madrid vs Alaves: Nụ cười Mourinho",
-     "u": "https://vietnamnet.vn/nhan-dinh-bong-da-real-madrid-vs-alaves-vong-14-la-liga-2579560.html",
-     "s": "Báo VietNamNet"
-    }
-   ]
-  },
-  {
-   "kw": "華倫·巴菲特",
-   "traffic": "100+",
-   "start": "2026-11-29T06:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYJSq4zcaWMpPL7DlmfilAd9S5VELIdyw2mVjqOm6gn_pHpAs9pcmn3sWZBo8",
-   "news": [
-    {
-     "t": "巴菲特90／10投資法還適用嗎？九成股票配置遇熊市來襲，專家提醒潛在風險",
-     "u": "https://tw.news.yahoo.com/%E5%B7%B4%E8%8F%B2%E7%89%B990-10%E6%8A%95%E8%B3%87%E6%B3%95%E9%82%84%E9%81%A9%E7%94%A8%E5%97%8E-%E4%B9%9D%E6%88%90%E8%82%A1%E7%A5%A8%E9%85%8D%E7%BD%AE%E9%81%87%E7%86%8A%E5%B8%82%E4%BE%86%E8%A5%B2-%E5%B0%88%E5%AE%B6%E6%8F%90%E9%86%92%E6%BD%9B%E5%9C%A8%E9%A2%A8%E9%9A%AA-074000244.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "巴菲特最新訪談：真正的投資機會，往往出現在別人不敢出手的時候",
-     "u": "https://www.cmoney.tw/forum/article/190180832",
-     "s": "CMoney"
-    },
-    {
-     "t": "最好投資不是股票！巴菲特揭致富關鍵 2大高報酬標的曝光",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5653853",
-     "s": "自由財經"
-    }
-   ]
-  },
-  {
-   "kw": "愛爾達",
-   "traffic": "100+",
-   "start": "2026-11-29T02:20+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "塔利班",
-   "traffic": "100+",
-   "start": "2026-11-29T01:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPcjBpISTvnrJ7_xrtqzZz1f9xGNATkzUqFq27XBEP_SxR35U5yxqt56yr8-A",
-   "news": [
-    {
-     "t": "名字是存在的证明，阿富汗女性连名字都要被抹去|阿富汗女性|塔利班当局|联合国|姓名权|性别压迫_新浪新闻",
-     "u": "https://www.sina.cn/news/detail/5370293325660468.html",
-     "s": "新浪网"
-    },
-    {
-     "t": "报道：塔利班禁止在巴尔赫省官方记录中使用女性姓名",
-     "u": "https://mezha.net/ch/news/mezha-e1b3ae4d7c7c0d8b2bf0cd55_report-taliban-bars-women-s-names/",
-     "s": "Mezha.net"
-    },
-    {
-     "t": "抖音介绍阿富汗女性处境的作品被指遭禁播",
-     "u": "https://molihua.org/sm-551/",
-     "s": "茉莉花新闻网"
-    }
-   ]
   }
  ],
  "history": {
   "2026-11-29": [
+   {
+    "kw": "蔣萬安染髮",
+    "traffic": "5000+"
+   },
+   {
+    "kw": "吳沛憶",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "火箭 對 76人",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "公鹿 對 雷霆",
+    "traffic": "1000+"
+   },
    {
     "kw": "thứ hạng của man utd gặp brentford",
     "traffic": "500+"
@@ -591,6 +639,22 @@
    },
    {
     "kw": "辜保源",
+    "traffic": "200+"
+   },
+   {
+    "kw": "小笠原欣幸",
+    "traffic": "200+"
+   },
+   {
+    "kw": "rockets vs 76ers",
+    "traffic": "200+"
+   },
+   {
+    "kw": "肯塔維奧斯·卡德維爾-波普",
+    "traffic": "200+"
+   },
+   {
+    "kw": "今周刊",
     "traffic": "200+"
    },
    {
