@@ -1,7 +1,30 @@
 {
- "updated": "2026-11-30 05:48",
- "updated_iso": "2026-11-30T05:48+08:00",
+ "updated": "2026-11-30 11:31",
+ "updated_iso": "2026-11-30T11:31+08:00",
  "items": [
+  {
+   "kw": "00918 配息",
+   "traffic": "5000+",
+   "start": "2026-11-30T09:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wuPtvaupN-kFu4HxhoK0XACZvA6rpwT_pRTPZfM2VtStwUVHXL5Fhrgrij4",
+   "news": [
+    {
+     "t": "00918一口氣買進100張！陳重銘揭3大投資優勢：高配息、高填息、高報酬| 存股族愛ETF | 股市",
+     "u": "https://udn.com/news/story/123006/9909900",
+     "s": "UDN"
+    },
+    {
+     "t": "台股半導體ETF 逆勢衝- 日報",
+     "u": "https://www.ctee.com.tw/news/20261130700276-439901",
+     "s": "工商時報"
+    },
+    {
+     "t": "科技ETF誰漲最兇？前10名出爐「00891奪冠」7檔含息報酬超過50%",
+     "u": "https://tech.tvbs.com.tw/money/4058152",
+     "s": "TVBS"
+    }
+   ]
+  },
   {
    "kw": "波克夏·海瑟威",
    "traffic": "5000+",
@@ -26,27 +49,11 @@
    ]
   },
   {
-   "kw": "蔣萬安染髮",
-   "traffic": "5000+",
-   "start": "2026-11-29T10:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm4AuXkCtS580VsyJBmG0F9riaJG7QDCEfnRoypRVDTA0up8v-eFWALSFhBkY",
-   "news": [
-    {
-     "t": "快訊／蔣萬安染亮銀髮！兌現勝選承諾",
-     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%94%A3%E8%90%AC%E5%AE%89%E6%9F%93%E4%BA%AE%E9%8A%80%E9%AB%AE-%E5%85%8C%E7%8F%BE%E5%8B%9D%E9%81%B8%E6%89%BF%E8%AB%BE-023218839.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "說到做到！蔣萬安頂「銀白髮」謝票 自評蠻像AI影片",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5657268",
-     "s": "自由時報"
-    },
-    {
-     "t": "快訊／兌現承諾！蔣萬安勝選「銀白髮」現身：我說到做到| 政治",
-     "u": "https://www.setn.com/news/1946683",
-     "s": "三立新聞"
-    }
-   ]
+   "kw": "張仁瑋",
+   "traffic": "2000+",
+   "start": "2026-11-30T09:00+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "好 市 多 黑 五 11 30",
@@ -68,52 +75,6 @@
      "t": "好市多黑五第6波來了！500克金條降3萬　除濕機、冰淇淋全入列",
      "u": "https://www.setn.com/news/1946249",
      "s": "三立新聞"
-    }
-   ]
-  },
-  {
-   "kw": "吳沛憶",
-   "traffic": "2000+",
-   "start": "2026-11-29T09:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG79MtfgGoaKIfgGlL9WhHPUVeg_Y2v5Le57GTXZ-tuYzSIvVoyOhBxFTK78c",
-   "news": [
-    {
-     "t": "沈伯洋展開「洋流感謝祭」！談下一步：現在位置最好",
-     "u": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%B1%95%E9%96%8B-%E6%B4%8B%E6%B5%81%E6%84%9F%E8%AC%9D%E7%A5%AD-%E8%AB%87%E4%B8%8B-%E6%AD%A5-%E7%8F%BE%E5%9C%A8%E4%BD%8D%E7%BD%AE%E6%9C%80%E5%A5%BD-024400126.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "不斷更新／台北市長選戰！蔣萬安對決沈伯洋",
-     "u": "https://news.ebc.net.tw/news/politics/582686",
-     "s": "東森新聞"
-    },
-    {
-     "t": "沈伯洋車掃捕捉野生正妹！竟是百萬網拍女神「本人現身親自認證」",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5655963",
-     "s": "自由娛樂"
-    }
-   ]
-  },
-  {
-   "kw": "火箭 對 76人",
-   "traffic": "2000+",
-   "start": "2026-11-29T08:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyAcizQg2a16xqToEOxQGoarZNmI7ebEX0Ut_Ihbh-_JjyuvPBDwberVE64mQ",
-   "news": [
-    {
-     "t": "申京：得分固然有意思 但传球永远不会令我厌倦",
-     "u": "https://lq.7m.com.cn/news/20261126/284537.shtml",
-     "s": "7M体育"
-    },
-    {
-     "t": "火箭队利好消息！申京在NBA MVP榜单中跻身第五",
-     "u": "https://m.sohu.com/a/1107808306_121953301?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "Sohu"
-    },
-    {
-     "t": "乌度卡：申京投篮进步了 发起进攻压力减轻&处理球更从容了",
-     "u": "https://news.zhibo8.com/nba/2026-11-29/6b0b713748548native.htm",
-     "s": "直播吧"
     }
    ]
   },
@@ -148,27 +109,57 @@
    "news": []
   },
   {
-   "kw": "公鹿 對 雷霆",
-   "traffic": "1000+",
-   "start": "2026-11-29T08:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQClzXvOZQ3XSJigX6Q2huGOe4Xs2drZUFmehJAYr6Lt7J6Rhyowsxn115esKE",
+   "kw": "游盈隆",
+   "traffic": "500+",
+   "start": "2026-11-30T10:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzUvw8Pqq2p6ghFJTwMLRBmwRCdtiL5YYXqcYXbYKb-nDWi8p9i7LL7mXAqRY",
    "news": [
     {
-     "t": "NBA》公鹿主場戰雷霆！誰能率先終結連敗低潮？明早9點準時開戰",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E5%85%AC%E9%B9%BF%E4%B8%BB%E5%A0%B4%E6%88%B0%E9%9B%B7%E9%9C%86-%E8%AA%B0%E8%83%BD%E7%8E%87%E5%85%88%E7%B5%82%E7%B5%90%E9%80%A3%E6%95%97%E4%BD%8E%E6%BD%AE-%E6%98%8E%E6%97%A99%E9%BB%9E%E6%BA%96%E6%99%82%E9%96%8B%E6%88%B0-122024313.html",
-     "s": "Yahoo運動"
+     "t": "雲林驗票逾8千張無效票受矚！游盈隆回應了",
+     "u": "https://tw.news.yahoo.com/%E9%9B%B2%E6%9E%97%E9%A9%97%E7%A5%A8%E9%80%BE8%E5%8D%83%E5%BC%B5%E7%84%A1%E6%95%88%E7%A5%A8%E5%8F%97%E7%9F%9A-%E6%B8%B8%E7%9B%88%E9%9A%86%E5%9B%9E%E6%87%89%E4%BA%86-020236212.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "看不到詹皇大戰KD了　詹姆斯、恩比德、布朗對火箭全休兵",
-     "u": "https://sports.ettoday.net/news/3280347",
-     "s": "ETtoday運動雲"
+     "t": "雲林縣長、斗六市長選舉驗票 預計12/7開始",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1054591",
+     "s": "Rti 中央廣播電臺"
     },
     {
-     "t": "[2026/11/29 雷霆 @ 公鹿] Kel'el Ware 轟下30分 公鹿主場逆轉擊敗雷霆",
-     "u": "https://www.juksy.com/article/156092",
-     "s": "JUKSY 街星"
+     "t": "雲林縣長選票法院清點名冊不見、選票錯放 游盈隆緩頰：選務忙中有錯",
+     "u": "https://udn.com/news/story/124652/9910046",
+     "s": "UDN"
     }
    ]
+  },
+  {
+   "kw": "國王 對 灰狼",
+   "traffic": "500+",
+   "start": "2026-11-30T09:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyp8vVaYb7n3FrFvv7QwJT0qvPMmnzOoiqtSOO-ft41wU65s3vYktazvyQ2a0",
+   "news": [
+    {
+     "t": "Minnesota Timberwolves @ Sacramento Kings Odds",
+     "u": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-sacramento-kings-36365389",
+     "s": "FanDuel Sportsbook"
+    },
+    {
+     "t": "How to watch Timberwolves vs. Kings: TV channel and streaming options for November 29",
+     "u": "https://www.nytimes.com/athletic/7823780/2026/11/29/timberwolves-vs-kings-stream-how-to-watch-nov-29/",
+     "s": "The New York Times"
+    },
+    {
+     "t": "Game Preview #21: Wolves at Kings Thread",
+     "u": "https://www.canishoopus.com/timberwolves-game-previews/72333/nba-thread-sacramento-kings-darius-acuff",
+     "s": "Canis Hoopus"
+    }
+   ]
+  },
+  {
+   "kw": "華通",
+   "traffic": "500+",
+   "start": "2026-11-30T09:10+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "arsenal",
@@ -236,6 +227,52 @@
      "t": "ไขข้อสงสัย : ทำไมเกมพรีเมียร์ลีกวันอาทิตย์ถึงต้องเตะเวลา 21.05 น.?",
      "u": "https://www.sportingnews.com/th/football/news/why-premier-league-match-sunday-scheduled-2105/956b9594eb950499a4a0642d",
      "s": "Sporting News"
+    }
+   ]
+  },
+  {
+   "kw": "全民健康保險",
+   "traffic": "200+",
+   "start": "2026-11-30T11:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN-EEOsxCr9a7eDchZpoQZH987UoRgfO56unH24LDltcO9zLpoOtnY0uFvNzI",
+   "news": [
+    {
+     "t": "不用再繳健保費！16縣市宣布長輩「免申請政府直接全額代繳」， 全國各縣市補助加碼一次看",
+     "u": "https://www.storm.mg/lifestyle/11186226",
+     "s": "Storm.mg"
+    },
+    {
+     "t": "自由開講》長輩請客、青年埋單？「老人免健保」重擊世代正義",
+     "u": "https://talk.ltn.com.tw/article/breakingnews/5638656",
+     "s": "自由評論網"
+    },
+    {
+     "t": "65歲以上「免繳健保費」？醫界憂：破壞財務永續精神｜#民視異言堂｜民視讚夯.com",
+     "u": "https://www.ftvnews.com.tw/shortvideo/detail/ZhDMbXWZfDk",
+     "s": "民視新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "warriors vs clippers",
+   "traffic": "200+",
+   "start": "2026-11-30T10:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8QFbIxSTK0xD2NUS-430-Pt7Gpt-KUyaAELiCsJLItmNeYdACTmmSiWFqdI0",
+   "news": [
+    {
+     "t": "Golden State Warriors Release Injury Report vs. LA Clippers (Nov. 29)",
+     "u": "https://sports.yahoo.com/nba/articles/golden-state-warriors-release-injury-191828447.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Clippers vs. Warriors Prediction, Odds and Best NBA Prop Bets for Sunday, Nov. 29",
+     "u": "https://www.si.com/betting/clippers-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-sunday-nov-29-2026",
+     "s": "Sports Illustrated"
+    },
+    {
+     "t": "Clippers strive for 1st road win of season vs. Curry-less Warriors",
+     "u": "https://www.galvnews.com/news_reuters/sports/clippers-strive-for-1st-road-win-of-season-vs-curry-less-warriors/article_3779772a-65cc-5a0b-86fe-33190e446478.html",
+     "s": "The Daily News | Texas' Oldest Newspaper"
     }
    ]
   },
@@ -330,96 +367,57 @@
    "news": []
   },
   {
-   "kw": "小笠原欣幸",
-   "traffic": "200+",
-   "start": "2026-11-29T11:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Qc3EEO47_Vf70zDYGBZOleLAJmCU5kc_0ZIwrGAePr1jJidXnUb0OxWlTSU",
+   "kw": "布蘭登·英格拉罕",
+   "traffic": "100+",
+   "start": "2026-11-30T11:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSes7_w_qFIv6H_clWbybnqX_Tu6llFysH4n_34TOLqOlh2Q2rrRCNHAl-dy00",
    "news": [
     {
-     "t": "「洋流」未能翻轉台北 小笠原欣幸分析：沉默螺旋助蔣萬安連任",
-     "u": "https://tw.news.yahoo.com/%E3%80%8C%E6%B4%8B%E6%B5%81%E3%80%8D%E6%9C%AA%E8%83%BD%E7%BF%BB%E8%BD%89%E5%8F%B0%E5%8C%97-%E5%B0%8F%E7%AC%A0%E5%8E%9F%E6%AC%A3%E5%B9%B8%E5%88%86%E6%9E%90%EF%BC%9A%E6%B2%89%E9%BB%98%E8%9E%BA%E6%97%8B%E5%8A%A9%E8%94%A3%E8%90%AC%E5%AE%89%E9%80%A3%E4%BB%BB-014559796.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央",
-     "u": "https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view",
-     "s": "報導者The Reporter"
-    },
-    {
-     "t": "野島剛：沈伯洋受歡迎的祕密 台灣人的「我的推」",
-     "u": "https://www.cw.com.tw/article/5143941",
-     "s": "天下雜誌"
-    }
-   ]
-  },
-  {
-   "kw": "rockets vs 76ers",
-   "traffic": "200+",
-   "start": "2026-11-29T10:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcyk1KL7YE-z9_pZgUa2-tnQX1TNQrw2Ji2pjvw04S342-u-XPURtXdwuYVg8",
-   "news": [
-    {
-     "t": "76ers Will Benefit in 3 Ways vs. Rockets Despite Being Shorthanded",
-     "u": "https://sports.yahoo.com/nba/articles/76ers-benefit-3-ways-vs-200002808.html",
+     "t": "Brandon Ingram NBA Trade Rumors",
+     "u": "https://sports.yahoo.com/nba/articles/brandon-ingram-nba-trade-rumors-200058425.html",
      "s": "Yahoo Sports"
     },
     {
-     "t": "Licensable video: The Toyota Center in Houston is ready for the NBA matchup between the Rockets and the 76ers",
-     "u": "https://www.reutersconnect.com/item/the-toyota-center-in-houston-is-ready-for-the-nba-matchup-between-the-rockets-and-the-76ers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMTMyNjY1MDAx",
-     "s": "Reuters Connect"
+     "t": "Brandon Ingram starts while making Clippers debut Monday in Houston",
+     "u": "https://www.nba.com/news/brandon-ingram-expected-to-make-clippers-debut-monday-in-houston",
+     "s": "NBA.com"
     },
     {
-     "t": "Rockets' top-ranked offense puts Sixers' dominant road start at risk",
-     "u": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-rockets-preview-tyrese-maxey-road-record/4504288/",
-     "s": "NBC10 Philadelphia"
+     "t": "Pacific Notes: Ingram, Vincent, Monk, Lakers, Dunn",
+     "u": "https://www.hoopsrumors.com/2026/11/pacific-notes-ingram-vincent-monk-lakers-dunn.html",
+     "s": "Hoops Rumors"
     }
    ]
   },
   {
-   "kw": "肯塔維奧斯·卡德維爾-波普",
-   "traffic": "200+",
-   "start": "2026-11-29T10:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKfCQNseZDWYJeKDHblrWe7EY_AXaOkSbh7uaw4e92vbscKke11FoI-6T1tpw",
+   "kw": "鈴木誠也",
+   "traffic": "100+",
+   "start": "2026-11-30T10:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwgWIK3mK99URD5BKolxLg0g9CU5bWONgo8_pTkaqwo54_vFgn_97vczgTpk4",
    "news": [
     {
-     "t": "Kentavious Caldwell-Pope is available for the Sixers …",
-     "u": "https://sports.yahoo.com/nba/articles/kentavious-caldwell-pope-available-sixers-011256605.html",
-     "s": "Yahoo Sports"
+     "t": "鈴木誠也がパドレスと合意 米報道",
+     "u": "https://news.yahoo.co.jp/pickup/6604531",
+     "s": "Yahoo!ニュース"
     },
     {
-     "t": "PHI starts Maxey, Edgecombe, KCP, Walker, Bona",
-     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/phi-starts-maxey-edgecombe-kcp-walker-bona",
-     "s": "NBC Sports"
+     "t": "鈴木誠也、パドレスが獲得の本命か。ヤンキースも争奪戦に参戦：ストーブリーグのうわさ（11月29日）",
+     "u": "https://www.mlb.com/ja/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
+     "s": "MLB.com"
     },
     {
-     "t": "Caldwell-Pope Joins 76ers Starting Lineup Against Rockets",
-     "u": "https://bsinews.id/en/caldwell-pope-76ers-rockets-starter",
-     "s": "bsinews.id"
+     "t": "ダルビッシュ有のX（@faridyu）から",
+     "u": "https://www.sponichi.co.jp/baseball/news/2026/11/30/gazo/20261130s10001007089000p.html",
+     "s": "スポニチ Sponichi Annex"
     }
    ]
   },
   {
-   "kw": "今周刊",
-   "traffic": "200+",
-   "start": "2026-11-29T09:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDjfgW1Lev4GBkzppIJ1556b_qoO8qezFldnouLNBHUNm9kSJ_Sd-eUJ0lhKM",
-   "news": [
-    {
-     "t": "兒女送醫美讓72歲喪偶嬤變開朗、愛上健身！林靜芸揭熟齡微整關鍵：只變年輕不變臉",
-     "u": "https://tw.news.yahoo.com/%E5%85%92%E5%A5%B3%E9%80%81%E9%86%AB%E7%BE%8E%E8%AE%9372%E6%AD%B2%E5%96%AA%E5%81%B6%E5%AC%A4%E8%AE%8A%E9%96%8B%E6%9C%97-%E6%84%9B%E4%B8%8A%E5%81%A5%E8%BA%AB-%E6%9E%97%E9%9D%9C%E8%8A%B8%E6%8F%AD%E7%86%9F%E9%BD%A1%E5%BE%AE%E6%95%B4%E9%97%9C%E9%8D%B5-%E5%8F%AA%E8%AE%8A%E5%B9%B4%E8%BC%95%E4%B8%8D%E8%AE%8A%E8%87%89-010001377.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "台股何時值得再加碼？名家拆解落底訊號從融資、外資、台積電找線索- 證券",
-     "u": "https://www.ctee.com.tw/news/20261128700010-430201",
-     "s": "工商時報"
-    },
-    {
-     "t": "台股週一開盤變數多！李其展曝4大訊號",
-     "u": "https://www.mirrormedia.mg/external/setn_1943374",
-     "s": "鏡週刊Mirror Media"
-    }
-   ]
+   "kw": "低軌衛星概念股",
+   "traffic": "100+",
+   "start": "2026-11-30T09:30+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "馬刺 對 塞爾提克",
@@ -521,6 +519,14 @@
     "traffic": "5000+"
    },
    {
+    "kw": "00918 配息",
+    "traffic": "5000+"
+   },
+   {
+    "kw": "張仁瑋",
+    "traffic": "2000+"
+   },
+   {
     "kw": "f1",
     "traffic": "1000+"
    },
@@ -533,11 +539,31 @@
     "traffic": "500+"
    },
    {
+    "kw": "游盈隆",
+    "traffic": "500+"
+   },
+   {
+    "kw": "國王 對 灰狼",
+    "traffic": "500+"
+   },
+   {
+    "kw": "華通",
+    "traffic": "500+"
+   },
+   {
     "kw": "灰熊 對 湖人",
     "traffic": "200+"
    },
    {
     "kw": "曼城",
+    "traffic": "200+"
+   },
+   {
+    "kw": "全民健康保險",
+    "traffic": "200+"
+   },
+   {
+    "kw": "warriors vs clippers",
     "traffic": "200+"
    },
    {
@@ -554,6 +580,18 @@
    },
    {
     "kw": "卡達大獎賽",
+    "traffic": "100+"
+   },
+   {
+    "kw": "布蘭登·英格拉罕",
+    "traffic": "100+"
+   },
+   {
+    "kw": "鈴木誠也",
+    "traffic": "100+"
+   },
+   {
+    "kw": "低軌衛星概念股",
     "traffic": "100+"
    }
   ],
