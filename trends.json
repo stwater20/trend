@@ -1,7 +1,14 @@
 {
- "updated": "2026-11-30 11:31",
- "updated_iso": "2026-11-30T11:31+08:00",
+ "updated": "2026-11-30 23:40",
+ "updated_iso": "2026-11-30T23:40+08:00",
  "items": [
+  {
+   "kw": "暫停 交易",
+   "traffic": "5000+",
+   "start": "2026-11-30T22:20+08:00",
+   "pic": "",
+   "news": []
+  },
   {
    "kw": "00918 配息",
    "traffic": "5000+",
@@ -56,29 +63,6 @@
    "news": []
   },
   {
-   "kw": "好 市 多 黑 五 11 30",
-   "traffic": "2000+",
-   "start": "2026-11-29T21:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReKhbOJ3xFmg6OdMjwsftOAU9STU5-wgaGLTs-Pu9ZP4IVu0EJMnmZCzeP3v0",
-   "news": [
-    {
-     "t": "好市多黑五必買商品》11/29優惠商品整理！2026 首次連辦14天！(持續更新)",
-     "u": "https://www.cardu.com.tw/epoint/detail.php?66866",
-     "s": "卡優新聞網"
-    },
-    {
-     "t": "好市多黑五變了！優惠散在不同天 會員嘆「幾乎天天跑」",
-     "u": "https://tw.news.yahoo.com/%E5%A5%BD%E5%B8%82%E5%A4%9A%E9%BB%91%E4%BA%94%E8%AE%8A%E4%BA%86-%E5%84%AA%E6%83%A0%E6%95%A3%E5%9C%A8%E4%B8%8D%E5%90%8C%E5%A4%A9-%E6%9C%83%E5%93%A1%E5%98%86-%E5%B9%BE%E4%B9%8E%E5%A4%A9%E5%A4%A9%E8%B7%91-100232192.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "好市多黑五第6波來了！500克金條降3萬　除濕機、冰淇淋全入列",
-     "u": "https://www.setn.com/news/1946249",
-     "s": "三立新聞"
-    }
-   ]
-  },
-  {
    "kw": "f1",
    "traffic": "1000+",
    "start": "2026-11-30T02:00+08:00",
@@ -102,11 +86,50 @@
    ]
   },
   {
-   "kw": "nono",
-   "traffic": "1000+",
-   "start": "2026-11-29T20:50+08:00",
-   "pic": "",
-   "news": []
+   "kw": "行李架",
+   "traffic": "500+",
+   "start": "2026-11-30T22:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_-5bqmasJ0iSktKgFmlwKqSovVRLP0eCIK4XNdiVIFiUDhucCARzhYNu8Ywc",
+   "news": [
+    {
+     "t": "高鐵行李架「橫躺佔位」引眾怒！小編親授正確擺法- 生活",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5658576",
+     "s": "自由時報"
+    },
+    {
+     "t": "高鐵行李架又被亂塞！乘客怨上下車卡住 官方開嗆：要說幾次",
+     "u": "https://udn.com/news/story/7266/9910778",
+     "s": "UDN"
+    },
+    {
+     "t": "高鐵行李亂擺佔位 官方小編氣炸",
+     "u": "https://www.mirrormedia.mg/external/setn_1947471",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "5g sa",
+   "traffic": "500+",
+   "start": "2026-11-30T22:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUKVdiANC_jr2DF5sSH8n8gkRLGANxq-CiU9i2zEX6TiGyO_qmS3-c2zNMG9I",
+   "news": [
+    {
+     "t": "LG Uplus to Commercialize Standalone 5G After Robot Demonstration",
+     "u": "https://www.marketscreener.com/news/lg-uplus-to-commercialize-standalone-5g-after-robot-demonstration-ce7851dedb88f024",
+     "s": "www.marketscreener.com"
+    },
+    {
+     "t": "5G: Faster connections and improved battery efficiency…Commercialization of SKT and LG Uplus standalone networks",
+     "u": "https://www.newsworks.co.kr/en/articleView.html?idxno=904870",
+     "s": "뉴스웍스"
+    },
+    {
+     "t": "SK Telecom to roll out standalone 5G for robots, factories",
+     "u": "https://www.techinasia.com/news/sk-telecom-roll-standalone-5g-robots-factories",
+     "s": "Tech in Asia"
+    }
+   ]
   },
   {
    "kw": "游盈隆",
@@ -208,25 +231,55 @@
    ]
   },
   {
-   "kw": "เอฟเวอร์ตัน พบ ลิเวอร์พูล",
-   "traffic": "500+",
-   "start": "2026-11-29T20:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQANUpuVmK7ujI2TTGKk1QYnEE-RsJ8e-2i_JoJMNJjLMxVgGoBtqyckwD7MA",
+   "kw": "百 日 謊言",
+   "traffic": "200+",
+   "start": "2026-11-30T22:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSooHr9nljfrThLDPTC3a8-32E1hQ1YzsNd1LowrR96mNBfndkaGp4iwz7bQyA",
    "news": [
     {
-     "t": "เอฟเวอร์ตัน vs ลิเวอร์พูล วิเคราะห์บอล (29 พ.ย.): โอกาสชนะ 25%/26%/49% สถิติ H2H & ผลงาน 5 นัดหลังสุด | พรีเมียร์ลีก",
-     "u": "https://m.dongqiudi.com/th/preview/54483629",
-     "s": "懂球帝"
+     "t": "《百日謊言》陳善圭演活大反派⋯同劇演員也看不下去！回應美化親日派爭議",
+     "u": "https://tw.news.yahoo.com/%E3%80%8A%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80%E3%80%8B%E7%B5%90%E5%B1%80%EF%BC%8F%E9%99%B3%E5%96%84%E5%9C%AD%E6%BC%94%E6%B4%BB%E5%A4%A7%E5%8F%8D%E6%B4%BE%E2%8B%AF%E5%90%8C%E5%8A%87%E6%BC%94%E5%93%A1%E4%B9%9F%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%EF%BC%81%E5%9B%9E%E6%87%89%E7%BE%8E%E5%8C%96%E8%A6%AA%E6%97%A5%E6%B4%BE%E7%88%AD%E8%AD%B0-090556201.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "พรีวิวการแข่งขัน: เอฟเวอร์ตัน พบ ลิเวอร์พูล เวลา 19:00 น. วันที่ 29 พฤศจิกายน: เอาชนะความท้าทายในเกมดาร์บี้",
-     "u": "https://www.vietnam.vn/th/nhan-dinh-tran-dau-everton-vs-liverpool-19h00-ngay-29-11-vuot-ai-derby",
-     "s": "Vietnam.vn"
+     "t": "金裕貞Big爆小背心！《百日謊言》大結局加長至140分鐘",
+     "u": "https://hk.on.cc/hk/bkn/cnt/entertainment/20261129/bkn-20261129220350270-1129_00862_001.html",
+     "s": "on.cc東網"
     },
     {
-     "t": "ไขข้อสงสัย : ทำไมเกมพรีเมียร์ลีกวันอาทิตย์ถึงต้องเตะเวลา 21.05 น.?",
-     "u": "https://www.sportingnews.com/th/football/news/why-premier-league-match-sunday-scheduled-2105/956b9594eb950499a4a0642d",
-     "s": "Sporting News"
+     "t": "《百日謊言》大結局！金裕貞、朴珍榮的亂世戀曲：有些人沒能等到黎明，卻成了照亮未來的光",
+     "u": "https://www.harpersbazaar.com/tw/culture/drama/g74559038/kdrama-100-days-of-deception-ending-analysis/",
+     "s": "Harper's BAZAAR"
+    }
+   ]
+  },
+  {
+   "kw": "儲蓄",
+   "traffic": "200+",
+   "start": "2026-11-30T22:30+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "驗證",
+   "traffic": "200+",
+   "start": "2026-11-30T22:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsiHH6S1m6kBpjllxeIBpkTVGCfFlB1i__0fAc-_Qj6YxLJ4IGdaB3sRqrhOs",
+   "news": [
+    {
+     "t": "OTP恐走入歷史？銀行局長坦言要民眾「換手機」是最大難題",
+     "u": "https://tw.stock.yahoo.com/news/otp%E6%81%90%E8%B5%B0%E5%85%A5%E6%AD%B7%E5%8F%B2%EF%BC%9F%E9%8A%80%E8%A1%8C%E5%B1%80%E9%95%B7%E5%9D%A6%E8%A8%80%E8%A6%81%E6%B0%91%E7%9C%BE%E3%80%8C%E6%8F%9B%E6%89%8B%E6%A9%9F%E3%80%8D%E6%98%AF%E6%9C%80%E5%A4%A7%E9%9B%A3%E9%A1%8C-060547574.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "【資安週報】1123～1127，網銀盜轉手法曝光，第三方資訊服務供應商資安事件延燒至物流與電子發票服務",
+     "u": "https://www.ithome.com.tw/news/180857",
+     "s": "iThome"
+    },
+    {
+     "t": "【反詐騙宣導】假追劇App藏木馬 遙控手機盜轉存款！",
+     "u": "https://www.easycard.com.tw/new?cls=2&id=1795690584",
+     "s": "悠遊卡股份有限公司"
     }
    ]
   },
@@ -323,48 +376,86 @@
    ]
   },
   {
-   "kw": "motogp",
-   "traffic": "200+",
-   "start": "2026-11-29T21:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-P5tk6x10qPWEZrswOgc0HPRSMABrntGYWmER9uhUmTone79HBvQGf-l6M58",
+   "kw": "潘孟安",
+   "traffic": "100+",
+   "start": "2026-11-30T23:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkuMR-tC1MmfQAFJta1FlauBPQZxyhjNgwRXFjuO_XI8434BIt3RrAOxCcLP8",
    "news": [
     {
-     "t": "Marquez: \"The rules are the rules\"",
-     "u": "https://www.motogp.com/en/videos/2026/11/28/marquez-the-rules-are-the-rules/1269019",
-     "s": "motogp.com"
+     "t": "不拚政治大咖拚「市民最大咖」 江啟臣橫掃太平、霧峰、大里沿街拜票 | 王秀禾 | 新聞",
+     "u": "https://www.storm.mg/article/5579825",
+     "s": "Storm.mg"
     },
     {
-     "t": "Marc Márquez’s bike catches fire to delay final sprint of MotoGP career",
-     "u": "https://www.theguardian.com/sport/2026/nov/28/marc-marquezs-bike-fire-delay-final-sprint-motogp-ducati",
-     "s": "The Guardian"
+     "t": "韓國瑜、盧秀燕力挺江啟臣　她喊：沉默不代表無聲",
+     "u": "https://www.setn.com/news/1946081",
+     "s": "三立新聞"
     },
     {
-     "t": "Licensable picture: Valencia Grand Prix",
-     "u": "https://www.reutersconnect.com/item/valencia-grand-prix/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwUUREVFM",
-     "s": "Reuters Connect"
+     "t": "向台中市民喊話雇用他 江啟臣：選錯人會耽誤城市發展",
+     "u": "https://udn.com/news/story/124652/9906639",
+     "s": "UDN"
     }
    ]
   },
   {
-   "kw": "台北捷运",
-   "traffic": "200+",
-   "start": "2026-11-29T20:30+08:00",
-   "pic": "",
-   "news": []
+   "kw": "陳柏惟",
+   "traffic": "100+",
+   "start": "2026-11-30T23:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReTVewoNJU2NBmyD4M5FBQZxdl4emt8gR8-J-_DnsaCIrNgkHxD2E39t4kVjQ",
+   "news": [
+    {
+     "t": "洋流難翻轉台北？高房價逼走年輕人 律師嘆：國民黨推西瓜都當選",
+     "u": "https://tw.stock.yahoo.com/news/%E6%B4%8B%E6%B5%81%E9%9B%A3%E7%BF%BB%E8%BD%89%E5%8F%B0%E5%8C%97-%E9%AB%98%E6%88%BF%E5%83%B9%E9%80%BC%E8%B5%B0%E5%B9%B4%E8%BC%95%E4%BA%BA-%E5%BE%8B%E5%B8%AB%E5%98%86-%E5%9C%8B%E6%B0%91%E9%BB%A8%E6%8E%A8%E8%A5%BF%E7%93%9C%E9%83%BD%E7%95%B6%E9%81%B8-013316438.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "沈伯洋首次參選市長直逼民進黨天花板圖解洋流如何改變台北藍綠版圖| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202611305003.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題",
+     "u": "https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view",
+     "s": "報導者The Reporter"
+    }
+   ]
   },
   {
-   "kw": "青山宮",
-   "traffic": "200+",
-   "start": "2026-11-29T20:30+08:00",
-   "pic": "",
-   "news": []
+   "kw": "美国股市",
+   "traffic": "100+",
+   "start": "2026-11-30T22:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMnnEeakzoqDIYwA4sqp44QCCnuHm5CZFxFwkAvFI5kvLWIvmLNypI2LKSgbE",
+   "news": [
+    {
+     "t": "【即時新聞】達美航空(DAL)爆發自動化系統故障，逾百航班延誤一小時急尋解方！",
+     "u": "https://cmnews.com.tw/article/newsyoudeservetoknow-08d07215-e69d-11f1-8970-9142a9e1db9b",
+     "s": "CMoney投資網誌"
+    }
+   ]
   },
   {
-   "kw": "地價稅",
-   "traffic": "200+",
-   "start": "2026-11-29T20:10+08:00",
-   "pic": "",
-   "news": []
+   "kw": "戴爾",
+   "traffic": "100+",
+   "start": "2026-11-30T21:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5spO9iZA3DaEImz3SZNFiDi6U6VgypYMilqqk1Kygp9Ne8I-zxhK7TWaBWH0",
+   "news": [
+    {
+     "t": "AI伺服器賣到缺貨、股價卻慘摔腰斬！戴爾、慧與、ADI的「訂單陷阱」有多深？",
+     "u": "https://tw.stock.yahoo.com/news/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%B3%A3%E5%88%B0%E7%BC%BA%E8%B2%A8-%E8%82%A1%E5%83%B9%E5%8D%BB%E6%85%98%E6%91%94%E8%85%B0%E6%96%AC-%E6%88%B4%E7%88%BE-%E6%85%A7%E8%88%87-adi%E7%9A%84-092004898.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "戴爾三度上修全年財測，台系協力廠營運可望跟著衝",
+     "u": "https://finance.technews.tw/2026/11/27/dell-raises-full-year-outlook-third-time-taiwanese-suppliers-operations-surge/",
+     "s": "TechNews 科技新報"
+    },
+    {
+     "t": "2376 技嘉 - 戴爾的法說會跟技嘉講的一模一樣華爾街3度調調高財測- 股市爆料同學會",
+     "u": "https://www.cmoney.tw/forum/article/190053590",
+     "s": "CMoney"
+    }
+   ]
   },
   {
    "kw": "布蘭登·英格拉罕",
@@ -523,6 +614,10 @@
     "traffic": "5000+"
    },
    {
+    "kw": "暫停 交易",
+    "traffic": "5000+"
+   },
+   {
     "kw": "張仁瑋",
     "traffic": "2000+"
    },
@@ -551,6 +646,14 @@
     "traffic": "500+"
    },
    {
+    "kw": "行李架",
+    "traffic": "500+"
+   },
+   {
+    "kw": "5g sa",
+    "traffic": "500+"
+   },
+   {
     "kw": "灰熊 對 湖人",
     "traffic": "200+"
    },
@@ -567,31 +670,19 @@
     "traffic": "200+"
    },
    {
+    "kw": "百 日 謊言",
+    "traffic": "200+"
+   },
+   {
+    "kw": "儲蓄",
+    "traffic": "200+"
+   },
+   {
+    "kw": "驗證",
+    "traffic": "200+"
+   },
+   {
     "kw": "馬刺 對 塞爾提克",
-    "traffic": "100+"
-   },
-   {
-    "kw": "每股盈餘",
-    "traffic": "100+"
-   },
-   {
-    "kw": "德甲",
-    "traffic": "100+"
-   },
-   {
-    "kw": "卡達大獎賽",
-    "traffic": "100+"
-   },
-   {
-    "kw": "布蘭登·英格拉罕",
-    "traffic": "100+"
-   },
-   {
-    "kw": "鈴木誠也",
-    "traffic": "100+"
-   },
-   {
-    "kw": "低軌衛星概念股",
     "traffic": "100+"
    }
   ],
