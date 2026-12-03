@@ -1,325 +1,265 @@
 {
- "updated": "2026-12-02 12:38",
- "updated_iso": "2026-12-02T12:38+08:00",
+ "updated": "2026-12-03 13:11",
+ "updated_iso": "2026-12-03T13:11+08:00",
  "items": [
   {
-   "kw": "2890",
-   "traffic": "10000+",
-   "start": "2026-12-01T14:30+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "拓荒者 對 灰狼",
-   "traffic": "1000+",
-   "start": "2026-12-02T11:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT82NCg8gYE2Y5NrBpQnWRGKkXO_P0h3Ns8xnWUtZlEN8qJE15jFtY5PwPtskg",
-   "news": [
-    {
-     "t": "NBA常规赛：波特兰开拓者VS明尼苏达森林狼",
-     "u": "https://lq.7m.com.cn/news/20261201/284756.shtml",
-     "s": "7M体育"
-    },
-    {
-     "t": "开拓者实力榜升至第5，四连胜将迎战森林狼",
-     "u": "https://m.dongqiudi.com/article/6717740.html",
-     "s": "懂球帝"
-    },
-    {
-     "t": "开拓者vs森林狼前瞻：主场能守住吗？你更看好哪边？",
-     "u": "https://m.sohu.com/a/1109002468_120985647?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "Sohu"
-    }
-   ]
-  },
-  {
-   "kw": "3037",
-   "traffic": "1000+",
-   "start": "2026-12-01T14:10+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "1802",
+   "kw": "新北市副市長",
    "traffic": "500+",
-   "start": "2026-12-01T14:40+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "消费券",
-   "traffic": "500+",
-   "start": "2026-12-01T14:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIPgTVkf_6ioPsMJkszFstDiK3LnHa1jPyGLncV3yJ0e_w7IHb1fn01DNzc_Y",
+   "start": "2026-12-03T13:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUt4I-GwvPn6NE2G0JCdDIHRGH6KkbwBh0wqTEz5ywa-e9MoyD0UBt3XxF7S4",
    "news": [
     {
-     "t": "政府宣布發紅包！今天11/30前「最高每人1000元消費券」全國民眾都能領， 如何領取一次看",
-     "u": "https://www.storm.mg/lifestyle/11185504",
-     "s": "Storm.mg"
+     "t": "黃國昌入小內閣、劉和然留任？李四川與侯友宜商量「用人不分顏色」",
+     "u": "https://udn.com/vote2026/story/125077/9914704",
+     "s": "UDN"
     },
     {
-     "t": "新竹縣住房加碼送500元竹遊券！連住2晚最高領1000元限量4000份！",
-     "u": "https://www.juksy.com/article/156210",
-     "s": "JUKSY 街星"
+     "t": "李四川新北謝票承諾傾聽建言為市政打拚| 地方",
+     "u": "https://www.cna.com.tw/news/aloc/202612020295.aspx",
+     "s": "中央社 CNA"
     },
     {
-     "t": "帶動觀光商機 大安港媽祖文化！ 中市經發局首推「甲安埔美食物調券」",
-     "u": "https://www.kingtop.com.tw/detail.php?type=gallery&id=56193",
-     "s": "台灣華報"
-    }
-   ]
-  },
-  {
-   "kw": "勇士",
-   "traffic": "200+",
-   "start": "2026-12-02T12:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKKNfxaKD9nps2vTSuTDMYROo1kibd1LR-HLxid5mG_I4vEBLhYZo4iYzky9s",
-   "news": [
-    {
-     "t": "NBA》Lendeborg榮膺西區單月最佳新秀 成咖哩相隔17年後第一人",
-     "u": "https://tw.sports.yahoo.com/news/nba-lendeborg%E6%A6%AE%E8%86%BA%E8%A5%BF%E5%8D%80%E5%96%AE%E6%9C%88%E6%9C%80%E4%BD%B3%E6%96%B0%E7%A7%80-%E6%88%90%E5%92%96%E5%93%A9%E7%9B%B8%E9%9A%9417%E5%B9%B4%E5%BE%8C%E7%AC%AC-%E4%BA%BA-032828303.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "相隔17年！柯瑞之後勇士第一人　藍德伯格奪西區單月最佳新秀",
-     "u": "https://sports.ettoday.net/news/3281995",
-     "s": "ETtoday運動雲"
-    },
-    {
-     "t": "勇士新秀把自己當Curry？自曝想太多：總仔沒叫我扛",
-     "u": "https://www.mirrormedia.mg/external/mirrordaily_101086",
+     "t": "藍營部分縣市失利掀下台聲浪 李四川：輸了就檢討、該負責就負責",
+     "u": "https://www.mirrormedia.mg/external/mnews_20261202nm013",
      "s": "鏡週刊Mirror Media"
     }
    ]
   },
   {
-   "kw": "史考提·巴恩斯",
+   "kw": "黑巧克力",
    "traffic": "200+",
-   "start": "2026-12-02T12:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrLHpkEjGg19UrqKti_q2D2KWyKH6nMV9iEHwd8sgZeETK8LiTs0sM86jvO68",
+   "start": "2026-12-03T13:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIiSkHewDWtWXE1Wa1BmoP2ESJK0RnD81i_fP0tCjwXfL9rbePG3GfChIBRzg",
    "news": [
     {
-     "t": "Scottie Barnes shines with 39 points vs. Houston",
-     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/scottie-barnes-shines-with-39-points-vs-houston",
-     "s": "NBC Sports"
+     "t": "黑巧克力可護心！「搭1常見水果」卻成地雷 好處大減84%",
+     "u": "https://health.setn.com/news/1948514",
+     "s": "三立新聞"
     },
     {
-     "t": "Spencer Jones Injury: Out with thumb sprain",
-     "u": "https://www.rotowire.com/basketball/headlines/spencer-jones-injury-out-with-thumb-sprain-541916",
-     "s": "RotoWire"
+     "t": "黑巧克力別配香蕉 護心成分大減84％ 蘋果、梨也NG",
+     "u": "https://www.chinatimes.com/realtimenews/20261202003580-260418",
+     "s": "中時新聞網"
     },
     {
-     "t": "Spencer Jones is out tonight in Detroit with a left …",
-     "u": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/30/spencer-jones-is-out-tonight-in-detroit-with-a-left/93022100007/",
-     "s": "HoopsHype"
+     "t": "黑巧克力別直接吃！譚敦慈曝「多加1物」護心血管 醫也點頭",
+     "u": "https://tw.news.yahoo.com/%E9%BB%91%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%88%A5%E7%9B%B4%E6%8E%A5%E5%90%83-%E8%AD%9A%E6%95%A6%E6%85%88%E6%9B%9D-%E5%A4%9A%E5%8A%A01%E7%89%A9-%E8%AD%B7%E5%BF%83%E8%A1%80%E7%AE%A1-%E9%86%AB%E4%B9%9F%E9%BB%9E%E9%A0%AD-094600625.html",
+     "s": "Yahoo新聞"
     }
    ]
   },
   {
-   "kw": "平交道",
+   "kw": "王維 中",
    "traffic": "200+",
-   "start": "2026-12-02T10:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaUBp46TJrrIulX08-bhxDdkcZzFZ7j7pz-zxycxVhhG_vMLo4gV2KPr9kSAM",
+   "start": "2026-12-03T12:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRicEA-FnV3AzELq69IlUxf-2PUUpyZXPP0h6SkeCoMnvTbS7R_ldMhP5pMj4o",
    "news": [
     {
-     "t": "影／驚悚畫面曝光！南投婦人騎車硬闖平交道 遭區間車撞死",
-     "u": "https://udn.com/news/story/7320/9910910",
+     "t": "中職／能投的沒幾個旅美返台投手漸不再是品質保證| 運動專欄| 運動",
+     "u": "https://udn.com/news/story/122629/9915934",
      "s": "UDN"
     },
     {
-     "t": "集集支線復駛首起闖軌死亡車禍 公所急籲平交道減速",
-     "u": "https://news.ltn.com.tw/news/society/breakingnews/5660282",
+     "t": "中信兄弟》左投陳柏均在60人名單外 去年曾奪二軍救援王",
+     "u": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E5%85%84%E5%BC%9F-%E5%B7%A6%E6%8A%95%E9%99%B3%E6%9F%8F%E5%9D%87%E5%9C%A860%E4%BA%BA%E5%90%8D%E5%96%AE%E5%A4%96-%E5%8E%BB%E5%B9%B4%E6%9B%BE%E5%A5%AA%E4%BA%8C%E8%BB%8D%E6%95%91%E6%8F%B4%E7%8E%8B-040731790.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "中華職棒37年 味全龍戰力外名單評比 - 中職 - 棒球",
+     "u": "https://www.sportsv.net/articles/129699",
+     "s": "運動視界Sports Vision"
+    }
+   ]
+  },
+  {
+   "kw": "蹦闆",
+   "traffic": "200+",
+   "start": "2026-12-03T12:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbF1YxOUKOO0Xswn8m96bhshZKFiIy4_0Tltrx1-qFgw_LP1lTN69S6rOojA4",
+   "news": [
+    {
+     "t": "網紅「蹦闆、鍾小鍾」栽了！暴討關狗龍拍裸照…檢認證「黑道」起訴17人",
+     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%B6%B2%E7%B4%85-%E8%B9%A6%E9%97%86-%E9%8D%BE%E5%B0%8F%E9%8D%BE-%E6%A0%BD%E4%BA%86-021800703.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "囚狗籠、電擊生殖器逼拍裸照 網紅「蹦闆」夥黑幫討債手法曝",
+     "u": "https://udn.com/news/story/7321/9917375",
+     "s": "UDN"
+    },
+    {
+     "t": "蹦闆涉暴力討債！組織持凶器「關狗籠凌虐」17人遭訴",
+     "u": "https://news.ebc.net.tw/news/society/583672",
+     "s": "東森新聞"
+    }
+   ]
+  },
+  {
+   "kw": "lawsnote",
+   "traffic": "100+",
+   "start": "2026-12-03T13:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYL0XghAY7V4dlNX9BMtZrajNbRi7iix0_YxUsyrJvlDi21k9S7-0x5IyLUc",
+   "news": [
+    {
+     "t": "「法學版Google」Lawsnote七法遭法源控爬蟲剽竊 逆轉判無罪、免賠",
+     "u": "https://udn.com/news/story/7321/9917521",
+     "s": "UDN"
+    },
+    {
+     "t": "爬蟲程式抓法源33萬筆資料！七法創辦人二審逆轉無罪 1億賠償全撤",
+     "u": "https://www.chinatimes.com/realtimenews/20261203002578-260402",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "「Lawsnote七法」爬蟲抓法規 二審大逆轉改判無罪、免賠1億元",
+     "u": "https://news.ltn.com.tw/news/society/breakingnews/5661536",
      "s": "自由時報"
-    },
-    {
-     "t": "女騎士闖平交道遭撞亡 集集線列車3班次延誤2hrs",
-     "u": "https://news.cts.com.tw/cts/general/202611/202611303106921.html",
-     "s": "華視新聞網"
     }
    ]
   },
   {
-   "kw": "泰里斯·哈利伯頓",
-   "traffic": "200+",
-   "start": "2026-12-02T10:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnFqseheX-W5GfNLyDTzX1Y43K-NH7YXL8Doa_Zd0Xh71CIRFji1O6Gx7Jm60",
+   "kw": "clippers vs timberwolves",
+   "traffic": "100+",
+   "start": "2026-12-03T13:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPP3pJc_Phrkg8NGnYrIXdH-eCDrxmx8PfXgS-GrdjqmnHiwZwxkXm2iH8Tdg",
    "news": [
     {
-     "t": "Tyrese Haliburton returns in Pacers' win, scores 12 points in 15 minutes",
-     "u": "https://www.espn.com/nba/story/_/id/50659339/tyrese-haliburton-returns-pacers-win-vs-cavs",
-     "s": "ESPN"
-    },
-    {
-     "t": "Tyrese Haliburton plays well in limited return from 16-game absence as Pacers hand reeling Cavs another loss",
-     "u": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-plays-well-in-limited-return-from-16-game-absence-as-pacers-hand-reeling-cavs-another-loss-025225333.html",
+     "t": "NBA Game Preview: Wolves at Clippers Thread",
+     "u": "https://sports.yahoo.com/nba/articles/nba-game-preview-wolves-clippers-202602455.html",
      "s": "Yahoo Sports"
     },
     {
-     "t": "Cavs losing streak reaches season-high four games with 124-107 loss to Indiana Pacers",
-     "u": "https://www.cleveland.com/cavs/2026/12/cavs-losing-streak-reaches-four-with-124-107-loss-to-indiana-pacers.html",
-     "s": "Cleveland.com"
+     "t": "Brandon Ingram Out Dec. 2 Against Timberwolves Due To Achilles Injury",
+     "u": "https://www.fanduel.com/research/nba/player-news/injuries/brandon-ingram-out-december-2-2026-against-timberwolves-achilles",
+     "s": "FanDuel"
+    },
+    {
+     "t": "Minnesota plays Los Angeles, aims for 5th straight road win",
+     "u": "https://abcnews.com/Sports/wireStory/minnesota-plays-los-angeles-aims-5th-straight-road-138591207",
+     "s": "ABC News - Breaking News, Latest News and Videos"
     }
    ]
   },
   {
-   "kw": "2880",
-   "traffic": "200+",
-   "start": "2026-12-01T14:30+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "鄭宗哲",
-   "traffic": "200+",
-   "start": "2026-12-01T14:30+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "指數 股票 型 基金",
-   "traffic": "200+",
-   "start": "2026-12-01T14:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFVLJZqtuzlUcbRTwWB836M7hiPPWOnxGuRCTZioI1Sso5KM2KgQjkmLXJg7o",
+   "kw": "新加坡",
+   "traffic": "100+",
+   "start": "2026-12-03T13:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm6jFOeGmynSTytSfi8ol3AUk8NyNHPBaywurzOqLRLCJDplKzpNKvzN42pRE",
    "news": [
     {
-     "t": "股災才剛反攻！陳重銘早已悄悄買進千張「這檔ETF」 5大理由曝光",
-     "u": "https://tw.stock.yahoo.com/news/%E8%82%A1%E7%81%BD%E6%89%8D%E5%89%9B%E5%8F%8D%E6%94%BB-%E9%99%B3%E9%87%8D%E9%8A%98%E6%97%A9%E5%B7%B2%E6%82%84%E6%82%84%E8%B2%B7%E9%80%B2%E5%8D%83%E5%BC%B5-%E9%80%99%E6%AA%94etf-5%E5%A4%A7%E7%90%86%E7%94%B1%E6%9B%9D%E5%85%89-032000803.html",
-     "s": "Yahoo股市"
+     "t": "新加坡遊玩攻略 挖寶、慢遊娘惹古蹟、奇幻花海一次滿足！中華航空推優惠！",
+     "u": "https://tw.news.yahoo.com/%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%81%8A%E7%8E%A9%E6%94%BB%E7%95%A5-%E6%8C%96%E5%AF%B6-%E6%85%A2%E9%81%8A%E5%A8%98%E6%83%B9%E5%8F%A4%E8%B9%9F-%E5%A5%87%E5%B9%BB%E8%8A%B1%E6%B5%B7-%E6%AC%A1%E6%BB%BF%E8%B6%B3-031100997.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "替孩子存ETF該選哪一檔？網友一面倒點名009816 專家揭長期存股3大關鍵 | 觀傳媒",
-     "u": "https://today.line.me/tw/v3/article/BE5GM2n",
-     "s": "LINE TODAY"
+     "t": "高分辨率视角下的新加坡水文收支状况",
+     "u": "https://eos.org/research-spotlights/a-high-resolution-look-at-singapores-water-budget-chinese",
+     "s": "eos.org"
     },
     {
-     "t": "0050、00981A、009816…股災抄底選誰好？達人5理由選它已買1千多張- 基金",
-     "u": "https://wantrich.chinatimes.com/news/20261130900149-420401",
-     "s": "旺得富理財網"
+     "t": "展現台灣女團活力 W!nky赴新加坡ATF演出",
+     "u": "https://www.cna.com.tw/news/amov/202612020209.aspx",
+     "s": "中央社 CNA"
     }
    ]
   },
   {
-   "kw": "能源",
+   "kw": "苏嘉全",
    "traffic": "100+",
-   "start": "2026-12-02T12:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqZInDIdOd-jHrCFKBtVWsM06Tzxs1gtXLSIF6MgEOMYMRnBe5XIm5c_urKps",
-   "news": [
-    {
-     "t": "美國AI基建大開綠燈！國會拍板能源改革「重電四雄」、台達電迎資料中心商機- 證券",
-     "u": "https://www.ctee.com.tw/news/20261202700504-430201",
-     "s": "工商時報"
-    },
-    {
-     "t": "眾議院在共和黨掌控國會的最後幾周內通過審批改革法案",
-     "u": "https://cn.wsj.com/articles/%E7%9C%BE%E8%AD%B0%E9%99%A2%E5%9C%A8%E5%85%B1%E5%92%8C%E9%BB%A8%E6%8E%8C%E6%8E%A7%E5%9C%8B%E6%9C%83%E7%9A%84%E6%9C%80%E5%BE%8C%E5%B9%BE%E5%91%A8%E5%85%A7%E9%80%9A%E9%81%8E%E5%AF%A9%E6%89%B9%E6%94%B9%E9%9D%A9%E6%B3%95%E6%A1%88-30177b1a",
-     "s": "华尔街日报中文网"
-    },
-    {
-     "t": "美國能源改革法案只差川普簽字，電廠、電網建設將加速",
-     "u": "https://technews.tw/2026/12/02/us-energy-reform-bill-awaits-trump-signature-power-plant-grid-construction-accelerate/",
-     "s": "TechNews 科技新報"
-    }
-   ]
-  },
-  {
-   "kw": "鏡週刊",
-   "traffic": "100+",
-   "start": "2026-12-02T12:20+08:00",
+   "start": "2026-12-03T12:40+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "warriors vs jazz",
+   "kw": "彩虹樂團",
    "traffic": "100+",
-   "start": "2026-12-02T11:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxAtwn61i7J2iIJlSNLrO6GUfDV0E-ABGfHk_t7J-SXU_OCSV-Dl-K853wBX4",
+   "start": "2026-12-03T12:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUm7j_baFK1dAKxTHFQY-F5mGrg_KBvnmcE1PBR5EXx1t4dknaJonxpkOlBDw",
    "news": [
     {
-     "t": "Jazz vs. Warriors: How to watch, stream, lineups, injury report for Tuesday's game",
-     "u": "https://sports.yahoo.com/nba/articles/jazz-vs-warriors-watch-stream-180104093.html",
-     "s": "Yahoo Sports"
+     "t": "日本兩大天團台灣撞期！GLAY主唱邀HYDE開慶功宴 獲熱情回應",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5661656",
+     "s": "自由娛樂"
     },
     {
-     "t": "Jazz at Warriors Expert Pick: Late-Night NBA Odds Breakdown",
-     "u": "https://www.predictem.com/nba/jazz-at-warriors-expert-pick-late-night-nba-odds-breakdown/",
-     "s": "Predictem"
+     "t": "睽違15年彩虹樂團、GLAY同天來台 TERU約HYDE慶功宴成另類彩蛋",
+     "u": "https://www.mirrormedia.mg/story/20261203-90ent-115629",
+     "s": "鏡週刊Mirror Media"
     },
     {
-     "t": "Jazz Open Road Trip at Warriors With Curry Out, Markkanen Sidelined",
-     "u": "https://m.dongqiudi.com/en/news/300294",
-     "s": "懂球帝"
+     "t": "L'Arc~en~Ciel 彩虹樂團 35 週年巡演台北場 公開活動售票詳情",
+     "u": "https://gnn.gamer.com.tw/detail.php?sn=316012",
+     "s": "GNN 新聞網"
     }
    ]
   },
   {
-   "kw": "克萊·湯普森",
+   "kw": "失眠",
    "traffic": "100+",
-   "start": "2026-12-02T11:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkuMGDjM5tEefGEl5WxJZM4kUB7UPkUxp0wi8YkLK-4uMEYQR24YERv-7miY4",
+   "start": "2026-12-03T12:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpg8kQvF9L38NVUxnzRVk4Ppm8_rigidph-QQeoYOh9iHCh6qsKCY-ju1zYI",
    "news": [
     {
-     "t": "非常接近了~克莱已投进2965个三分 距离超阿伦独占历史第3仅差9球",
-     "u": "https://sports.sina.cn/nba/other/2026-12-01/detail-inkapynu3334254.d.html?vt=4",
-     "s": "新浪网"
+     "t": "失眠10年睡不好！退休教授睡前「改吃1水果」 3個月後戒掉安眠藥",
+     "u": "https://tw.news.yahoo.com/%E5%A4%B1%E7%9C%A010%E5%B9%B4%E7%9D%A1%E4%B8%8D%E5%A5%BD-%E9%80%80%E4%BC%91%E6%95%99%E6%8E%88%E7%9D%A1%E5%89%8D-%E6%94%B9%E5%90%831%E6%B0%B4%E6%9E%9C-3%E5%80%8B%E6%9C%88%E5%BE%8C%E6%88%92%E6%8E%89%E5%AE%89%E7%9C%A0%E8%97%A5-033200254.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "只差14个！雷阿伦传奇纪录即将被超越，36岁汤普森再创辉煌",
-     "u": "https://m.sohu.com/a/1108290233_121672434?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "Sohu"
+     "t": "失眠別再只吃褪黑激素！睡前1吃法「血糖秒飆高」心臟醫推薦3大助眠神物",
+     "u": "https://health.tvbs.com.tw/medical/367777",
+     "s": "TVBS 健康2.0"
     },
     {
-     "t": "佛祖降临！克莱个人第7记三分还在进 还差1记三分追平雷·阿伦！",
-     "u": "https://news.zhibo8.com/nba/2026-12-02/6b0f7f3804840native.htm",
-     "s": "直播吧"
+     "t": "退休教授睡前吃2顆奇異果3個月戒掉10年安眠藥- 健康",
+     "u": "https://www.chinatimes.com/realtimenews/20261201002110-260418",
+     "s": "中時新聞網"
     }
    ]
-  },
-  {
-   "kw": "jarren duran",
-   "traffic": "100+",
-   "start": "2026-12-02T10:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZbO2pmh1HV-4pB13NoWDX1PA8mxj2qm3n354y-N4yuXF8gjTi7amAG5_baYs",
-   "news": [
-    {
-     "t": "Padres acquire Duran for 3 prospects in trade with Red Sox",
-     "u": "https://www.mlb.com/news/jarren-duran-padres-trade",
-     "s": "MLB.com"
-    },
-    {
-     "t": "Padres Acquire Jarren Duran",
-     "u": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-     "s": "MLB Trade Rumors"
-    },
-    {
-     "t": "San Diego Acquires All-Star Outfielder Jarren Duran From Boston",
-     "u": "https://www.mk.co.kr/en/sports/12223751",
-     "s": "매일경제"
-    }
-   ]
-  },
-  {
-   "kw": "6515",
-   "traffic": "100+",
-   "start": "2026-12-01T14:40+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "2337",
-   "traffic": "100+",
-   "start": "2026-12-01T14:30+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "3026",
-   "traffic": "100+",
-   "start": "2026-12-01T14:30+08:00",
-   "pic": "",
-   "news": []
   }
  ],
  "history": {
+  "2026-12-03": [
+   {
+    "kw": "新北市副市長",
+    "traffic": "500+"
+   },
+   {
+    "kw": "黑巧克力",
+    "traffic": "200+"
+   },
+   {
+    "kw": "王維 中",
+    "traffic": "200+"
+   },
+   {
+    "kw": "蹦闆",
+    "traffic": "200+"
+   },
+   {
+    "kw": "lawsnote",
+    "traffic": "100+"
+   },
+   {
+    "kw": "clippers vs timberwolves",
+    "traffic": "100+"
+   },
+   {
+    "kw": "新加坡",
+    "traffic": "100+"
+   },
+   {
+    "kw": "苏嘉全",
+    "traffic": "100+"
+   },
+   {
+    "kw": "彩虹樂團",
+    "traffic": "100+"
+   },
+   {
+    "kw": "失眠",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-02": [
    {
     "kw": "拓荒者 對 灰狼",
@@ -729,88 +669,6 @@
    },
    {
     "kw": "新闻",
-    "traffic": "100+"
-   }
-  ],
-  "2026-11-26": [
-   {
-    "kw": "普 發 一 萬",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "李光洙",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "散戶",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "曾聖凱",
-    "traffic": "500+"
-   },
-   {
-    "kw": "火箭 對 太陽",
-    "traffic": "500+"
-   },
-   {
-    "kw": "公鹿 對 籃網",
-    "traffic": "500+"
-   },
-   {
-    "kw": "銀行",
-    "traffic": "500+"
-   },
-   {
-    "kw": "拓荒者 對 馬刺",
-    "traffic": "200+"
-   },
-   {
-    "kw": "00981a 股價",
-    "traffic": "200+"
-   },
-   {
-    "kw": "公投 2026",
-    "traffic": "200+"
-   },
-   {
-    "kw": "吳念真",
-    "traffic": "200+"
-   },
-   {
-    "kw": "賈靜雯",
-    "traffic": "200+"
-   },
-   {
-    "kw": "鄭朝方",
-    "traffic": "100+"
-   },
-   {
-    "kw": "美元指數",
-    "traffic": "100+"
-   },
-   {
-    "kw": "後來有個克里夫",
-    "traffic": "100+"
-   },
-   {
-    "kw": "高鐵票",
-    "traffic": "100+"
-   },
-   {
-    "kw": "康霈",
-    "traffic": "100+"
-   },
-   {
-    "kw": "太陽",
-    "traffic": "100+"
-   },
-   {
-    "kw": "方志友",
-    "traffic": "100+"
-   },
-   {
-    "kw": "達維恩·米契爾",
     "traffic": "100+"
    }
   ]
