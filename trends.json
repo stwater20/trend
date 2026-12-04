@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-04 14:03",
- "updated_iso": "2026-12-04T14:03+08:00",
+ "updated": "2026-12-04 23:00",
+ "updated_iso": "2026-12-04T23:00+08:00",
  "items": [
+  {
+   "kw": "臺北 市 政府 警察 局 中山 分局",
+   "traffic": "1000+",
+   "start": "2026-12-04T22:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVdpJ4HCzINWSgL3nfpBiZHFxZZS2CDQ87UMpMnU9abZENEP7ENlryIgtGGQQ",
+   "news": [
+    {
+     "t": "北市警盜刻分局長、偵查隊長印章！自己蓋公文 偽造文書罪起訴",
+     "u": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%AD%A6%E7%9B%9C%E5%88%BB%E5%88%86%E5%B1%80%E9%95%B7-%E5%81%B5%E6%9F%A5%E9%9A%8A%E9%95%B7%E5%8D%B0%E7%AB%A0-%E8%87%AA%E5%B7%B1%E8%93%8B%E5%85%AC%E6%96%87-%E5%81%BD%E9%80%A0%E6%96%87%E6%9B%B8%E7%BD%AA%E8%B5%B7%E8%A8%B4-032700910.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "調任交通組！偵查佐偷刻分局長職章被起訴　中山分局：記過2次",
+     "u": "https://www.setn.com/news/1949462",
+     "s": "三立新聞"
+    },
+    {
+     "t": "嫌核章跑流程太麻煩竟私刻分局長印 北市警造假公文遭起訴 | 太報",
+     "u": "https://today.line.me/tw/v3/article/MLGrPxy",
+     "s": "LINE TODAY"
+    }
+   ]
+  },
   {
    "kw": "言 承 旭",
    "traffic": "1000+",
@@ -49,6 +72,29 @@
    ]
   },
   {
+   "kw": "台灣",
+   "traffic": "500+",
+   "start": "2026-12-04T22:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFusa5lVHXgT41U_6hwrbXDSmPYiZ0f_OB3ttSgg1v6nbCGj3V55U0q4iKkA4",
+   "news": [
+    {
+     "t": "蕭副總統：台灣不只有半導體盼觀光展現軟實力| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612040264.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "副總統接見觀光獎學金得主 (圖)",
+     "u": "https://tw.news.yahoo.com/%E5%89%AF%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E8%A7%80%E5%85%89%E7%8D%8E%E5%AD%B8%E9%87%91%E5%BE%97%E4%B8%BB-%E5%9C%96-125514853.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "蕭美琴：台灣不只有半導體盼觀光展現軟實力| 政治 | 要聞",
+     "u": "https://udn.com/news/story/6656/9920966",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
    "kw": "发票",
    "traffic": "500+",
    "start": "2026-12-04T12:50+08:00",
@@ -60,6 +106,82 @@
      "s": "大紀元"
     }
    ]
+  },
+  {
+   "kw": "陳沂",
+   "traffic": "200+",
+   "start": "2026-12-04T22:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwROFvx-8PmcEWWpLvrrIaErylwXMMplM6YVNu_ABTqm47yuyCoL64vwrPP8I",
+   "news": [
+    {
+     "t": "選後「親致電」感謝媒體人、網紅 蔣萬安：將加倍努力",
+     "u": "https://tw.yahoo.com/ebcnews/%E9%81%B8%E5%BE%8C-%E8%A6%AA%E8%87%B4%E9%9B%BB-%E6%84%9F%E8%AC%9D%E5%AA%92%E9%AB%94%E4%BA%BA-%E7%B6%B2%E7%B4%85-%E8%94%A3%E8%90%AC%E5%AE%89-120500760.html",
+     "s": "Yahoo"
+    },
+    {
+     "t": "水庫阿姨替蔣萬安上一課藍營做了政績卻不會說| 關鍵評析",
+     "u": "https://vip.udn.com/vip/story/122367/9914942",
+     "s": "聯合報數位版"
+    },
+    {
+     "t": "不只陳沂！錢怡君也接到蔣萬安深夜來電　「近2分鐘通話內容」曝光了",
+     "u": "https://www.setn.com/news/1948792",
+     "s": "三立新聞"
+    }
+   ]
+  },
+  {
+   "kw": "復仇者聯盟:終局之戰",
+   "traffic": "200+",
+   "start": "2026-12-04T22:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuT6s9WzsAqPPbkRcBAC_eM4PF2uKiLvIdyXPTUmRrB_ATje3viiE2YS6Nkcg",
+   "news": [
+    {
+     "t": "原來是你！《復仇者聯盟：終局之戰》遭索爾嗆哭的玩家「N00bmaster69」就是尚氣劉思慕！",
+     "u": "https://www.cool-style.com.tw/wd2/archives/1372648-%E3%80%8A%E7%B5%82%E5%B1%80%E4%B9%8B%E6%88%B0%E3%80%8B%E9%81%AD%E7%B4%A2%E7%88%BE%E5%97%86%E5%93%AD%E7%9A%84%E7%8E%A9%E5%AE%B6-n00bmaster69-%E5%B0%B1%E6%98%AF%E5%B0%9A%E6%B0%A3%E5%8A%89%E6%80%9D",
+     "s": "COOL-STYLE 潮流生活網"
+    },
+    {
+     "t": "沒人猜得到的《終局之戰》伏筆回收！漫威官方揭露，尚氣就是當年被「肥宅索爾」罵哭的線上玩家",
+     "u": "https://www.toy-people.com/?p=117340",
+     "s": "玩具人 TOY PEOPLE"
+    },
+    {
+     "t": "漫威史上首次！復仇者、X戰警、驚奇4超人《復仇者聯盟：末日崛起》三大宇宙聯手開戰頂級反派「末日博士」",
+     "u": "https://tw.news.yahoo.com/%E6%BC%AB%E5%A8%81%E5%8F%B2%E4%B8%8A%E9%A6%96%E6%AC%A1%EF%BC%81%E5%BE%A9%E4%BB%87%E8%80%85%E3%80%81x%E6%88%B0%E8%AD%A6%E3%80%81%E9%A9%9A%E5%A5%874%E8%B6%85%E4%BA%BA%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B%E4%B8%89%E5%A4%A7%E5%AE%87%E5%AE%99%E8%81%AF%E6%89%8B%E9%96%8B%E6%88%B0%E9%A0%82%E7%B4%9A%E5%8F%8D%E6%B4%BE%E3%80%8C%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E3%80%8D-000000541.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "王惠美",
+   "traffic": "200+",
+   "start": "2026-12-04T21:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQttIP-0bv4gCX3X2IbUmv4kGg0ajh5nNb4Sxyr2GS48i4-U5-1f4JWYz7emD4",
+   "news": [
+    {
+     "t": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+     "u": "https://tw.news.yahoo.com/%E7%B5%82%E7%B5%9032%E5%B9%B4%E8%B2%A1%E5%8B%99-%E9%BB%91%E6%B4%9E-%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%95%B7%E7%8E%8B%E6%83%A0%E7%BE%8E%E5%8D%B8%E4%BB%BB%E5%89%8D%E9%82%84%E6%B8%85%E5%85%A8%E9%83%A8%E5%82%B5%E5%8B%99-121110525.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5663408",
+     "s": "自由時報"
+    },
+    {
+     "t": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務 | 自由電子報",
+     "u": "https://today.line.me/tw/v3/article/Kwv6Dxg",
+     "s": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "kw": "三峽火災",
+   "traffic": "200+",
+   "start": "2026-12-04T21:50+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "安全許可",
@@ -95,6 +217,98 @@
      "t": "蘇晏霈角逐亞洲大獎落空！　失落3秒　台語感言都想好了",
      "u": "https://stars.udn.com/star/story/10091/9920040",
      "s": "噓！星聞"
+    }
+   ]
+  },
+  {
+   "kw": "李浚赫",
+   "traffic": "100+",
+   "start": "2026-12-04T22:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8gHI6h-KF1EpEuGRGMTrtpbv5QzZwa7_7fm0Ek9f0q0QeWb5PYYr7Dhk4obU",
+   "news": [
+    {
+     "t": "李鐘奭辭演！李浚赫搭孔升妍、黃旼炫配金惠奫tvN財閥雙部曲《泰然的謊言》《以燮的戀愛》2027登場",
+     "u": "https://www.koreastardaily.com/tc/news/164818",
+     "s": "KSD 韓星網"
+    },
+    {
+     "t": "李鐘奭辭演！李浚赫搭孔升妍、黃旼炫配金惠奫tvN財閥雙部曲《泰然的謊言》《以燮的戀愛》2027登場",
+     "u": "https://www.cmoney.tw/forum/article/190570148",
+     "s": "CMoney"
+    },
+    {
+     "t": "李钟奭辞演！李浚赫搭孔升妍、黄旼炫配金惠奫tvN财阀双部曲《泰然的谎言》《以燮的恋爱》2027登场",
+     "u": "https://www.koreastardaily.com/sc/news/164818",
+     "s": "KSD 韓星網"
+    }
+   ]
+  },
+  {
+   "kw": "黃妃",
+   "traffic": "100+",
+   "start": "2026-12-04T22:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuSqSaNkLshliVIduAHIxMokxSXmVqNftPx8As5-27iundz08upB_uhAhfyBI",
+   "news": [
+    {
+     "t": "台語金曲遭標「中國台灣」！作詞人怒轟：卑劣行徑",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E8%AA%9E%E9%87%91%E6%9B%B2%E9%81%AD%E6%A8%99-%E4%B8%AD%E5%9C%8B%E5%8F%B0%E7%81%A3-%E4%BD%9C%E8%A9%9E%E4%BA%BA%E6%80%92%E8%BD%9F-%E5%8D%91%E5%8A%A3%E8%A1%8C%E5%BE%91-042021707.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "不只黃妃被吃豆腐！台灣作詞人「竟也遭中國染紅」 火大開嗆：主權踐踏零容忍",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5662436",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "黃妃登廈門唱《江湖女俠》「名字竟遭標中國台灣」！作詞人亦辰兒氣炸：主權踐踏零容忍| 娛樂",
+     "u": "https://newtalk.tw/news/view/2026-12-04/1075365",
+     "s": "Newtalk新聞"
+    }
+   ]
+  },
+  {
+   "kw": "中鋒",
+   "traffic": "100+",
+   "start": "2026-12-04T22:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp43vKliAbSvcLs96jyp2Ef8x5PhAcfxB8-DXcQDygnVga3hPvUOZnAZxawns",
+   "news": [
+    {
+     "t": "NBA／「有斑馬身高能場均40分20籃板！」 魔獸狂言：沒人搶得過我",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E6%9C%89%E6%96%91%E9%A6%AC%E8%BA%AB%E9%AB%98%E8%83%BD%E5%A0%B4%E5%9D%8740%E5%88%8620%E7%B1%83%E6%9D%BF-%E9%AD%94%E7%8D%B8%E7%8B%82%E8%A8%80-%E6%B2%92%E4%BA%BA%E6%90%B6%E5%BE%97%E9%81%8E%E6%88%91-080347631.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA／溫班亞瑪還不是第一中鋒？「魔獸」點名約柯奇、安比德更勝一籌",
+     "u": "https://udn.com/news/story/7002/9920824",
+     "s": "UDN"
+    },
+    {
+     "t": "「魔獸」嗆聲了！　霍華德：我若有溫班亞瑪身高能場均40分20籃板",
+     "u": "https://sports.ettoday.net/news/3283079",
+     "s": "ETtoday運動雲"
+    }
+   ]
+  },
+  {
+   "kw": "羅友志",
+   "traffic": "100+",
+   "start": "2026-12-04T22:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF4HYoANSCM5VBNRBnPKrXJ9MCfsimMqoU4J_8sCRYOsA-VZBWqV3NETuIDdg",
+   "news": [
+    {
+     "t": "剛列藍營敗選負責清單！羅友志「血氧剩86」氧氣罩畫面曝",
+     "u": "https://tw.news.yahoo.com/%E5%89%9B%E5%88%97%E8%97%8D%E7%87%9F%E6%95%97%E9%81%B8%E8%B2%A0%E8%B2%AC%E6%B8%85%E5%96%AE-%E7%BE%85%E5%8F%8B%E5%BF%97-%E8%A1%80%E6%B0%A7%E5%89%A986-%E6%B0%A7%E6%B0%A3%E7%BD%A9%E7%95%AB%E9%9D%A2%E6%9B%9D-085826930.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "血氧驟降86！羅友志「急性氣喘」緊急送醫住院 虛弱戴氧氣罩畫面曝",
+     "u": "https://health.setn.com/news/1949690",
+     "s": "三立新聞"
+    },
+    {
+     "t": "名嘴羅友志急性氣喘發作！被送往亞東醫院急診　戴氧氣罩照片曝光",
+     "u": "https://www.nownews.com/news/6898275",
+     "s": "NOWnews今日新聞"
     }
    ]
   },
@@ -186,7 +400,15 @@
     "traffic": "1000+"
    },
    {
+    "kw": "臺北 市 政府 警察 局 中山 分局",
+    "traffic": "1000+"
+   },
+   {
     "kw": "发票",
+    "traffic": "500+"
+   },
+   {
+    "kw": "台灣",
     "traffic": "500+"
    },
    {
@@ -199,6 +421,22 @@
    },
    {
     "kw": "蘇晏霈",
+    "traffic": "200+"
+   },
+   {
+    "kw": "陳沂",
+    "traffic": "200+"
+   },
+   {
+    "kw": "復仇者聯盟:終局之戰",
+    "traffic": "200+"
+   },
+   {
+    "kw": "王惠美",
+    "traffic": "200+"
+   },
+   {
+    "kw": "三峽火災",
     "traffic": "200+"
    },
    {
@@ -215,6 +453,22 @@
    },
    {
     "kw": "周軒",
+    "traffic": "100+"
+   },
+   {
+    "kw": "李浚赫",
+    "traffic": "100+"
+   },
+   {
+    "kw": "黃妃",
+    "traffic": "100+"
+   },
+   {
+    "kw": "中鋒",
+    "traffic": "100+"
+   },
+   {
+    "kw": "羅友志",
     "traffic": "100+"
    }
   ],
