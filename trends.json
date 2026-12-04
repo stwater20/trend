@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-04 23:00",
- "updated_iso": "2026-12-04T23:00+08:00",
+ "updated": "2026-12-05 06:35",
+ "updated_iso": "2026-12-05T06:35+08:00",
  "items": [
+  {
+   "kw": "銅箔",
+   "traffic": "2000+",
+   "start": "2026-12-05T05:50+08:00",
+   "pic": "",
+   "news": []
+  },
   {
    "kw": "臺北 市 政府 警察 局 中山 分局",
    "traffic": "1000+",
@@ -72,6 +79,29 @@
    ]
   },
   {
+   "kw": "習慣",
+   "traffic": "500+",
+   "start": "2026-12-05T03:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6jS7BQSejHlqcJpvx2N1SNpv1HaHWP_xpgzNI2C5qOKy1cF_mYJ1b5YD38VU",
+   "news": [
+    {
+     "t": "成功する経営者はなぜ「継続」できるのか。成果を出し続ける人に共通する「習慣化」の5つのコツ",
+     "u": "https://news.infoseek.co.jp/topics/spa_20261204_02198148/",
+     "s": "Infoseek"
+    },
+    {
+     "t": "『ブレードランナー 2099』が生んだ新たな名コンビ、ハンター・シェイファーとミシェル・ヨー",
+     "u": "https://wired.jp/article/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+     "s": "WIRED.jp"
+    },
+    {
+     "t": "64歳ミシェル・ヨーが毎朝欠かさない「3つの習慣」とは？ ジムへ行けない日も続ける“ベッドの上”の体幹ケア",
+     "u": "https://www.womenshealthmag.com/jp/fitness/a74500275/michelle-yeoh-blade-runner-2099-fitness-routine-20261204/",
+     "s": "Women's Health"
+    }
+   ]
+  },
+  {
    "kw": "台灣",
    "traffic": "500+",
    "start": "2026-12-04T22:00+08:00",
@@ -104,6 +134,52 @@
      "t": "冒領中獎發票 警逮六人",
      "u": "https://www.epochtimes.com/gb/26/12/1/n14898765.htm",
      "s": "大紀元"
+    }
+   ]
+  },
+  {
+   "kw": "血糖",
+   "traffic": "200+",
+   "start": "2026-12-05T06:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4d76JMfnhogvndlLiRLLjlbVWzoxFJeXL-yUvjQq9iNBJ6H_Tu9SP_K5xs88",
+   "news": [
+    {
+     "t": "白飯放冷再吃能控血糖、養好菌？研究科學解答！",
+     "u": "https://health.setn.com/news/1949307",
+     "s": "三立新聞"
+    },
+    {
+     "t": "控糖不一定要戒澱粉？ 研究：用馬鈴薯替換白飯， 「餐後血糖」明顯更平緩",
+     "u": "https://n.yam.com/Article/20261201768947",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "白飯放冷吃養好菌、控血糖？醫曝研究結果令人意外- 健康",
+     "u": "https://www.chinatimes.com/realtimenews/20261204003718-260418",
+     "s": "中時新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "lil wayne",
+   "traffic": "200+",
+   "start": "2026-12-04T23:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREd2EJobl-5awbXB7sdiIVH57NkYKlfWwD_mjBmMbeK9T2Z2wav8eQjJdJODY",
+   "news": [
+    {
+     "t": "Lil Wayne Appears to Pass Out in Viral Restaurant Video, But He's Fine",
+     "u": "https://www.tmz.com/2026/12/03/lil-wayne-did-not-collapse-in-miami-restaurant/",
+     "s": "TMZ"
+    },
+    {
+     "t": "Lil Wayne's Team Reportedly Dismisses Video Showing Him Collapsing as Fake",
+     "u": "https://www.complex.com/music/a/backwoodsaltar/lil-wayne-ai-video-restaurant-collapse-fake",
+     "s": "Complex"
+    },
+    {
+     "t": "Lil Wayne Targeted by Disturbing AI Health Hoax",
+     "u": "https://www.yahoo.com/entertainment/celebrity/articles/lil-wayne-targeted-disturbing-ai-143236352.html",
+     "s": "Yahoo"
     }
    ]
   },
@@ -219,6 +295,128 @@
      "s": "噓！星聞"
     }
    ]
+  },
+  {
+   "kw": "btc usd",
+   "traffic": "100+",
+   "start": "2026-12-05T06:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCnXZvIWpSPwvr2F_QKh7yzL3f_HADzspZdt031u38l0WaKIBEflw2lh2cjKo",
+   "news": [
+    {
+     "t": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+     "u": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+     "s": "CNBC"
+    },
+    {
+     "t": "Bitcoin hits two-year low over AI encryption fears",
+     "u": "https://www.bbc.com/news/articles/cw5y12262y5no",
+     "s": "BBC"
+    },
+    {
+     "t": "Stocks slip on Nvidia filing delay",
+     "u": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+     "s": "Reuters"
+    }
+   ]
+  },
+  {
+   "kw": "法甲",
+   "traffic": "100+",
+   "start": "2026-12-05T05:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlfae1LF4WSEtzqcD7lZE30KqjeW0xRGjnUfJwL2FHR1zkc-3970_RuwUdRF8",
+   "news": [
+    {
+     "t": "[流言板]记者问是否担心球员沉迷GTA6，恩里克：我上周就打通关了",
+     "u": "https://bbs.hupu.com/644408687.html",
+     "s": "虎扑体育网"
+    },
+    {
+     "t": "恩里克的巴黎主打高位压迫加快速传导，今晚客场大胜图卢兹？",
+     "u": "https://m.sohu.com/a/1110424726_121120197?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "Sohu"
+    },
+    {
+     "t": "法甲：图卢兹vs巴黎圣日耳曼预测分析 巴黎客场能否大胜",
+     "u": "https://www.qiumiwu.com/news/2056182811078",
+     "s": "球迷屋"
+    }
+   ]
+  },
+  {
+   "kw": "高寮大劫真實事件",
+   "traffic": "100+",
+   "start": "2026-12-05T01:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtu6zt79HfXExF5DurpCWHhN8hwLEjcK2AiUbreZ0hfOJ5yKFJwFWWvP1GtVU",
+   "news": [
+    {
+     "t": "翁煌德專欄｜《高寮大劫》真人真事改編：動作戲夠爽、演員夠硬，卻拍成了一場廉價的「悲劇英雄秀」？",
+     "u": "https://www.cheers.com.tw/article/article.action?id=5106134&page=2",
+     "s": "天下學習Cheers快樂工作人"
+    },
+    {
+     "t": "野生影帝現身攤位問「好吃嗎？」 《高寮大劫》王陽明、李銘順掃街夜市民眾擠爆搶拍",
+     "u": "https://tw.news.yahoo.com/%E9%87%8E%E7%94%9F%E5%BD%B1%E5%B8%9D%E7%8F%BE%E8%BA%AB%E6%94%A4%E4%BD%8D%E5%95%8F-%E5%A5%BD%E5%90%83%E5%97%8E-%E9%AB%98%E5%AF%AE%E5%A4%A7%E5%8A%AB-%E7%8E%8B%E9%99%BD%E6%98%8E-%E6%9D%8E%E9%8A%98%E9%A0%86%E6%8E%83%E8%A1%97%E5%A4%9C%E5%B8%82%E6%B0%91%E7%9C%BE%E6%93%A0%E7%88%86%E6%90%B6%E6%8B%8D-102700749.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "《高寮大劫》擠爆夜市！李銘順、王陽明現身掀暴動 任賢齊獻唱催淚神曲",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5663099",
+     "s": "自由娛樂"
+    }
+   ]
+  },
+  {
+   "kw": "國寶",
+   "traffic": "100+",
+   "start": "2026-12-05T00:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSBaQkb2SxtY-j6PpjDYXc9zyo6klsy5DRBcwXdFikle4Yl7fpYbgd5tyCxkI",
+   "news": [
+    {
+     "t": "改編自吉田修一小說！電影《國寶》上線Netflix：吉澤亮、橫濱流星以血肉鑄成藝術，以一生換取不朽",
+     "u": "https://www.harpersbazaar.com/tw/culture/filmandmusic/g74583523/movie-kokuho/",
+     "s": "Harper's BAZAAR"
+    },
+    {
+     "t": "《國寶》深度解析：黑道之子闖入歌舞伎世家！拆解「女形」傳統、世襲血統與人間國寶三道門檻",
+     "u": "https://news.agentm.tw/366232/",
+     "s": "電影神搜"
+    },
+    {
+     "t": "新光三越春節年菜5道3千元有找 話題伴手「銀座千疋屋」免赴日買得到",
+     "u": "https://fashion.ettoday.net/news/3282848",
+     "s": "ETtoday新聞雲"
+    }
+   ]
+  },
+  {
+   "kw": "郭雪芙",
+   "traffic": "100+",
+   "start": "2026-12-05T00:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREPWp29PJgqgaKiNSJJXjOkTlKmQoTJ5WYcHA-scYsHbwvQ3dY7kAbkhuqLgg",
+   "news": [
+    {
+     "t": "（影）年底尾牙、拍戲全掛蛋！鬼鬼認了「零邀約」 乾脆放棄演戲：不強求了",
+     "u": "https://tw.news.yahoo.com/%E5%B9%B4%E5%BA%95%E5%B0%BE%E7%89%99-%E6%8B%8D%E6%88%B2%E5%85%A8%E6%8E%9B%E8%9B%8B-%E9%AC%BC%E9%AC%BC%E8%AA%8D%E4%BA%86-%E9%9B%B6%E9%82%80%E7%B4%84-%E4%B9%BE%E8%84%86%E6%94%BE%E6%A3%84%E6%BC%94%E6%88%B2-081941564.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "郭雪芙、鬼鬼雙女神首合體 曝投資術「黃金、0050」全上榜",
+     "u": "https://fashion.ettoday.net/news/3283318",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "原來「周大福」不是老闆名字！ 品牌進駐BELLAVITA揭命名冷知識",
+     "u": "https://www.mirrormedia.mg/story/20261204-218ent-210002",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "什麼 時候 變 冷",
+   "traffic": "100+",
+   "start": "2026-12-05T00:10+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "李浚赫",
@@ -390,6 +588,44 @@
   }
  ],
  "history": {
+  "2026-12-05": [
+   {
+    "kw": "銅箔",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "習慣",
+    "traffic": "500+"
+   },
+   {
+    "kw": "血糖",
+    "traffic": "200+"
+   },
+   {
+    "kw": "btc usd",
+    "traffic": "100+"
+   },
+   {
+    "kw": "法甲",
+    "traffic": "100+"
+   },
+   {
+    "kw": "高寮大劫真實事件",
+    "traffic": "100+"
+   },
+   {
+    "kw": "國寶",
+    "traffic": "100+"
+   },
+   {
+    "kw": "郭雪芙",
+    "traffic": "100+"
+   },
+   {
+    "kw": "什麼 時候 變 冷",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-04": [
    {
     "kw": "言 承 旭",
@@ -440,6 +676,10 @@
     "traffic": "200+"
    },
    {
+    "kw": "lil wayne",
+    "traffic": "200+"
+   },
+   {
     "kw": "playstation 5",
     "traffic": "100+"
    },
@@ -465,10 +705,6 @@
    },
    {
     "kw": "中鋒",
-    "traffic": "100+"
-   },
-   {
-    "kw": "羅友志",
     "traffic": "100+"
    }
   ],
@@ -759,88 +995,6 @@
    },
    {
     "kw": "地價稅",
-    "traffic": "200+"
-   }
-  ],
-  "2026-11-28": [
-   {
-    "kw": "高雄投票率",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "man utd vs brentford",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "生肖",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "退休",
-    "traffic": "500+"
-   },
-   {
-    "kw": "年金",
-    "traffic": "500+"
-   },
-   {
-    "kw": "工程師",
-    "traffic": "500+"
-   },
-   {
-    "kw": "coco 買 一 送 一",
-    "traffic": "500+"
-   },
-   {
-    "kw": "好 市 多 黑 五 11 29",
-    "traffic": "500+"
-   },
-   {
-    "kw": "man utd đấu với brentford",
-    "traffic": "500+"
-   },
-   {
-    "kw": "漢堡 對 拜仁慕尼黑",
-    "traffic": "500+"
-   },
-   {
-    "kw": "英國",
-    "traffic": "500+"
-   },
-   {
-    "kw": "投票日上班薪水",
-    "traffic": "200+"
-   },
-   {
-    "kw": "大乐透",
-    "traffic": "200+"
-   },
-   {
-    "kw": "klasemen nottingham forest vs chelsea",
-    "traffic": "200+"
-   },
-   {
-    "kw": "7 11 咖啡",
-    "traffic": "200+"
-   },
-   {
-    "kw": "選舉結果",
-    "traffic": "200+"
-   },
-   {
-    "kw": "中國駐日大使館",
-    "traffic": "200+"
-   },
-   {
-    "kw": "邱毅",
-    "traffic": "200+"
-   },
-   {
-    "kw": "曼聯",
-    "traffic": "200+"
-   },
-   {
-    "kw": "แมนยู พบ เบรนต์ฟอร์ด",
     "traffic": "200+"
    }
   ]
