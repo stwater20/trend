@@ -1,5 +1,47 @@
 {
  "days": {
+  "2026-12-06": [
+   {
+    "kw": "郭忠祐",
+    "traffic": "500+"
+   },
+   {
+    "kw": "三重火災",
+    "traffic": "500+"
+   },
+   {
+    "kw": "67",
+    "traffic": "200+"
+   },
+   {
+    "kw": "barcelona vs celta",
+    "traffic": "100+"
+   },
+   {
+    "kw": "布蘭特福德 對 曼城",
+    "traffic": "100+"
+   },
+   {
+    "kw": "巴塞隆納 對 維戈塞爾塔",
+    "traffic": "100+"
+   },
+   {
+    "kw": "曼城",
+    "traffic": "100+"
+   },
+   {
+    "kw": "ufc",
+    "traffic": "100+"
+   },
+   {
+    "kw": "rally",
+    "traffic": "100+"
+   },
+   {
+    "kw": "東吳國際超級馬拉松",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-05": [
    {
     "kw": "539",
@@ -370,88 +412,6 @@
    {
     "kw": "馬刺 對 塞爾提克",
     "traffic": "100+"
-   }
-  ],
-  "2026-11-29": [
-   {
-    "kw": "蔣萬安染髮",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "吳沛憶",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "火箭 對 76人",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "好 市 多 黑 五 11 30",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "公鹿 對 雷霆",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "nono",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "thứ hạng của man utd gặp brentford",
-    "traffic": "500+"
-   },
-   {
-    "kw": "เอฟเวอร์ตัน พบ ลิเวอร์พูล",
-    "traffic": "500+"
-   },
-   {
-    "kw": "madrid vs alavés",
-    "traffic": "200+"
-   },
-   {
-    "kw": "皇家馬德里 對 艾拉維斯",
-    "traffic": "200+"
-   },
-   {
-    "kw": "klasemen manchester united f.c. vs brentford",
-    "traffic": "200+"
-   },
-   {
-    "kw": "辜保源",
-    "traffic": "200+"
-   },
-   {
-    "kw": "小笠原欣幸",
-    "traffic": "200+"
-   },
-   {
-    "kw": "rockets vs 76ers",
-    "traffic": "200+"
-   },
-   {
-    "kw": "肯塔維奧斯·卡德維爾-波普",
-    "traffic": "200+"
-   },
-   {
-    "kw": "今周刊",
-    "traffic": "200+"
-   },
-   {
-    "kw": "motogp",
-    "traffic": "200+"
-   },
-   {
-    "kw": "台北捷运",
-    "traffic": "200+"
-   },
-   {
-    "kw": "青山宮",
-    "traffic": "200+"
-   },
-   {
-    "kw": "地價稅",
-    "traffic": "200+"
    }
   ]
  }
