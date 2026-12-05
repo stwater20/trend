@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-05 12:27",
- "updated_iso": "2026-12-05T12:27+08:00",
+ "updated": "2026-12-05 22:28",
+ "updated_iso": "2026-12-05T22:28+08:00",
  "items": [
+  {
+   "kw": "539",
+   "traffic": "5000+",
+   "start": "2026-12-05T20:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlW3CAYv2yWCHSMyW13M09dC5hSfH-FkxjGEJR0TfYQVVT4CY9kBphEqjvV7Y",
+   "news": [
+    {
+     "t": "威力彩頭獎保證2億！3生肖吉星照耀 財運升溫",
+     "u": "https://tw.news.yahoo.com/%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%A0%AD%E7%8D%8E%E4%BF%9D%E8%AD%892%E5%84%84-3%E7%94%9F%E8%82%96%E5%90%89%E6%98%9F%E7%85%A7%E8%80%80-%E8%B2%A1%E9%81%8B%E5%8D%87%E6%BA%AB-070239650.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "今彩539頭獎800萬 台彩12/5幸運獎號出爐",
+     "u": "https://news.ttv.com.tw/news/11512050002500W/amp",
+     "s": "台視新聞網"
+    },
+    {
+     "t": "錯過威力彩2億頭獎！12/3悲情幸運兒在雲林縣誕生：獎金剩1089萬",
+     "u": "https://www.nownews.com/news/6898035",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
   {
    "kw": "大 樂 透 開獎",
    "traffic": "2000+",
@@ -56,6 +79,52 @@
    "news": []
   },
   {
+   "kw": "六合彩",
+   "traffic": "1000+",
+   "start": "2026-12-05T21:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQobfpSrEXYwAl0S65koZBUhOaTlktVMg7t5ZNfpkR0aEx6PKw4KA1bpBe2aZg",
+   "news": [
+    {
+     "t": "生日組合六合彩頭獎僅$300萬 投注與派彩$260萬差額馬會倒貼？",
+     "u": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418043/%E7%94%9F%E6%97%A5%E7%B5%84%E5%90%88%E5%85%AD%E5%90%88%E5%BD%A9%E9%A0%AD%E7%8D%8E%E5%83%85-300%E8%90%AC-%E6%8A%95%E6%B3%A8%E8%88%87%E6%B4%BE%E5%BD%A9-260%E8%90%AC%E5%B7%AE%E9%A1%8D%E9%A6%AC%E6%9C%83%E5%80%92%E8%B2%BC",
+     "s": "香港01"
+    },
+    {
+     "t": "六合彩結果｜今期12月5日六合彩結果+近10期攪珠結果及熱門中獎號碼",
+     "u": "https://www.nmplus.hk/%E7%86%B1%E8%A9%B1/%E5%85%AD%E5%90%88%E5%BD%A9%E7%B5%90%E6%9E%9C-12%E6%9C%885%E6%97%A5%E6%94%AA%E7%8F%A0%E7%B5%90%E6%9E%9C-%E6%B4%BE%E5%BD%A9%E7%B5%90%E6%9E%9C-1387266/",
+     "s": "New Monday"
+    },
+    {
+     "t": "六合彩再現生日號碼組合 逾16萬注中獎致彩金池透支 馬會需補貼約165萬元",
+     "u": "https://www.singtaousa.com/2026/12/03/news/china/mark-six-birthday-numbers-payout-deficit/",
+     "s": "Singtaousa"
+    }
+   ]
+  },
+  {
+   "kw": "油价",
+   "traffic": "1000+",
+   "start": "2026-12-05T20:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSz1995FFDdnn3RqW7c_7ZbHpYxspXUNlGvmJl9tlLNj2bccCiCq61NnYtjb0",
+   "news": [
+    {
+     "t": "国际油价迎来上涨 机构预计2027年油价有望回落",
+     "u": "https://cj.sina.cn/articles/view/6248544856/174713a5802003yso3",
+     "s": "新浪财经"
+    },
+    {
+     "t": "原油周评：供应过剩与地缘博弈正激烈交锋，本周油价继续“过山车”_外汇动态报道",
+     "u": "https://www.fx678.com/202612051441502067.shtml",
+     "s": "汇通财经"
+    },
+    {
+     "t": "原油：布伦特续挫 股市下跌及年末交投清淡构成压力",
+     "u": "https://m.sohu.com/a/1110588868_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "Sohu"
+    }
+   ]
+  },
+  {
    "kw": "拓元售票",
    "traffic": "1000+",
    "start": "2026-12-05T10:50+08:00",
@@ -102,27 +171,11 @@
    ]
   },
   {
-   "kw": "言 承 旭",
-   "traffic": "1000+",
-   "start": "2026-12-04T13:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh0wBTQyraU_xNH5UAvkaDGwtIIT4hwG0wMx659F54okS1cZKhYp1xrqMEkig",
-   "news": [
-    {
-     "t": "言承旭、張鈞甯新加坡雙雙消失！突缺席頒獎、紅毯主因曝 主辦傻眼",
-     "u": "https://tw.news.yahoo.com/%E8%A8%80%E6%89%BF%E6%97%AD-%E5%BC%B5%E9%88%9E%E7%94%AF%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%9B%99%E9%9B%99%E6%B6%88%E5%A4%B1-%E7%AA%81%E7%BC%BA%E5%B8%AD%E9%A0%92%E7%8D%8E-%E7%B4%85%E6%AF%AF%E4%B8%BB%E5%9B%A0%E6%9B%9D-%E4%B8%BB%E8%BE%A6%E5%82%BB%E7%9C%BC-222800014.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "言承旭、張鈞甯、林柏宏、鳳小岳、葉芷妤星光齊聚新加坡ATF",
-     "u": "https://www.cna.com.tw/postwrite/chi/451742",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "亞洲電視論壇及內容交易市場展 台灣影人將亮相 (圖)",
-     "u": "https://tw.news.yahoo.com/%E4%BA%9E%E6%B4%B2%E9%9B%BB%E8%A6%96%E8%AB%96%E5%A3%87%E5%8F%8A%E5%85%A7%E5%AE%B9%E4%BA%A4%E6%98%93%E5%B8%82%E5%A0%B4%E5%B1%95-%E5%8F%B0%E7%81%A3%E5%BD%B1%E4%BA%BA%E5%B0%87%E4%BA%AE%E7%9B%B8-%E5%9C%96-102826582.html",
-     "s": "Yahoo新聞"
-    }
-   ]
+   "kw": "輝達重查台灣ai晶片出貨的最新進展與對華碩仁寶的影響",
+   "traffic": "500+",
+   "start": "2026-12-05T21:10+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "習慣",
@@ -148,38 +201,25 @@
    ]
   },
   {
-   "kw": "台灣",
-   "traffic": "500+",
-   "start": "2026-12-04T22:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFusa5lVHXgT41U_6hwrbXDSmPYiZ0f_OB3ttSgg1v6nbCGj3V55U0q4iKkA4",
+   "kw": "黃西田",
+   "traffic": "200+",
+   "start": "2026-12-05T20:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKBoX6GtNnJDOWpaUzGjlEekOPMlbYRhFMCUqP_CYJwk5KY7fPMriWCaN8pmM",
    "news": [
     {
-     "t": "蕭副總統：台灣不只有半導體盼觀光展現軟實力| 政治",
-     "u": "https://www.cna.com.tw/news/aipl/202612040264.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "副總統接見觀光獎學金得主 (圖)",
-     "u": "https://tw.news.yahoo.com/%E5%89%AF%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E8%A7%80%E5%85%89%E7%8D%8E%E5%AD%B8%E9%87%91%E5%BE%97%E4%B8%BB-%E5%9C%96-125514853.html",
+     "t": "才公開認愛黃露瑤！郭忠祐首同台準岳父黃西田 「真實互動」全曝光",
+     "u": "https://tw.news.yahoo.com/%E6%89%8D%E5%85%AC%E9%96%8B%E8%AA%8D%E6%84%9B%E9%BB%83%E9%9C%B2%E7%91%A4-%E9%83%AD%E5%BF%A0%E7%A5%90%E9%A6%96%E5%90%8C%E5%8F%B0%E6%BA%96%E5%B2%B3%E7%88%B6%E9%BB%83%E8%A5%BF%E7%94%B0-%E7%9C%9F%E5%AF%A6%E4%BA%92%E5%8B%95-%E5%85%A8%E6%9B%9D%E5%85%89-065900037.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "蕭美琴：台灣不只有半導體盼觀光展現軟實力| 政治 | 要聞",
-     "u": "https://udn.com/news/story/6656/9920966",
-     "s": "UDN"
-    }
-   ]
-  },
-  {
-   "kw": "发票",
-   "traffic": "500+",
-   "start": "2026-12-04T12:50+08:00",
-   "pic": "",
-   "news": [
+     "t": "黃西田同台「女婿」郭忠祐互動曝！陽帆突將白冰冰手機送人現場傻眼",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5663921",
+     "s": "自由娛樂"
+    },
     {
-     "t": "冒領中獎發票 警逮六人",
-     "u": "https://www.epochtimes.com/gb/26/12/1/n14898765.htm",
-     "s": "大紀元"
+     "t": "民視《超級冰冰Show》黃西田分享高亢嗓音保養祕法 | 青年日報",
+     "u": "https://today.line.me/tw/v3/article/nXzqJmg",
+     "s": "LINE TODAY"
     }
    ]
   },
@@ -306,92 +346,117 @@
    ]
   },
   {
-   "kw": "復仇者聯盟:終局之戰",
-   "traffic": "200+",
-   "start": "2026-12-04T22:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuT6s9WzsAqPPbkRcBAC_eM4PF2uKiLvIdyXPTUmRrB_ATje3viiE2YS6Nkcg",
+   "kw": "利物浦",
+   "traffic": "100+",
+   "start": "2026-12-05T22:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6tmXWSebJ1eO1FAQxXPQneiac6ss4RM1jGEDE1Eh_C6LCeYyO3BrqzheBtXA",
    "news": [
     {
-     "t": "原來是你！《復仇者聯盟：終局之戰》遭索爾嗆哭的玩家「N00bmaster69」就是尚氣劉思慕！",
-     "u": "https://www.cool-style.com.tw/wd2/archives/1372648-%E3%80%8A%E7%B5%82%E5%B1%80%E4%B9%8B%E6%88%B0%E3%80%8B%E9%81%AD%E7%B4%A2%E7%88%BE%E5%97%86%E5%93%AD%E7%9A%84%E7%8E%A9%E5%AE%B6-n00bmaster69-%E5%B0%B1%E6%98%AF%E5%B0%9A%E6%B0%A3%E5%8A%89%E6%80%9D",
-     "s": "COOL-STYLE 潮流生活網"
+     "t": "[流言板]切尔西本赛季定位球xG排名倒数，却已打入7球并列英超第一",
+     "u": "https://bbs.hupu.com/644440426.html",
+     "s": "虎扑体育网"
     },
     {
-     "t": "沒人猜得到的《終局之戰》伏筆回收！漫威官方揭露，尚氣就是當年被「肥宅索爾」罵哭的線上玩家",
-     "u": "https://www.toy-people.com/?p=117340",
-     "s": "玩具人 TOY PEOPLE"
+     "t": "英超前瞻:切尔西VS利物浦",
+     "u": "https://news.7m.com.cn/news/20261205/748731.shtml",
+     "s": "7M足球新闻"
     },
     {
-     "t": "漫威史上首次！復仇者、X戰警、驚奇4超人《復仇者聯盟：末日崛起》三大宇宙聯手開戰頂級反派「末日博士」",
-     "u": "https://tw.news.yahoo.com/%E6%BC%AB%E5%A8%81%E5%8F%B2%E4%B8%8A%E9%A6%96%E6%AC%A1%EF%BC%81%E5%BE%A9%E4%BB%87%E8%80%85%E3%80%81x%E6%88%B0%E8%AD%A6%E3%80%81%E9%A9%9A%E5%A5%874%E8%B6%85%E4%BA%BA%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B%E4%B8%89%E5%A4%A7%E5%AE%87%E5%AE%99%E8%81%AF%E6%89%8B%E9%96%8B%E6%88%B0%E9%A0%82%E7%B4%9A%E5%8F%8D%E6%B4%BE%E3%80%8C%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB%E3%80%8D-000000541.html",
-     "s": "Yahoo新聞"
+     "t": "半场-切尔西1-0利物浦 凯塞多破门 范戴克和凯尔凯兹犯规引发争议",
+     "u": "https://m.sohu.com/a/1110850176_362070?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "Sohu"
     }
    ]
   },
   {
-   "kw": "王惠美",
-   "traffic": "200+",
-   "start": "2026-12-04T21:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQttIP-0bv4gCX3X2IbUmv4kGg0ajh5nNb4Sxyr2GS48i4-U5-1f4JWYz7emD4",
+   "kw": "航空",
+   "traffic": "100+",
+   "start": "2026-12-05T21:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnGRQrufMjlTjggPyTMGTnMMeY_RT6LluCymSDARk2-ecxhnFvOykJcyvKeqY",
    "news": [
     {
-     "t": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
-     "u": "https://tw.news.yahoo.com/%E7%B5%82%E7%B5%9032%E5%B9%B4%E8%B2%A1%E5%8B%99-%E9%BB%91%E6%B4%9E-%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%95%B7%E7%8E%8B%E6%83%A0%E7%BE%8E%E5%8D%B8%E4%BB%BB%E5%89%8D%E9%82%84%E6%B8%85%E5%85%A8%E9%83%A8%E5%82%B5%E5%8B%99-121110525.html",
-     "s": "Yahoo新聞"
+     "t": "近在眼前！歼－35A首次静态亮相珠海航展",
+     "u": "https://bj.crntt.com/doc/7_0_107265314_1.html",
+     "s": "中国评论"
     },
     {
-     "t": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5663408",
-     "s": "自由時報"
+     "t": "三十砺剑海天阔丨蓝天筑梦 城以展兴 第十六届中国航展如约而至",
+     "u": "https://mil.gmw.cn/2026-12/05/content_39140741.htm",
+     "s": "光明网"
     },
     {
-     "t": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務 | 自由電子報",
-     "u": "https://today.line.me/tw/v3/article/Kwv6Dxg",
-     "s": "LINE TODAY"
+     "t": "从中国航展30年看人民军队跨越发展",
+     "u": "https://military.cctv.com/2026/12/04/ARTI3sHE634a53CTCLryTd8t261204.shtml",
+     "s": "军事频道"
     }
    ]
   },
   {
-   "kw": "三峽火災",
-   "traffic": "200+",
-   "start": "2026-12-04T21:50+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "安全許可",
-   "traffic": "200+",
-   "start": "2026-12-04T13:50+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "星宇買一送一",
-   "traffic": "200+",
-   "start": "2026-12-04T13:20+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "蘇晏霈",
-   "traffic": "200+",
-   "start": "2026-12-04T12:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe2f247NOrvXoWrtU5nLDMP1kCPCFfj-ahW7T8BOYBQAPf7P3m51TjciSWocE",
+   "kw": "eth",
+   "traffic": "100+",
+   "start": "2026-12-05T21:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0b0AWiLgRIdEfv1x399cNPvt_xteKE0DDqwAzaqbBQPkNDPHhWMbvTVFy7GE",
    "news": [
     {
-     "t": "八點檔殺進國際舞台！蘇晏霈入圍亞洲影藝創意大獎 遭評審點出「1弱勢」霸氣反擊",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5662868",
-     "s": "自由娛樂"
+     "t": "Where Will Ethereum Be in 3 Years?",
+     "u": "https://www.fool.com/investing/2026/12/02/where-will-ethereum-be-in-3-years/",
+     "s": "The Motley Fool"
     },
     {
-     "t": "蘇晏霈快閃新加坡32小時慘槓龜 失落三秒鐘大吃發洩 | ETtoday星光雲",
-     "u": "https://today.line.me/tw/v3/article/nXzwElD",
-     "s": "LINE TODAY"
+     "t": "Ether Hits Lowest Since January 2023 on Coinbase",
+     "u": "https://thedefiant.io/news/markets/ether-hits-lowest-since-january-2023-on-coinbase",
+     "s": "The Defiant"
     },
     {
-     "t": "蘇晏霈角逐亞洲大獎落空！　失落3秒　台語感言都想好了",
-     "u": "https://stars.udn.com/star/story/10091/9920040",
-     "s": "噓！星聞"
+     "t": "ETH’s daily downtrend holds as RSI reaches oversold 26.3",
+     "u": "https://cryptonews.net/news/ethereum/33850921/",
+     "s": "Cryptonews.net"
+    }
+   ]
+  },
+  {
+   "kw": "信號2",
+   "traffic": "100+",
+   "start": "2026-12-05T21:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4iRL-GLJgSnXZOwipemnlDirIWFk4ZysCgc67slpAexI75PtMIQdwmbHiP8E",
+   "news": [
+    {
+     "t": "倒數開播！《信號2》預告懸念滿滿：趙震雄「死了」？金憓秀X李帝勳「等了15年」一句話全網沸騰！安宰弘重啟對講機神秘登場！",
+     "u": "https://tw.news.yahoo.com/%E5%80%92%E6%95%B8%E9%96%8B%E6%92%AD%EF%BC%81%E3%80%8A%E4%BF%A1%E8%99%9F2%E3%80%8B%E9%A0%90%E5%91%8A%E6%87%B8%E5%BF%B5%E6%BB%BF%E6%BB%BF%EF%BC%9A%E3%80%8C%E7%AD%89%E4%BA%8615%E5%B9%B4%E3%80%8D%E9%87%91%E6%86%93%E7%A7%80x%E6%9D%8E%E5%B8%9D%E5%8B%B3%E4%B8%80%E5%8F%A5%E8%A9%B1%E5%85%A8%E7%B6%B2%E6%B2%B8%E9%A8%B0%EF%BC%81%E5%AE%89%E5%AE%B0%E5%BC%98%E7%A5%9E%E7%A7%98%E7%99%BB%E5%A0%B4%EF%BC%81%E8%B6%99%E9%9C%87%E9%9B%84%E3%80%8C%E6%B6%88%E5%A4%B1%E4%BA%86%E3%80%8D%EF%BC%9F-042903787.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "《信號》第二季播出倒數最新預告趙震雄零鏡頭 《請回答1988》的「他」以關鍵角色亮相",
+     "u": "https://www.upmedia.mg/tw/popularity/chinese-dramas/276237",
+     "s": "上報Up Media"
+    },
+    {
+     "t": "韓劇《信號2》睽違10年回歸！李材韓還活著嗎？第一季結局5大未解伏筆一次回顧",
+     "u": "https://www.marieclaire.com.tw/entertainment/tvshow/97397",
+     "s": "Marie Claire 美麗佳人"
+    }
+   ]
+  },
+  {
+   "kw": "chelsea đấu với liverpool",
+   "traffic": "100+",
+   "start": "2026-12-05T21:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTMipMyMCZv0DdlCNbL_afnwtC4hYyI0nF5z4RnZG-BTevYPqbTV7Ovd2xwdM",
+   "news": [
+    {
+     "t": "Jadwal sepak bola hari ini, 5 Desember: Pertandingan utama adalah Chelsea vs. Liverpool.",
+     "u": "https://www.vietnam.vn/id/lich-bong-da-hom-nay-5-12-tam-diem-chelsea-liverpool",
+     "s": "Vietnam.vn"
+    },
+    {
+     "t": "Bài toán khó của Xabi Alonso trước Liverpool",
+     "u": "https://znews.vn/bai-toan-kho-cua-xabi-alonso-truoc-liverpool-post1701315.html",
+     "s": "Znews"
+    },
+    {
+     "t": "TRỰC TIẾP Chelsea 1-0 Liverpool (Hiệp 2): Barcola bị đuổi khỏi sân",
+     "u": "https://baolaocai.vn/truc-tiep-chelsea-1-0-liverpool-hiep-2-barcola-bi-duoi-khoi-san-post916218.html",
+     "s": "Báo Lào Cai điện tử"
     }
    ]
   },
@@ -546,33 +611,14 @@
      "s": "ETtoday新聞雲"
     }
    ]
-  },
-  {
-   "kw": "郭雪芙",
-   "traffic": "100+",
-   "start": "2026-12-05T00:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREPWp29PJgqgaKiNSJJXjOkTlKmQoTJ5WYcHA-scYsHbwvQ3dY7kAbkhuqLgg",
-   "news": [
-    {
-     "t": "（影）年底尾牙、拍戲全掛蛋！鬼鬼認了「零邀約」 乾脆放棄演戲：不強求了",
-     "u": "https://tw.news.yahoo.com/%E5%B9%B4%E5%BA%95%E5%B0%BE%E7%89%99-%E6%8B%8D%E6%88%B2%E5%85%A8%E6%8E%9B%E8%9B%8B-%E9%AC%BC%E9%AC%BC%E8%AA%8D%E4%BA%86-%E9%9B%B6%E9%82%80%E7%B4%84-%E4%B9%BE%E8%84%86%E6%94%BE%E6%A3%84%E6%BC%94%E6%88%B2-081941564.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "郭雪芙、鬼鬼雙女神首合體 曝投資術「黃金、0050」全上榜",
-     "u": "https://fashion.ettoday.net/news/3283318",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "原來「周大福」不是老闆名字！ 品牌進駐BELLAVITA揭命名冷知識",
-     "u": "https://www.mirrormedia.mg/story/20261204-218ent-210002",
-     "s": "鏡週刊Mirror Media"
-    }
-   ]
   }
  ],
  "history": {
   "2026-12-05": [
+   {
+    "kw": "539",
+    "traffic": "5000+"
+   },
    {
     "kw": "銅箔",
     "traffic": "2000+"
@@ -590,7 +636,19 @@
     "traffic": "1000+"
    },
    {
+    "kw": "六合彩",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "油价",
+    "traffic": "1000+"
+   },
+   {
     "kw": "習慣",
+    "traffic": "500+"
+   },
+   {
+    "kw": "輝達重查台灣ai晶片出貨的最新進展與對華碩仁寶的影響",
     "traffic": "500+"
    },
    {
@@ -607,6 +665,10 @@
    },
    {
     "kw": "夢時代",
+    "traffic": "200+"
+   },
+   {
+    "kw": "黃西田",
     "traffic": "200+"
    },
    {
@@ -631,22 +693,6 @@
    },
    {
     "kw": "什麼 時候 變 冷",
-    "traffic": "100+"
-   },
-   {
-    "kw": "沈伯洋競選總部",
-    "traffic": "100+"
-   },
-   {
-    "kw": "kingston flemings",
-    "traffic": "100+"
-   },
-   {
-    "kw": "奧涅卡·奧孔武",
-    "traffic": "100+"
-   },
-   {
-    "kw": "五月天",
     "traffic": "100+"
    }
   ],
