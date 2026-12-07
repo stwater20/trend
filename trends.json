@@ -1,7 +1,44 @@
 {
- "updated": "2026-12-07 11:35",
- "updated_iso": "2026-12-07T11:35+08:00",
+ "updated": "2026-12-07 23:38",
+ "updated_iso": "2026-12-07T23:38+08:00",
  "items": [
+  {
+   "kw": "台 達 電子",
+   "traffic": "1000+",
+   "start": "2026-12-07T21:10+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "成長 津貼",
+   "traffic": "1000+",
+   "start": "2026-12-07T21:10+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "馬可·盧比歐",
+   "traffic": "500+",
+   "start": "2026-12-07T21:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFMp9G3LM7Nughcbs2TxScd0izIgp4krWX66d7AHDJKDikOEIGDV9LXHOdHr4",
+   "news": [
+    {
+     "t": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+     "u": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14",
+     "s": "WSJ"
+    },
+    {
+     "t": "Rubio says Russia not serious about Ukraine peace deal, sources say",
+     "u": "https://www.reuters.com/world/europe/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say-2026-12-03/",
+     "s": "Reuters"
+    },
+    {
+     "t": "Rubio reportedly contradicts Trump on Russia’s interest in a peace deal with Ukraine",
+     "u": "https://www.ms.now/rachel-maddow-show/maddowblog/rubio-trump-nato-russia-putin-ukraine-war-peace",
+     "s": "MS NOW"
+    }
+   ]
+  },
   {
    "kw": "熱刺 對 兵工廠",
    "traffic": "500+",
@@ -26,62 +63,71 @@
    ]
   },
   {
-   "kw": "輝達暗盤",
-   "traffic": "500+",
-   "start": "2026-12-06T23:30+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "bilbao vs madrid",
-   "traffic": "500+",
-   "start": "2026-12-06T22:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBMFgTzAbelJbtJkoY4L7ij1QveYm5oIeQtCu4rjVibtmxln9jFRAtPGUx0HE",
+   "kw": "林楚茵",
+   "traffic": "200+",
+   "start": "2026-12-07T23:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAJTPYJAnT5cofIYN9TQKNketR_MvD9wYPJfoDnxy7NM8X42KQjDZx2Hcitws",
    "news": [
     {
-     "t": "Athletic - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy",
-     "u": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
-     "s": "MARCA"
+     "t": "狠刪陸委會預算！王鴻薇嗆不准梁文傑去澳門：難道要考察酒店文化？",
+     "u": "https://tw.news.yahoo.com/%E7%8B%A0%E5%88%AA%E9%99%B8%E5%A7%94%E6%9C%83%E9%A0%90%E7%AE%97-%E7%8E%8B%E9%B4%BB%E8%96%87%E5%97%86%E4%B8%8D%E5%87%86%E6%A2%81%E6%96%87%E5%82%91%E5%8E%BB%E6%BE%B3%E9%96%80-%E9%9B%A3%E9%81%93%E8%A6%81%E8%80%83%E5%AF%9F%E9%85%92%E5%BA%97%E6%96%87%E5%8C%96-141801127.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "El Madrid ya pende de un hilo",
-     "u": "https://as.com/futbol/primera/el-madrid-ya-pende-de-un-hilo-f202612-n/",
-     "s": "Diario AS"
+     "t": "綠凍AI預算盼真減壓藍盼陸委會勿刁難交流| 政治 | 要聞",
+     "u": "https://udn.com/news/story/6656/9924844",
+     "s": "UDN"
     },
     {
-     "t": "Dean Huijsen, sobre su gol: \"Habría sido mejor si hubiese valido para los tres puntos\"",
-     "u": "https://www.infobae.com/espana/agencias/2026/12/06/dean-huijsen-sobre-su-gol-habria-sido-mejor-si-hubiese-valido-para-los-tres-puntos/",
-     "s": "Infobae"
+     "t": "減列陸委會預算王鴻薇曝刪除考量：不准梁文傑再去澳門- 政治",
+     "u": "https://www.chinatimes.com/realtimenews/20261207003964-260407",
+     "s": "中時新聞網"
     }
    ]
   },
   {
-   "kw": "阿布達比",
-   "traffic": "500+",
-   "start": "2026-12-06T20:40+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "歌手",
-   "traffic": "500+",
-   "start": "2026-12-06T20:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQIuOETQSXN_8IaXrs9CEnM5R7hCXfvNZLvCyC_LVs83zWShQEJH87_o5HZE",
+   "kw": "摩根大通",
+   "traffic": "200+",
+   "start": "2026-12-07T23:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0Bd7arMBYXL5P58Fwj222vYRU40tbnhky9gnpg2wDj8owZtr8OTPgDSknr-8",
    "news": [
     {
-     "t": "Billie Holiday Receives Posthumous Pardon From Trump",
-     "u": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
-     "s": "The New York Times"
+     "t": "盤後零股16檔權值股跌停！摩根大通坦承「下錯單」 慘賠1980萬自己吞",
+     "u": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C%E9%9B%B6%E8%82%A116%E6%AA%94%E6%AC%8A%E5%80%BC%E8%82%A1%E8%B7%8C%E5%81%9C-%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E5%9D%A6%E6%89%BF-%E4%B8%8B%E9%8C%AF%E5%96%AE-%E6%85%98%E8%B3%A01980%E8%90%AC%E8%87%AA%E5%B7%B1%E5%90%9E-142200747.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "Trump pardons jazz singer Billie Holiday, dozens of others",
-     "u": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-     "s": "NPR"
+     "t": "36 檔盤後零股賣在跌停價？金融、電子權值股成重災區、價差近 1,500 萬元",
+     "u": "https://www.businessinsider.tw/article/10660",
+     "s": "Business Insider Taiwan"
     },
     {
-     "t": "Donald Trump posthumously pardons jazz great Billie Holiday",
-     "u": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-     "s": "The Guardian"
+     "t": "「命中哥在籌錢，沒空」說好的保底去哪了？",
+     "u": "https://www.cmoney.tw/forum/article/190540347",
+     "s": "CMoney"
+    }
+   ]
+  },
+  {
+   "kw": "台灣 人壽",
+   "traffic": "200+",
+   "start": "2026-12-07T21:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbqZ9SmmQ_vkN8fZ6F3VAi_3WUSDfEMLBYY2ZFWIn0ddB9AjlLxYydbG7QYP0",
+   "news": [
+    {
+     "t": "台灣人壽54萬保戶個資外洩驚動中央！金管會聯手數發部 急下令補4大缺口",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD54%E8%90%AC%E4%BF%9D%E6%88%B6%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9%E9%A9%9A%E5%8B%95%E4%B8%AD%E5%A4%AE%EF%BC%81%E9%87%91%E7%AE%A1%E6%9C%83%E8%81%AF%E6%89%8B%E6%95%B8%E7%99%BC%E9%83%A8-%E6%80%A5%E4%B8%8B%E4%BB%A4%E8%A3%9C4%E5%A4%A7%E7%BC%BA%E5%8F%A3-102503930.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "約54萬筆客戶資料遭異常存取 金管會督導台灣人壽究因",
+     "u": "https://news.pts.org.tw/article/839017",
+     "s": "公視新聞"
+    },
+    {
+     "t": "台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
+     "u": "https://www.ithome.com.tw/news/181080",
+     "s": "iThome"
     }
    ]
   },
@@ -224,122 +270,46 @@
    ]
   },
   {
-   "kw": "稅務局",
-   "traffic": "200+",
-   "start": "2026-12-06T23:10+08:00",
+   "kw": "傾銷",
+   "traffic": "100+",
+   "start": "2026-12-07T22:50+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "熱錢",
-   "traffic": "200+",
-   "start": "2026-12-06T23:10+08:00",
+   "kw": "hbo",
+   "traffic": "100+",
+   "start": "2026-12-07T22:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9KCNyFaHtYtnbGsb-hifyRUtFRc6mxrtPB9vg_zC4D5LcQRcKeSO33AmWwQY",
+   "news": [
+    {
+     "t": "Harry Potter cast say TV show will reveal new plot lines and sides of Hogwarts",
+     "u": "https://www.bbc.com/news/articles/cq39g790rmngo",
+     "s": "BBC"
+    },
+    {
+     "t": "A new generation of actors take on the iconic world of Harry Potter",
+     "u": "https://apnews.com/article/harry-potter-hbo-series-sneak-peek-219ac0b171df9bfa1f8e7e23333a0ae5",
+     "s": "AP News"
+    },
+    {
+     "t": "‘Harry Potter’: HBO Sets Release Dates for All Episodes, Including Two-Episode Premiere",
+     "u": "https://variety.com/2026/tv/global/harry-potter-hbo-release-dates-episodes-1236961724/",
+     "s": "Variety"
+    }
+   ]
+  },
+  {
+   "kw": "陳以信",
+   "traffic": "100+",
+   "start": "2026-12-07T21:30+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "稅",
-   "traffic": "200+",
-   "start": "2026-12-06T22:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmfUHlhMYt2nLPIDsExawqKoAK8hbuB0m1DQHlHMLmUd9t-SlxF5WZalLm34c",
-   "news": [
-    {
-     "t": "斯洛維尼亞公投 59%選民否決高所得減稅與醫療改革 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/j79O65g",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "斯洛維尼亞公投登場！減稅與醫療改革法案掀政壇對決",
-     "u": "https://www.ftvnews.com.tw/news/detail/2026C06W0358",
-     "s": "民視新聞網"
-    },
-    {
-     "t": "斯洛文尼亞就爭議經濟改革公投 批評者憂削弱福利",
-     "u": "https://www.bastillepost.com/hongkong/article/17337128-%E6%96%AF%E6%B4%9B%E6%96%87%E5%B0%BC%E4%BA%9E%E5%B0%B1%E7%88%AD%E8%AD%B0%E7%B6%93%E6%BF%9F%E6%94%B9%E9%9D%A9%E5%85%AC%E6%8A%95-%E6%89%B9%E8%A9%95%E8%80%85%E6%86%82%E5%89%8A%E5%BC%B1%E7%A6%8F%E5%88%A9",
-     "s": "巴士的報"
-    }
-   ]
-  },
-  {
-   "kw": "kimi antonelli",
-   "traffic": "200+",
-   "start": "2026-12-06T22:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyzXos2Oi_w9pItxZf8VwLq3MgqciV0fHE6wCS8DiXa4XkqntaPlpnqpe7Ufg",
-   "news": [
-    {
-     "t": "'A bittersweet end' – Antonelli disappointed to miss out on victory in Abu Dhabi Grand Prix season finale",
-     "u": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
-     "s": "Formula 1"
-    },
-    {
-     "t": "Formula 1 2026: Final world championship standings",
-     "u": "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
-     "s": "Crash.net"
-    },
-    {
-     "t": "How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi",
-     "u": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/",
-     "s": "Motorsport.com"
-    }
-   ]
-  },
-  {
-   "kw": "muse",
-   "traffic": "200+",
-   "start": "2026-12-06T21:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3bxjYUznoaaItH3iV5nHjpq76DsXDcneOMTXq4khBOLRwD9El58HTF2fErGc",
-   "news": [
-    {
-     "t": "Meet Muse Charm, the First Device Made Just for Your Muse",
-     "u": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-     "s": "Facebook"
-    },
-    {
-     "t": "Meta considers smartphone and 'constellation' of other AI devices",
-     "u": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
-     "s": "Yahoo Finance"
-    },
-    {
-     "t": "Meta starts selling $299 Muse Charm AI device",
-     "u": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
-     "s": "Reuters"
-    }
-   ]
-  },
-  {
-   "kw": "強生先生",
-   "traffic": "200+",
-   "start": "2026-12-06T21:00+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "汐 科",
-   "traffic": "200+",
-   "start": "2026-12-06T21:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPNu_Evl5r5AR2qX93lH2MHiTO5uPGwfuC2Hehw9gfhtZfFKGi_1VjkWHz9FI",
-   "news": [
-    {
-     "t": "影/台鐵連2日出包！汐科站清潔車落軌遭213次自強號撞擊",
-     "u": "https://tw.news.yahoo.com/%E5%BD%B1-%E5%8F%B0%E9%90%B5%E9%80%A32%E6%97%A5%E5%87%BA%E5%8C%85-%E6%B1%90%E7%A7%91%E7%AB%99%E6%B8%85%E6%BD%94%E8%BB%8A%E8%90%BD%E8%BB%8C%E9%81%AD213%E6%AC%A1%E8%87%AA%E5%BC%B7%E8%99%9F%E6%92%9E%E6%93%8A-075335205.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "北車清潔員「連人帶垃圾車墜月台」 台鐵、鐵道局說話了",
-     "u": "https://udn.com/news/story/7266/9923210",
-     "s": "UDN"
-    },
-    {
-     "t": "20261206 公視早安新聞完整版（無網路版權內容除外）｜台鐵清潔員掉落軌道送醫未影響列車班次｜ 公視新聞PNN",
-     "u": "https://news.pts.org.tw/video/23763",
-     "s": "公視新聞"
-    }
-   ]
-  },
-  {
-   "kw": "王柏傑",
-   "traffic": "200+",
-   "start": "2026-12-06T20:20+08:00",
+   "kw": "楊麗花",
+   "traffic": "100+",
+   "start": "2026-12-07T21:10+08:00",
    "pic": "",
    "news": []
   },
@@ -503,104 +473,24 @@
      "s": "上報Up Media"
     }
    ]
-  },
-  {
-   "kw": "合力他命",
-   "traffic": "100+",
-   "start": "2026-12-06T21:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKplwldfmEPWlfKzKveW7odEtuZeUSo_ouGaO9Bk3oAsEjF3dV9cUKQelXSU8",
-   "news": [
-    {
-     "t": "台灣人遊日愛囤1藥品 她聽店員提醒驚呆：千萬別天天服用",
-     "u": "https://udn.com/news/story/120911/9923345",
-     "s": "UDN"
-    },
-    {
-     "t": "EX PLUS當保健食品! 醫證實\"屬高劑量藥品\" 天天服用恐傷腎",
-     "u": "https://www.mobile01.com/topicdetail.php?f=330&t=7321528",
-     "s": "Mobile01"
-    },
-    {
-     "t": "旅日必買1物！店員曝「不能每天吃」　一票人才知錯了：天天吃3顆",
-     "u": "https://www.ettoday.net/news/20261206/3284246.htm",
-     "s": "ETtoday新聞雲"
-    }
-   ]
-  },
-  {
-   "kw": "f1 線上看",
-   "traffic": "100+",
-   "start": "2026-12-06T21:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2eMKrLj5jGA7UevqCK8_eex6L3_gUZnkRGSYDHxiPzKtTvrgzeQXJyTKXYJI",
-   "news": [
-    {
-     "t": "OFFICIAL GRID: Who starts where behind Hadjar in Abu Dhabi",
-     "u": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-behind-hadjar-in-abu-dhabi.45jz29dYHIpffPGreDPuPk",
-     "s": "Formula 1"
-    },
-    {
-     "t": "Abu Dhabi Grand Prix: Formula One 2026 – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
-     "s": "The Guardian"
-    },
-    {
-     "t": "Abu Dhabi Grand Prix: Lewis Hamilton 'ecstatic' for Isack Hadjar after stellar maiden F1 pole",
-     "u": "https://www.bbc.com/sport/formula1/articles/c6vg2jdj55q4o",
-     "s": "BBC"
-    }
-   ]
-  },
-  {
-   "kw": "f1直播",
-   "traffic": "100+",
-   "start": "2026-12-06T21:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrq3cVbjJTMzk6b2n_yPUbu8dRLw887kKbRUwNYV-VcdPjb8hvN-AL5cYpsFU",
-   "news": [
-    {
-     "t": "Abu Dhabi to remain on F1 calendar until 2040 with new deal",
-     "u": "https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1",
-     "s": "ESPN"
-    },
-    {
-     "t": "What are the tyre strategy options for the Abu Dhabi GP?",
-     "u": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
-     "s": "Formula 1"
-    },
-    {
-     "t": "How to watch the F1 Abu Dhabi Grand Prix for free today: Time, live stream for the season finale",
-     "u": "https://www.oregonlive.com/tv/2026/12/how-to-watch-the-f1-abu-dhabi-grand-prix-for-free-today-time-live-stream-for-the-season-finale.html",
-     "s": "OregonLive.com"
-    }
-   ]
-  },
-  {
-   "kw": "um mun suk",
-   "traffic": "100+",
-   "start": "2026-12-06T20:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0t6xv0wmsf-D9EObEwjn-8TBZaPar38knHiQWcaWLdskl1FGE2W5aA_t4uC8",
-   "news": [
-    {
-     "t": "Um Mun-suk proposes to fiancée onstage ahead of January wedding",
-     "u": "https://biz.chosun.com/en/en-entertainment/2026/12/06/IKJN2ZMF3NEW5LU3OJZAL2VUVI/",
-     "s": "Chosunbiz"
-    },
-    {
-     "t": "Actor Eom Moon-seok's fiancée is Kim Ha-yeon, a model seven years his junior… Public proposal at AAA",
-     "u": "https://www.starnewskorea.com/en/star/2026/12/06/2026120616160439167",
-     "s": "스타뉴스"
-    },
-    {
-     "t": "Actor Um Mun-suk Makes Public Proposal at AAA Awards",
-     "u": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/LWEZP63FYFHGFL2C375YHYCSUE/",
-     "s": "조선일보"
-    }
-   ]
   }
  ],
  "history": {
   "2026-12-07": [
    {
+    "kw": "台 達 電子",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "成長 津貼",
+    "traffic": "1000+"
+   },
+   {
     "kw": "熱刺 對 兵工廠",
+    "traffic": "500+"
+   },
+   {
+    "kw": "馬可·盧比歐",
     "traffic": "500+"
    },
    {
@@ -625,6 +515,18 @@
    },
    {
     "kw": "敬鵬股價",
+    "traffic": "200+"
+   },
+   {
+    "kw": "林楚茵",
+    "traffic": "200+"
+   },
+   {
+    "kw": "摩根大通",
+    "traffic": "200+"
+   },
+   {
+    "kw": "台灣 人壽",
     "traffic": "200+"
    },
    {
