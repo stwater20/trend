@@ -1,30 +1,7 @@
 {
- "updated": "2026-12-07 05:56",
- "updated_iso": "2026-12-07T05:56+08:00",
+ "updated": "2026-12-07 11:35",
+ "updated_iso": "2026-12-07T11:35+08:00",
  "items": [
-  {
-   "kw": "拓荒者 對 灰熊",
-   "traffic": "1000+",
-   "start": "2026-12-06T10:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAMolG6gpe7zbQUiL_Yo8WEDM1AqkYWb3M5-4H7hfLPJFK_Vr1SAa2isc7QVI",
-   "news": [
-    {
-     "t": "NBA Cup》拓荒者近6戰拿下5勝！八強交手灰熊、Morant再戰前東家",
-     "u": "https://tw.sports.yahoo.com/news/nba-cup-%E6%8B%93%E8%8D%92%E8%80%85%E8%BF%916%E6%88%B0%E6%8B%BF%E4%B8%8B5%E5%8B%9D-%E5%85%AB%E5%BC%B7%E4%BA%A4%E6%89%8B%E7%81%B0%E7%86%8A-morant%E5%86%8D%E6%88%B0%E5%89%8D%E6%9D%B1%E5%AE%B6-092435283.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "灰狼真的強！庫明加轟20分7籃板　狂掃近9戰第7勝",
-     "u": "https://sports.ettoday.net/news/3282254",
-     "s": "ETtoday運動雲"
-    },
-    {
-     "t": "[2026/12/02 灰狼 @ 拓荒者] Jonathan Kuminga繳出20分 灰狼客場逆襲拓荒者",
-     "u": "https://www.juksy.com/article/156477",
-     "s": "JUKSY 街星"
-    }
-   ]
-  },
   {
    "kw": "熱刺 對 兵工廠",
    "traffic": "500+",
@@ -109,71 +86,140 @@
    ]
   },
   {
-   "kw": "人工 智慧",
-   "traffic": "500+",
-   "start": "2026-12-06T11:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWmDWiXf4IVYEQ76h2PFeUnS7VXCdu2myoeTlzH-C73zSDc4PBworFnwGru8",
+   "kw": "紓困",
+   "traffic": "200+",
+   "start": "2026-12-07T11:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL0ktKqEufepGmbaU0K3_0YVRPArKXH1GmuggnoSfVkFWlcHNQ2V9Q90RkXyk",
    "news": [
     {
-     "t": "銀行交易受威脅！OpenAI、Anthropic罕見聯手示警：AI已找出加密弱點",
-     "u": "https://udn.com/news/story/6811/9922824",
+     "t": "勞保紓困貸款12/18開辦 年息2.335％最高可借10萬",
+     "u": "https://stock.ltn.com.tw/article/hm59n5bu1p5v",
+     "s": "自由時報"
+    },
+    {
+     "t": "紓困貸款來了！年利率2.335% 這天開辦",
+     "u": "https://tw.news.yahoo.com/%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE%E4%BE%86%E4%BA%86-%E5%B9%B4%E5%88%A9%E7%8E%872-335-%E9%80%99%E5%A4%A9%E9%96%8B%E8%BE%A6-012200723.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "勞保紓困貸款最高10萬來了！12／18開辦 申請資格、流程一次看",
+     "u": "https://www.chinatimes.com/realtimenews/20261207001460-260405",
+     "s": "中時新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "少子化",
+   "traffic": "200+",
+   "start": "2026-12-07T10:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwTU5-cGaMXA7vlMtGZQTXpcusiockC7hxr-tWLhK4wzvpMdmsHGmkpGlUWKM",
+   "news": [
+    {
+     "t": "少子化危機現轉機！韓國生育率回升創歷史紀錄，背後的婚育政策給台灣哪些借鏡？",
+     "u": "https://www.gvm.com.tw/article/135111",
+     "s": "遠見雜誌"
+    },
+    {
+     "t": "韓國國民年金「生育點數」97%領取者為男性，國民年金公團擬改為「生育即認列投保年資」",
+     "u": "https://finance.biggo.com.tw/news/8b9290aa-4abc-456b-8d1b-dc113c8c1697",
+     "s": "BigGo 財經"
+    },
+    {
+     "t": "少子化真的沒學生了？台中私校50個名額，竟讓上百家長徹夜排隊| 健康成長",
+     "u": "https://woman.udn.com/woman/story/123165/9923951",
+     "s": "udn 女子漾"
+    }
+   ]
+  },
+  {
+   "kw": "如期",
+   "traffic": "200+",
+   "start": "2026-12-07T10:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcevdBF8TcmuUChi9LEWtMaemHaCinLHeo9hPzvTkfLdriko7ywf_Rn-q1Jb0",
+   "news": [
+    {
+     "t": "獨／雙城論壇上海副市長盧山率主團 但今年名單沒這團",
+     "u": "https://udn.com/news/story/6656/9924215",
      "s": "UDN"
     },
     {
-     "t": "量子加密疑慮引發幣市暴跌｜新聞事件整理與重點摘要",
-     "u": "https://tw.stock.yahoo.com/news-story/f727e497-c087-43ad-8f74-51e6779af845",
+     "t": "雙城論壇將舉行 邱垂正：參考過去兩岸情勢作為審查依據",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1055836",
+     "s": "Rti 中央廣播電臺"
+    },
+    {
+     "t": "台北上海雙城論壇 陸委會8日審查",
+     "u": "https://www.cdns.com.tw/articles/1501710",
+     "s": "中華新聞雲／中華日報"
+    }
+   ]
+  },
+  {
+   "kw": "謝伊·吉爾傑斯-亞歷山大",
+   "traffic": "200+",
+   "start": "2026-12-07T10:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLCOW6QT2uN-LOtU7Np6hp9q7ALWV7-RsVCr0s7Q5J0gNl-gyRS4m_FM2aMwk",
+   "news": [
+    {
+     "t": "OKC Thunder now may be a middling NBA team, but reinforcements are coming | Mussatto",
+     "u": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/04/okc-thunder-injuries-nba-title-odds-playoff-picture-shai-gilgeous-alexander/93076451007/",
+     "s": "The Oklahoman"
+    },
+    {
+     "t": "The Thunder's Rough Season Is Emphasized By Rival Team's Success",
+     "u": "https://www.si.com/nba/thunder/onsi/the-thunder-s-rough-season-is-emphasized-by-rival-team-s-success",
+     "s": "Sports Illustrated"
+    },
+    {
+     "t": "\"Give the kid a break\" - Sophie Cunningham defends Shai Gilgeous-Alexander amid Thunder's disastrous start",
+     "u": "https://sports.yahoo.com/nba/articles/kid-break-sophie-cunningham-defends-064839264.html",
+     "s": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "國安基金",
+   "traffic": "200+",
+   "start": "2026-12-07T10:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCu7ab0xMljycyHAbhjxPkoO3au8uLAh_rTkEAT8CnoFXg9-QJpVbsHHoxNzw",
+   "news": [
+    {
+     "t": "國安基金銀彈增至1兆或2兆元？朝野談不攏...下周擬舉行公聽會",
+     "u": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E9%8A%80%E5%BD%88%E5%A2%9E%E8%87%B31%E5%85%86%E6%88%962%E5%85%86%E5%85%83%EF%BC%9F%E6%9C%9D%E9%87%8E%E8%AB%87%E4%B8%8D%E6%94%8F%E4%B8%8B%E5%91%A8%E6%93%AC%E8%88%89%E8%A1%8C%E5%85%AC%E8%81%BD%E6%9C%83-025733190.html",
      "s": "Yahoo股市"
     },
     {
-     "t": "AI威脅引爆市場恐慌！比特幣跌破4.1萬美元",
-     "u": "https://stock.ltn.com.tw/article/qjja8cq1gnmd",
+     "t": "擴充護盤銀彈！立院財委會明審查 國安基金最高擴大至2兆",
+     "u": "https://stock.ltn.com.tw/article/16epyufkftsr",
      "s": "自由時報"
+    },
+    {
+     "t": "加碼多少談不攏！朝野激辯國安基金擴編案 下週舉辦公聽會",
+     "u": "https://inews.setn.com/news/1950777",
+     "s": "三立新聞"
     }
    ]
   },
   {
-   "kw": "冰球樂團演唱會",
-   "traffic": "500+",
-   "start": "2026-12-06T10:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnG1KMFtV-NReFwwZ5qr8sghNa-xxYFhkqHW-dlaAxVKGLjv_JamnBOafMMcg",
+   "kw": "敬鵬股價",
+   "traffic": "200+",
+   "start": "2026-12-07T09:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2xBPtHLcQxwUvk-93S7ZIq0EjHm7aL1kK_g4f8mt_Fq-2-WjKJAZEfdvsHOM",
    "news": [
     {
-     "t": "麗寶跨年演唱會登場麗寶福容跨年夜訂房倒數- 商情",
-     "u": "https://www.ctee.com.tw/news/20261204701315-431207",
-     "s": "工商時報"
+     "t": "飆股幕後》轉型有成 敬鵬近月大漲49％",
+     "u": "https://stock.ltn.com.tw/article/fzvwgtdbranw",
+     "s": "自由時報"
     },
     {
-     "t": "跨年就到麗寶 摩天輪煙火秀陪民眾迎接2027 | 青年日報",
-     "u": "https://today.line.me/tw/v3/article/YarBJJB",
-     "s": "LINE TODAY"
+     "t": "敬鵬轉型效益浮現明年營收看大幅成長- 新聞",
+     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=db7aed7b-197d-40a3-95d6-6b4e79d548bc",
+     "s": "MoneyDJ"
     },
     {
-     "t": "2027跨年來麗寶！理想混蛋、冰球樂團接力嗨唱，300秒煙火秀迎新年",
-     "u": "https://www.cardu.com.tw/epoint/detail.php?66996",
-     "s": "卡優新聞網"
-    }
-   ]
-  },
-  {
-   "kw": "五月天演唱會",
-   "traffic": "500+",
-   "start": "2026-12-06T10:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcsxzHJHf96gg8pt79woIhYR8QWWYndJSO28KhUlxvd4TBL_iXqx-tdODOUI4",
-   "news": [
-    {
-     "t": "演唱會電影搬進體育場映後阿信率3團員驚喜開唱| 娛樂",
-     "u": "https://www.cna.com.tw/news/amov/202612050039.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "把體育場搬進影院，再把巨大螢幕搬進體育館！",
-     "u": "https://www.hitoradio.com/newweb/84232hitonews",
-     "s": "Hitoradio.com"
-    },
-    {
-     "t": "五月天石頭會退團嗎？缺席五月天大巨蛋首映 貼文「優雅轉身」加腰傷",
-     "u": "https://tw.news.yahoo.com/%E4%BA%94%E6%9C%88%E5%A4%A9%E7%9F%B3%E9%A0%AD%E6%9C%83%E9%80%80%E5%9C%98%E5%97%8E-%E7%BC%BA%E5%B8%AD%E4%BA%94%E6%9C%88%E5%A4%A9%E5%A4%A7%E5%B7%A8%E8%9B%8B%E9%A6%96%E6%98%A0-%E8%B2%BC%E6%96%87-%E5%84%AA%E9%9B%85%E8%BD%89%E8%BA%AB-%E5%8A%A0%E8%85%B0%E5%82%B7-073900046.html",
-     "s": "Yahoo新聞"
+     "t": "敬鵬（2355）：車用PCB打底，AI與航太拓展成長",
+     "u": "https://www.taiwanhot.net/news/1156224/%E6%95%AC%E9%B5%AC%EF%BC%882355%EF%BC%89%EF%BC%9A%E8%BB%8A%E7%94%A8PCB%E6%89%93%E5%BA%95%EF%BC%8CAI%E8%88%87%E8%88%AA%E5%A4%AA%E6%8B%93%E5%B1%95%E6%88%90%E9%95%B7",
+     "s": "台灣好新聞"
     }
    ]
   },
@@ -298,48 +344,94 @@
    "news": []
   },
   {
-   "kw": "張凌赫",
-   "traffic": "200+",
-   "start": "2026-12-06T10:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF_bMAw8d6Y3eztOvjpXUYAsD1EslSof-U2Mh2nd-EDj0_ca0ctWRBxbTRV7M",
+   "kw": "亞洲明星盛典",
+   "traffic": "100+",
+   "start": "2026-12-07T11:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSErexOE-HCEFmctXeFQ-7qbtLE8XCigGx_0R3b0uNhQfctAZ5QzA9BLKszP_s",
    "news": [
     {
-     "t": "《逐玉》奪年度劇王！張凌赫領獎突告白喊「離不開小田」全場CP粉暴動",
-     "u": "https://tw.news.yahoo.com/%E9%80%90%E7%8E%89-%E5%A5%AA%E5%B9%B4%E5%BA%A6%E5%8A%87%E7%8E%8B-%E5%BC%B5%E5%87%8C%E8%B5%AB%E9%A0%98%E7%8D%8E%E7%AA%81%E5%91%8A%E7%99%BD%E5%96%8A-%E9%9B%A2%E4%B8%8D%E9%96%8B%E5%B0%8F%E7%94%B0-%E5%85%A8%E5%A0%B4cp%E7%B2%89%E6%9A%B4%E5%8B%95-023700529.html",
+     "t": "周子瑜列AAA歌手名單卻「無表演」！粉絲苦等7.5小時 灌爆主辦社群怒喊：騙票",
+     "u": "https://tw.news.yahoo.com/%E5%91%A8%E5%AD%90%E7%91%9C%E5%88%97aaa%E6%AD%8C%E6%89%8B%E5%90%8D%E5%96%AE%E5%8D%BB-%E7%84%A1%E8%A1%A8%E6%BC%94-%E7%B2%89%E7%B5%B2%E8%8B%A6%E7%AD%897-5%E5%B0%8F%E6%99%82-%E7%81%8C%E7%88%86%E4%B8%BB%E8%BE%A6%E7%A4%BE%E7%BE%A4%E6%80%92%E5%96%8A-012800005.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "才喊沒戲拍！胡歌「尖叫之夜」與張凌赫坐主桌　吳奇隆隔10年這身分出席",
-     "u": "https://star.setn.com/news/1950142",
+     "t": "周子瑜遭陸網出征JYP還差別對待！恩師心疼聲援：妳永遠是最棒的",
+     "u": "https://star.setn.com/news/1950563",
      "s": "娛樂星聞"
     },
     {
-     "t": "逐玉CP粉心碎 張凌赫田曦薇分開走紅毯",
-     "u": "https://www.mirrormedia.mg/external/setn_1950174",
-     "s": "鏡週刊Mirror Media"
+     "t": "周子瑜、高允貞現身高雄AAA典禮 Tiffany珠寶助攻奢華指數太逆天| 流行消費| 生活",
+     "u": "https://udn.com/news/story/7270/9923950",
+     "s": "UDN"
     }
    ]
   },
   {
-   "kw": "竹聯幫",
-   "traffic": "200+",
-   "start": "2026-12-06T10:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR96lhKfVkXLyqocJ2iXPTal6gWmE2F9RP22_uU2g83zmnMpTDClIFkyNI6wbw",
+   "kw": "特雷·萊爾斯",
+   "traffic": "100+",
+   "start": "2026-12-07T11:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_gYliQOtrSGC59Xnyz7IqjCA7r0yYxGGKv7HLIPej25cws7mixCxWqggVjtM",
    "news": [
     {
-     "t": "蹦闆道歉了！遭檢警認證是「黑道」涉暴力討債 急發3點聲明滅火",
-     "u": "https://tw.news.yahoo.com/%E8%B9%A6%E9%97%86%E9%81%93%E6%AD%89%E4%BA%86-%E9%81%AD%E6%AA%A2%E8%AD%A6%E8%AA%8D%E8%AD%89%E6%98%AF-%E9%BB%91%E9%81%93-%E6%B6%89%E6%9A%B4%E5%8A%9B%E8%A8%8E%E5%82%B5-%E6%80%A5%E7%99%BC3%E9%BB%9E%E8%81%B2%E6%98%8E%E6%BB%85%E7%81%AB-142500081.html",
-     "s": "Yahoo新聞"
+     "t": "Trey Lyles drops double-double in spot start",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/trey-lyles-drops-double-double-in-spot-start",
+     "s": "NBC Sports"
     },
     {
-     "t": "囚狗籠、電擊生殖器逼拍裸照 網紅「蹦闆」夥黑幫討債手法曝",
-     "u": "https://udn.com/news/story/7321/9917375",
-     "s": "UDN"
+     "t": "Meleek Thomas DTD For Dec. 6 Against Magic (Illness)",
+     "u": "https://www.fanduel.com/research/nba/player-news/injuries/meleek-thomas-dtd-december-6-2026-against-magic-illness",
+     "s": "FanDuel"
     },
     {
-     "t": "刑事局瓦解竹聯幫暴力討債集團 逮17人到案",
-     "u": "https://www.pbs.npa.gov.tw/ch/app/data/view?module=wg183&id=18740&serno=52cbb6b7-bcc0-498e-b3ca-715f4cbcdfc9",
-     "s": "內政部警政署警察廣播電臺"
+     "t": "Cavaliers issue availability update on Meleek Thomas",
+     "u": "https://www.talkbasket.net/232391-cavaliers-issue-availability-update-on-meleek-thomas",
+     "s": "TalkBasket.net"
+    }
+   ]
+  },
+  {
+   "kw": "playstation plus",
+   "traffic": "100+",
+   "start": "2026-12-07T09:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVAQ-lgoA6ZvYim0NfPzg5OaQJMatOeav7pKFP1oLorUPjaINRVuJHDe3StmY",
+   "news": [
+    {
+     "t": "Celebrating 25 Years of Jak and Daxter",
+     "u": "https://www.naughtydog.com/blog/celebrating-25-years-of-jak-and-daxter",
+     "s": "Naughty Dog"
+    },
+    {
+     "t": "PlayStation Drops 4 Free Downloads, No PS Plus Required",
+     "u": "https://screenrant.com/playstation-free-download-jak-daxter-avatars/",
+     "s": "ScreenRant"
+    },
+    {
+     "t": "PS5 Gets Nostalgic Freebie for Fans of Iconic PS2 Franchise",
+     "u": "https://tech.yahoo.com/gaming/articles/ps5-gets-nostalgic-freebie-fans-213509756.html",
+     "s": "Yahoo Tech"
+    }
+   ]
+  },
+  {
+   "kw": "資安股",
+   "traffic": "100+",
+   "start": "2026-12-07T09:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNLHbZxxyHyl5b9bQN-5OMIAb5n5ShJRSgXQUIB1kTo8HFFAJXTs8NM8zvHi4",
+   "news": [
+    {
+     "t": "資安股漲到被盯、26檔注意股一次看！中華資安狂飆32.69%、「這檔」成交量暴增12倍低軌衛星、機器人也入列",
+     "u": "https://tw.stock.yahoo.com/news/%E8%B3%87%E5%AE%89%E8%82%A1%E6%BC%B2%E5%88%B0%E8%A2%AB%E7%9B%AF-26%E6%AA%94%E6%B3%A8%E6%84%8F%E8%82%A1-%E6%AC%A1%E7%9C%8B-%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E7%8B%82%E9%A3%8632-69-000000291.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "資安硬體升級潮來勢洶洶 華邦、晶心科打造加密天羅地網",
+     "u": "https://money.udn.com/money/story/5612/9923838",
+     "s": "經濟日報"
+    },
+    {
+     "t": "提前部署量子安全！奧登資訊擴展 ISARA、Sectigo 技術版圖，掌握數位信任商機",
+     "u": "https://www.ithome.com.tw/pr/181036",
+     "s": "iThome"
     }
    ]
   },
@@ -503,59 +595,6 @@
      "s": "조선일보"
     }
    ]
-  },
-  {
-   "kw": "佩頓·普里查德",
-   "traffic": "100+",
-   "start": "2026-12-06T11:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOaNWCa9JSMniPYvV8Uvg40Ujulg0U9sSIP_XIlx3-hpDHqaAMUnuFkoQNcuI",
-   "news": [
-    {
-     "t": "中投之王！普理查德18中11拿下23分1板5助1断 落后时段连续取分",
-     "u": "https://sports.sina.cn/nba/other/2026-12-06/detail-inkcefkr7739264.d.html?vt=4",
-     "s": "新浪网"
-    },
-    {
-     "t": "普里查德本季仅首发一场 绿军让他打替补更合适_篮球新闻",
-     "u": "https://m.dongqiudi.com/xinwen/336999",
-     "s": "懂球帝"
-    },
-    {
-     "t": "普理查德：社媒时代人人都盯着你 很多批评者自以为懂球",
-     "u": "http://m.zhibo8.com/news/web/nba/2026-12-03/6b1163f335e05native.htm",
-     "s": "直播吧"
-    }
-   ]
-  },
-  {
-   "kw": "交易",
-   "traffic": "100+",
-   "start": "2026-12-06T11:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFg9faTjSRSQPvoahSbfmHwVaLAJZOyPgcOF1_N-0KRUupLwH4ZuUHRugc-zs",
-   "news": [
-    {
-     "t": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券",
-     "u": "https://www.cna.com.tw/news/afe/202612060018.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5664407",
-     "s": "自由財經"
-    },
-    {
-     "t": "買股票注意 ！美股12/7明天新制上路「交易時間規則大改變」，台股影響/4 家券商一次看",
-     "u": "https://www.storm.mg/lifestyle/11188176",
-     "s": "風傳媒"
-    }
-   ]
-  },
-  {
-   "kw": "新竹御嵿攻城獅",
-   "traffic": "100+",
-   "start": "2026-12-06T10:40+08:00",
-   "pic": "",
-   "news": []
   }
  ],
  "history": {
@@ -563,6 +602,30 @@
    {
     "kw": "熱刺 對 兵工廠",
     "traffic": "500+"
+   },
+   {
+    "kw": "紓困",
+    "traffic": "200+"
+   },
+   {
+    "kw": "少子化",
+    "traffic": "200+"
+   },
+   {
+    "kw": "如期",
+    "traffic": "200+"
+   },
+   {
+    "kw": "謝伊·吉爾傑斯-亞歷山大",
+    "traffic": "200+"
+   },
+   {
+    "kw": "國安基金",
+    "traffic": "200+"
+   },
+   {
+    "kw": "敬鵬股價",
+    "traffic": "200+"
    },
    {
     "kw": "arsenal",
@@ -574,6 +637,22 @@
    },
    {
     "kw": "信號2",
+    "traffic": "100+"
+   },
+   {
+    "kw": "亞洲明星盛典",
+    "traffic": "100+"
+   },
+   {
+    "kw": "特雷·萊爾斯",
+    "traffic": "100+"
+   },
+   {
+    "kw": "playstation plus",
+    "traffic": "100+"
+   },
+   {
+    "kw": "資安股",
     "traffic": "100+"
    }
   ],
