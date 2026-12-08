@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-07 23:38",
- "updated_iso": "2026-12-07T23:38+08:00",
+ "updated": "2026-12-08 13:08",
+ "updated_iso": "2026-12-08T13:08+08:00",
  "items": [
+  {
+   "kw": "大港人",
+   "traffic": "1000+",
+   "start": "2026-12-08T11:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR59lAZX7swLLibS0wPBOOyjzHLNFbVcxFfFOqLTkzPn4rKcldMndlbAuS_-iI",
+   "news": [
+    {
+     "t": "2027大港開唱10組台團公開！美秀集團碰王識賢、宇宙人攜手蘇慧倫，雙金天后萬芳驚喜參戰",
+     "u": "https://www.bella.tw/articles/music/61454/2027-megaport-amazing-show-wang-shixian",
+     "s": "Bella.tw儂儂"
+    },
+    {
+     "t": "2027大港開唱購票懶人包！12/8 中午開搶大港人優先購票價實名制規定一次看",
+     "u": "https://www.storm.mg/article/11188606",
+     "s": "風傳媒"
+    },
+    {
+     "t": "2027 大港開唱門票今天開賣！12/7～12/9 搶票時間、票價、卡司與實名制攻略",
+     "u": "https://applealmond.com/posts/334870",
+     "s": "蘋果仁"
+    }
+   ]
+  },
   {
    "kw": "台 達 電子",
    "traffic": "1000+",
@@ -40,25 +63,32 @@
    ]
   },
   {
-   "kw": "熱刺 對 兵工廠",
-   "traffic": "500+",
-   "start": "2026-12-07T00:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQE6IIOyVN5W2LHPxmoSSvmnEEovuEHBfkK-b-6-sx99JIFAqcBcGzL3kVKFYE",
+   "kw": "聯華電子",
+   "traffic": "200+",
+   "start": "2026-12-08T12:10+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "雅克塞爾·倫德伯格",
+   "traffic": "200+",
+   "start": "2026-12-08T11:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlOtTNwntEVOAbDuMkeJUuQf7x8gxLuV7Pz2sPLw68WOfJV3Q4fbs-qh3gHAk",
    "news": [
     {
-     "t": "足球運彩分析》12/7 兵工廠聯賽3連和 熱刺近期防守表現回穩",
-     "u": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B127-%E5%85%B5%E5%B7%A5%E5%BB%A0%E8%81%AF%E8%B3%BD3%E9%80%A3%E5%92%8C-%E7%86%B1%E5%88%BA%E8%BF%91%E6%9C%9F%E9%98%B2%E5%AE%88%E8%A1%A8%E7%8F%BE%E5%9B%9E%E7%A9%A9-070224938.html",
-     "s": "Yahoo運動"
+     "t": "Kings Waive Mason Plumlee",
+     "u": "https://www.hoopsrumors.com/2026/12/kings-waive-mason-plumlee.html",
+     "s": "Hoops Rumors"
     },
     {
-     "t": "英超北倫敦德比戰 阿森納1比1逼和熱刺續居榜首 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/GgPORrZ",
-     "s": "LINE TODAY"
+     "t": "Draymond Green posts 10 rebounds, nine assists",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/draymond-green-posts-10-rebounds-nine-assists",
+     "s": "NBC Sports"
     },
     {
-     "t": "麥迪臣復出正選攻兵工廠",
-     "u": "https://news.now.com/mobile/sports/player?newsId=sp39872719490",
-     "s": "Now 新聞"
+     "t": "Kings waive Mason Plumlee, marking the end of an era",
+     "u": "https://kingsherald.com/articles/kings-waive-mason-plumlee-marking-the-end-of-an-era/",
+     "s": "The Kings Herald"
     }
    ]
   },
@@ -132,140 +162,142 @@
    ]
   },
   {
-   "kw": "紓困",
-   "traffic": "200+",
-   "start": "2026-12-07T11:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL0ktKqEufepGmbaU0K3_0YVRPArKXH1GmuggnoSfVkFWlcHNQ2V9Q90RkXyk",
+   "kw": "大谷翔平",
+   "traffic": "100+",
+   "start": "2026-12-08T12:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfsnjK5qrW49vpbj6dCljWJB6KIyFKF_DI9SSa-LzCkw9cbQrwGMwLMRQzzzM",
    "news": [
     {
-     "t": "勞保紓困貸款12/18開辦 年息2.335％最高可借10萬",
-     "u": "https://stock.ltn.com.tw/article/hm59n5bu1p5v",
-     "s": "自由時報"
+     "t": "【ドジャース】大谷翔平「史上最高のドジャース」でランクＢ 「既にＳ」の意見も（東スポWEB）",
+     "u": "https://news.yahoo.co.jp/articles/a7dd7e181250a96226a78a45faa07011cc7ba29a",
+     "s": "Yahoo!ニュース"
     },
     {
-     "t": "紓困貸款來了！年利率2.335% 這天開辦",
-     "u": "https://tw.news.yahoo.com/%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE%E4%BE%86%E4%BA%86-%E5%B9%B4%E5%88%A9%E7%8E%872-335-%E9%80%99%E5%A4%A9%E9%96%8B%E8%BE%A6-012200723.html",
-     "s": "Yahoo新聞"
+     "t": "「ショーヘイ、もう二刀流はやめないか」ドジャース首脳が本音を吐露…突如浮上した「大谷オープナー」プランの全貌",
+     "u": "https://gendai.media/articles/-/173586",
+     "s": "現代ビジネス"
     },
     {
-     "t": "勞保紓困貸款最高10萬來了！12／18開辦 申請資格、流程一次看",
-     "u": "https://www.chinatimes.com/realtimenews/20261207001460-260405",
-     "s": "中時新聞網"
+     "t": "野球人気低迷への懸念 大谷翔平の時間を“無駄”にするなら「恨まれても仕方がない」 米識者の怒りの主張に賛同意見が殺到「この日本人の全盛期を活かさないなんて馬鹿げている」",
+     "u": "https://cocokara-next.com/mlb/shohei-ohtani/perfect-value-02/",
+     "s": "ココカラネクスト"
     }
    ]
   },
   {
-   "kw": "少子化",
-   "traffic": "200+",
-   "start": "2026-12-07T10:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwTU5-cGaMXA7vlMtGZQTXpcusiockC7hxr-tWLhK4wzvpMdmsHGmkpGlUWKM",
+   "kw": "趙震雄",
+   "traffic": "100+",
+   "start": "2026-12-08T12:40+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "撞擊測試",
+   "traffic": "100+",
+   "start": "2026-12-08T12:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC6A51wBWHsY7TgOKlaDlriucsR0_TSGdFj2DPbD4bUoUJS1ff5avMb6delT4",
    "news": [
     {
-     "t": "少子化危機現轉機！韓國生育率回升創歷史紀錄，背後的婚育政策給台灣哪些借鏡？",
-     "u": "https://www.gvm.com.tw/article/135111",
-     "s": "遠見雜誌"
+     "t": "又一撞測零顆星車款！成人與兒童保護表現不佳 安全座椅撞擊破裂",
+     "u": "https://auto.ltn.com.tw/news/33655",
+     "s": "自由電子報汽車頻道"
     },
     {
-     "t": "韓國國民年金「生育點數」97%領取者為男性，國民年金公團擬改為「生育即認列投保年資」",
-     "u": "https://finance.biggo.com.tw/news/8b9290aa-4abc-456b-8d1b-dc113c8c1697",
-     "s": "BigGo 財經"
-    },
-    {
-     "t": "少子化真的沒學生了？台中私校50個名額，竟讓上百家長徹夜排隊| 健康成長",
-     "u": "https://woman.udn.com/woman/story/123165/9923951",
-     "s": "udn 女子漾"
+     "t": "NCAP撞擊安全測試「零顆星」！南美神車Fiat Fastback慘遭炎上的背後故事",
+     "u": "https://www.lian-car.com/articles/read/43288.html",
+     "s": "CARLINK鏈車網"
     }
    ]
   },
   {
-   "kw": "如期",
-   "traffic": "200+",
-   "start": "2026-12-07T10:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcevdBF8TcmuUChi9LEWtMaemHaCinLHeo9hPzvTkfLdriko7ywf_Rn-q1Jb0",
+   "kw": "伊曼紐·克拉塞",
+   "traffic": "100+",
+   "start": "2026-12-08T12:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtZSseBSz83u571FmQLT935InxxOEjIpf2lzdkvGYjHu3VH3IjyifezyIWjmU",
    "news": [
     {
-     "t": "獨／雙城論壇上海副市長盧山率主團 但今年名單沒這團",
-     "u": "https://udn.com/news/story/6656/9924215",
-     "s": "UDN"
+     "t": "Jury finds Guardians closer Clase guilty in 'rigged pitches' case",
+     "u": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
+     "s": "ESPN"
     },
     {
-     "t": "雙城論壇將舉行 邱垂正：參考過去兩岸情勢作為審查依據",
-     "u": "https://www.rti.org.tw/news?uid=3&pid=1055836",
-     "s": "Rti 中央廣播電臺"
+     "t": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+     "u": "https://www.bbc.com/news/articles/cwjd78p4v98zo",
+     "s": "BBC"
     },
     {
-     "t": "台北上海雙城論壇 陸委會8日審查",
-     "u": "https://www.cdns.com.tw/articles/1501710",
-     "s": "中華新聞雲／中華日報"
+     "t": "Cleveland Guardians Pitcher Emmanuel Clase Found Guilty in Pitch-Rigging Scheme",
+     "u": "https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html",
+     "s": "The New York Times"
     }
    ]
   },
   {
-   "kw": "謝伊·吉爾傑斯-亞歷山大",
-   "traffic": "200+",
-   "start": "2026-12-07T10:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLCOW6QT2uN-LOtU7Np6hp9q7ALWV7-RsVCr0s7Q5J0gNl-gyRS4m_FM2aMwk",
+   "kw": "jacky liang",
+   "traffic": "100+",
+   "start": "2026-12-08T12:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04",
    "news": [
     {
-     "t": "OKC Thunder now may be a middling NBA team, but reinforcements are coming | Mussatto",
-     "u": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/04/okc-thunder-injuries-nba-title-odds-playoff-picture-shai-gilgeous-alexander/93076451007/",
-     "s": "The Oklahoman"
+     "t": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
+     "u": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+     "s": "ABC7 New York"
     },
     {
-     "t": "The Thunder's Rough Season Is Emphasized By Rival Team's Success",
-     "u": "https://www.si.com/nba/thunder/onsi/the-thunder-s-rough-season-is-emphasized-by-rival-team-s-success",
-     "s": "Sports Illustrated"
+     "t": "Suspects, aged 13 and 17, now face murder charges in death of Brooklyn immigrant chef",
+     "u": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+     "s": "CNN"
     },
     {
-     "t": "\"Give the kid a break\" - Sophie Cunningham defends Shai Gilgeous-Alexander amid Thunder's disastrous start",
-     "u": "https://sports.yahoo.com/nba/articles/kid-break-sophie-cunningham-defends-064839264.html",
-     "s": "Yahoo Sports"
+     "t": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+     "u": "https://apnews.com/article/liang-new-york-subway-death-rally-16a45ae71f458404233451efbe35f29b",
+     "s": "AP News"
     }
    ]
   },
   {
-   "kw": "國安基金",
-   "traffic": "200+",
-   "start": "2026-12-07T10:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCu7ab0xMljycyHAbhjxPkoO3au8uLAh_rTkEAT8CnoFXg9-QJpVbsHHoxNzw",
+   "kw": "威剛科技",
+   "traffic": "100+",
+   "start": "2026-12-08T12:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLPw-IR4hiNyKTpGvth91ARqdRZjPbklGF9imvlyevGhik3LsaDvpcBWBOlYo",
    "news": [
     {
-     "t": "國安基金銀彈增至1兆或2兆元？朝野談不攏...下周擬舉行公聽會",
-     "u": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E9%8A%80%E5%BD%88%E5%A2%9E%E8%87%B31%E5%85%86%E6%88%962%E5%85%86%E5%85%83%EF%BC%9F%E6%9C%9D%E9%87%8E%E8%AB%87%E4%B8%8D%E6%94%8F%E4%B8%8B%E5%91%A8%E6%93%AC%E8%88%89%E8%A1%8C%E5%85%AC%E8%81%BD%E6%9C%83-025733190.html",
+     "t": "威剛董事長陳立白表示：DRAM 的鬼故事實在太多 只有我們講人話",
+     "u": "https://money.udn.com/money/story/5612/9925167",
+     "s": "經濟日報"
+    },
+    {
+     "t": "威剛前11月營收「創5個月新低」！ 陳立白說話了",
+     "u": "https://tw.stock.yahoo.com/news/%E5%A8%81%E5%89%9B%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6-%E5%89%B55%E5%80%8B%E6%9C%88%E6%96%B0%E4%BD%8E-%E9%99%B3%E7%AB%8B%E7%99%BD%E8%AA%AA%E8%A9%B1%E4%BA%86-090500495.html",
      "s": "Yahoo股市"
     },
     {
-     "t": "擴充護盤銀彈！立院財委會明審查 國安基金最高擴大至2兆",
-     "u": "https://stock.ltn.com.tw/article/16epyufkftsr",
-     "s": "自由時報"
-    },
-    {
-     "t": "加碼多少談不攏！朝野激辯國安基金擴編案 下週舉辦公聽會",
-     "u": "https://inews.setn.com/news/1950777",
-     "s": "三立新聞"
+     "t": "威剛、創見、宇瞻11月營收月減 原因出在「它」身上！記憶體後市還能期待嗎？",
+     "u": "https://www.ctee.com.tw/news/20261208700220-439901",
+     "s": "工商時報"
     }
    ]
   },
   {
-   "kw": "敬鵬股價",
-   "traffic": "200+",
-   "start": "2026-12-07T09:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2xBPtHLcQxwUvk-93S7ZIq0EjHm7aL1kK_g4f8mt_Fq-2-WjKJAZEfdvsHOM",
+   "kw": "維克托·文班亞馬",
+   "traffic": "100+",
+   "start": "2026-12-08T12:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO_xXiGdKIGLl7M56kBufg5GM0yQwV_kTQsIZgXvyKY1YBKqnzdm6f_WBlfvo",
    "news": [
     {
-     "t": "飆股幕後》轉型有成 敬鵬近月大漲49％",
-     "u": "https://stock.ltn.com.tw/article/fzvwgtdbranw",
-     "s": "自由時報"
+     "t": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+     "u": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+     "s": "ESPN"
     },
     {
-     "t": "敬鵬轉型效益浮現明年營收看大幅成長- 新聞",
-     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=db7aed7b-197d-40a3-95d6-6b4e79d548bc",
-     "s": "MoneyDJ"
+     "t": "Victor Wembanyama has chance to accomplish something Tim Duncan never did with Spurs",
+     "u": "https://sports.yahoo.com/nba/articles/victor-wembanyama-chance-accomplish-something-035032148.html",
+     "s": "Yahoo Sports"
     },
     {
-     "t": "敬鵬（2355）：車用PCB打底，AI與航太拓展成長",
-     "u": "https://www.taiwanhot.net/news/1156224/%E6%95%AC%E9%B5%AC%EF%BC%882355%EF%BC%89%EF%BC%9A%E8%BB%8A%E7%94%A8PCB%E6%89%93%E5%BA%95%EF%BC%8CAI%E8%88%87%E8%88%AA%E5%A4%AA%E6%8B%93%E5%B1%95%E6%88%90%E9%95%B7",
-     "s": "台灣好新聞"
+     "t": "Wemby, Spurs Eliminate Flagg, Mavs in NBA Cup, Box Score Stats & Highlights for Kyrie, Top Players",
+     "u": "https://bleacherreport.com/articles/25541500-wemby-spurs-eliminate-flagg-mavs-nba-cup-box-score-stats-highlights-kyrie-top-players",
+     "s": "Bleacher Report"
     }
    ]
   },
@@ -312,170 +344,51 @@
    "start": "2026-12-07T21:10+08:00",
    "pic": "",
    "news": []
-  },
-  {
-   "kw": "亞洲明星盛典",
-   "traffic": "100+",
-   "start": "2026-12-07T11:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSErexOE-HCEFmctXeFQ-7qbtLE8XCigGx_0R3b0uNhQfctAZ5QzA9BLKszP_s",
-   "news": [
-    {
-     "t": "周子瑜列AAA歌手名單卻「無表演」！粉絲苦等7.5小時 灌爆主辦社群怒喊：騙票",
-     "u": "https://tw.news.yahoo.com/%E5%91%A8%E5%AD%90%E7%91%9C%E5%88%97aaa%E6%AD%8C%E6%89%8B%E5%90%8D%E5%96%AE%E5%8D%BB-%E7%84%A1%E8%A1%A8%E6%BC%94-%E7%B2%89%E7%B5%B2%E8%8B%A6%E7%AD%897-5%E5%B0%8F%E6%99%82-%E7%81%8C%E7%88%86%E4%B8%BB%E8%BE%A6%E7%A4%BE%E7%BE%A4%E6%80%92%E5%96%8A-012800005.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "周子瑜遭陸網出征JYP還差別對待！恩師心疼聲援：妳永遠是最棒的",
-     "u": "https://star.setn.com/news/1950563",
-     "s": "娛樂星聞"
-    },
-    {
-     "t": "周子瑜、高允貞現身高雄AAA典禮 Tiffany珠寶助攻奢華指數太逆天| 流行消費| 生活",
-     "u": "https://udn.com/news/story/7270/9923950",
-     "s": "UDN"
-    }
-   ]
-  },
-  {
-   "kw": "特雷·萊爾斯",
-   "traffic": "100+",
-   "start": "2026-12-07T11:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_gYliQOtrSGC59Xnyz7IqjCA7r0yYxGGKv7HLIPej25cws7mixCxWqggVjtM",
-   "news": [
-    {
-     "t": "Trey Lyles drops double-double in spot start",
-     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/trey-lyles-drops-double-double-in-spot-start",
-     "s": "NBC Sports"
-    },
-    {
-     "t": "Meleek Thomas DTD For Dec. 6 Against Magic (Illness)",
-     "u": "https://www.fanduel.com/research/nba/player-news/injuries/meleek-thomas-dtd-december-6-2026-against-magic-illness",
-     "s": "FanDuel"
-    },
-    {
-     "t": "Cavaliers issue availability update on Meleek Thomas",
-     "u": "https://www.talkbasket.net/232391-cavaliers-issue-availability-update-on-meleek-thomas",
-     "s": "TalkBasket.net"
-    }
-   ]
-  },
-  {
-   "kw": "playstation plus",
-   "traffic": "100+",
-   "start": "2026-12-07T09:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVAQ-lgoA6ZvYim0NfPzg5OaQJMatOeav7pKFP1oLorUPjaINRVuJHDe3StmY",
-   "news": [
-    {
-     "t": "Celebrating 25 Years of Jak and Daxter",
-     "u": "https://www.naughtydog.com/blog/celebrating-25-years-of-jak-and-daxter",
-     "s": "Naughty Dog"
-    },
-    {
-     "t": "PlayStation Drops 4 Free Downloads, No PS Plus Required",
-     "u": "https://screenrant.com/playstation-free-download-jak-daxter-avatars/",
-     "s": "ScreenRant"
-    },
-    {
-     "t": "PS5 Gets Nostalgic Freebie for Fans of Iconic PS2 Franchise",
-     "u": "https://tech.yahoo.com/gaming/articles/ps5-gets-nostalgic-freebie-fans-213509756.html",
-     "s": "Yahoo Tech"
-    }
-   ]
-  },
-  {
-   "kw": "資安股",
-   "traffic": "100+",
-   "start": "2026-12-07T09:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNLHbZxxyHyl5b9bQN-5OMIAb5n5ShJRSgXQUIB1kTo8HFFAJXTs8NM8zvHi4",
-   "news": [
-    {
-     "t": "資安股漲到被盯、26檔注意股一次看！中華資安狂飆32.69%、「這檔」成交量暴增12倍低軌衛星、機器人也入列",
-     "u": "https://tw.stock.yahoo.com/news/%E8%B3%87%E5%AE%89%E8%82%A1%E6%BC%B2%E5%88%B0%E8%A2%AB%E7%9B%AF-26%E6%AA%94%E6%B3%A8%E6%84%8F%E8%82%A1-%E6%AC%A1%E7%9C%8B-%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E7%8B%82%E9%A3%8632-69-000000291.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "資安硬體升級潮來勢洶洶 華邦、晶心科打造加密天羅地網",
-     "u": "https://money.udn.com/money/story/5612/9923838",
-     "s": "經濟日報"
-    },
-    {
-     "t": "提前部署量子安全！奧登資訊擴展 ISARA、Sectigo 技術版圖，掌握數位信任商機",
-     "u": "https://www.ithome.com.tw/pr/181036",
-     "s": "iThome"
-    }
-   ]
-  },
-  {
-   "kw": "arsenal",
-   "traffic": "100+",
-   "start": "2026-12-07T02:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSCjHyUGJyzos6RR2wJmZ4AO4RbfJoqfLMs-hoMsuuzNauZgOmGNAnwmZgL0",
-   "news": [
-    {
-     "t": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
-     "u": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
-     "s": "BBC"
-    },
-    {
-     "t": "Tottenham v Arsenal LIVE: Gunners winless streak goes on with another draw in tense derby",
-     "u": "https://nz.news.yahoo.com/tottenham-v-arsenal-live-gunners-141125275.html",
-     "s": "Yahoo News New Zealand"
-    },
-    {
-     "t": "Kudus’ spectacular finish lifts Spurs 1-0 in front",
-     "u": "https://www.nbcsports.com/watch/watch/premier-league/mohammed-kudus-spectacular-scissor-kick-lifts-spurs-ahead-of-arsenal",
-     "s": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "kw": "spurs vs arsenal",
-   "traffic": "100+",
-   "start": "2026-12-07T01:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQESC8VlqINiFSBbgo2J4u_MRlRhrWDOXsKZCbsAM1n8rTGEIDc3YcDSlttJUA",
-   "news": [
-    {
-     "t": "Spurs vs Arsenal | Every word of Roberto De Zerbi’s pre-match press conference",
-     "u": "https://www.tottenhamhotspur.com/news/1270044/spurs-vs-arsenal-every-word-of-roberto-de-zerbis-pre-match-press-conference",
-     "s": "Tottenham Hotspur"
-    },
-    {
-     "t": "Marcos Senesi vs Micky van de Ven, Who should Tottenham start vs Arsenal?",
-     "u": "https://www.spurs-web.com/tottenham-hotspur-fan-articles/marcos-senesi-vs-micky-van-de-ven-who-should-roberto-de-zerbi-start-against-arsenal-tottenham/",
-     "s": "Spurs Web"
-    },
-    {
-     "t": "'Like a signal of destiny!' - Roberto De Zerbi recalls 3-0 derby win and backs Tottenham fans before Arsenal",
-     "u": "https://sports.yahoo.com/soccer/articles/signal-destiny-roberto-zerbi-recalls-083859769.html",
-     "s": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "kw": "信號2",
-   "traffic": "100+",
-   "start": "2026-12-07T00:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmBGHROrkoiCUsenLcHB9jgimE7T8bbQowh3c_AAig5oExao31SQVwuFTwvZw",
-   "news": [
-    {
-     "t": "《信號2》苦等10年回歸！金憓秀狂發19則貼文宣傳 趙震雄畫面全消失",
-     "u": "https://tw.news.yahoo.com/%E4%BF%A1%E8%99%9F2-%E8%8B%A6%E7%AD%8910%E5%B9%B4%E5%9B%9E%E6%AD%B8-%E9%87%91%E6%86%93%E7%A7%80%E7%8B%82%E7%99%BC19%E5%89%87%E8%B2%BC%E6%96%87%E5%AE%A3%E5%82%B3-%E8%B6%99%E9%9C%87%E9%9B%84%E7%95%AB%E9%9D%A2%E5%85%A8%E6%B6%88%E5%A4%B1-063900015.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "《信號》第一季回顧！5大懸案怎麼破？李材韓失蹤15年結局一次看",
-     "u": "https://woman.udn.com/woman/story/123164/9923239",
-     "s": "udn 女子漾"
-    },
-    {
-     "t": "《信號》第二季播出倒數預告曝光趙震雄零鏡頭 《請回答1988》的「他」以關鍵角色亮相",
-     "u": "https://www.upmedia.mg/tw/popularity/chinese-dramas/276237",
-     "s": "上報Up Media"
-    }
-   ]
   }
  ],
  "history": {
+  "2026-12-08": [
+   {
+    "kw": "大港人",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "聯華電子",
+    "traffic": "200+"
+   },
+   {
+    "kw": "雅克塞爾·倫德伯格",
+    "traffic": "200+"
+   },
+   {
+    "kw": "大谷翔平",
+    "traffic": "100+"
+   },
+   {
+    "kw": "趙震雄",
+    "traffic": "100+"
+   },
+   {
+    "kw": "撞擊測試",
+    "traffic": "100+"
+   },
+   {
+    "kw": "伊曼紐·克拉塞",
+    "traffic": "100+"
+   },
+   {
+    "kw": "jacky liang",
+    "traffic": "100+"
+   },
+   {
+    "kw": "威剛科技",
+    "traffic": "100+"
+   },
+   {
+    "kw": "維克托·文班亞馬",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-07": [
    {
     "kw": "台 達 電子",
@@ -885,48 +798,6 @@
    },
    {
     "kw": "jarren duran",
-    "traffic": "100+"
-   }
-  ],
-  "2026-12-01": [
-   {
-    "kw": "2890",
-    "traffic": "10000+"
-   },
-   {
-    "kw": "3037",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "1802",
-    "traffic": "500+"
-   },
-   {
-    "kw": "消费券",
-    "traffic": "500+"
-   },
-   {
-    "kw": "2880",
-    "traffic": "200+"
-   },
-   {
-    "kw": "鄭宗哲",
-    "traffic": "200+"
-   },
-   {
-    "kw": "指數 股票 型 基金",
-    "traffic": "200+"
-   },
-   {
-    "kw": "6515",
-    "traffic": "100+"
-   },
-   {
-    "kw": "2337",
-    "traffic": "100+"
-   },
-   {
-    "kw": "3026",
     "traffic": "100+"
    }
   ]
