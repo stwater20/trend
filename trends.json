@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-12 00:31",
- "updated_iso": "2026-12-12T00:31+08:00",
+ "updated": "2026-12-12 16:48",
+ "updated_iso": "2026-12-12T16:48+08:00",
  "items": [
+  {
+   "kw": "選舉無效之訴",
+   "traffic": "5000+",
+   "start": "2026-12-12T16:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKgwEdMTIBUepKShru-RhM5BHp4kjeFePupMahCc5kyFwvKKkMRhpcNOVq7Zs",
+   "news": [
+    {
+     "t": "花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴",
+     "u": "https://news.pts.org.tw/article/839718",
+     "s": "公視新聞"
+    },
+    {
+     "t": "花蓮驗票追近逾120票！張峻控選務4大違失 宣布提「選舉無效之訴」",
+     "u": "https://tw.news.yahoo.com/%E8%8A%B1%E8%93%AE%E9%A9%97%E7%A5%A8%E8%BF%BD%E8%BF%91%E9%80%BE120%E7%A5%A8-%E5%BC%B5%E5%B3%BB%E6%8E%A7%E9%81%B8%E5%8B%994%E5%A4%A7%E9%81%95%E5%A4%B1-%E5%AE%A3%E5%B8%83%E6%8F%90-%E9%81%B8%E8%88%89%E7%84%A1%E6%95%88%E4%B9%8B%E8%A8%B4-072428362.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "「看不慣傅家」 傅崐萁勢力動搖，誰能挑戰花蓮王？",
+     "u": "https://www.cw.com.tw/article/5145766",
+     "s": "天下雜誌"
+    }
+   ]
+  },
+  {
+   "kw": "比爾 蓋 茲",
+   "traffic": "5000+",
+   "start": "2026-12-12T15:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnrydcK0U3jnKoqgBTOZF4juGT8KxxhG07bdKtqOwrwU10bH6FYBKG_uJ06DM",
+   "news": [
+    {
+     "t": "與矽谷唱反調！蓋茲轟川普插手輝達人事",
+     "u": "https://tw.news.yahoo.com/%E8%88%87%E7%9F%BD%E8%B0%B7%E5%94%B1%E5%8F%8D%E8%AA%BF-%E8%93%8B%E8%8C%B2%E8%BD%9F%E5%B7%9D%E6%99%AE%E6%8F%92%E6%89%8B%E8%BC%9D%E9%81%94%E4%BA%BA%E4%BA%8B-025748663.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "比爾蓋茲看不下去黃仁勳復職！罕見開砲全說了",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5670627",
+     "s": "自由財經"
+    },
+    {
+     "t": "馬斯克力挺黃仁勳比爾蓋茲卻不同調！直言輝達不必只靠他質疑川普插手人事- 國際",
+     "u": "https://www.ctee.com.tw/news/20261212700289-430704",
+     "s": "工商時報"
+    }
+   ]
+  },
+  {
+   "kw": "補貼",
+   "traffic": "2000+",
+   "start": "2026-12-12T15:10+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "華航明年元旦起停售機上免稅品並轉向電商平台的詳細原因與服務調整",
+   "traffic": "500+",
+   "start": "2026-12-12T15:20+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "頭 等 艙",
+   "traffic": "500+",
+   "start": "2026-12-12T15:20+08:00",
+   "pic": "",
+   "news": []
+  },
   {
    "kw": "畢書盡",
    "traffic": "500+",
@@ -86,48 +153,71 @@
    ]
   },
   {
-   "kw": "76人 對 活塞",
-   "traffic": "500+",
-   "start": "2026-12-11T07:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkUHz8qgUd-ugxTmGL4MizaTospu-QEnNIlRCg_XjkjypEKjqkMcAcekRJZ4s",
+   "kw": "經濟 衰退",
+   "traffic": "200+",
+   "start": "2026-12-12T16:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ0ttDKIr5yx7laQwLNHNsULkMztmBI-FAlURUGyy6b44TXRHDXSGSCzDEx2U",
    "news": [
     {
-     "t": "NBA》爵士明客場挑戰湖人迎一大利多 卻得當心二當家Reaves火力",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E7%88%B5%E5%A3%AB%E6%98%8E%E5%AE%A2%E5%A0%B4%E6%8C%91%E6%88%B0%E6%B9%96%E4%BA%BA%E8%BF%8E-%E5%A4%A7%E5%88%A9%E5%A4%9A-%E5%8D%BB%E5%BE%97%E7%95%B6%E5%BF%83%E4%BA%8C%E7%95%B6%E5%AE%B6reaves%E7%81%AB%E5%8A%9B-095803031.html",
-     "s": "Yahoo運動"
+     "t": "美債殖利率曲線逼近倒掛 經濟衰退訊號呼之欲出？",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E6%9B%B2%E7%B7%9A%E9%80%BC%E8%BF%91%E5%80%92%E6%8E%9B-%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80%E8%A8%8A%E8%99%9F%E5%91%BC%E4%B9%8B%E6%AC%B2%E5%87%BA-130005355.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "NBA》唐西奇右小腿挫傷確定缺席明日對爵士之戰- 體育新聞",
-     "u": "https://news.pchome.com.tw/sport/m00364/20261210/index-79686857514312364007.html",
-     "s": "PChome Online 新聞"
+     "t": "MoneyDJ新聞 2026-12-11 06:47:11 李彥瑾 發佈",
+     "u": "https://www.moneydj.com/r/news/rnews_%7B8A35F802-6351-47BD-AB0E-FA4C421DD986%7D_6_A.djhtm",
+     "s": "MoneyDJ"
     },
     {
-     "t": "台灣運彩AI分析》美國職籃費城76人vs底特律活塞AI預測：76人強壓活塞！讓分、大分都看好| 麗台運動",
-     "u": "https://today.line.me/tw/v3/article/3NXpryE",
+     "t": "油價重挫、避險買盤進場 美10年期公債殖利率跌至4.86%",
+     "u": "https://today.line.me/tw/v3/article/aG7ljkp",
      "s": "LINE TODAY"
     }
    ]
   },
   {
-   "kw": "台北天氣",
-   "traffic": "500+",
-   "start": "2026-12-11T07:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNLetLOQwEZa0A2Ao9xFo5h2q_2ymVKBHTo6qwRWH0Qo9e0XAOMFae93Yh9L8",
+   "kw": "黄仁勋",
+   "traffic": "200+",
+   "start": "2026-12-12T15:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeBBnFEvQQ-hyVTVBO4_62DQmd5ig2tqyh3eQOpQMOcjQda4r3mNbS598tUIc",
    "news": [
     {
-     "t": "台北130年來首遇12月連4天破30°C、東京市中心年雨量創148年新高、法國大增核反應爐新批准8座",
-     "u": "https://www.e-info.org.tw/node/244175",
-     "s": "環境資訊中心"
+     "t": "英伟达风波发酵，国会山如今将矛头指向特朗普政府",
+     "u": "https://cn.wsj.com/articles/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E5%8F%91%E9%85%B5-%E5%9B%BD%E4%BC%9A%E5%B1%B1%E5%A6%82%E4%BB%8A%E5%B0%86%E7%9F%9B%E5%A4%B4%E6%8C%87%E5%90%91%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C-ddaf4122",
+     "s": "华尔街日报中文网"
     },
     {
-     "t": "「大雪」熱如夏 台北市12月連續3天飆破30℃ 日低溫恐創史上新高",
-     "u": "https://tw.news.yahoo.com/%E3%80%8C%E5%A4%A7%E9%9B%AA%E3%80%8D%E7%86%B1%E5%A6%82%E5%A4%8F-%E5%8F%B0%E5%8C%97%E5%B8%8212%E6%9C%88%E9%80%A3%E7%BA%8C3%E5%A4%A9%E9%A3%86%E7%A0%B430%E2%84%83-%E6%97%A5%E4%BD%8E%E6%BA%AB%E6%81%90%E5%89%B5%E5%8F%B2%E4%B8%8A%E6%96%B0%E9%AB%98-082840834.html",
-     "s": "Yahoo新聞"
+     "t": "比尔·盖茨：黄仁勋并非无可替代",
+     "u": "https://news.mydrivers.com/1/1172/1172837.htm",
+     "s": "驱动之家"
     },
     {
-     "t": "台北連3日高溫破30℃ 研究指台灣冬季逐漸縮短",
-     "u": "https://news.pts.org.tw/article/839089",
-     "s": "公視新聞"
+     "t": "沃特斯要求美国证券交易委员会调查 NVIDIA 恢复 Jensen Huang 职务一事",
+     "u": "https://www.unite.ai/zh-cn/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang/",
+     "s": "Unite.AI"
+    }
+   ]
+  },
+  {
+   "kw": "戰鬥機",
+   "traffic": "200+",
+   "start": "2026-12-12T15:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ42U9hJZK4tUF39R6JDG-lnUxlWGrBBUyObwp2VPICwJQKkGd_cur75ZzZy9Y",
+   "news": [
+    {
+     "t": "美國限制加拿大參加部分軍演？加防長：不理解",
+     "u": "https://hk.crntt.com/doc/7_0_107267872_1_1211093213.html",
+     "s": "中國評論新聞"
+    },
+    {
+     "t": "美媒指美國將禁止加軍參與部分軍演　北約及北美防空合作照常",
+     "u": "https://www.singtao.ca/7706596/2026-12-08/news-%E7%BE%8E%E5%AA%92%E6%8C%87%E7%BE%8E%E5%9C%8B%E5%B0%87%E7%A6%81%E6%AD%A2%E5%8A%A0%E8%BB%8D%E5%8F%83%E8%88%87%E9%83%A8%E5%88%86%E8%BB%8D%E6%BC%94%E3%80%80%E5%8C%97%E7%B4%84%E5%8F%8A%E5%8C%97%E7%BE%8E%E9%98%B2%E7%A9%BA%E5%90%88%E4%BD%9C%E7%85%A7%E5%B8%B8/",
+     "s": "singtao.ca"
+    },
+    {
+     "t": "美加軍事關係疑生變 紐時：美擬排除加拿大參與部分軍演兵推",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1056316",
+     "s": "Rti 中央廣播電臺"
     }
    ]
   },
@@ -146,57 +236,34 @@
    "news": []
   },
   {
-   "kw": "熱火 對 騎士",
-   "traffic": "200+",
-   "start": "2026-12-11T07:50+08:00",
+   "kw": "許宇甄",
+   "traffic": "100+",
+   "start": "2026-12-12T16:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcYGuuuwX9Fjoo4JzBU_NSjLwOmVDOW-dZNfLJxfEYt2f4cxTh5-KHcnatpcY",
+   "news": [
+    {
+     "t": "台股交易降溫國家財政恐亮紅燈！許宇甄估最壞情境：全年舉債恐破4300億",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%BA%A4%E6%98%93%E9%99%8D%E6%BA%AB%E5%9C%8B%E5%AE%B6%E8%B2%A1%E6%94%BF%E6%81%90%E4%BA%AE%E7%B4%85%E7%87%88-%E8%A8%B1%E5%AE%87%E7%94%84%E4%BC%B0%E6%9C%80%E5%A3%9E%E6%83%85%E5%A2%83-%E5%85%A8%E5%B9%B4%E8%88%89%E5%82%B5%E6%81%90%E7%A0%B44300%E5%84%84-045200875.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "藍稱台股降溫應避免稅收短徵　綠批財政紀律雙標",
+     "u": "https://money.udn.com/money/story/7307/9936320",
+     "s": "經濟日報"
+    },
+    {
+     "t": "憂台股量縮衝擊明年歲入許宇甄籲政院及早提出因應方案| 政治",
+     "u": "https://newtalk.tw/news/view/2026-12-12/1076655",
+     "s": "Newtalk新聞"
+    }
+   ]
+  },
+  {
+   "kw": "松山文創園區",
+   "traffic": "100+",
+   "start": "2026-12-12T15:30+08:00",
    "pic": "",
    "news": []
-  },
-  {
-   "kw": "ipass一卡通",
-   "traffic": "200+",
-   "start": "2026-12-11T07:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM4y1Op2pRt2x7zXyiZj8rA0rOntNs_3tKs3_BrcsvbkN0xvvDKVZgw20v5hg",
-   "news": [
-    {
-     "t": "【義享時尚廣場】用iPASS MONEY 消費滿888贈造型一卡通",
-     "u": "https://www.cardu.com.tw/mpay/detail.php?67042",
-     "s": "卡優新聞網"
-    },
-    {
-     "t": "桃園機捷正式支援 Apple Pay 快速模式！6 大國際信用卡、17 家電子支付一次到位",
-     "u": "https://applealmond.com/posts/335270",
-     "s": "蘋果仁"
-    },
-    {
-     "t": "迎戰國際旅運成長潮 聯卡中心攜手桃園捷運擴大信用卡與行動支付服務 | 財富管理 | 商情",
-     "u": "https://money.udn.com/money/story/5636/9928659?from=edn_subcatelist_cate",
-     "s": "經濟日報"
-    }
-   ]
-  },
-  {
-   "kw": "魏辰洋",
-   "traffic": "200+",
-   "start": "2026-12-11T07:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXNYaS0ZjiQSxXGfmH-JeUpRX5KTt9Djo8AqbOFhI7Ncytt3fVZzr67KVInQw",
-   "news": [
-    {
-     "t": "前跆拳道國手魏辰洋走歪路 「亞運金牌典當」老闆決定歸還",
-     "u": "https://tw.news.yahoo.com/%E5%89%8D%E8%B7%86%E6%8B%B3%E9%81%93%E5%9C%8B%E6%89%8B%E9%AD%8F%E8%BE%B0%E6%B4%8B%E8%B5%B0%E6%AD%AA%E8%B7%AF-%E4%BA%9E%E9%81%8B%E9%87%91%E7%89%8C%E5%85%B8%E7%95%B6-%E8%80%81%E9%97%86%E6%B1%BA%E5%AE%9A%E6%AD%B8%E9%82%84-154115782.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "前跆拳道國手典當金牌當鋪老闆歸還完成魏辰洋嬤心願－民視新聞- 民視新聞網",
-     "u": "https://www.ftvnews.com.tw/shortvideo/detail/eJ8BaGxNqOA",
-     "s": "民視新聞網"
-    },
-    {
-     "t": "前跆拳道國手魏辰洋走歪路 「亞運金牌典當」老闆決定歸還",
-     "u": "https://www.ftvnews.com.tw/news/detail/2026C10N12M1",
-     "s": "民視新聞網"
-    }
-   ]
   },
   {
    "kw": "超車道",
@@ -234,92 +301,51 @@
      "s": "TechFi"
     }
    ]
-  },
-  {
-   "kw": "買 一 送 一",
-   "traffic": "100+",
-   "start": "2026-12-11T07:50+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "nscale",
-   "traffic": "100+",
-   "start": "2026-12-11T07:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMB2KPAdXKBG9J0Ar9TtcyH0uI2j4poj1nydbf7ww1k52JXPJ-dCrHQ0NqHx8",
-   "news": [
-    {
-     "t": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-     "s": "Bloomberg"
-    },
-    {
-     "t": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
-     "u": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c",
-     "s": "WSJ"
-    },
-    {
-     "t": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-     "u": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
-     "s": "CNBC"
-    }
-   ]
-  },
-  {
-   "kw": "憲兵",
-   "traffic": "100+",
-   "start": "2026-12-11T07:40+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "飲食",
-   "traffic": "100+",
-   "start": "2026-12-11T07:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5OPa1sEFQARSD-zCH6JFoYw7umxvli3qLu_9bCrTXzmflz4f9i9InTyZA4SQ",
-   "news": [
-    {
-     "t": "消費税減税法案 国会の会期末迫る 関西のスーパーや外食は",
-     "u": "https://news.web.nhk/newsweb/na/nd-20261210de89647",
-     "s": "NHKニュース"
-    },
-    {
-     "t": "政府の外食支援策がややこしすぎる！ たった105円の割引に店も客もひと苦労？ 1店舗当たり最大31万5000円の補助も…飲食店経営者が懸念する“高すぎるハードル”（集英社オンライン）",
-     "u": "https://news.yahoo.co.jp/articles/cc7e39f54650c07a57ed7313536f9667abbff895",
-     "s": "Yahoo!ニュース"
-    },
-    {
-     "t": "減税で農家手取り減懸念 前里光健氏一般質問 農産物輸送費、混載で低減へ",
-     "u": "https://miyakoshinpo.com/87252/",
-     "s": "miyakoshinpo.com"
-    }
-   ]
-  },
-  {
-   "kw": "预算",
-   "traffic": "100+",
-   "start": "2026-12-11T07:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1gP5cVxW9sBOmA_F0kNxIzyfp26V75PW3JgAtfAN3xSdcZKZtMBfKH60MkLo",
-   "news": [
-    {
-     "t": "AWS：在Amazon Simple Email Service中推出自动回复功能，使企业能够将AI代理直接引入电子邮件对话。",
-     "u": "https://news.futunn.com/flash/1007088393/aws-introduces-automated-response-capabilities-in-amazon-simple-email-service",
-     "s": "富途牛牛"
-    },
-    {
-     "t": "据AXIOS：美国国务卿鲁比奥与新任以色列外长雅伊尔·拉皮德进行了电话交谈。这是拉皮德作就",
-     "u": "https://news.futunn.com/flash/1007086624/according-to-axios-us-secretary-of-state-rubio-held-a",
-     "s": "富途牛牛"
-    },
-    {
-     "t": "秘鲁央行维持基准利率在4.50%不变。",
-     "u": "https://news.futunn.com/flash/1007086813/the-central-reserve-bank-of-peru-kept-its-benchmark-interest",
-     "s": "富途牛牛"
-    }
-   ]
   }
  ],
  "history": {
+  "2026-12-12": [
+   {
+    "kw": "選舉無效之訴",
+    "traffic": "5000+"
+   },
+   {
+    "kw": "比爾 蓋 茲",
+    "traffic": "5000+"
+   },
+   {
+    "kw": "補貼",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "華航明年元旦起停售機上免稅品並轉向電商平台的詳細原因與服務調整",
+    "traffic": "500+"
+   },
+   {
+    "kw": "頭 等 艙",
+    "traffic": "500+"
+   },
+   {
+    "kw": "經濟 衰退",
+    "traffic": "200+"
+   },
+   {
+    "kw": "黄仁勋",
+    "traffic": "200+"
+   },
+   {
+    "kw": "戰鬥機",
+    "traffic": "200+"
+   },
+   {
+    "kw": "許宇甄",
+    "traffic": "100+"
+   },
+   {
+    "kw": "松山文創園區",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-11": [
    {
     "kw": "76人 對 活塞",
@@ -762,88 +788,6 @@
    {
     "kw": "稅",
     "traffic": "200+"
-   }
-  ],
-  "2026-12-05": [
-   {
-    "kw": "539",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "銅箔",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "大 樂 透 開獎",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "拓元",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "拓元售票",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "六合彩",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "油价",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "習慣",
-    "traffic": "500+"
-   },
-   {
-    "kw": "輝達重查台灣ai晶片出貨的最新進展與對華碩仁寶的影響",
-    "traffic": "500+"
-   },
-   {
-    "kw": "血糖",
-    "traffic": "200+"
-   },
-   {
-    "kw": "橋本環奈",
-    "traffic": "200+"
-   },
-   {
-    "kw": "mavericks vs spurs",
-    "traffic": "200+"
-   },
-   {
-    "kw": "夢時代",
-    "traffic": "200+"
-   },
-   {
-    "kw": "黃西田",
-    "traffic": "200+"
-   },
-   {
-    "kw": "btc usd",
-    "traffic": "100+"
-   },
-   {
-    "kw": "法甲",
-    "traffic": "100+"
-   },
-   {
-    "kw": "高寮大劫真實事件",
-    "traffic": "100+"
-   },
-   {
-    "kw": "國寶",
-    "traffic": "100+"
-   },
-   {
-    "kw": "郭雪芙",
-    "traffic": "100+"
-   },
-   {
-    "kw": "什麼 時候 變 冷",
-    "traffic": "100+"
    }
   ]
  }
