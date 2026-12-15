@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-15 10:06",
- "updated_iso": "2026-12-15T10:06+08:00",
+ "updated": "2026-12-16 05:49",
+ "updated_iso": "2026-12-16T05:49+08:00",
  "items": [
   {
-   "kw": "ig",
+   "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
    "traffic": "5000+",
-   "start": "2026-12-14T12:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2N7gaC8DIMZAvtsyg5ic8zP_SPJWfERlm8Hy7AJoCpuMiVdAcAJjsKtd36c",
+   "start": "2026-12-16T05:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfj_tp2yiS0eq8mm0fSliFzdy1UlnMSxMWGk4RU6868gL4OBRZ9u4-6jiuqag",
    "news": [
     {
-     "t": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
-     "u": "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
-     "s": "Yahoo"
+     "t": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％",
+     "u": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80-%E9%87%91%E8%9E%8D%E8%82%A1%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80-%E7%BE%8E%E8%82%A1%E9%80%B1-%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%8C%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C%E9%80%BE2-221531979.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "Meta outage as Facebook, Instagram go down amid cyberattacks",
-     "u": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
-     "s": "PerthNow"
+     "t": "美股早盤反彈翻黑收跌逾1% AI基建融資疑慮引爆賣壓",
+     "u": "https://n.yam.com/Article/20261215215873",
+     "s": "蕃新聞"
     },
     {
-     "t": "Breaking News Live Updates, December 14: WA, Insta & FB down: Users report disruption across Meta platforms",
-     "u": "https://timesofindia.indiatimes.com/india/breaking-news-live-updates-december-14/liveblog/136708196.cms",
-     "s": "The Times of India"
+     "t": "資安風暴及Fed升息引發市場疑慮! 美股費半跌逾3％、台積電ADR跌2.35％",
+     "u": "https://newtalk.tw/news/view/2026-12-15/1076971",
+     "s": "Newtalk新聞"
     }
    ]
   },
@@ -45,29 +45,6 @@
      "t": "155萬股東領紅包！00919配息1.25元創新高 年化超過17%",
      "u": "https://fnc.ebc.net.tw/fncnews/stock/224673",
      "s": "東森電視"
-    }
-   ]
-  },
-  {
-   "kw": "大巨蛋",
-   "traffic": "1000+",
-   "start": "2026-12-14T12:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHcS0wg087SVPs043PvPM5-Vewu4bjQ2whlk4kcDt8qJWNTDMwO_lDGBxZpgc",
-   "news": [
-    {
-     "t": "棒球／大聯盟球員台灣也在問 綱總透露有機會",
-     "u": "https://tw.sports.yahoo.com/news/%E6%A3%92%E7%90%83-%E5%A4%A7%E8%81%AF%E7%9B%9F%E7%90%83%E5%93%A1%E5%8F%B0%E7%81%A3%E4%B9%9F%E5%9C%A8%E5%95%8F-%E7%B6%B1%E7%B8%BD%E9%80%8F%E9%9C%B2%E6%9C%89%E6%A9%9F%E6%9C%83-163455121.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "武士隊睽違14年來台 台日交流備戰12強",
-     "u": "https://www.cna.com.tw/video/news/4357873",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "台日交流賽》高志綱：組最強國家隊 守住主場",
-     "u": "https://sports.ltn.com.tw/news/paper/1782230",
-     "s": "自由體育"
     }
    ]
   },
@@ -102,11 +79,57 @@
    ]
   },
   {
-   "kw": "台灣銀行澄清護盤台積電慘賠百億的最新相關新聞與說明",
-   "traffic": "500+",
-   "start": "2026-12-14T13:10+08:00",
+   "kw": "美光財報",
+   "traffic": "200+",
+   "start": "2026-12-16T05:30+08:00",
    "pic": "",
    "news": []
+  },
+  {
+   "kw": "7-11",
+   "traffic": "200+",
+   "start": "2026-12-16T05:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS-WE7O1AIQ7jnbn8p9kfOlUUFzQ9adsyfo7N0cHY8augFYXNnNKxvWVCoPFA",
+   "news": [
+    {
+     "t": "星巴克12／16起金星「大杯以上買一送一」 非會員推「第二杯半價」",
+     "u": "https://fashion.ettoday.net/news/3289366",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "限時優惠！超商咖啡第2杯10元 大杯卡布奇諾買1送1",
+     "u": "https://tw.news.yahoo.com/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF10%E5%85%83-%E5%A4%A7%E6%9D%AF%E5%8D%A1%E5%B8%83%E5%A5%87%E8%AB%BE%E8%B2%B71%E9%80%811-000213813.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "萊爾富特大杯美式 第二杯只要10元",
+     "u": "https://www.cardu.com.tw/epoint/detail.php?67194",
+     "s": "卡優新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "曼城 對 巴拉福特",
+   "traffic": "200+",
+   "start": "2026-12-16T04:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJy2Spz091d-bXeCic1KYl20dPGvzdQqWKrSKF9SuMe9fq9dNzVjc0A7lAw4Y",
+   "news": [
+    {
+     "t": "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary & updates",
+     "u": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
+     "s": "BBC"
+    },
+    {
+     "t": "Man City vs Bradford LIVE! Carabao Cup match updates, news, score and how to stream and watch",
+     "u": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch",
+     "s": "Sky Sports"
+    },
+    {
+     "t": "‘I’m Thinking’—Enzo Maresca Breaks Silence on Start of Man City’s Appeal Against Guilty Verdict",
+     "u": "https://www.si.com/soccer/enzo-maresca-breaks-silence-start-man-city-appeal-guilty-verdict",
+     "s": "Sports Illustrated"
+    }
+   ]
   },
   {
    "kw": "爵士 對 灰狼",
@@ -201,64 +224,126 @@
    ]
   },
   {
-   "kw": "海鯤號潛艦",
-   "traffic": "200+",
-   "start": "2026-12-14T13:20+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "戰爭",
-   "traffic": "200+",
-   "start": "2026-12-14T13:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS01vDvR8aFhqZ_97uqZaWSuunGZkJAG00yy7TZIAinQVtGdl58TYY3mRxD4CE",
+   "kw": "real zaragoza vs barcelona",
+   "traffic": "100+",
+   "start": "2026-12-16T05:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRReS4Am-K41v1eKSm3DLQANCR1S0_g0C4K7l80l3N9fiT1qrfuZ3nwFTCHhUU",
    "news": [
     {
-     "t": "2026全球十大新聞》三場戰爭、跌落神壇的黃仁勳、全球向右轉！",
-     "u": "https://tw.news.yahoo.com/2026%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E6%96%B0%E8%81%9E-%E4%B8%89%E5%A0%B4%E6%88%B0%E7%88%AD-%E8%B7%8C%E8%90%BD%E7%A5%9E%E5%A3%87%E7%9A%84%E9%BB%83%E4%BB%81%E5%8B%B3-%E5%85%A8%E7%90%83%E5%90%91%E5%8F%B3%E8%BD%89-003044118.html",
-     "s": "Yahoo新聞"
+     "t": "Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria Para La Copa Del Rey",
+     "u": "https://www.lared1061.com/posts/sin-lamine-yamal-ni-pedri-barcelona-anuncia-su-convocatoria-para-la-copa-del-rey",
+     "s": "La Red 106.1 FM"
     },
     {
-     "t": "2026全球十大新聞》地球愈來愈熱，政治人物對減碳卻愈來愈冷 | 信傳媒",
-     "u": "https://today.line.me/tw/v3/article/YarEMGp",
-     "s": "LINE TODAY"
+     "t": "Tras el mensaje de advertencia: lo que Flick no contó de la eliminación ante el Zaragoza con Messi y Ronaldinho",
+     "u": "https://es-us.noticias.yahoo.com/deportes/mensaje-advertencia-flick-cont%C3%B3-eliminaci%C3%B3n-191719887.html",
+     "s": "Yahoo"
     },
     {
-     "t": "LINE TODAY 揭曉 2026 年度十大熱門新聞話題",
-     "u": "https://www.linecorp.com/tw/512-copied-/511-copied-/pr/news/2026/1211-2/",
-     "s": "LINE Plus Corporation"
+     "t": "BARÇA LIVE | Zaragoza - Barça",
+     "u": "https://www.fcbarcelona.es/es/noticias/4624395/barca-live-zaragoza-barca",
+     "s": "FC Barcelona"
     }
    ]
   },
   {
-   "kw": "大胃王",
-   "traffic": "200+",
-   "start": "2026-12-14T13:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0LOxiJZy2klnTdcD78Njh6B7SUV8oySU1ocAlJvib6TXtDhOpRbM3WZ3TcY8",
+   "kw": "皇家薩拉戈薩 對 巴塞隆納",
+   "traffic": "100+",
+   "start": "2026-12-16T04:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQibHXTFbRmDii61dzRsGpVSW9kaQEpe6-CsCY5EKZGYCotHLTU_WhVzgdJM1k",
    "news": [
     {
-     "t": "挑戰30秒吃完烤全雞！大胃王豪豪也失敗 店家被灌爆：開幕即倒閉",
-     "u": "https://tw.news.yahoo.com/%E6%8C%91%E6%88%B030%E7%A7%92%E5%90%83%E5%AE%8C%E7%83%A4%E5%85%A8%E9%9B%9E-%E5%A4%A7%E8%83%83%E7%8E%8B%E8%B1%AA%E8%B1%AA%E4%B9%9F%E5%A4%B1%E6%95%97-%E5%BA%97%E5%AE%B6%E8%A2%AB%E7%81%8C%E7%88%86-%E9%96%8B%E5%B9%95%E5%8D%B3%E5%80%92%E9%96%89-233530553.html",
-     "s": "Yahoo新聞"
+     "t": "【西盃】副選一樣勁 巴塞開「薩」戒撐大盤",
+     "u": "https://football.on.cc/%E8%B6%B3%E7%90%83%E5%BF%AB%E8%A8%8A/bkn-20261215180023004-1215_00882_001/%E3%80%90%E8%A5%BF%E7%9B%83%E3%80%91%E5%89%AF%E9%81%B8%E4%B8%80%E6%A8%A3%E5%8B%81-%E5%B7%B4%E5%A1%9E%E9%96%8B%E3%80%8C%E8%96%A9%E3%80%8D%E6%88%92%E6%92%90%E5%A4%A7%E7%9B%A4",
+     "s": "波經"
     },
     {
-     "t": "30秒吃完烤雞失敗付520元！大胃王實測需7分鐘　店家被罵爆：故意坑錢",
-     "u": "https://star.setn.com/news/1955375",
-     "s": "娛樂星聞"
+     "t": "巴塞隆拿vs薩拉戈薩對賽往績與統計資料_巴塞隆拿薩拉戈薩交戰記錄_對賽往績比分",
+     "u": "https://m.dongqiudi.com/hk/zhanbao/jiaofeng/50001756-50001769",
+     "s": "懂球帝"
     },
     {
-     "t": "「30秒吃烤全雞」挨轟 業者曝活動原意！槓酸民：考不上台大是台大錯？",
-     "u": "https://www.chinatimes.com/realtimenews/20261214001742-260405",
+     "t": "棄高薪零人工倒貼救母會！前紅魔中場率西丙兵撼巴塞| 鳩噏球評家",
+     "u": "https://football.fanpiece.com/9uptalker/%E6%A3%84%E9%AB%98%E8%96%AA%E9%9B%B6%E4%BA%BA%E5%B7%A5%E5%80%92%E8%B2%BC%E6%95%91%E6%AF%8D%E6%9C%83-%E5%89%8D%E7%B4%85%E9%AD%94%E4%B8%AD%E5%A0%B4%E7%8E%87%E8%A5%BF%E4%B8%99%E5%85%B5%E6%92%BC%E5%B7%B4%E5%A1%9E-c1522036.html",
+     "s": "FanPiece"
+    }
+   ]
+  },
+  {
+   "kw": "ai",
+   "traffic": "100+",
+   "start": "2026-12-16T04:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDA8B7KnRwu3S8RzTlG5-ehpr28kkiBpPM7zejXuCw2eBet6lYTEgz7nSxIEM",
+   "news": [
+    {
+     "t": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+     "u": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+     "s": "Reuters"
+    },
+    {
+     "t": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+     "u": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+     "s": "CNBC"
+    },
+    {
+     "t": "Chipmaking giant Nvidia turns away from Chinese customers",
+     "u": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
+     "s": "Semafor"
+    }
+   ]
+  },
+  {
+   "kw": "英聯盃",
+   "traffic": "100+",
+   "start": "2026-12-16T04:20+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "曼城",
+   "traffic": "100+",
+   "start": "2026-12-16T04:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRP0JGo84WvYbtrH6gtQTRsPRegL8B-QiWZeeQ-oYejcpSu2Ktb_Cv8fP4lGM4",
+   "news": [
+    {
+     "t": "布拉德福德城时隔25年再战英超队，卡拉宝杯八强对阵曼城|四分之一决赛|英甲|联赛|征战_新浪体育_新浪新闻",
+     "u": "https://cj.sina.cn/articles/view/3509468472/d12e3d3804001v15k?froms=ggmp",
+     "s": "新浪财经"
+    },
+    {
+     "t": "[流言板]布拉德福德主帅：不管曼城上谁都是很强的，我们只能全力拼",
+     "u": "https://bbs.hupu.com/644664789.html",
+     "s": "虎扑"
+    },
+    {
+     "t": "观战台：曼城利物浦力争联赛杯四强 大巴黎冲洲际杯冠军",
+     "u": "https://m.sohu.com/a/1114867243_461392/?pvid=000115_3w_a",
+     "s": "Sohu"
+    }
+   ]
+  },
+  {
+   "kw": "威秀",
+   "traffic": "100+",
+   "start": "2026-12-16T03:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5tFbdaZQvT_BMOnoXA5fYgDtnQ91KbfabFAjYJ3IiMyf-Xd_CIX9su6SrSxc",
+   "news": [
+    {
+     "t": "超過50款全新周邊 動漫迷年末收藏再更新 北中南威秀《宅一番》快閃店12/22推出",
+     "u": "https://news.pchome.com.tw/society/news586/20261215/index-79733305190525290002.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "《藥師少女的獨語》上映前必收周邊！快閃店12/22攻佔北中南威秀",
+     "u": "https://www.nownews.com/news/6900958",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "動漫人氣IP周邊 瞄準粉絲荷包",
+     "u": "https://www.chinatimes.com/realtimenews/20261216000707-263302",
      "s": "中時新聞網"
     }
    ]
-  },
-  {
-   "kw": "欣 興",
-   "traffic": "200+",
-   "start": "2026-12-14T12:50+08:00",
-   "pic": "",
-   "news": []
   },
   {
    "kw": "grizzlies vs warriors",
@@ -312,62 +397,51 @@
    "start": "2026-12-15T09:10+08:00",
    "pic": "",
    "news": []
-  },
-  {
-   "kw": "五人制棒球",
-   "traffic": "100+",
-   "start": "2026-12-14T13:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRryzg34TVBEjBDL7PBj-YVXzU9fchpZu4Xc8cgS8J2LlQn-VEmAYzBLk21Ei8",
-   "news": [
-    {
-     "t": "世界盃5人制棒球賽台灣擊敗勁敵古巴 抱回隊史首冠",
-     "u": "https://tw.sports.yahoo.com/news/%E4%B8%96%E7%95%8C%E7%9B%835%E4%BA%BA%E5%88%B6%E6%A3%92%E7%90%83%E8%B3%BD%E5%8F%B0%E7%81%A3%E6%93%8A%E6%95%97%E5%8B%81%E6%95%B5%E5%8F%A4%E5%B7%B4-%E6%8A%B1%E5%9B%9E%E9%9A%8A%E5%8F%B2%E9%A6%96%E5%86%A0-023759948.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "台灣5人制棒球寫歷史！中華隊連拿2盤逆轉古巴 勇奪世界盃首冠",
-     "u": "https://sport.vl.com.tw/newspage01.aspx?sno=88454",
-     "s": "緯來體育台"
-    },
-    {
-     "t": "5人制世棒賽 我首闖冠軍戰",
-     "u": "https://www.cdns.com.tw/articles/1505033",
-     "s": "中華新聞雲／中華日報"
-    }
-   ]
-  },
-  {
-   "kw": "葉澤山",
-   "traffic": "100+",
-   "start": "2026-12-14T12:50+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
-   "kw": "芝加哥音樂劇",
-   "traffic": "100+",
-   "start": "2026-12-14T12:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNSdBjvS0lxgwuuiFT-PiKVXAqrTN5cgc660-hPdryEflRp1MhvJIAXgO7uN0",
-   "news": [
-    {
-     "t": "百老匯傳奇「芝加哥」登台 芙莉蓮音樂會世界巡迴",
-     "u": "https://www.cardu.com.tw/news/detail.php?67183",
-     "s": "卡優新聞網"
-    },
-    {
-     "t": "百老匯音樂劇《芝加哥》巡演 4月登臺 | 青年日報",
-     "u": "https://today.line.me/tw/v3/article/yzOZ3mG",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "百老匯《芝加哥》音樂劇2027台北、高雄登場！30週年巡演、12/16早鳥票開賣",
-     "u": "https://www.elle.com/tw/life/style/g74672359/broadway-chicago-tw/",
-     "s": "ELLE"
-    }
-   ]
   }
  ],
  "history": {
+  "2026-12-16": [
+   {
+    "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
+    "traffic": "5000+"
+   },
+   {
+    "kw": "美光財報",
+    "traffic": "200+"
+   },
+   {
+    "kw": "7-11",
+    "traffic": "200+"
+   },
+   {
+    "kw": "曼城 對 巴拉福特",
+    "traffic": "200+"
+   },
+   {
+    "kw": "real zaragoza vs barcelona",
+    "traffic": "100+"
+   },
+   {
+    "kw": "皇家薩拉戈薩 對 巴塞隆納",
+    "traffic": "100+"
+   },
+   {
+    "kw": "ai",
+    "traffic": "100+"
+   },
+   {
+    "kw": "英聯盃",
+    "traffic": "100+"
+   },
+   {
+    "kw": "曼城",
+    "traffic": "100+"
+   },
+   {
+    "kw": "威秀",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-15": [
    {
     "kw": "00919除息日",
@@ -701,88 +775,6 @@
    },
    {
     "kw": "3715",
-    "traffic": "100+"
-   }
-  ],
-  "2026-12-09": [
-   {
-    "kw": "張忠謀",
-    "traffic": "10000+"
-   },
-   {
-    "kw": "hawks vs celtics",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "灰熊 對 馬刺",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "施芊妘",
-    "traffic": "500+"
-   },
-   {
-    "kw": "美光",
-    "traffic": "500+"
-   },
-   {
-    "kw": "00406a 配 息",
-    "traffic": "500+"
-   },
-   {
-    "kw": "華人廚師",
-    "traffic": "500+"
-   },
-   {
-    "kw": "孟耿如",
-    "traffic": "500+"
-   },
-   {
-    "kw": "中華民國國防部",
-    "traffic": "500+"
-   },
-   {
-    "kw": "klasemen adhyaksa sepak bola vs persija jakarta",
-    "traffic": "200+"
-   },
-   {
-    "kw": "皮克敏洞窟",
-    "traffic": "200+"
-   },
-   {
-    "kw": "排名",
-    "traffic": "200+"
-   },
-   {
-    "kw": "健鼎",
-    "traffic": "200+"
-   },
-   {
-    "kw": "力旺",
-    "traffic": "200+"
-   },
-   {
-    "kw": "孫沁岳",
-    "traffic": "200+"
-   },
-   {
-    "kw": "陳歐珀",
-    "traffic": "200+"
-   },
-   {
-    "kw": "高明駿",
-    "traffic": "100+"
-   },
-   {
-    "kw": "智邦",
-    "traffic": "100+"
-   },
-   {
-    "kw": "劉揚偉",
-    "traffic": "100+"
-   },
-   {
-    "kw": "中華資安",
     "traffic": "100+"
    }
   ]
