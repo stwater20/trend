@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 17:52",
- "updated_iso": "2026-12-16T17:52+08:00",
+ "updated": "2026-12-17 03:57",
+ "updated_iso": "2026-12-17T03:57+08:00",
  "items": [
   {
    "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
@@ -22,6 +22,36 @@
      "t": "資安風暴及Fed升息引發市場疑慮! 美股費半跌逾3％、台積電ADR跌2.35％",
      "u": "https://newtalk.tw/news/view/2026-12-15/1076971",
      "s": "Newtalk新聞"
+    }
+   ]
+  },
+  {
+   "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
+   "traffic": "2000+",
+   "start": "2026-12-17T02:00+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "新聞",
+   "traffic": "2000+",
+   "start": "2026-12-16T22:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSa6xoav-MAqWAiNLF2TZznXHL40NnLzJaFF6lqifDQAlogF_QnhJszgCeQPI",
+   "news": [
+    {
+     "t": "アニマルタウンの＜政権選択選挙＞で政治の仕組みを疑似体験…ボードゲームで「選挙を身近に」",
+     "u": "https://www.yomiuri.co.jp/local/kansai/news/20261215-GYO1T00194/",
+     "s": "読売新聞"
+    },
+    {
+     "t": "ゲーム通じ政策議論 県選管×香川大、学生に出前授業 主権者教育の一環 将来の教壇に生かす",
+     "u": "https://www.47news.jp/15389670.html",
+     "s": "47NEWS"
+    },
+    {
+     "t": "プーチンが米中と並んで｢大国のふり｣をした代償…習近平を頼るうちに､ロシアが失ったもの（プレジデントオンライン）",
+     "u": "https://news.yahoo.co.jp/articles/5fe9f4059fd9675c492955172a025266648a545c",
+     "s": "Yahoo!ニュース"
     }
    ]
   },
@@ -49,6 +79,59 @@
    ]
   },
   {
+   "kw": "圖博人",
+   "traffic": "1000+",
+   "start": "2026-12-16T23:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbBaCDvyzZdP3xfisguZF3vVDq3jE_13f8oxO8hQKC5Go9a9rYMHeGbsIP2dY",
+   "news": [
+    {
+     "t": "台網紅拍藏服寫真遭轟「文化挪用」！捐款道歉止不住血 網酸：最不痛不癢的反省",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%B6%B2%E7%B4%85%E6%8B%8D%E8%97%8F%E6%9C%8D%E5%AF%AB%E7%9C%9F%E9%81%AD%E8%BD%9F-%E6%96%87%E5%8C%96%E6%8C%AA%E7%94%A8-%E6%8D%90%E6%AC%BE%E9%81%93%E6%AD%89%E6%AD%A2%E4%B8%8D%E4%BD%8F%E8%A1%80-%E7%B6%B2%E9%85%B8-%E6%9C%80%E4%B8%8D%E7%97%9B%E4%B8%8D%E7%99%A2%E7%9A%84%E5%8F%8D%E7%9C%81-075200262.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "網紅穿藏服拍寫真被炎上！疑涉「文化挪用」 網怒批：人血饅頭",
+     "u": "https://news.tvbs.com.tw/entertainment/4066183",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "網紅Ivan、豬豬穿藏服拍照炎上！宣布捐款為何不刪照片？事件始末、 本人回應一次看",
+     "u": "https://www.storm.mg/lifestyle/11191347",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "告訴我12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎的最新消息。",
+   "traffic": "1000+",
+   "start": "2026-12-16T21:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1i4SVInNJtmtWlGRiREJ9lU5LPz_YOHwQ8QGAcgvJgEc2HP2QLFe8AM1yoCQ",
+   "news": [
+    {
+     "t": "今彩539八百萬頭獎開出1注 獎落「這縣市」",
+     "u": "https://news.ttv.com.tw/news/11512160003200W/amp",
+     "s": "台視新聞網"
+    },
+    {
+     "t": "威力彩頭獎保證2億！3生肖偏財運強 有望一夜致富",
+     "u": "https://tw.news.yahoo.com/%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%A0%AD%E7%8D%8E%E4%BF%9D%E8%AD%892%E5%84%84-3%E7%94%9F%E8%82%96%E5%81%8F%E8%B2%A1%E9%81%8B%E5%BC%B7-%E6%9C%89%E6%9C%9B-%E5%A4%9C%E8%87%B4%E5%AF%8C-080207275.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "超旺！屏東內埔圓環旁彩券行 連兩月開出539頭獎",
+     "u": "https://stock.ltn.com.tw/article/jqay1c9fafkf",
+     "s": "自由時報"
+    }
+   ]
+  },
+  {
+   "kw": "車侑城",
+   "traffic": "1000+",
+   "start": "2026-12-16T21:20+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
    "kw": "寬宏售票",
    "traffic": "1000+",
    "start": "2026-12-16T17:10+08:00",
@@ -68,6 +151,89 @@
      "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
      "u": "https://n.yam.com/Article/20261214224140",
      "s": "蕃新聞"
+    }
+   ]
+  },
+  {
+   "kw": "英聯盃",
+   "traffic": "1000+",
+   "start": "2026-12-16T04:20+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "河合郁人",
+   "traffic": "500+",
+   "start": "2026-12-17T00:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8NkfvFMt7DuyRipxoIovzuStq1Q-JaufFpcJGCHp9VYpPsQyE7gBCeDWh80Y",
+   "news": [
+    {
+     "t": "深夜震撼彈！傑尼斯男星河合郁人爆「重大違規」 STARTO娛樂火速解約",
+     "u": "https://tw.news.yahoo.com/%E6%B7%B1%E5%A4%9C%E9%9C%87%E6%92%BC%E5%BD%88-%E5%82%91%E5%B0%BC%E6%96%AF%E7%94%B7%E6%98%9F%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA%E7%88%86-%E9%87%8D%E5%A4%A7%E9%81%95%E8%A6%8F-starto%E5%A8%9B%E6%A8%82%E7%81%AB%E9%80%9F%E8%A7%A3%E7%B4%84-161800975.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "「男偶像觸犯天條」STARTO娛樂證實解約！ 才更新聖誕影片就遭開除",
+     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4066384",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "河合郁人遭STARTO解約！涉重大違規公司不公布原因",
+     "u": "https://www.mirrormedia.mg/story/20261216-90ent-001639",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "巴黎聖日耳曼 對 馬摩洛迪落日",
+   "traffic": "500+",
+   "start": "2026-12-16T23:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8PcK0fpGeVq_35G0AcG5Tf6I4A3QU2AXaiFv00JfbObqwmSOqwQSAQ1J9igI",
+   "news": [
+    {
+     "t": "賽前分析",
+     "u": "https://football.on.cc/cnt/news/newa/20261216/fbnewa0101x0.html",
+     "s": "波經"
+    },
+    {
+     "t": "巴黎聖日耳曼2比0退南非勁旅 衛冕洲際盃抱走冠軍獎金 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/x26162q",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "聖日門無人能「迪」",
+     "u": "https://news.7m.com.cn/news/20261215/749957.shtml",
+     "s": "7M足球新闻"
+    }
+   ]
+  },
+  {
+   "kw": "美光財報",
+   "traffic": "500+",
+   "start": "2026-12-16T05:30+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "x戰警",
+   "traffic": "200+",
+   "start": "2026-12-17T00:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtpMUxF0zmC0FNtcE_NWN6m6FGFL-9oRhQMOyHJCpgQB3-xSgNcT64XyqHjFQ",
+   "news": [
+    {
+     "t": "X戰警全新選角總整理！亞當崔佛耍梗爆雷反派身份笑翻全場",
+     "u": "https://www.juksy.com/article/158289",
+     "s": "JUKSY 街星"
+    },
+    {
+     "t": "《復仇者聯盟：末日崛起》片尾彩蛋解析！只有「IV版本」有紅浩克彩蛋、XXX睜眼回歸了",
+     "u": "https://www.vogue.com.tw/article/avengers-doomsday-post-credit-easter-eggs-analysis",
+     "s": "Vogue Taiwan"
+    },
+    {
+     "t": "《復仇者聯盟5》無雷影評！爛番茄開出51% 口碑翻車3爭議一次看 | 電影 | 娛樂",
+     "u": "https://www.nownews.com/news/6901202",
+     "s": "NOWnews今日新聞"
     }
    ]
   },
@@ -153,13 +319,6 @@
      "s": "經濟日報"
     }
    ]
-  },
-  {
-   "kw": "美光財報",
-   "traffic": "200+",
-   "start": "2026-12-16T05:30+08:00",
-   "pic": "",
-   "news": []
   },
   {
    "kw": "7-11",
@@ -346,13 +505,6 @@
    ]
   },
   {
-   "kw": "英聯盃",
-   "traffic": "100+",
-   "start": "2026-12-16T04:20+08:00",
-   "pic": "",
-   "news": []
-  },
-  {
    "kw": "曼城",
    "traffic": "100+",
    "start": "2026-12-16T04:10+08:00",
@@ -374,32 +526,23 @@
      "s": "Sohu"
     }
    ]
-  },
-  {
-   "kw": "威秀",
-   "traffic": "100+",
-   "start": "2026-12-16T03:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5tFbdaZQvT_BMOnoXA5fYgDtnQ91KbfabFAjYJ3IiMyf-Xd_CIX9su6SrSxc",
-   "news": [
-    {
-     "t": "超過50款全新周邊 動漫迷年末收藏再更新 北中南威秀《宅一番》快閃店12/22推出",
-     "u": "https://news.pchome.com.tw/society/news586/20261215/index-79733305190525290002.html",
-     "s": "PChome Online 新聞"
-    },
-    {
-     "t": "《藥師少女的獨語》上映前必收周邊！快閃店12/22攻佔北中南威秀",
-     "u": "https://www.nownews.com/news/6900958",
-     "s": "NOWnews今日新聞"
-    },
-    {
-     "t": "動漫人氣IP周邊 瞄準粉絲荷包",
-     "u": "https://www.chinatimes.com/realtimenews/20261216000707-263302",
-     "s": "中時新聞網"
-    }
-   ]
   }
  ],
  "history": {
+  "2026-12-17": [
+   {
+    "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "河合郁人",
+    "traffic": "500+"
+   },
+   {
+    "kw": "x戰警",
+    "traffic": "200+"
+   }
+  ],
   "2026-12-16": [
    {
     "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
@@ -410,12 +553,36 @@
     "traffic": "2000+"
    },
    {
+    "kw": "新聞",
+    "traffic": "2000+"
+   },
+   {
     "kw": "寬宏售票",
     "traffic": "1000+"
    },
    {
+    "kw": "圖博人",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "告訴我12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎的最新消息。",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "車侑城",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "英聯盃",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "巴黎聖日耳曼 對 馬摩洛迪落日",
+    "traffic": "500+"
+   },
+   {
     "kw": "美光財報",
-    "traffic": "200+"
+    "traffic": "500+"
    },
    {
     "kw": "7-11",
@@ -455,30 +622,6 @@
    },
    {
     "kw": "ai",
-    "traffic": "100+"
-   },
-   {
-    "kw": "英聯盃",
-    "traffic": "100+"
-   },
-   {
-    "kw": "曼城",
-    "traffic": "100+"
-   },
-   {
-    "kw": "威秀",
-    "traffic": "100+"
-   },
-   {
-    "kw": "麥當勞新品",
-    "traffic": "100+"
-   },
-   {
-    "kw": "shopline",
-    "traffic": "100+"
-   },
-   {
-    "kw": "复仇者联盟4:终局之战",
     "traffic": "100+"
    }
   ],
@@ -769,52 +912,6 @@
    },
    {
     "kw": "tomorrowland",
-    "traffic": "100+"
-   }
-  ],
-  "2026-12-10": [
-   {
-    "kw": "2454",
-    "traffic": "500+"
-   },
-   {
-    "kw": "1802",
-    "traffic": "500+"
-   },
-   {
-    "kw": "3653",
-    "traffic": "200+"
-   },
-   {
-    "kw": "法官",
-    "traffic": "200+"
-   },
-   {
-    "kw": "4916",
-    "traffic": "200+"
-   },
-   {
-    "kw": "沙丘3",
-    "traffic": "100+"
-   },
-   {
-    "kw": "梁軒安",
-    "traffic": "100+"
-   },
-   {
-    "kw": "陳以信",
-    "traffic": "100+"
-   },
-   {
-    "kw": "6285",
-    "traffic": "100+"
-   },
-   {
-    "kw": "2464",
-    "traffic": "100+"
-   },
-   {
-    "kw": "3715",
     "traffic": "100+"
    }
   ]
