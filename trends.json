@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 05:49",
- "updated_iso": "2026-12-16T05:49+08:00",
+ "updated": "2026-12-16 17:52",
+ "updated_iso": "2026-12-16T17:52+08:00",
  "items": [
   {
    "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
@@ -26,55 +26,131 @@
    ]
   },
   {
-   "kw": "00919除息日",
-   "traffic": "1000+",
-   "start": "2026-12-15T09:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYjR1-xttY92svNrH7c6l66LWRPkKFORjcUFjnc5vvzhmpIojNEGEn8T8KFdI",
+   "kw": "寬宏",
+   "traffic": "2000+",
+   "start": "2026-12-16T16:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDVAAvy_DEMyD4ZI3EFHZwZTP96yDMppqFqVPWPomDaOpkIKd-5S3x4CTs3ho",
    "news": [
     {
-     "t": "大跌大買！「這檔ETF」爽配1.25元新高奪人氣王 最後上車日就是今天",
-     "u": "https://tw.stock.yahoo.com/news/%E5%A4%A7%E8%B7%8C%E5%A4%A7%E8%B2%B7-%E9%80%99%E6%AA%94etf-%E7%88%BD%E9%85%8D1-25%E5%85%83%E6%96%B0%E9%AB%98%E5%A5%AA%E4%BA%BA%E6%B0%A3%E7%8E%8B-%E6%9C%80%E5%BE%8C%E4%B8%8A%E8%BB%8A%E6%97%A5%E5%B0%B1%E6%98%AF%E4%BB%8A%E5%A4%A9-011500240.html",
-     "s": "Yahoo股市"
+     "t": "泰民首度個人攻小巨蛋！票價800至6980元12/18開賣！",
+     "u": "https://www.juksy.com/article/158386",
+     "s": "JUKSY 街星"
     },
     {
-     "t": "空襲警報！「16檔」資金避難所 配1.25的他迎來最後上車日",
-     "u": "https://inews.setn.com/news/1955872",
-     "s": "三立新聞"
+     "t": "泰民2/9大年初四小巨蛋開唱！《LiMiNaL》世界巡演12/18開賣，8檔票價、加購福利一次看",
+     "u": "https://www.bella.tw/articles/music/61644/taemin-world-tour-taipei-2027-vip-benefits",
+     "s": "Bella.tw儂儂"
     },
     {
-     "t": "155萬股東領紅包！00919配息1.25元創新高 年化超過17%",
-     "u": "https://fnc.ebc.net.tw/fncnews/stock/224673",
-     "s": "東森電視"
+     "t": "睽違2年半單獨開唱！泰民明年二月首攻小巨蛋 登Coachella寫歷史",
+     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4063941",
+     "s": "TVBS新聞"
     }
    ]
   },
   {
-   "kw": "正達",
-   "traffic": "500+",
-   "start": "2026-12-15T09:10+08:00",
+   "kw": "寬宏售票",
+   "traffic": "1000+",
+   "start": "2026-12-16T17:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPechMIgEJ8IaDhxDFawup1xzM5_xLsByOToP16BiPRtN0-zUMfP-y3PKneqQ",
+   "news": [
+    {
+     "t": "JOLIN 蔡依林再次展現「愉悅之母」超人氣及制霸號召力",
+     "u": "https://www.hitoradio.com/newweb/84295hitonews",
+     "s": "Hitoradio.com"
+    },
+    {
+     "t": "台新銀行冠名贊助「頑童MJ116 《OGS》演唱會」卡友1/15優先購票",
+     "u": "https://money.udn.com/money/story/5613/9941152?from=edn_previous_story",
+     "s": "經濟日報"
+    },
+    {
+     "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
+     "u": "https://n.yam.com/Article/20261214224140",
+     "s": "蕃新聞"
+    }
+   ]
+  },
+  {
+   "kw": "交通",
+   "traffic": "200+",
+   "start": "2026-12-16T17:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTupiR7o8XrMPUtS0hXCq-kdRjJZ4mND_IH64tnl9S7htI0httsZOtnIyAYwfg",
+   "news": [
+    {
+     "t": "明年1月國道、快速公路拖救費最高漲2成 5大交通新制1次看",
+     "u": "https://udn.com/news/story/7266/9943303",
+     "s": "UDN"
+    },
+    {
+     "t": "2027交通5大新制一次看！國道拖救最高漲2成 台鐵青少年票最低5折",
+     "u": "https://www.peoplenews.tw/articles/lifestyle/73682",
+     "s": "民報"
+    },
+    {
+     "t": "台鐵全新優惠措施上路！交通部公布明年1月實施新政策氣象署波浪分析預報升級、國道拖救費喊漲",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E5%85%A8%E6%96%B0%E5%84%AA%E6%83%A0%E6%8E%AA%E6%96%BD%E4%B8%8A%E8%B7%AF-%E4%BA%A4%E9%80%9A%E9%83%A8%E5%85%AC%E5%B8%83%E6%98%8E%E5%B9%B41%E6%9C%88%E5%AF%A6%E6%96%BD%E6%96%B0%E6%94%BF%E7%AD%96-%E6%B0%A3%E8%B1%A1%E7%BD%B2%E6%B3%A2%E6%B5%AA%E5%88%86%E6%9E%90%E9%A0%90%E5%A0%B1%E5%8D%87%E7%B4%9A-%E5%9C%8B%E9%81%93%E6%8B%96%E6%95%91%E8%B2%BB%E5%96%8A%E6%BC%B2-044200383.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學的最新消息。",
+   "traffic": "200+",
+   "start": "2026-12-16T17:00+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "中華資安",
-   "traffic": "500+",
-   "start": "2026-12-15T09:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZT-5kEpl_DrwnRgYusS8MiNkEdCGTgpxwiwy2DwdUaDGWTiiJsuEKoOYq_gk",
+   "kw": "tomorrowland",
+   "traffic": "200+",
+   "start": "2026-12-16T16:50+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "persija jakarta vs madura united",
+   "traffic": "200+",
+   "start": "2026-12-16T16:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeyT5yd1a7Qb8NvokEKYpY1-JO84XnRJLy6ioQvco99qGso8ww3cdqRh849N0",
    "news": [
     {
-     "t": "【Hot台股】中華資安由黑翻紅飆漲停！網喊「錢往資安避難」 分析師等拉回再布局",
-     "u": "https://tw.stock.yahoo.com/news/%E3%80%90hot%E5%8F%B0%E8%82%A1%E3%80%91%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E7%94%B1%E9%BB%91%E7%BF%BB%E7%B4%85%E9%A3%86%E6%BC%B2%E5%81%9C%EF%BC%81%E7%B6%B2%E5%96%8A%E3%80%8C%E9%8C%A2%E5%BE%80%E8%B3%87%E5%AE%89%E9%81%BF%E9%9B%A3%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%E7%AD%89%E6%8B%89%E5%9B%9E%E5%86%8D%E5%B8%83%E5%B1%80-032248682.html",
+     "t": "Persija Host Madura United in Super League Top-Five Clash",
+     "u": "https://m.dongqiudi.com/en/news/438188",
+     "s": "懂球帝"
+    },
+    {
+     "t": "Persija vs Madura United Odds: 1X2 (1.27 / 5.08 / 7.99), Asian Handicap & Over/Under | Indonesia Liga 1",
+     "u": "https://m.dongqiudi.com/en/odds/54557652",
+     "s": "懂球帝"
+    },
+    {
+     "t": "Persija Jakarta vs Madura United: Ze Gomes Aims to Repeat Victory Over the Kemayoran Tigers, Can He Succeed at JIS?",
+     "u": "https://aktualita.co/en/sports/ze-gomes",
+     "s": "Aktualita.co"
+    }
+   ]
+  },
+  {
+   "kw": "今周刊",
+   "traffic": "200+",
+   "start": "2026-12-16T16:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyALT09Vr-Bs_ZHxeW5FCWPCgKeiFhEmNHjF1i81wf_l68zISKRjniTRiafCg",
+   "news": [
+    {
+     "t": "72萬股民注意！ 00406A配息出爐 12/31為最後買進日",
+     "u": "https://tw.stock.yahoo.com/news/72%E8%90%AC%E8%82%A1%E6%B0%91%E6%B3%A8%E6%84%8F-00406a%E9%85%8D%E6%81%AF%E5%87%BA%E7%88%90-12-31%E7%82%BA%E6%9C%80%E5%BE%8C%E8%B2%B7%E9%80%B2%E6%97%A5-094300273.html",
      "s": "Yahoo股市"
     },
     {
-     "t": "午盤速報／中華資安攻上漲停 11月營收增三成、自結稅前獲利增8%",
-     "u": "https://today.line.me/tw/v3/article/7NreQvn",
-     "s": "LINE TODAY"
+     "t": "買981A不如撿406A？年化殖利率飆28％！不到60萬元領16.6萬息達人1表精算內行加碼「這6檔」也有Covered Call：它年化衝破18％ - 基金",
+     "u": "https://wantrich.chinatimes.com/news/20261216900054-420401",
+     "s": "旺得富理財網"
     },
     {
-     "t": "《中華資安》12/14 誰在大買？【元大】買超 1,512 張居冠",
-     "u": "https://www.cmoney.tw/forum/article/191417698",
-     "s": "CMoney"
+     "t": "主動中信台灣收益1/4除息　維持上月相同擬配發0.138元",
+     "u": "https://money.udn.com/money/story/5618/9942270",
+     "s": "經濟日報"
     }
    ]
   },
@@ -132,94 +208,71 @@
    ]
   },
   {
-   "kw": "爵士 對 灰狼",
-   "traffic": "200+",
-   "start": "2026-12-15T09:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrVL8ndWjIbQ8RxuJlPPaL6-ivaTrOgr5j5EvfcM6CrnLCSA5r9FK4yr4780o",
+   "kw": "麥當勞新品",
+   "traffic": "100+",
+   "start": "2026-12-16T17:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeWq89z-2xhEEw-Q4dx5ptLiqUCCVfTva1XcIXED0zg8ViWodn4qvuvBwKwSQ",
    "news": [
     {
-     "t": "NBA》灰狼迎好消息！「球弟」因傷休戰3週 有望對爵士復出",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E8%BF%8E%E5%A5%BD%E6%B6%88%E6%81%AF-%E7%90%83%E5%BC%9F-%E5%9B%A0%E5%82%B7%E4%BC%91%E6%88%B03%E9%80%B1-%E6%9C%89%E6%9C%9B%E5%B0%8D%E7%88%B5%E5%A3%AB%E5%BE%A9%E5%87%BA-042046609.html",
-     "s": "Yahoo運動"
+     "t": "麥當勞「明太子鮭魚堡」睽違２年！台農地瓜球只要50元，加碼搶超Q大薯玩具",
+     "u": "https://supertaste.tvbs.com.tw/food/362938",
+     "s": "食尚玩家"
     },
     {
-     "t": "【NBA】Edwards、Banchero長期缺陣，灰狼與魔術面臨不同的整軍考驗｜美國職籃",
-     "u": "https://www.dazn.com/zh-TW/news/%E7%B1%83%E7%90%83/nbaedwardsbanchero%E9%95%B7%E6%9C%9F%E7%BC%BA%E9%99%A3%E7%81%B0%E7%8B%BC%E8%88%87%E9%AD%94%E8%A1%93%E9%9D%A2%E8%87%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E6%95%B4%E8%BB%8D%E8%80%83%E9%A9%97%E7%BE%8E%E5%9C%8B%E8%81%B7%E7%B1%83/1cv3kyb1ecqk11kerfjzf4kru2",
-     "s": "DAZN"
+     "t": "麥當勞寵物周邊一次看！嚼嚼薯、炫風球4款咬咬玩具 APP換購萌寵頭套項圈",
+     "u": "https://tw.news.yahoo.com/%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%AF%B5%E7%89%A9%E5%91%A8%E9%82%8A-%E6%AC%A1%E7%9C%8B-%E5%9A%BC%E5%9A%BC%E8%96%AF-%E7%82%AB%E9%A2%A8%E7%90%834%E6%AC%BE%E5%92%AC%E5%92%AC%E7%8E%A9%E5%85%B7-app%E6%8F%9B%E8%B3%BC%E8%90%8C%E5%AF%B5%E9%A0%AD%E5%A5%97%E9%A0%85%E5%9C%88-020200794.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "NBA》球三要回來了！獲准參與5對5對抗訓練 最快下週二復出戰爵士",
-     "u": "https://news.videoland.com.tw/article/c32ece8b-509c-4938-8aa0-b401c2b65d30.html",
-     "s": "緯來新聞網"
+     "t": "麥當勞買一送一！中薯、薯餅、可樂雪碧…10張優惠券限時領，加碼明太子鮭魚系列、地瓜球12/16回歸",
+     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+     "s": "今周刊"
     }
    ]
   },
   {
-   "kw": "雷虎",
-   "traffic": "200+",
-   "start": "2026-12-15T09:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuILH8hgoVt_lMvRIq0WuDjrtKaIg1g7jgpaosI40Fgw3-2PD9xKDoymZXV10",
+   "kw": "shopline",
+   "traffic": "100+",
+   "start": "2026-12-16T16:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIBSK6SFSdBCFkdD0x7uk6U4h2hVAKMYN1q-X518MLYISPReyNdcTVzJMFyxc",
    "news": [
     {
-     "t": "【09:25 即時新聞】雷虎(8033)亮燈漲停，無人艇合作題材受關注",
-     "u": "https://cmnews.com.tw/article/cmoneyairesearcher-71e3f03f-f826-11f1-b686-8db59a556a39",
-     "s": "CMoney投資網誌"
+     "t": "SHOPLINE商線科技外資變陸資！檢揭6層公司清洗 背後竟是小米雷軍創辦",
+     "u": "https://udn.com/news/story/7321/9943030",
+     "s": "UDN"
     },
     {
-     "t": "【11:56 即時新聞】雷虎(8033)股價走強，無人艇題材持續吸睛",
-     "u": "https://www.cmoney.tw/notes/note-detail.aspx?nid=1307252",
-     "s": "CMoney"
+     "t": "中資違法在台營運 商線公司實際負責人遭訴",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1057799",
+     "s": "Rti 中央廣播電臺"
     },
     {
-     "t": "【11:46 即時新聞】雷虎(8033)股價走強，市場聚焦無人艇軍工合作題材",
-     "u": "https://cmnews.com.tw/article/cmoneyairesearcher-ff45869e-f770-11f1-9cc9-2e0ca6714107",
-     "s": "CMoney投資網誌"
+     "t": "小米雷軍出資層層洗白 北檢揭商線中資面紗起訴2高層3公司",
+     "u": "https://tw.news.yahoo.com/%E5%B0%8F%E7%B1%B3%E9%9B%B7%E8%BB%8D%E5%87%BA%E8%B3%87%E5%B1%A4%E5%B1%A4%E6%B4%97%E7%99%BD-%E5%8C%97%E6%AA%A2%E6%8F%AD%E5%95%86%E7%B7%9A%E4%B8%AD%E8%B3%87%E9%9D%A2%E7%B4%97%E8%B5%B7%E8%A8%B42%E9%AB%98%E5%B1%A43%E5%85%AC%E5%8F%B8-035036812.html",
+     "s": "Yahoo新聞"
     }
    ]
   },
   {
-   "kw": "skydive",
-   "traffic": "200+",
-   "start": "2026-12-15T09:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzt3LeNax6HEqbt4VhCPSZJBQW9Gt8TClyIo56RPuYniz12PXNOGc7KyYAc6c",
+   "kw": "复仇者联盟4:终局之战",
+   "traffic": "100+",
+   "start": "2026-12-16T16:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ7pTm-VjMZF3tV8QML1jM8uUqc8bCsFMfo9ti1mUV7RnrIS2XzZugKBSJYQE",
    "news": [
     {
-     "t": "OpenAI Launches Skydive to Let ChatGPT Users Control Their Computers Just by Talking",
-     "u": "https://tech.yahoo.com/ai/chatgpt/articles/openai-launches-skydive-let-chatgpt-213500977.html",
-     "s": "Yahoo Tech"
+     "t": "《复仇者联盟5》的结局是什么？",
+     "u": "https://ent.sina.cn/2026-12-16/detail-inkeieyq6953653.d.html?vt=4",
+     "s": "手机新浪网"
     },
     {
-     "t": "ChatGPT Can Now Use Your Computer While You Tell It What To Do",
-     "u": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
-     "s": "Engadget"
+     "t": "【有奖活动】复联5上映首日口碑崩盘？这部影片你打几分？",
+     "u": "https://m.hupu.com/bbs/644688598.html",
+     "s": "虎扑体育网"
     },
     {
-     "t": "OpenAI is trying to make controlling your Mac as easy as on Star Trek",
-     "u": "https://appleinsider.com/articles/26/12/14/openai-is-trying-to-make-controlling-your-mac-as-easy-as-on-star-trek",
-     "s": "AppleInsider"
-    }
-   ]
-  },
-  {
-   "kw": "獨行俠 對 公鹿",
-   "traffic": "200+",
-   "start": "2026-12-15T09:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8",
-   "news": [
-    {
-     "t": "Bucks' Caris LeVert: Gets starting nod vs. Dallas",
-     "u": "https://www.cbssports.com/fantasy/basketball/news/bucks-caris-levert-gets-starting-nod-vs-dallas/",
-     "s": "CBS Sports"
-    },
-    {
-     "t": "Caris LeVert News: Gets starting nod vs. Dallas",
-     "u": "https://www.rotowire.com/basketball/headlines/caris-levert-news-gets-starting-nod-vs-dallas-543634",
-     "s": "RotoWire"
-    },
-    {
-     "t": "Milwaukee Bucks vs Dallas Mavericks Dec 14, 2026 Game Summary",
-     "u": "https://www.nba.com/game/0022600360?utm_source=ko_ew7xpewl73gy1ifop&utm_campaign=nba_onramp&utm_medium=social_partner_widget&utm_term=Bucks&utm_content=0022600360&partnerRef=Bucks&howToWatch=false&cp1={cp1}&cp2={cp2}&cp3={cp3}&cp4={cp4}&ko_click_id=ko_ew7xpewl73gy1ifop",
-     "s": "NBA.com"
+     "t": "《复仇者联盟：末日》激起足够的好奇心和怀旧情怀，但留下重大疑问未解",
+     "u": "https://www.straitstimes.com/zh-hans/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered",
+     "s": "The Straits Times"
     }
    ]
   },
@@ -344,59 +397,6 @@
      "s": "中時新聞網"
     }
    ]
-  },
-  {
-   "kw": "grizzlies vs warriors",
-   "traffic": "100+",
-   "start": "2026-12-15T09:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNsM5E5Y4Caa1blWDloX0ADjPSQ2KHyJQ8s-RApAYYzxpZudWxQapL9GMu0hU",
-   "news": [
-    {
-     "t": "Preview: Warriors head to Memphis for battle with Grizzlies",
-     "u": "https://sports.yahoo.com/nba/articles/preview-warriors-head-memphis-battle-224257598.html",
-     "s": "Yahoo Sports"
-    },
-    {
-     "t": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Memphis Grizzlies",
-     "u": "https://www.oddschecker.com/us/insight/nba/cng205-20261214-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-memphis-grizzlies",
-     "s": "Oddschecker"
-    },
-    {
-     "t": "Bluesky",
-     "u": "https://columbustelegram.com/bluesky/",
-     "s": "Columbus Telegram"
-    }
-   ]
-  },
-  {
-   "kw": "税",
-   "traffic": "100+",
-   "start": "2026-12-15T09:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHWXA5ezXzNgLfLSgvbqrRd-Ql-54ISHXP2D31XzmhtmREq8-DqJjSPhYFfM",
-   "news": [
-    {
-     "t": "涨军费还要减税 高市藏不住功利算计",
-     "u": "https://bj.crntt.com/doc/7_0_107269386_1.html",
-     "s": "中国评论"
-    },
-    {
-     "t": "日本通過減稅法案 消費稅將首度調降",
-     "u": "https://www.ntdtv.com/gb/2026/12/14/a104158957.html",
-     "s": "新唐人電視台"
-    },
-    {
-     "t": "日本批准将符合条件食品的消费税从8%下调至1%",
-     "u": "https://www.vinetur.com/cn/20261214113217/japan-approves-a-cut-in-the-consumption-tax-on-eligible-food-from-8-to-1.html",
-     "s": "Vinetur"
-    }
-   ]
-  },
-  {
-   "kw": "興富發",
-   "traffic": "100+",
-   "start": "2026-12-15T09:10+08:00",
-   "pic": "",
-   "news": []
   }
  ],
  "history": {
@@ -404,6 +404,14 @@
    {
     "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
     "traffic": "5000+"
+   },
+   {
+    "kw": "寬宏",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "寬宏售票",
+    "traffic": "1000+"
    },
    {
     "kw": "美光財報",
@@ -415,6 +423,26 @@
    },
    {
     "kw": "曼城 對 巴拉福特",
+    "traffic": "200+"
+   },
+   {
+    "kw": "交通",
+    "traffic": "200+"
+   },
+   {
+    "kw": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學的最新消息。",
+    "traffic": "200+"
+   },
+   {
+    "kw": "tomorrowland",
+    "traffic": "200+"
+   },
+   {
+    "kw": "persija jakarta vs madura united",
+    "traffic": "200+"
+   },
+   {
+    "kw": "今周刊",
     "traffic": "200+"
    },
    {
@@ -439,6 +467,18 @@
    },
    {
     "kw": "威秀",
+    "traffic": "100+"
+   },
+   {
+    "kw": "麥當勞新品",
+    "traffic": "100+"
+   },
+   {
+    "kw": "shopline",
+    "traffic": "100+"
+   },
+   {
+    "kw": "复仇者联盟4:终局之战",
     "traffic": "100+"
    }
   ],
