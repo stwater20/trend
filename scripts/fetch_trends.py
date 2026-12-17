@@ -4,6 +4,8 @@
 import html
 import json
 import re
+import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -18,14 +20,126 @@ MAX_ITEMS = 30
 HISTORY_DAYS = 7
 
 
+NEWS_RSS = "https://news.google.com/rss/search?q={q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+STOCK_APIS = [  # 上市、上櫃股票代號 → 名稱，用來把「1519」變成「華城」
+    ("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL", "Code", "Name"),
+    ("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes", "SecuritiesCompanyCode", "CompanyName"),
+]
+NEWS_FILL_MAX = 15   # 每次最多替幾個沒有新聞的關鍵字補抓 Google 新聞
+
+CJK = r"[㐀-鿿豈-﫿　-〿＀-￯]"
+AI_PREFIX = re.compile(r"^(請(你)?(幫我)?(告訴我|說明|介紹|整理)|告訴我|請問|幫我(整理|查))\s*")
+AI_SUFFIX = re.compile(r"(的|之)?(最新)?(相關)?(消息|新聞與說明|新聞|動態|市況|資訊|說明|情況|進度)$")
+
+
 def traffic_num(s):
     m = re.match(r"([\d,]+)", s or "")
     return int(m.group(1).replace(",", "")) if m else 0
 
 
+def get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    return urllib.request.urlopen(req, timeout=timeout).read()
+
+
+def clean_kw(kw):
+    """Google 熱搜常出現「肯德基 紙 包 雞」這種被斷開的詞，以及 AI 模式的整句提問，整理成好讀的標題。"""
+    s = " ".join((kw or "").split())
+    s = re.sub(r"\s+對\s+", " vs ", s)                         # 「火箭 對 公鹿」→「火箭 vs 公鹿」
+    s = re.sub(rf"(?<={CJK}) (?={CJK})", "", s)                 # 中文字之間的空白
+    s = AI_PREFIX.sub("", s)
+    s = s.rstrip("。.?？!！ ")
+    for _ in range(2):
+        s2 = AI_SUFFIX.sub("", s).rstrip("，, ")
+        if len(s2) < 4:
+            break
+        s = s2
+    return s or kw
+
+
+def is_prompt(kw):
+    """看起來像整句提問（而不是關鍵字）。"""
+    return bool(AI_PREFIX.match(kw)) or len(kw) > 22
+
+
+def load_stocks():
+    names = {}
+    for url, kcode, kname in STOCK_APIS:
+        try:
+            for row in json.loads(get(url, 30)):
+                code, name = (row.get(kcode) or "").strip(), (row.get(kname) or "").strip()
+                if code and name:
+                    names[code] = name
+        except Exception as e:  # 抓不到就算了，不影響主流程
+            print("stock list failed:", url, e)
+    return names
+
+
+def categorize(label, stocks):
+    if label in stocks or label in set(stocks.values()):
+        return "stock"
+    if re.search(r" vs |ＶＳ", label, re.I) or re.search(r"(nba|mlb|英超|西甲|中職|世界盃|聯盃)", label, re.I):
+        return "sports"
+    return ""
+
+
+def enrich(it, stocks):
+    """補上顯示用標題 label、分類 cat，股票代號換成公司名稱。"""
+    kw = it["kw"]
+    label = clean_kw(kw)
+    code = label.replace(" ", "")
+    if re.fullmatch(r"\d{4,6}[A-Z]?", code) and code in stocks:
+        label = f"{stocks[code]} {code}"
+        it["cat"] = "stock"
+    else:
+        it["cat"] = categorize(label, stocks)
+    if is_prompt(kw) and it.get("news"):
+        label = it["news"][0]["t"]          # 整句提問 → 改用新聞標題當顯示名稱
+        it["ask"] = 1
+    elif is_prompt(kw):
+        it["ask"] = 1
+    else:
+        it.pop("ask", None)
+    it["label"] = label
+    it["q"] = label if it.get("ask") and it.get("news") else clean_kw(kw)
+    return it
+
+
+def fetch_news(query):
+    root = ET.fromstring(get(NEWS_RSS.format(q=urllib.parse.quote(query + " when:2d"))))
+    out = []
+    for n in list(root.iter("item"))[:3]:
+        src = (n.findtext("source") or "").strip()
+        t = html.unescape((n.findtext("title") or "").strip())
+        if src and t.endswith(" - " + src):
+            t = t[: -len(src) - 3]
+        u = (n.findtext("link") or "").strip()
+        if t and u:
+            out.append({"t": t, "u": u, "s": src})
+    return out
+
+
+def fill_news(items, now):
+    """熱搜 RSS 沒附新聞的關鍵字，改從 Google 新聞搜尋補 3 則，每 6 小時最多重試一次。"""
+    n = 0
+    for it in items:
+        if it.get("news") or n >= NEWS_FILL_MAX:
+            continue
+        tried = it.get("nt")
+        if tried and now - datetime.fromisoformat(tried) < timedelta(hours=6):
+            continue
+        if n:
+            time.sleep(2)                           # Google 新聞會擋太密集的請求
+        n += 1
+        it["nt"] = now.isoformat(timespec="minutes")
+        try:
+            it["news"] = fetch_news(it.get("q") or it["kw"])
+        except Exception as e:
+            print("news failed:", it["kw"], e)
+
+
 def fetch_rss(now):
-    req = urllib.request.Request(RSS_URL, headers={"User-Agent": "Mozilla/5.0"})
-    root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+    root = ET.fromstring(get(RSS_URL, 30))
     items = []
     for it in root.iter("item"):
         kw = " ".join((it.findtext("title") or "").split())
@@ -82,6 +196,8 @@ def merge_pool(fresh, prev, now):
             it["start"] = min(it["start"], old["start"])
             it["news"] = it["news"] or old["news"]
             it["pic"] = it["pic"] or old.get("pic", "")
+            if old.get("nt"):
+                it["nt"] = old["nt"]
         pool[it["kw"].lower()] = it
     cutoff = now - timedelta(hours=POOL_HOURS)
     items = [it for it in pool.values()
@@ -90,14 +206,17 @@ def merge_pool(fresh, prev, now):
     return items[:MAX_ITEMS]
 
 
-def update_history(history, items, now):
+def update_history(history, items, stocks):
     days = history.get("days", {})
+    for d, lst in days.items():                      # 舊資料也套用新的標題整理
+        for x in lst:
+            x.setdefault("label", enrich(dict(x), stocks)["label"])
     for it in items:
         day = it["start"][:10]
         lst = {x["kw"].lower(): x for x in days.get(day, [])}
         old = lst.get(it["kw"].lower())
         if not old or traffic_num(it["traffic"]) > traffic_num(old["traffic"]):
-            lst[it["kw"].lower()] = {"kw": it["kw"], "traffic": it["traffic"]}
+            lst[it["kw"].lower()] = {"kw": it["kw"], "label": it["label"], "traffic": it["traffic"]}
         days[day] = sorted(lst.values(), key=lambda x: traffic_num(x["traffic"]), reverse=True)[:20]
     keep = sorted(days, reverse=True)[:HISTORY_DAYS]
     return {"days": {d: days[d] for d in sorted(keep, reverse=True)}}
@@ -112,11 +231,11 @@ def prerender(data, now):
     with open("index.html", encoding="utf-8") as f:
         page = f.read()
     items = data["items"]
-    top = [it["kw"] for it in items[:3]]
+    top = [it["label"] for it in items[:3]]
     date_label = f"{now.month}/{now.day}"
 
     title = f"台灣即時熱搜排行榜 {date_label}｜{'、'.join(top)}… 今天大家在搜什麼"
-    desc = (f"{now.month} 月 {now.day} 日台灣 Google 熱搜：" + "、".join(it["kw"] for it in items[:6])
+    desc = (f"{now.month} 月 {now.day} 日台灣 Google 熱搜：" + "、".join(it["label"] for it in items[:6])
             + "。每小時自動更新，點關鍵字立刻看相關新聞與討論。")
     page = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", page, flags=re.S)
     page = re.sub(r'(<meta name="description" content=")[^"]*(")', rf"\g<1>{esc(desc)}\g<2>", page)
@@ -125,7 +244,7 @@ def prerender(data, now):
     lis = []
     for i, it in enumerate(items):
         head = it["news"][0]["t"] if it["news"] else ""
-        lis.append(f'<li><b>{i + 1}. {esc(it["kw"])}</b> {esc(it["traffic"])} 次搜尋'
+        lis.append(f'<li><b>{i + 1}. {esc(it["label"])}</b> {esc(it["traffic"])} 次搜尋'
                    + (f' — {esc(head)}' if head else "") + "</li>")
     static = "<ol class=\"seo-list\">" + "".join(lis) + "</ol>"
     page = re.sub(r"<!--TRENDS-->.*?<!--/TRENDS-->", lambda _: f"<!--TRENDS-->{static}<!--/TRENDS-->", page, flags=re.S)
@@ -133,7 +252,7 @@ def prerender(data, now):
     ld = {
         "@context": "https://schema.org", "@type": "ItemList",
         "name": f"台灣 Google 熱搜關鍵字 {now:%Y-%m-%d}",
-        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": it["kw"]}
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": it["label"]}
                             for i, it in enumerate(items[:20])],
     }
     page = re.sub(r'(<script type="application/ld\+json" id="ld-list">).*?(</script>)',
@@ -160,7 +279,13 @@ def main():
         raise SystemExit("No items parsed; keep previous trends.json")
 
     items = merge_pool(fresh, load_json("trends.json", {}), now)
-    history = update_history(load_json("history.json", {}), items, now)
+    stocks = load_stocks()
+    for it in items:
+        enrich(it, stocks)
+    fill_news(items, now)
+    for it in items:
+        enrich(it, stocks)                          # 補到新聞後，整句提問改用新聞標題
+    history = update_history(load_json("history.json", {}), items, stocks)
     data = {
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "updated_iso": now.isoformat(timespec="minutes"),
