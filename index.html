@@ -233,7 +233,9 @@
 </style>
 <style>
 /* Buy Me a Coffee */
-.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 12px; }
+.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: auto; padding: 0; flex: none; }
+footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+@media (max-width: 760px) { footer { flex-direction: column; align-items: flex-start; } }
 a.st-coffee {
   display: inline-flex; align-items: center; justify-content: center;
   box-sizing: border-box; max-width: 100%; width: fit-content; min-height: 44px;
@@ -311,10 +313,10 @@ a.st-coffee:focus-visible { outline: 3px solid #356c76; outline-offset: 4px; }
     </div>
   </section>
 
-  <div class="st-support"><a class="st-coffee" href="https://buymeacoffee.com/stwater20" target="_blank" rel="noopener noreferrer" title="Buy Me a Coffee"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>請我喝杯咖啡</span></a></div>
-<footer>
-    熱搜資料來自 <a href="https://trends.google.com.tw/trending?geo=TW" target="_blank" rel="noopener">Google 搜尋趨勢</a>，每小時自動更新、保留 24 小時內上榜的關鍵字；搜尋次數為 Google 提供的概略值。<br>
-    開源專案 · <a href="https://github.com/stwater20/trend" target="_blank" rel="noopener">GitHub</a> · MIT License · <a href="https://sectools.tw/tools?utm_source=trend&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">更多免費工具 · SecTools.tw</a>
+  <footer>
+    <div>熱搜資料來自 <a href="https://trends.google.com.tw/trending?geo=TW" target="_blank" rel="noopener">Google 搜尋趨勢</a>，每小時自動更新、保留 24 小時內上榜的關鍵字；搜尋次數為 Google 提供的概略值。<br>
+    開源專案 · <a href="https://github.com/stwater20/trend" target="_blank" rel="noopener">GitHub</a> · MIT License · <a href="https://sectools.tw/tools?utm_source=trend&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">更多免費工具 · SecTools.tw</a></div>
+    <div class="st-support"><a class="st-coffee" href="https://buymeacoffee.com/stwater20" target="_blank" rel="noopener noreferrer" title="Buy Me a Coffee"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>請我喝杯咖啡</span></a></div>
   </footer>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
