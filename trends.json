@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 16:34",
- "updated_iso": "2026-12-17T16:34+08:00",
+ "updated": "2026-12-17 23:52",
+ "updated_iso": "2026-12-17T23:52+08:00",
  "items": [
   {
    "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
@@ -22,6 +22,29 @@
      "t": "國防大學2學員嘻笑遭賴總統指正府：期勉國軍幹部以身作則| 政治",
      "u": "https://www.cna.com.tw/news/aipl/202612170185.aspx",
      "s": "中央社 CNA"
+    }
+   ]
+  },
+  {
+   "kw": "盧特尼克",
+   "traffic": "2000+",
+   "start": "2026-12-17T22:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAV3my047Ax99w_al_4AQchoj0tigg3XThiiDwHjGTKad7cidhnhUVnkhrp1I",
+   "news": [
+    {
+     "t": "數十億晶片走私輸中！盧特尼克挺輝達做對了",
+     "u": "https://tw.news.yahoo.com/%E6%95%B8%E5%8D%81%E5%84%84%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81%E8%BC%B8%E4%B8%AD-%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E6%8C%BA%E8%BC%9D%E9%81%94%E5%81%9A%E5%B0%8D%E4%BA%86-150556583.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "出席參議院作證盧特尼克：黃樂很快就會被起訴| 黃仁勳回歸輝達| 全球",
+     "u": "https://udn.com/news/story/125066/9947206",
+     "s": "UDN"
+    },
+    {
+     "t": "盧特尼克將在國會聽證會受拷問！兩黨議員準備「這些題目」教訓他 | 國際要聞 | 全球",
+     "u": "https://www.nownews.com/news/6901726",
+     "s": "NOWnews今日新聞"
     }
    ]
   },
@@ -56,29 +79,6 @@
    "news": []
   },
   {
-   "kw": "新聞",
-   "traffic": "2000+",
-   "start": "2026-12-16T22:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSa6xoav-MAqWAiNLF2TZznXHL40NnLzJaFF6lqifDQAlogF_QnhJszgCeQPI",
-   "news": [
-    {
-     "t": "アニマルタウンの＜政権選択選挙＞で政治の仕組みを疑似体験…ボードゲームで「選挙を身近に」",
-     "u": "https://www.yomiuri.co.jp/local/kansai/news/20261215-GYO1T00194/",
-     "s": "読売新聞"
-    },
-    {
-     "t": "ゲーム通じ政策議論 県選管×香川大、学生に出前授業 主権者教育の一環 将来の教壇に生かす",
-     "u": "https://www.47news.jp/15389670.html",
-     "s": "47NEWS"
-    },
-    {
-     "t": "プーチンが米中と並んで｢大国のふり｣をした代償…習近平を頼るうちに､ロシアが失ったもの（プレジデントオンライン）",
-     "u": "https://news.yahoo.co.jp/articles/5fe9f4059fd9675c492955172a025266648a545c",
-     "s": "Yahoo!ニュース"
-    }
-   ]
-  },
-  {
    "kw": "美光科技",
    "traffic": "1000+",
    "start": "2026-12-17T14:50+08:00",
@@ -102,80 +102,11 @@
    ]
   },
   {
-   "kw": "圖博人",
-   "traffic": "1000+",
-   "start": "2026-12-16T23:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbBaCDvyzZdP3xfisguZF3vVDq3jE_13f8oxO8hQKC5Go9a9rYMHeGbsIP2dY",
-   "news": [
-    {
-     "t": "台網紅拍藏服寫真遭轟「文化挪用」！捐款道歉止不住血 網酸：最不痛不癢的反省",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%B6%B2%E7%B4%85%E6%8B%8D%E8%97%8F%E6%9C%8D%E5%AF%AB%E7%9C%9F%E9%81%AD%E8%BD%9F-%E6%96%87%E5%8C%96%E6%8C%AA%E7%94%A8-%E6%8D%90%E6%AC%BE%E9%81%93%E6%AD%89%E6%AD%A2%E4%B8%8D%E4%BD%8F%E8%A1%80-%E7%B6%B2%E9%85%B8-%E6%9C%80%E4%B8%8D%E7%97%9B%E4%B8%8D%E7%99%A2%E7%9A%84%E5%8F%8D%E7%9C%81-075200262.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "網紅穿藏服拍寫真被炎上！疑涉「文化挪用」 網怒批：人血饅頭",
-     "u": "https://news.tvbs.com.tw/entertainment/4066183",
-     "s": "TVBS新聞"
-    },
-    {
-     "t": "網紅Ivan、豬豬穿藏服拍照炎上！宣布捐款為何不刪照片？事件始末、 本人回應一次看",
-     "u": "https://www.storm.mg/lifestyle/11191347",
-     "s": "風傳媒"
-    }
-   ]
-  },
-  {
-   "kw": "告訴我12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎的最新消息。",
-   "traffic": "1000+",
-   "start": "2026-12-16T21:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1i4SVInNJtmtWlGRiREJ9lU5LPz_YOHwQ8QGAcgvJgEc2HP2QLFe8AM1yoCQ",
-   "news": [
-    {
-     "t": "今彩539八百萬頭獎開出1注 獎落「這縣市」",
-     "u": "https://news.ttv.com.tw/news/11512160003200W/amp",
-     "s": "台視新聞網"
-    },
-    {
-     "t": "威力彩頭獎保證2億！3生肖偏財運強 有望一夜致富",
-     "u": "https://tw.news.yahoo.com/%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%A0%AD%E7%8D%8E%E4%BF%9D%E8%AD%892%E5%84%84-3%E7%94%9F%E8%82%96%E5%81%8F%E8%B2%A1%E9%81%8B%E5%BC%B7-%E6%9C%89%E6%9C%9B-%E5%A4%9C%E8%87%B4%E5%AF%8C-080207275.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "超旺！屏東內埔圓環旁彩券行 連兩月開出539頭獎",
-     "u": "https://stock.ltn.com.tw/article/jqay1c9fafkf",
-     "s": "自由時報"
-    }
-   ]
-  },
-  {
-   "kw": "車侑城",
-   "traffic": "1000+",
-   "start": "2026-12-16T21:20+08:00",
+   "kw": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
+   "traffic": "500+",
+   "start": "2026-12-17T22:00+08:00",
    "pic": "",
    "news": []
-  },
-  {
-   "kw": "寬宏售票",
-   "traffic": "1000+",
-   "start": "2026-12-16T17:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPechMIgEJ8IaDhxDFawup1xzM5_xLsByOToP16BiPRtN0-zUMfP-y3PKneqQ",
-   "news": [
-    {
-     "t": "JOLIN 蔡依林再次展現「愉悅之母」超人氣及制霸號召力",
-     "u": "https://www.hitoradio.com/newweb/84295hitonews",
-     "s": "Hitoradio.com"
-    },
-    {
-     "t": "台新銀行冠名贊助「頑童MJ116 《OGS》演唱會」卡友1/15優先購票",
-     "u": "https://money.udn.com/money/story/5613/9941152?from=edn_previous_story",
-     "s": "經濟日報"
-    },
-    {
-     "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
-     "u": "https://n.yam.com/Article/20261214224140",
-     "s": "蕃新聞"
-    }
-   ]
   },
   {
    "kw": "趙建銘",
@@ -254,25 +185,62 @@
    ]
   },
   {
-   "kw": "巴黎聖日耳曼 對 馬摩洛迪落日",
-   "traffic": "500+",
-   "start": "2026-12-16T23:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8PcK0fpGeVq_35G0AcG5Tf6I4A3QU2AXaiFv00JfbObqwmSOqwQSAQ1J9igI",
+   "kw": "新光人壽",
+   "traffic": "200+",
+   "start": "2026-12-17T23:10+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "日本熊本「大眾蟹酒場」拒收台灣等四地旅客的原因與最新爭議",
+   "traffic": "200+",
+   "start": "2026-12-17T22:30+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "赤峰街",
+   "traffic": "200+",
+   "start": "2026-12-17T22:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiWW3IQi7-Ql5O-YCJZD8Oe7whL0hEC1oAo44nXa1AjEINuiVLAQbLOgCcYbI",
    "news": [
     {
-     "t": "賽前分析",
-     "u": "https://football.on.cc/cnt/news/newa/20261216/fbnewa0101x0.html",
-     "s": "波經"
+     "t": "最新／北市鬧區驚傳「10歲男童和家人吵架後墜樓」 送醫搶救仍宣告不治",
+     "u": "https://tw.news.yahoo.com/%E6%9C%80%E6%96%B0-%E5%8C%97%E5%B8%82%E9%AC%A7%E5%8D%80%E9%A9%9A%E5%82%B3-10%E6%AD%B2%E7%94%B7%E7%AB%A5%E5%92%8C%E5%AE%B6%E4%BA%BA%E5%90%B5%E6%9E%B6%E5%BE%8C%E5%A2%9C%E6%A8%93-%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91%E4%BB%8D%E5%AE%A3%E5%91%8A%E4%B8%8D%E6%B2%BB-125626519.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "巴黎聖日耳曼2比0退南非勁旅 衛冕洲際盃抱走冠軍獎金 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/x26162q",
-     "s": "LINE TODAY"
+     "t": "外出遭阻後從8樓陽台墜落 10歲男童送醫急救後傷重不治",
+     "u": "https://udn.com/news/story/7320/9947269",
+     "s": "UDN"
     },
     {
-     "t": "聖日門無人能「迪」",
-     "u": "https://news.7m.com.cn/news/20261215/749957.shtml",
-     "s": "7M足球新闻"
+     "t": "快訊／北市10歲童8樓墜落命危！父母急奔馬偕搶救",
+     "u": "https://news.ebc.net.tw/news/society/586163",
+     "s": "東森新聞"
+    }
+   ]
+  },
+  {
+   "kw": "景 碩",
+   "traffic": "200+",
+   "start": "2026-12-17T21:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6cqtnk7xB0WaFVPk9osJnl1ZLSSZ_9YCpoAdn4wGG6yDRXXP0WGmIAeW5Eqw",
+   "news": [
+    {
+     "t": "65萬載板三雄股東垂淚...景碩南電同步閃綠燈 欣興也跳水挫9% 分析師：別輕易接刀",
+     "u": "https://tw.stock.yahoo.com/news/65%E8%90%AC%E8%BC%89%E6%9D%BF%E4%B8%89%E9%9B%84%E8%82%A1%E6%9D%B1%E5%9E%82%E6%B7%9A%E6%99%AF%E7%A2%A9%E5%8D%97%E9%9B%BB%E5%90%8C%E6%AD%A5%E9%96%83%E7%B6%A0%E7%87%88-%E6%AC%A3%E8%88%88%E4%B9%9F%E8%B7%B3%E6%B0%B4%E6%8C%AB9-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%88%A5%E8%BC%95%E6%98%93%E6%8E%A5%E5%88%80-025906215.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "焦點股》景碩：先賣先贏？投信被迫停損狂砍",
+     "u": "https://stock.ltn.com.tw/article/uh2z0e0phr4p",
+     "s": "自由時報"
+    },
+    {
+     "t": "PCB股又崩了！台燿、聯茂等4檔跌停AI需求沒變為何一直跌？這波殺盤何時才止血| 下班經濟學| 財經",
+     "u": "https://www.storm.mg/article/11191408",
+     "s": "風傳媒"
     }
    ]
   },
@@ -413,85 +381,46 @@
    ]
   },
   {
-   "kw": "交通",
-   "traffic": "200+",
-   "start": "2026-12-16T17:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTupiR7o8XrMPUtS0hXCq-kdRjJZ4mND_IH64tnl9S7htI0httsZOtnIyAYwfg",
-   "news": [
-    {
-     "t": "明年1月國道、快速公路拖救費最高漲2成 5大交通新制1次看",
-     "u": "https://udn.com/news/story/7266/9943303",
-     "s": "UDN"
-    },
-    {
-     "t": "2027交通5大新制一次看！國道拖救最高漲2成 台鐵青少年票最低5折",
-     "u": "https://www.peoplenews.tw/articles/lifestyle/73682",
-     "s": "民報"
-    },
-    {
-     "t": "台鐵全新優惠措施上路！交通部公布明年1月實施新政策氣象署波浪分析預報升級、國道拖救費喊漲",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E5%85%A8%E6%96%B0%E5%84%AA%E6%83%A0%E6%8E%AA%E6%96%BD%E4%B8%8A%E8%B7%AF-%E4%BA%A4%E9%80%9A%E9%83%A8%E5%85%AC%E5%B8%83%E6%98%8E%E5%B9%B41%E6%9C%88%E5%AF%A6%E6%96%BD%E6%96%B0%E6%94%BF%E7%AD%96-%E6%B0%A3%E8%B1%A1%E7%BD%B2%E6%B3%A2%E6%B5%AA%E5%88%86%E6%9E%90%E9%A0%90%E5%A0%B1%E5%8D%87%E7%B4%9A-%E5%9C%8B%E9%81%93%E6%8B%96%E6%95%91%E8%B2%BB%E5%96%8A%E6%BC%B2-044200383.html",
-     "s": "Yahoo新聞"
-    }
-   ]
-  },
-  {
-   "kw": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學的最新消息。",
-   "traffic": "200+",
-   "start": "2026-12-16T17:00+08:00",
+   "kw": "四巫日",
+   "traffic": "100+",
+   "start": "2026-12-17T23:10+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "tomorrowland",
-   "traffic": "200+",
-   "start": "2026-12-16T16:50+08:00",
+   "kw": "friday影音",
+   "traffic": "100+",
+   "start": "2026-12-17T23:00+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "persija jakarta vs madura united",
-   "traffic": "200+",
-   "start": "2026-12-16T16:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeyT5yd1a7Qb8NvokEKYpY1-JO84XnRJLy6ioQvco99qGso8ww3cdqRh849N0",
-   "news": [
-    {
-     "t": "Persija Host Madura United in Super League Top-Five Clash",
-     "u": "https://m.dongqiudi.com/en/news/438188",
-     "s": "懂球帝"
-    },
-    {
-     "t": "Persija vs Madura United Odds: 1X2 (1.27 / 5.08 / 7.99), Asian Handicap & Over/Under | Indonesia Liga 1",
-     "u": "https://m.dongqiudi.com/en/odds/54557652",
-     "s": "懂球帝"
-    },
-    {
-     "t": "Persija Jakarta vs Madura United: Ze Gomes Aims to Repeat Victory Over the Kemayoran Tigers, Can He Succeed at JIS?",
-     "u": "https://aktualita.co/en/sports/ze-gomes",
-     "s": "Aktualita.co"
-    }
-   ]
+   "kw": "土地銀行紓困貸款",
+   "traffic": "100+",
+   "start": "2026-12-17T22:40+08:00",
+   "pic": "",
+   "news": []
   },
   {
-   "kw": "今周刊",
-   "traffic": "200+",
-   "start": "2026-12-16T16:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyALT09Vr-Bs_ZHxeW5FCWPCgKeiFhEmNHjF1i81wf_l68zISKRjniTRiafCg",
+   "kw": "microsoft",
+   "traffic": "100+",
+   "start": "2026-12-17T22:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnFTZ6tWuF8uFaK1YsEeJXNhEjFw6Hj5a3aM9m93qyZMHgQ5xMxUER1dVEdVo",
    "news": [
     {
-     "t": "72萬股民注意！ 00406A配息出爐 12/31為最後買進日",
-     "u": "https://tw.stock.yahoo.com/news/72%E8%90%AC%E8%82%A1%E6%B0%91%E6%B3%A8%E6%84%8F-00406a%E9%85%8D%E6%81%AF%E5%87%BA%E7%88%90-12-31%E7%82%BA%E6%9C%80%E5%BE%8C%E8%B2%B7%E9%80%B2%E6%97%A5-094300273.html",
-     "s": "Yahoo股市"
+     "t": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/microsoft-one-stock-retirees-never-203748317.html",
+     "s": "Yahoo Finance"
     },
     {
-     "t": "買981A不如撿406A？年化殖利率飆28％！不到60萬元領16.6萬息達人1表精算內行加碼「這6檔」也有Covered Call：它年化衝破18％ - 基金",
-     "u": "https://wantrich.chinatimes.com/news/20261216900054-420401",
-     "s": "旺得富理財網"
+     "t": "Microsoft Stock At $422: Can Your Money Wait Years?",
+     "u": "https://www.trefis.com/stock/msft/articles/635276/microsoft-stock-at-422-can-your-money-wait-years/2026-12-16",
+     "s": "Trefis"
     },
     {
-     "t": "主動中信台灣收益1/4除息　維持上月相同擬配發0.138元",
-     "u": "https://money.udn.com/money/story/5618/9942270",
-     "s": "經濟日報"
+     "t": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm",
+     "u": "https://www.barchart.com/story/news/9287000/how-to-play-msft-stock-as-microsoft-faces-a-perfect-storm",
+     "s": "Barchart.com"
     }
    ]
   },
@@ -554,6 +483,10 @@
     "traffic": "2000+"
    },
    {
+    "kw": "盧特尼克",
+    "traffic": "2000+"
+   },
+   {
     "kw": "美光科技",
     "traffic": "1000+"
    },
@@ -571,6 +504,10 @@
    },
    {
     "kw": "趙建銘",
+    "traffic": "500+"
+   },
+   {
+    "kw": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
     "traffic": "500+"
    },
    {
@@ -606,20 +543,12 @@
     "traffic": "200+"
    },
    {
-    "kw": "經濟衰退",
-    "traffic": "100+"
+    "kw": "新光人壽",
+    "traffic": "200+"
    },
    {
-    "kw": "桃園璞園領航猿",
-    "traffic": "100+"
-   },
-   {
-    "kw": "水谷隼",
-    "traffic": "100+"
-   },
-   {
-    "kw": "央行",
-    "traffic": "100+"
+    "kw": "日本熊本「大眾蟹酒場」拒收台灣等四地旅客的原因與最新爭議",
+    "traffic": "200+"
    }
   ],
   "2026-12-16": [
