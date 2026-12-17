@@ -1,30 +1,7 @@
 {
- "updated": "2026-12-17 03:57",
- "updated_iso": "2026-12-17T03:57+08:00",
+ "updated": "2026-12-17 09:27",
+ "updated_iso": "2026-12-17T09:27+08:00",
  "items": [
-  {
-   "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
-   "traffic": "5000+",
-   "start": "2026-12-16T05:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfj_tp2yiS0eq8mm0fSliFzdy1UlnMSxMWGk4RU6868gL4OBRZ9u4-6jiuqag",
-   "news": [
-    {
-     "t": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％",
-     "u": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80-%E9%87%91%E8%9E%8D%E8%82%A1%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80-%E7%BE%8E%E8%82%A1%E9%80%B1-%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%8C%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C%E9%80%BE2-221531979.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "美股早盤反彈翻黑收跌逾1% AI基建融資疑慮引爆賣壓",
-     "u": "https://n.yam.com/Article/20261215215873",
-     "s": "蕃新聞"
-    },
-    {
-     "t": "資安風暴及Fed升息引發市場疑慮! 美股費半跌逾3％、台積電ADR跌2.35％",
-     "u": "https://newtalk.tw/news/view/2026-12-15/1076971",
-     "s": "Newtalk新聞"
-    }
-   ]
-  },
   {
    "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
    "traffic": "2000+",
@@ -155,11 +132,50 @@
    ]
   },
   {
-   "kw": "英聯盃",
-   "traffic": "1000+",
-   "start": "2026-12-16T04:20+08:00",
-   "pic": "",
-   "news": []
+   "kw": "肯德基 紙 包 雞 買 一 送 一",
+   "traffic": "500+",
+   "start": "2026-12-17T09:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-aIXfki7HB4t-FzwYho2ASDvmZbQRgx-mj9yctc7oP1oQjfJ2Er8ybqg998",
+   "news": [
+    {
+     "t": "店員拜託別點！肯德基「紙包雞買1送1」要等90分鐘 網友氣炸：做不出來就不要賣",
+     "u": "https://tw.news.yahoo.com/%E5%BA%97%E5%93%A1%E6%8B%9C%E8%A8%97%E5%88%A5%E9%BB%9E-%E8%82%AF%E5%BE%B7%E5%9F%BA-%E7%B4%99%E5%8C%85%E9%9B%9E%E8%B2%B71%E9%80%811-%E8%A6%81%E7%AD%8990%E5%88%86%E9%90%98-%E7%B6%B2%E5%8F%8B%E6%B0%A3%E7%82%B8-113438680.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "肯德基突改規則！優惠碼50550紙包雞買一送一限線上：現場不開放 | 生活消費 | 生活",
+     "u": "https://www.nownews.com/news/6901374",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "肯德基年末限時優惠！蛋撻買6送6、紙包雞買1送1",
+     "u": "https://www.cardu.com.tw/epoint/detail.php?67154",
+     "s": "卡優新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "蔡依林 演唱 會",
+   "traffic": "500+",
+   "start": "2026-12-17T08:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgnftAaFJTRiwkeXha100TkFUun5ik5KV8vC919OY2sfBK3gQkOkUDBMr7Dh4",
+   "news": [
+    {
+     "t": "蔡依林大巨蛋搶票爆災情！遠大售票道歉了：補償方案、付款期限全說了",
+     "u": "https://stars.udn.com/star/story/10092/9944603",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "蔡依林24萬張票才秒殺！被爆付款異常 售票系統道歉了",
+     "u": "https://news.tvbs.com.tw/entertainment/music/4066360",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
+     "u": "https://n.yam.com/Article/20261214224140",
+     "s": "蕃新聞"
+    }
+   ]
   },
   {
    "kw": "河合郁人",
@@ -208,11 +224,80 @@
    ]
   },
   {
-   "kw": "美光財報",
-   "traffic": "500+",
-   "start": "2026-12-16T05:30+08:00",
+   "kw": "6285",
+   "traffic": "200+",
+   "start": "2026-12-17T09:10+08:00",
    "pic": "",
    "news": []
+  },
+  {
+   "kw": "火箭 對 公鹿",
+   "traffic": "200+",
+   "start": "2026-12-17T09:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPRv3Xw8sENwRQiAEIMkly0FC3FCP4jTj7Kra6zsTol1UvHBVucicqy3TACkM",
+   "news": [
+    {
+     "t": "[流言板]官方公布骑士vs魔术裁判名单：主裁斯科特-福斯特",
+     "u": "https://m.hupu.com/bbs/644697380.html",
+     "s": "虎扑体育网"
+    },
+    {
+     "t": "ESPN预测明日胜率：4连败的骑士48.2% 连续大胜76人的魔术51.8%",
+     "u": "http://m.zhibo8.com/news/web/nba/2026-12-16/6b2232aadb5fbnative.htm",
+     "s": "直播吧手机版"
+    },
+    {
+     "t": "骑士伤病报告：汤姆林因后背受伤无法出场(2026年12月17日)",
+     "u": "https://www.qiumiwu.com/news/2063569511390",
+     "s": "球迷屋"
+    }
+   ]
+  },
+  {
+   "kw": "pacers vs warriors",
+   "traffic": "200+",
+   "start": "2026-12-17T08:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrzg6nkZGTJeeq1jVUgOfzbOX7nn6cmpQbxtOoZtLxRs7sB5QaPv_KzaMyCPs",
+   "news": [
+    {
+     "t": "Stephen Curry officially ruled out vs. Pacers with right elbow issue",
+     "u": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-officially-ruled-out-vs-pacers-with-right-elbow-issue-213553866.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
+     "u": "https://www.oddschecker.com/us/insight/nba/cng205-20261216-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-indiana-pacers",
+     "s": "Oddschecker"
+    },
+    {
+     "t": "Steph Curry Injured, Latest on Warriors Star's Status and Earliest Date for Return",
+     "u": "https://bleacherreport.com/articles/25541779-steph-curry-injured-latest-warriors-stars-status-and-earliest-date-return",
+     "s": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "kw": "籃網 對 獨行俠",
+   "traffic": "200+",
+   "start": "2026-12-17T08:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfaeDBeGyP0Mqvhq9BstyjGB1tX0RAOMGQtwNu2TZHtDL321zAFbsTIngx7Lo",
+   "news": [
+    {
+     "t": "LIVE DISCUSSION: Dallas Mavericks vs. Brooklyn Nets, 7:30 p.m. ET",
+     "u": "https://www.netsdaily.com/nets-discussion/117601/nets-mavericks-game-thread-december-16-2026",
+     "s": "NetsDaily"
+    },
+    {
+     "t": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
+     "u": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
+     "s": "CBS Sports"
+    },
+    {
+     "t": "NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies (December 16)",
+     "u": "https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16",
+     "s": "Action Network"
+    }
+   ]
   },
   {
    "kw": "x戰警",
@@ -321,48 +406,78 @@
    ]
   },
   {
-   "kw": "7-11",
-   "traffic": "200+",
-   "start": "2026-12-16T05:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS-WE7O1AIQ7jnbn8p9kfOlUUFzQ9adsyfo7N0cHY8augFYXNnNKxvWVCoPFA",
+   "kw": "經濟衰退",
+   "traffic": "100+",
+   "start": "2026-12-17T08:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5spO9iZA3DaEImz3SZNFiDi6U6VgypYMilqqk1Kygp9Ne8I-zxhK7TWaBWH0",
    "news": [
     {
-     "t": "星巴克12／16起金星「大杯以上買一送一」 非會員推「第二杯半價」",
-     "u": "https://fashion.ettoday.net/news/3289366",
-     "s": "ETtoday新聞雲"
+     "t": "曾預警美國8次經濟衰退 債市這項王牌指標如今嚇不了華爾街",
+     "u": "https://tw.stock.yahoo.com/news/%E6%9B%BE%E9%A0%90%E8%AD%A6%E7%BE%8E%E5%9C%8B8%E6%AC%A1%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80-%E5%82%B5%E5%B8%82%E9%80%99%E9%A0%85%E7%8E%8B%E7%89%8C%E6%8C%87%E6%A8%99%E5%A6%82%E4%BB%8A%E5%9A%87%E4%B8%8D%E4%BA%86%E8%8F%AF%E7%88%BE%E8%A1%97-160622454.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "限時優惠！超商咖啡第2杯10元 大杯卡布奇諾買1送1",
-     "u": "https://tw.news.yahoo.com/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF10%E5%85%83-%E5%A4%A7%E6%9D%AF%E5%8D%A1%E5%B8%83%E5%A5%87%E8%AB%BE%E8%B2%B71%E9%80%811-000213813.html",
-     "s": "Yahoo新聞"
+     "t": "MoneyDJ新聞 2026-12-17 07:07:47 李彥瑾 發佈",
+     "u": "https://www.moneydj.com/r/news/rnews_%7BBAF40751-EF2E-4B0E-A76B-E5EF22B80466%7D_4_A.djhtm",
+     "s": "MoneyDJ"
     },
     {
-     "t": "萊爾富特大杯美式 第二杯只要10元",
-     "u": "https://www.cardu.com.tw/epoint/detail.php?67194",
-     "s": "卡優新聞網"
+     "t": "熬過6年虧損美債否極泰來！5%殖利率贏回投資人| 全球財經| 全球",
+     "u": "https://udn.com/news/story/6811/9944805",
+     "s": "UDN"
     }
    ]
   },
   {
-   "kw": "曼城 對 巴拉福特",
-   "traffic": "200+",
-   "start": "2026-12-16T04:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJy2Spz091d-bXeCic1KYl20dPGvzdQqWKrSKF9SuMe9fq9dNzVjc0A7lAw4Y",
+   "kw": "桃園璞園領航猿",
+   "traffic": "100+",
+   "start": "2026-12-17T08:40+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "水谷隼",
+   "traffic": "100+",
+   "start": "2026-12-17T08:30+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary & updates",
-     "u": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
-     "s": "BBC"
+     "t": "「8000万円一瞬でなくなった」水谷隼の発言が中国でも大反響＝「いっそ現役復帰すれば」",
+     "u": "https://topics.smt.docomo.ne.jp/article/recordchina/entertainment/recordchina-RC_1001245?page=2",
+     "s": "ｄメニューニュース"
     },
     {
-     "t": "Man City vs Bradford LIVE! Carabao Cup match updates, news, score and how to stream and watch",
-     "u": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch",
-     "s": "Sky Sports"
+     "t": "画像・写真 | やす子、一緒に暮らす保護猫の“意外な安らぎスポット”にファンほっこり「やす子ちゃんの所が安心なんだね すごいな」 千葉に移住し11匹と生活 5枚目",
+     "u": "https://www.oricon.co.jp/news/2499174/photo/5/",
+     "s": "オリコンニュース"
     },
     {
-     "t": "‘I’m Thinking’—Enzo Maresca Breaks Silence on Start of Man City’s Appeal Against Guilty Verdict",
-     "u": "https://www.si.com/soccer/enzo-maresca-breaks-silence-start-man-city-appeal-guilty-verdict",
-     "s": "Sports Illustrated"
+     "t": "オリコンニュース",
+     "u": "https://www.nack5.co.jp/oricon/2499247/",
+     "s": "FM NACK5 79.5MHz（エフエムナックファイブ）"
+    }
+   ]
+  },
+  {
+   "kw": "央行",
+   "traffic": "100+",
+   "start": "2026-12-17T08:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5spO9iZA3DaEImz3SZNFiDi6U6VgypYMilqqk1Kygp9Ne8I-zxhK7TWaBWH0",
+   "news": [
+    {
+     "t": "歐洲央行史上最年輕總裁！西班牙籍戴柯斯明年2月接棒拉加德 迎戰高通膨挑戰",
+     "u": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%B9%B4%E8%BC%95%E7%B8%BD%E8%A3%81-%E8%A5%BF%E7%8F%AD%E7%89%99%E7%B1%8D%E6%88%B4%E6%9F%AF%E6%96%AF%E6%98%8E%E5%B9%B42%E6%9C%88%E6%8E%A5%E6%A3%92%E6%8B%89%E5%8A%A0%E5%BE%B7-%E8%BF%8E%E6%88%B0%E9%AB%98%E9%80%9A%E8%86%A8%E6%8C%91%E6%88%B0-001003226.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "歐銀為新總裁人選背書德科斯明年2月接棒拉加德- 寵物新聞",
+     "u": "https://news.pchome.com.tw/pet/firenews/20261215/index-79726907101853341023.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "歐盟領袖峰會拍板 de Cos接掌歐洲央行總裁 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/JPLQK0X",
+     "s": "LINE TODAY"
     }
    ]
   },
@@ -434,98 +549,6 @@
      "s": "The Straits Times"
     }
    ]
-  },
-  {
-   "kw": "real zaragoza vs barcelona",
-   "traffic": "100+",
-   "start": "2026-12-16T05:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRReS4Am-K41v1eKSm3DLQANCR1S0_g0C4K7l80l3N9fiT1qrfuZ3nwFTCHhUU",
-   "news": [
-    {
-     "t": "Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria Para La Copa Del Rey",
-     "u": "https://www.lared1061.com/posts/sin-lamine-yamal-ni-pedri-barcelona-anuncia-su-convocatoria-para-la-copa-del-rey",
-     "s": "La Red 106.1 FM"
-    },
-    {
-     "t": "Tras el mensaje de advertencia: lo que Flick no contó de la eliminación ante el Zaragoza con Messi y Ronaldinho",
-     "u": "https://es-us.noticias.yahoo.com/deportes/mensaje-advertencia-flick-cont%C3%B3-eliminaci%C3%B3n-191719887.html",
-     "s": "Yahoo"
-    },
-    {
-     "t": "BARÇA LIVE | Zaragoza - Barça",
-     "u": "https://www.fcbarcelona.es/es/noticias/4624395/barca-live-zaragoza-barca",
-     "s": "FC Barcelona"
-    }
-   ]
-  },
-  {
-   "kw": "皇家薩拉戈薩 對 巴塞隆納",
-   "traffic": "100+",
-   "start": "2026-12-16T04:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQibHXTFbRmDii61dzRsGpVSW9kaQEpe6-CsCY5EKZGYCotHLTU_WhVzgdJM1k",
-   "news": [
-    {
-     "t": "【西盃】副選一樣勁 巴塞開「薩」戒撐大盤",
-     "u": "https://football.on.cc/%E8%B6%B3%E7%90%83%E5%BF%AB%E8%A8%8A/bkn-20261215180023004-1215_00882_001/%E3%80%90%E8%A5%BF%E7%9B%83%E3%80%91%E5%89%AF%E9%81%B8%E4%B8%80%E6%A8%A3%E5%8B%81-%E5%B7%B4%E5%A1%9E%E9%96%8B%E3%80%8C%E8%96%A9%E3%80%8D%E6%88%92%E6%92%90%E5%A4%A7%E7%9B%A4",
-     "s": "波經"
-    },
-    {
-     "t": "巴塞隆拿vs薩拉戈薩對賽往績與統計資料_巴塞隆拿薩拉戈薩交戰記錄_對賽往績比分",
-     "u": "https://m.dongqiudi.com/hk/zhanbao/jiaofeng/50001756-50001769",
-     "s": "懂球帝"
-    },
-    {
-     "t": "棄高薪零人工倒貼救母會！前紅魔中場率西丙兵撼巴塞| 鳩噏球評家",
-     "u": "https://football.fanpiece.com/9uptalker/%E6%A3%84%E9%AB%98%E8%96%AA%E9%9B%B6%E4%BA%BA%E5%B7%A5%E5%80%92%E8%B2%BC%E6%95%91%E6%AF%8D%E6%9C%83-%E5%89%8D%E7%B4%85%E9%AD%94%E4%B8%AD%E5%A0%B4%E7%8E%87%E8%A5%BF%E4%B8%99%E5%85%B5%E6%92%BC%E5%B7%B4%E5%A1%9E-c1522036.html",
-     "s": "FanPiece"
-    }
-   ]
-  },
-  {
-   "kw": "ai",
-   "traffic": "100+",
-   "start": "2026-12-16T04:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDA8B7KnRwu3S8RzTlG5-ehpr28kkiBpPM7zejXuCw2eBet6lYTEgz7nSxIEM",
-   "news": [
-    {
-     "t": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-     "u": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
-     "s": "Reuters"
-    },
-    {
-     "t": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
-     "u": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-     "s": "CNBC"
-    },
-    {
-     "t": "Chipmaking giant Nvidia turns away from Chinese customers",
-     "u": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
-     "s": "Semafor"
-    }
-   ]
-  },
-  {
-   "kw": "曼城",
-   "traffic": "100+",
-   "start": "2026-12-16T04:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRP0JGo84WvYbtrH6gtQTRsPRegL8B-QiWZeeQ-oYejcpSu2Ktb_Cv8fP4lGM4",
-   "news": [
-    {
-     "t": "布拉德福德城时隔25年再战英超队，卡拉宝杯八强对阵曼城|四分之一决赛|英甲|联赛|征战_新浪体育_新浪新闻",
-     "u": "https://cj.sina.cn/articles/view/3509468472/d12e3d3804001v15k?froms=ggmp",
-     "s": "新浪财经"
-    },
-    {
-     "t": "[流言板]布拉德福德主帅：不管曼城上谁都是很强的，我们只能全力拼",
-     "u": "https://bbs.hupu.com/644664789.html",
-     "s": "虎扑"
-    },
-    {
-     "t": "观战台：曼城利物浦力争联赛杯四强 大巴黎冲洲际杯冠军",
-     "u": "https://m.sohu.com/a/1114867243_461392/?pvid=000115_3w_a",
-     "s": "Sohu"
-    }
-   ]
   }
  ],
  "history": {
@@ -539,8 +562,48 @@
     "traffic": "500+"
    },
    {
+    "kw": "肯德基 紙 包 雞 買 一 送 一",
+    "traffic": "500+"
+   },
+   {
+    "kw": "蔡依林 演唱 會",
+    "traffic": "500+"
+   },
+   {
     "kw": "x戰警",
     "traffic": "200+"
+   },
+   {
+    "kw": "6285",
+    "traffic": "200+"
+   },
+   {
+    "kw": "火箭 對 公鹿",
+    "traffic": "200+"
+   },
+   {
+    "kw": "pacers vs warriors",
+    "traffic": "200+"
+   },
+   {
+    "kw": "籃網 對 獨行俠",
+    "traffic": "200+"
+   },
+   {
+    "kw": "經濟衰退",
+    "traffic": "100+"
+   },
+   {
+    "kw": "桃園璞園領航猿",
+    "traffic": "100+"
+   },
+   {
+    "kw": "水谷隼",
+    "traffic": "100+"
+   },
+   {
+    "kw": "央行",
+    "traffic": "100+"
    }
   ],
   "2026-12-16": [
