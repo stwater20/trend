@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-17 09:27",
- "updated_iso": "2026-12-17T09:27+08:00",
+ "updated": "2026-12-17 16:34",
+ "updated_iso": "2026-12-17T16:34+08:00",
  "items": [
+  {
+   "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
+   "traffic": "5000+",
+   "start": "2026-12-17T15:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4H01TB7qjOMqZWNErUyj8hUFP_HC54R8V-r8zoVMXUt6SC4PLJau_QoHYjZc",
+   "news": [
+    {
+     "t": "賴清德演說被2少校訕笑打斷 府：重視紀律",
+     "u": "https://tw.news.yahoo.com/%E8%B3%B4%E6%B8%85%E5%BE%B7%E6%BC%94%E8%AA%AA%E8%A2%AB2%E5%B0%91%E6%A0%A1%E8%A8%95%E7%AC%91%E6%89%93%E6%96%B7-%E5%BA%9C-%E9%87%8D%E8%A6%96%E7%B4%80%E5%BE%8B-065903939.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "賴總統國防大學演說…2學員台下訕笑遭點名訓斥府：高度重視軍紀| 軍事 | 要聞",
+     "u": "https://udn.com/news/story/10930/9946265",
+     "s": "UDN"
+    },
+    {
+     "t": "國防大學2學員嘻笑遭賴總統指正府：期勉國軍幹部以身作則| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612170185.aspx",
+     "s": "中央社 CNA"
+    }
+   ]
+  },
+  {
+   "kw": "茲卡病毒",
+   "traffic": "2000+",
+   "start": "2026-12-17T14:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzh9tl7AHMJInGOKhwD9xDospo92eWnGmwJVlEetQQHJkQPIjCEedzqEUabbU",
+   "news": [
+    {
+     "t": "史上首例！台中出現「本土茲卡病毒」 咬人狗坑步道列風險區",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B2%E4%B8%8A%E9%A6%96%E4%BE%8B-%E5%8F%B0%E4%B8%AD%E5%87%BA%E7%8F%BE-%E6%9C%AC%E5%9C%9F%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92-%E5%92%AC%E4%BA%BA%E7%8B%97%E5%9D%91%E6%AD%A5%E9%81%93%E5%88%97%E9%A2%A8%E9%9A%AA%E5%8D%80-062210712.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "國內出現首例本土茲卡病毒感染確定病例 三度就醫確認 住院治療中",
+     "u": "https://health.ltn.com.tw/article/breakingnews/5675688",
+     "s": "自由健康網"
+    },
+    {
+     "t": "台灣史上首例本土茲卡 疾管署：8成感染無症狀、孕婦染疫恐畸胎",
+     "u": "https://www.peoplenews.tw/articles/healthcare/73856",
+     "s": "民報"
+    }
+   ]
+  },
   {
    "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
    "traffic": "2000+",
@@ -33,25 +79,25 @@
    ]
   },
   {
-   "kw": "寬宏",
-   "traffic": "2000+",
-   "start": "2026-12-16T16:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDVAAvy_DEMyD4ZI3EFHZwZTP96yDMppqFqVPWPomDaOpkIKd-5S3x4CTs3ho",
+   "kw": "美光科技",
+   "traffic": "1000+",
+   "start": "2026-12-17T14:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS42uSj6wXx5h4nLEZIYPWqJzJKSI1ocC58zHfaAxKamRws710amVzJire20P4",
    "news": [
     {
-     "t": "泰民首度個人攻小巨蛋！票價800至6980元12/18開賣！",
-     "u": "https://www.juksy.com/article/158386",
-     "s": "JUKSY 街星"
+     "t": "記憶體供應吃緊！蘋果砸85億美元與美光合作 「自研5G數據機」2028年啟動量產",
+     "u": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A-%E8%98%8B%E6%9E%9C%E7%A0%B885%E5%84%84%E7%BE%8E%E5%85%83%E8%88%87%E7%BE%8E%E5%85%89%E5%90%88%E4%BD%9C-%E8%87%AA%E7%A0%945g%E6%95%B8%E6%93%9A%E6%A9%9F-2028%E5%B9%B4%E5%95%9F%E5%8B%95%E9%87%8F%E7%94%A2-074000858.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "泰民2/9大年初四小巨蛋開唱！《LiMiNaL》世界巡演12/18開賣，8檔票價、加購福利一次看",
-     "u": "https://www.bella.tw/articles/music/61644/taemin-world-tour-taipei-2027-vip-benefits",
-     "s": "Bella.tw儂儂"
+     "t": "美光、Apple擴大合作！簽2800億元協議推動「美國製造」記憶體",
+     "u": "https://www.gvm.com.tw/article/135420",
+     "s": "遠見雜誌"
     },
     {
-     "t": "睽違2年半單獨開唱！泰民明年二月首攻小巨蛋 登Coachella寫歷史",
-     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4063941",
-     "s": "TVBS新聞"
+     "t": "地下室電梯終於往上！日月光投控大漲逾8% 半導體權值股全面反攻",
+     "u": "https://news.wearn.com/c2169552.html",
+     "s": "聚財網"
     }
    ]
   },
@@ -130,6 +176,13 @@
      "s": "蕃新聞"
     }
    ]
+  },
+  {
+   "kw": "趙建銘",
+   "traffic": "500+",
+   "start": "2026-12-17T15:50+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "肯德基 紙 包 雞 買 一 送 一",
@@ -222,6 +275,43 @@
      "s": "7M足球新闻"
     }
    ]
+  },
+  {
+   "kw": "日經平均指數",
+   "traffic": "200+",
+   "start": "2026-12-17T15:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6wJhOZreWV6ZPdC1g4zr7gBhYPzYzfejEvSXiWF1RIEAYNa0tqzdvqZdOXLI",
+   "news": [
+    {
+     "t": "亞股滿血復火！日經收漲1732點 韓股一度飆逾3％",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5675201",
+     "s": "自由財經"
+    },
+    {
+     "t": "市場對AI領域恢復樂觀態度　日股收漲",
+     "u": "https://money.udn.com/money/story/5599/9946364",
+     "s": "經濟日報"
+    },
+    {
+     "t": "《日股早盤》半導體飆 日經強彈1491點；稀土股漲",
+     "u": "https://www.ttv.com.tw/finance/view/122026171038F0310CB422454DC99A6A8D2B07968C82F6CD/587",
+     "s": "台視全球資訊網"
+    }
+   ]
+  },
+  {
+   "kw": "1519",
+   "traffic": "200+",
+   "start": "2026-12-17T14:40+08:00",
+   "pic": "",
+   "news": []
+  },
+  {
+   "kw": "3653",
+   "traffic": "200+",
+   "start": "2026-12-17T14:40+08:00",
+   "pic": "",
+   "news": []
   },
   {
    "kw": "6285",
@@ -406,147 +496,45 @@
    ]
   },
   {
-   "kw": "經濟衰退",
+   "kw": "中央銀行",
    "traffic": "100+",
-   "start": "2026-12-17T08:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5spO9iZA3DaEImz3SZNFiDi6U6VgypYMilqqk1Kygp9Ne8I-zxhK7TWaBWH0",
-   "news": [
-    {
-     "t": "曾預警美國8次經濟衰退 債市這項王牌指標如今嚇不了華爾街",
-     "u": "https://tw.stock.yahoo.com/news/%E6%9B%BE%E9%A0%90%E8%AD%A6%E7%BE%8E%E5%9C%8B8%E6%AC%A1%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80-%E5%82%B5%E5%B8%82%E9%80%99%E9%A0%85%E7%8E%8B%E7%89%8C%E6%8C%87%E6%A8%99%E5%A6%82%E4%BB%8A%E5%9A%87%E4%B8%8D%E4%BA%86%E8%8F%AF%E7%88%BE%E8%A1%97-160622454.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "MoneyDJ新聞 2026-12-17 07:07:47 李彥瑾 發佈",
-     "u": "https://www.moneydj.com/r/news/rnews_%7BBAF40751-EF2E-4B0E-A76B-E5EF22B80466%7D_4_A.djhtm",
-     "s": "MoneyDJ"
-    },
-    {
-     "t": "熬過6年虧損美債否極泰來！5%殖利率贏回投資人| 全球財經| 全球",
-     "u": "https://udn.com/news/story/6811/9944805",
-     "s": "UDN"
-    }
-   ]
-  },
-  {
-   "kw": "桃園璞園領航猿",
-   "traffic": "100+",
-   "start": "2026-12-17T08:40+08:00",
+   "start": "2026-12-17T16:10+08:00",
    "pic": "",
    "news": []
   },
   {
-   "kw": "水谷隼",
+   "kw": "張雅琳",
    "traffic": "100+",
-   "start": "2026-12-17T08:30+08:00",
-   "pic": "",
+   "start": "2026-12-17T15:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDErkehJeCXi5GVP9gkiIfNWvyWdVriLIIRUin5HBjl4HIiJ0jLSPj2YuCHcg",
    "news": [
     {
-     "t": "「8000万円一瞬でなくなった」水谷隼の発言が中国でも大反響＝「いっそ現役復帰すれば」",
-     "u": "https://topics.smt.docomo.ne.jp/article/recordchina/entertainment/recordchina-RC_1001245?page=2",
-     "s": "ｄメニューニュース"
+     "t": "太扯！銅鑼燒昨被沈伯洋吃過 老闆今準備100個10分鐘秒殺",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5674720",
+     "s": "自由時報"
     },
     {
-     "t": "画像・写真 | やす子、一緒に暮らす保護猫の“意外な安らぎスポット”にファンほっこり「やす子ちゃんの所が安心なんだね すごいな」 千葉に移住し11匹と生活 5枚目",
-     "u": "https://www.oricon.co.jp/news/2499174/photo/5/",
-     "s": "オリコンニュース"
+     "t": "不只炒冬粉！沈伯洋大方分享立法院私房美食油飯、炒麵、碗粿、四神湯樣樣推薦：每個星期二都是我開心的時光",
+     "u": "https://www.fountmedia.io/article/455179",
+     "s": "放言Fount Media"
     },
     {
-     "t": "オリコンニュース",
-     "u": "https://www.nack5.co.jp/oricon/2499247/",
-     "s": "FM NACK5 79.5MHz（エフエムナックファイブ）"
-    }
-   ]
-  },
-  {
-   "kw": "央行",
-   "traffic": "100+",
-   "start": "2026-12-17T08:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5spO9iZA3DaEImz3SZNFiDi6U6VgypYMilqqk1Kygp9Ne8I-zxhK7TWaBWH0",
-   "news": [
-    {
-     "t": "歐洲央行史上最年輕總裁！西班牙籍戴柯斯明年2月接棒拉加德 迎戰高通膨挑戰",
-     "u": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%B9%B4%E8%BC%95%E7%B8%BD%E8%A3%81-%E8%A5%BF%E7%8F%AD%E7%89%99%E7%B1%8D%E6%88%B4%E6%9F%AF%E6%96%AF%E6%98%8E%E5%B9%B42%E6%9C%88%E6%8E%A5%E6%A3%92%E6%8B%89%E5%8A%A0%E5%BE%B7-%E8%BF%8E%E6%88%B0%E9%AB%98%E9%80%9A%E8%86%A8%E6%8C%91%E6%88%B0-001003226.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "歐銀為新總裁人選背書德科斯明年2月接棒拉加德- 寵物新聞",
-     "u": "https://news.pchome.com.tw/pet/firenews/20261215/index-79726907101853341023.html",
-     "s": "PChome Online 新聞"
-    },
-    {
-     "t": "歐盟領袖峰會拍板 de Cos接掌歐洲央行總裁 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/JPLQK0X",
-     "s": "LINE TODAY"
-    }
-   ]
-  },
-  {
-   "kw": "麥當勞新品",
-   "traffic": "100+",
-   "start": "2026-12-16T17:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeWq89z-2xhEEw-Q4dx5ptLiqUCCVfTva1XcIXED0zg8ViWodn4qvuvBwKwSQ",
-   "news": [
-    {
-     "t": "麥當勞「明太子鮭魚堡」睽違２年！台農地瓜球只要50元，加碼搶超Q大薯玩具",
-     "u": "https://supertaste.tvbs.com.tw/food/362938",
-     "s": "食尚玩家"
-    },
-    {
-     "t": "麥當勞寵物周邊一次看！嚼嚼薯、炫風球4款咬咬玩具 APP換購萌寵頭套項圈",
-     "u": "https://tw.news.yahoo.com/%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%AF%B5%E7%89%A9%E5%91%A8%E9%82%8A-%E6%AC%A1%E7%9C%8B-%E5%9A%BC%E5%9A%BC%E8%96%AF-%E7%82%AB%E9%A2%A8%E7%90%834%E6%AC%BE%E5%92%AC%E5%92%AC%E7%8E%A9%E5%85%B7-app%E6%8F%9B%E8%B3%BC%E8%90%8C%E5%AF%B5%E9%A0%AD%E5%A5%97%E9%A0%85%E5%9C%88-020200794.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "麥當勞買一送一！中薯、薯餅、可樂雪碧…10張優惠券限時領，加碼明太子鮭魚系列、地瓜球12/16回歸",
-     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-     "s": "今周刊"
-    }
-   ]
-  },
-  {
-   "kw": "shopline",
-   "traffic": "100+",
-   "start": "2026-12-16T16:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIBSK6SFSdBCFkdD0x7uk6U4h2hVAKMYN1q-X518MLYISPReyNdcTVzJMFyxc",
-   "news": [
-    {
-     "t": "SHOPLINE商線科技外資變陸資！檢揭6層公司清洗 背後竟是小米雷軍創辦",
-     "u": "https://udn.com/news/story/7321/9943030",
-     "s": "UDN"
-    },
-    {
-     "t": "中資違法在台營運 商線公司實際負責人遭訴",
-     "u": "https://www.rti.org.tw/news?uid=3&pid=1057799",
-     "s": "Rti 中央廣播電臺"
-    },
-    {
-     "t": "小米雷軍出資層層洗白 北檢揭商線中資面紗起訴2高層3公司",
-     "u": "https://tw.news.yahoo.com/%E5%B0%8F%E7%B1%B3%E9%9B%B7%E8%BB%8D%E5%87%BA%E8%B3%87%E5%B1%A4%E5%B1%A4%E6%B4%97%E7%99%BD-%E5%8C%97%E6%AA%A2%E6%8F%AD%E5%95%86%E7%B7%9A%E4%B8%AD%E8%B3%87%E9%9D%A2%E7%B4%97%E8%B5%B7%E8%A8%B42%E9%AB%98%E5%B1%A43%E5%85%AC%E5%8F%B8-035036812.html",
+     "t": "沈伯洋邊開會邊吃銅鑼燒「直播放送」！網愛死：攝影師很懂",
+     "u": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E9%82%8A%E9%96%8B%E6%9C%83%E9%82%8A%E5%90%83%E9%8A%85%E9%91%BC%E7%87%92-%E7%9B%B4%E6%92%AD%E6%94%BE%E9%80%81-%E7%B6%B2%E6%84%9B%E6%AD%BB-%E6%94%9D%E5%BD%B1%E5%B8%AB%E5%BE%88%E6%87%82-073136552.html",
      "s": "Yahoo新聞"
     }
    ]
   },
   {
-   "kw": "复仇者联盟4:终局之战",
+   "kw": "2368",
    "traffic": "100+",
-   "start": "2026-12-16T16:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ7pTm-VjMZF3tV8QML1jM8uUqc8bCsFMfo9ti1mUV7RnrIS2XzZugKBSJYQE",
+   "start": "2026-12-17T14:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrUyZgz46diGvGFoKITg6402CJpuekuXULYk12UfZl7M9U3G8nBYfpO6Jh_iM",
    "news": [
     {
-     "t": "《复仇者联盟5》的结局是什么？",
-     "u": "https://ent.sina.cn/2026-12-16/detail-inkeieyq6953653.d.html?vt=4",
-     "s": "手机新浪网"
-    },
-    {
-     "t": "【有奖活动】复联5上映首日口碑崩盘？这部影片你打几分？",
-     "u": "https://m.hupu.com/bbs/644688598.html",
-     "s": "虎扑体育网"
-    },
-    {
-     "t": "《复仇者联盟：末日》激起足够的好奇心和怀旧情怀，但留下重大疑问未解",
-     "u": "https://www.straitstimes.com/zh-hans/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered",
-     "s": "The Straits Times"
+     "t": "金像電11月營收月減5.5%",
+     "u": "https://finance.technews.tw/2026/12/08/gce-2368-202611-financial-report/",
+     "s": "TechNews 科技新報"
     }
    ]
   }
@@ -554,8 +542,20 @@
  "history": {
   "2026-12-17": [
    {
+    "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
+    "traffic": "5000+"
+   },
+   {
     "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
     "traffic": "2000+"
+   },
+   {
+    "kw": "茲卡病毒",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "美光科技",
+    "traffic": "1000+"
    },
    {
     "kw": "河合郁人",
@@ -567,6 +567,10 @@
    },
    {
     "kw": "蔡依林 演唱 會",
+    "traffic": "500+"
+   },
+   {
+    "kw": "趙建銘",
     "traffic": "500+"
    },
    {
@@ -587,6 +591,18 @@
    },
    {
     "kw": "籃網 對 獨行俠",
+    "traffic": "200+"
+   },
+   {
+    "kw": "日經平均指數",
+    "traffic": "200+"
+   },
+   {
+    "kw": "1519",
+    "traffic": "200+"
+   },
+   {
+    "kw": "3653",
     "traffic": "200+"
    },
    {
