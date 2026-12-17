@@ -3,455 +3,565 @@
   "2026-12-17": [
    {
     "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
-    "traffic": "5000+"
+    "traffic": "5000+",
+    "label": "賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰"
    },
    {
     "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "這週末入冬首波冷氣團的最新天氣預報與各地低溫"
    },
    {
     "kw": "茲卡病毒",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "茲卡病毒"
    },
    {
     "kw": "盧特尼克",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "盧特尼克"
    },
    {
     "kw": "美光科技",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "美光科技"
    },
    {
     "kw": "河合郁人",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "河合郁人"
    },
    {
     "kw": "肯德基 紙 包 雞 買 一 送 一",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "肯德基紙包雞買一送一"
    },
    {
     "kw": "蔡依林 演唱 會",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "蔡依林演唱會"
    },
    {
     "kw": "趙建銘",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "趙建銘"
    },
    {
     "kw": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因"
    },
    {
     "kw": "x戰警",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "x戰警"
    },
    {
     "kw": "6285",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "啟碁 6285"
    },
    {
     "kw": "火箭 對 公鹿",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "火箭 vs 公鹿"
    },
    {
     "kw": "pacers vs warriors",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "pacers vs warriors"
    },
    {
     "kw": "籃網 對 獨行俠",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "籃網 vs 獨行俠"
    },
    {
     "kw": "日經平均指數",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "日經平均指數"
    },
    {
     "kw": "1519",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "華城 1519"
    },
    {
     "kw": "3653",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "健策 3653"
    },
    {
     "kw": "新光人壽",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "新光人壽"
    },
    {
     "kw": "日本熊本「大眾蟹酒場」拒收台灣等四地旅客的原因與最新爭議",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "日本熊本「大眾蟹酒場」拒收台灣等四地旅客的原因與最新爭議"
    }
   ],
   "2026-12-16": [
    {
     "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
-    "traffic": "5000+"
+    "traffic": "5000+",
+    "label": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期"
    },
    {
     "kw": "寬宏",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "寬宏"
    },
    {
     "kw": "新聞",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "新聞"
    },
    {
     "kw": "寬宏售票",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "寬宏售票"
    },
    {
     "kw": "圖博人",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "圖博人"
    },
    {
     "kw": "告訴我12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎的最新消息。",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎"
    },
    {
     "kw": "車侑城",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "車侑城"
    },
    {
     "kw": "英聯盃",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "英聯盃"
    },
    {
     "kw": "巴黎聖日耳曼 對 馬摩洛迪落日",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "巴黎聖日耳曼 vs 馬摩洛迪落日"
    },
    {
     "kw": "美光財報",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "美光財報"
    },
    {
     "kw": "7-11",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "7-11"
    },
    {
     "kw": "曼城 對 巴拉福特",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "曼城 vs 巴拉福特"
    },
    {
     "kw": "交通",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "交通"
    },
    {
     "kw": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學的最新消息。",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學"
    },
    {
     "kw": "tomorrowland",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "tomorrowland"
    },
    {
     "kw": "persija jakarta vs madura united",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "persija jakarta vs madura united"
    },
    {
     "kw": "今周刊",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "今周刊"
    },
    {
     "kw": "real zaragoza vs barcelona",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "real zaragoza vs barcelona"
    },
    {
     "kw": "皇家薩拉戈薩 對 巴塞隆納",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "皇家薩拉戈薩 vs 巴塞隆納"
    },
    {
     "kw": "ai",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "ai"
    }
   ],
   "2026-12-15": [
    {
     "kw": "00919除息日",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "00919除息日"
    },
    {
     "kw": "正達",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "正達"
    },
    {
     "kw": "中華資安",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "中華資安"
    },
    {
     "kw": "爵士 對 灰狼",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "爵士 vs 灰狼"
    },
    {
     "kw": "雷虎",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "雷虎"
    },
    {
     "kw": "skydive",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "skydive"
    },
    {
     "kw": "獨行俠 對 公鹿",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "獨行俠 vs 公鹿"
    },
    {
     "kw": "grizzlies vs warriors",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "grizzlies vs warriors"
    },
    {
     "kw": "税",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "税"
    },
    {
     "kw": "興富發",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "興富發"
    }
   ],
   "2026-12-14": [
    {
     "kw": "ig",
-    "traffic": "5000+"
+    "traffic": "5000+",
+    "label": "ig"
    },
    {
     "kw": "大巨蛋",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "大巨蛋"
    },
    {
     "kw": "台灣銀行澄清護盤台積電慘賠百億的最新相關新聞與說明",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "台灣銀行澄清護盤台積電慘賠百億"
    },
    {
     "kw": "海鯤號潛艦",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "海鯤號潛艦"
    },
    {
     "kw": "戰爭",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "戰爭"
    },
    {
     "kw": "大胃王",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "大胃王"
    },
    {
     "kw": "欣 興",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "欣興"
    },
    {
     "kw": "五人制棒球",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "五人制棒球"
    },
    {
     "kw": "葉澤山",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "葉澤山"
    },
    {
     "kw": "芝加哥音樂劇",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "芝加哥音樂劇"
    }
   ],
   "2026-12-13": [
    {
     "kw": "騎士 對 勇士",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "騎士 vs 勇士"
    },
    {
     "kw": "玖壹壹",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "玖壹壹"
    },
    {
     "kw": "新聞",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "新聞"
    },
    {
     "kw": "台股大跌引爆高股息etf搶購潮,有哪些投信祭出創新高配息?",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "台股大跌引爆高股息etf搶購潮,有哪些投信祭出創新高配息"
    },
    {
     "kw": "76人 對 魔術",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "76人 vs 魔術"
    },
    {
     "kw": "加藤成亮",
-    "traffic": "1000+"
+    "traffic": "1000+",
+    "label": "加藤成亮"
    },
    {
     "kw": "謝佩芬",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "謝佩芬"
    },
    {
     "kw": "金州勇士",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "金州勇士"
    },
    {
     "kw": "流星",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "流星"
    },
    {
     "kw": "兵工廠 對 伯恩茅斯",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "兵工廠 vs 伯恩茅斯"
    },
    {
     "kw": "911",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "911"
    },
    {
     "kw": "巫師 對 黃蜂",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "巫師 vs 黃蜂"
    },
    {
     "kw": "中和火災",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "中和火災"
    },
    {
     "kw": "臺北捷運",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "臺北捷運"
    },
    {
     "kw": "駐立陶宛台灣代表處",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "駐立陶宛台灣代表處"
    },
    {
     "kw": "副署",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "副署"
    },
    {
     "kw": "大寮紅豆花田季",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "大寮紅豆花田季"
    },
    {
     "kw": "arsenal đấu với bournemouth",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "arsenal đấu với bournemouth"
    },
    {
     "kw": "馬德里競技 對 瓦倫西亞",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "馬德里競技 vs 瓦倫西亞"
    },
    {
     "kw": "館長",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "館長"
    }
   ],
   "2026-12-12": [
    {
     "kw": "選舉無效之訴",
-    "traffic": "5000+"
+    "traffic": "5000+",
+    "label": "選舉無效之訴"
    },
    {
     "kw": "比爾 蓋 茲",
-    "traffic": "5000+"
+    "traffic": "5000+",
+    "label": "比爾蓋茲"
    },
    {
     "kw": "補貼",
-    "traffic": "2000+"
+    "traffic": "2000+",
+    "label": "補貼"
    },
    {
     "kw": "華航明年元旦起停售機上免稅品並轉向電商平台的詳細原因與服務調整",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "華航明年元旦起停售機上免稅品並轉向電商平台的詳細原因與服務調整"
    },
    {
     "kw": "頭 等 艙",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "頭等艙"
    },
    {
     "kw": "經濟 衰退",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "經濟衰退"
    },
    {
     "kw": "黄仁勋",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "黄仁勋"
    },
    {
     "kw": "戰鬥機",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "戰鬥機"
    },
    {
     "kw": "許宇甄",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "許宇甄"
    },
    {
     "kw": "松山文創園區",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "松山文創園區"
    }
   ],
   "2026-12-11": [
    {
     "kw": "76人 對 活塞",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "76人 vs 活塞"
    },
    {
     "kw": "台北天氣",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "台北天氣"
    },
    {
     "kw": "畢書盡",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "畢書盡"
    },
    {
     "kw": "賴浩俊",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "賴浩俊"
    },
    {
     "kw": "全家 五 六 日 買 一 送 一",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "全家五六日買一送一"
    },
    {
     "kw": "台 燿",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "台燿"
    },
    {
     "kw": "大考中心",
-    "traffic": "500+"
+    "traffic": "500+",
+    "label": "大考中心"
    },
    {
     "kw": "熱火 對 騎士",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "熱火 vs 騎士"
    },
    {
     "kw": "ipass一卡通",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "ipass一卡通"
    },
    {
     "kw": "魏辰洋",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "魏辰洋"
    },
    {
     "kw": "颱風",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "颱風"
    },
    {
     "kw": "復仇者聯盟5",
-    "traffic": "200+"
+    "traffic": "200+",
+    "label": "復仇者聯盟5"
    },
    {
     "kw": "買 一 送 一",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "買一送一"
    },
    {
     "kw": "nscale",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "nscale"
    },
    {
     "kw": "憲兵",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "憲兵"
    },
    {
     "kw": "飲食",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "飲食"
    },
    {
     "kw": "预算",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "预算"
    },
    {
     "kw": "超車道",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "超車道"
    },
    {
     "kw": "章若楠",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "章若楠"
    },
    {
     "kw": "tomorrowland",
-    "traffic": "100+"
+    "traffic": "100+",
+    "label": "tomorrowland"
    }
   ]
  }
