@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 02:59",
- "updated_iso": "2026-12-19T02:59+08:00",
+ "updated": "2026-12-19 06:52",
+ "updated_iso": "2026-12-19T06:52+08:00",
  "items": [
   {
    "kw": "明天的天氣",
@@ -53,6 +53,32 @@
    "cat": "",
    "label": "股利",
    "q": "股利"
+  },
+  {
+   "kw": "thời tiết",
+   "traffic": "2000+",
+   "start": "2026-12-19T06:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWbjL2mbc9Mzyp8-2pFBkf88uGog70myU24Zqz2J5CUYj_YWg87b83vx85TKI",
+   "news": [
+    {
+     "t": "Đợt rét buốt ở miền Bắc và miền Trung kéo dài đến khi nào?",
+     "u": "https://www.24h.com.vn/tin-tuc-trong-ngay/dot-ret-buot-o-mien-bac-va-mien-trung-keo-dai-den-khi-nao-c46a1820296.html",
+     "s": "Tin tức 24h"
+    },
+    {
+     "t": "Bản tin thời tiết 19h45 - 18/12/2026: Ngày mai, không khí lạnh mạnh về Bắc Bộ",
+     "u": "https://vtv.vn/the-thao/video/ban-tin-thoi-tiet-19h45-18-12-2026-ngay-mai-khong-khi-lanh-manh-ve-bac-bo-108704564.htm",
+     "s": "VTV.vn"
+    },
+    {
+     "t": "Hà Nội: Trời rét dưới 10°C, học sinh mầm non và tiểu học được nghỉ học",
+     "u": "https://doanhnghiepcuocsong.vn/ha-noi-troi-ret-duoi-10c-hoc-sinh-mam-non-va-tieu-hoc-duoc-nghi-hoc-a289224.html",
+     "s": "Doanh nghiệp Cuộc sống"
+    }
+   ],
+   "cat": "",
+   "label": "thời tiết",
+   "q": "thời tiết"
   },
   {
    "kw": "12月18日大樂透第115000115期及今彩539開獎號碼與派彩結果",
@@ -266,6 +292,34 @@
    "q": "gemini"
   },
   {
+   "kw": "台指期夜盤反彈重返39,000點大關的最新盤勢分析與後續展望",
+   "traffic": "1000+",
+   "start": "2026-12-19T06:10+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "台股漲逾千點後拉回收38437點 台積電收2125元",
+     "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNQndSXzJQanpCcmJrbjNhSXpiRGFCZnJNMEdESlpCZnVmd1ZGdGwtc1lIbUtKWktES1UwLTlSNlROTnNDMUhLZjA5WFFiT3haYnNyWUJmYzZUcWxWaFR0WDRKM0NpZy1WR1hHaWswOElzanZtZVR3Xy1fNFg4SkFMdTJVbnM3X1dxNmxPOWp0bUhBYXRLdGJQNlBTcTY1bFMzeWJnbjlpcEhMc1ZOVDVkZEQ2Tm5ncWhOd1hkM0VGYzIyc3lXbE9nNS1fZkJ3YWJueHR3RWJzeG41UENNY2NvUFJuUnF1VnZzQjlncU1MNnJPaWtYR01JVGRpVUJ2Wmw2VUdOZEgzOVdFc2VpbUd4dllrZXZKRDVOZTR5bERCd0s?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "12月17日盤前／川習釋善意點燃 AI 晶片買盤 費半勁揚 台股跌深反彈",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mYTBMalZiLUZSaUZTMllsdHZBUVF2V1ZwSTdzeHhZMUJrQlFlcmlwdEZYcGpHSTJTS0ZDdTMxa0FISGJmNnM0QXZBdTZrM2l2ZUFNeTduTlZaQdIBX0FVX3lxTE40QTZRSE9wb0RpM3A0ZFBXc1pFMzY2NUt4TmhQQTRkekFrTmtzUm5PS2Z4WG1TNFlpaFllNFB2VHdaaWw2dkVxOVZaQzlHRm5BalUtcWtrR1M3ZWlkdW5B?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "📊 2026-12-18 台股社群輿情海巡日報｜理柴知道:法說最速報! - 方格子",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHelVUMjNWTVo3Q1RiMGFsRVF2QXdqU3BrVGd5QldsODV5aGJBZS1qamc0VmdGMHhyVW1wTndmbEFzbElqOEt0RGNZU29sZ1hDM2NoaE1GQmJNdUs3SVHSAWNBVV95cUxQT1JLTG0tSFR6dHczMU83UTlWZTRDV3hOV2g4RzUzd1ZSeUNORlpqOWlWOUN0VWctdWlXMVdweWQ1TkxkSVVjODdIcVZfS0ZXSGNHZmxSZnBzQ3BhS2hQZ1dKSGc?oc=5",
+     "s": "vocus"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "台股漲逾千點後拉回收38437點 台積電收2125元",
+   "q": "台股漲逾千點後拉回收38437點 台積電收2125元",
+   "nt": "2026-12-19T06:52+08:00"
+  },
+  {
    "kw": "weather tomorrow",
    "traffic": "1000+",
    "start": "2026-12-18T20:40+08:00",
@@ -343,6 +397,58 @@
    "cat": "sports",
    "label": "76人 vs 獨行俠",
    "q": "76人 vs 獨行俠"
+  },
+  {
+   "kw": "สภาพอากาศ",
+   "traffic": "500+",
+   "start": "2026-12-19T06:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS59EbMmNhFTQ4wfDA8ksQf_VKBVSlAxjXLQiRI1crN24h83rAKPEkiExTPsW0",
+   "news": [
+    {
+     "t": "กรมอุตุ เตือนฉบับ 4 อากาศหนาวเย็นบริเวณประเทศไทยตอนบน ไทยอุณหภูมิลดฮวบ 4-6 องศา วันที่ 20-24 ธ.ค.69",
+     "u": "https://today.line.me/th/v3/article/Op3XleE",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "ปภ.ประสานภาคเหนือ อีสาน และกลาง รับมืออากาศเย็นลงและลมแรง 20–24 ธ.ค.นี้ ส่วนภาคกลางและใต้ เฝ้าระวังคลื่นลมแรง",
+     "u": "https://thainews.prd.go.th/thainews/news/view/2560984/?bid=1",
+     "s": "NBT CONNEXT"
+    },
+    {
+     "t": "20-24 ธ.ค. ปภ.เตือนอากาศเย็นลง-ลมแรง ภาคกลาง-ใต้ระวังคลื่นลมแรง",
+     "u": "https://www.tnnthailand.com/earth/255374/",
+     "s": "TNN"
+    }
+   ],
+   "cat": "",
+   "label": "สภาพอากาศ",
+   "q": "สภาพอากาศ"
+  },
+  {
+   "kw": "盟立股價",
+   "traffic": "500+",
+   "start": "2026-12-19T05:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-BgwdS1Y_0i6q7JRiomtZhwkfdSjagvd9vZtJbU8bQ_H3r_eeegpJaF6tgTc",
+   "news": [
+    {
+     "t": "盟立 兩檔閃金光",
+     "u": "https://udn.com/news/story/7255/9949282",
+     "s": "UDN"
+    },
+    {
+     "t": "機器人集體暴動！和椿、盟立領軍5檔漲停 新代直衝1665元",
+     "u": "https://news.wearn.com/c2170448.html",
+     "s": "聚財網"
+    },
+    {
+     "t": "盟立擴半導體設備產能，機器人整機2027導入",
+     "u": "https://www.ttv.com.tw/finance/view/1220261709424A6BFA4C4C754F7D826EDEFD47D24CD74CE8/587",
+     "s": "台視全球資訊網"
+    }
+   ],
+   "cat": "",
+   "label": "盟立股價",
+   "q": "盟立股價"
   },
   {
    "kw": "全炫茂",
@@ -505,6 +611,111 @@
    "nt": "2026-12-18T08:45+08:00"
   },
   {
+   "kw": "天气",
+   "traffic": "200+",
+   "start": "2026-12-19T06:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgv5nxPXMUd_KBcqQttx4odE0ZC54H4r0MjzHyE1G843vtM7RrRndcCAXrPoc",
+   "news": [
+    {
+     "t": "超級厄爾尼諾明年恐再現高峰 影響全球天氣",
+     "u": "https://www.epochtimes.com/gb/26/12/18/n14909840.htm",
+     "s": "大紀元"
+    },
+    {
+     "t": "解读｜ 赤道上的“蝴蝶”：一场破纪录厄尔尼诺将如何改写我们未来一年的生活",
+     "u": "https://theinitium.com/20261216-international-how-will-super-el-nino-define-2027-zh-hans/",
+     "s": "端傳媒Initium Media"
+    },
+    {
+     "t": "从“集中供热”到雨雪冰冻 南方缘何冷暖急转",
+     "u": "https://science.caixin.com/2026-12-17/102516507.html",
+     "s": "财新"
+    }
+   ],
+   "cat": "",
+   "label": "天气",
+   "q": "天气"
+  },
+  {
+   "kw": "台指期貨夜盤",
+   "traffic": "200+",
+   "start": "2026-12-19T06:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "12月18日期交所夜盤行情",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTm1IcTZpNEs5cTNGQUhTdk9vdnlYU2xPRkI2WkhqUVhQRUNTYy05LVVNTlNzTVc0dktWS0FuazZicWRrYjV2YmNpdG00U0NCdjFaMjBnaFhWTTTSAWBBVV95cUxPcmJRZzJHcm1oTklVT0Z3TDJhZFBWbGJEcktNX1hFU01vai1mbXpHb1dDQnJtSnh2VDQyMHR5ejBQYlE2dk81Nlhsa0pLeGxsXy1renhybkw1ZXBFQkJPVkw?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "期貨最新報價12／18期交所夜盤行情- 證券",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fY1padzhxYU12cnBTZmtSVjVjWExfejhFNFBzUk9iZXJTNXBhajZncmd5R0o2YzZibUJkeFh5b090MFBGbzZsbEJiVk9nbUJhaDNIS3d2cjlsRXdkRDVj?oc=5",
+     "s": "工商時報"
+    },
+    {
+     "t": "【即時新聞】台積電夜盤暴漲87元，推升台指期衝破4萬點大關還能追？",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZy1vR3lXVGFuQktYR1hmc0Z4TUJUaVlZWjVDLXJVbnNnQWdWOUJkYU1Samc0WWdIQVY3RXZlZjZDMVhfU2FJUjNVeWVOdW8zZk9udkY0aFJEZTFnWlhZOWVxdVpUN2ExZkVzbFcwcHFGQzl5SFpWOFZqbUVSMmJPWW5zMFM3RnZLal9mbXBJckVNRFRoa21PZTV3ZWNDVS1PMFRvMkEyVjY2dVR0VDlEb1Mzc3ZUcHRINGRab0xxSHE2U3VsckVyWDRpWk0xSGxZbnc?oc=5",
+     "s": "CMoney投資網誌"
+    }
+   ],
+   "cat": "",
+   "label": "台指期貨夜盤",
+   "q": "台指期貨夜盤",
+   "nt": "2026-12-19T06:52+08:00"
+  },
+  {
+   "kw": "標普500指數",
+   "traffic": "200+",
+   "start": "2026-12-19T06:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-RSLvxBMy-DG_yyO2III74cGeWfMXYHi2KuB8rvcyaTifLP43y3auzci9yMA",
+   "news": [
+    {
+     "t": "標普500衝刺8600點 華爾街大行看好2027年底漲25%",
+     "u": "https://tw.stock.yahoo.com/news/%E6%A8%99%E6%99%AE500%E8%A1%9D%E5%88%BA8600%E9%BB%9E-%E8%8F%AF%E7%88%BE%E8%A1%97%E5%A4%A7%E8%A1%8C%E7%9C%8B%E5%A5%BD2027%E5%B9%B4%E5%BA%95%E6%BC%B225-203144751.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "華爾街看好美股走勢 標普500指數2027年目標價差逾千點",
+     "u": "https://news.pchome.com.tw/finance/sunmedia/20261218/index-79755567368891329003.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "AI支出與升息隱憂夾擊 瑞銀下修標普500目標價 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/WBOnLXJ",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "",
+   "label": "標普500指數",
+   "q": "標普500指數"
+  },
+  {
+   "kw": "那斯達克綜合指數",
+   "traffic": "200+",
+   "start": "2026-12-19T06:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBQwgn60iaEbHPIEdqiDJpi-_PFFdCZlOiw6w9bMEeCHEMnxKp_E5MggJ8_dM",
+   "news": [
+    {
+     "t": "美股開盤／「三巫日」降臨！費半挫2％、美光重殺逾8％ 台指期夜盤漲逾500點再攻3萬9",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4-%E4%B8%89%E5%B7%AB%E6%97%A5-%E9%99%8D%E8%87%A8-%E8%B2%BB%E5%8D%8A%E6%8C%AB2-%E7%BE%8E%E5%85%89%E9%87%8D%E6%AE%BA%E9%80%BE8-144400121.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美光示警記憶體三陰影籠罩台廠戒備| 股市要聞| 股市",
+     "u": "https://udn.com/news/story/7251/9949473",
+     "s": "UDN"
+    },
+    {
+     "t": "美光明年HBM賣光了！股價為何還跌？華爾街盯上2028年",
+     "u": "https://news.cnyes.com/news/id/6698709",
+     "s": "鉅亨網"
+    }
+   ],
+   "cat": "",
+   "label": "那斯達克綜合指數",
+   "q": "那斯達克綜合指數"
+  },
+  {
    "kw": "沙丘3",
    "traffic": "200+",
    "start": "2026-12-19T01:30+08:00",
@@ -581,222 +792,30 @@
    "cat": "",
    "label": "x戰警",
    "q": "x戰警"
-  },
-  {
-   "kw": "劉德華",
-   "traffic": "200+",
-   "start": "2026-12-18T23:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSUNpE7TeL68RhZXdoHyLm_1_FyjWW1VOLJKTXx_guOPo52rS3UktAvZ4PXKE",
-   "news": [
-    {
-     "t": "劉德華紅館拜神儀式朱麗蒨穿情侶裝放閃 退居牆邊守候太太超體貼",
-     "u": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423406/%E5%8A%89%E5%BE%B7%E8%8F%AF%E7%B4%85%E9%A4%A8%E6%8B%9C%E7%A5%9E%E5%84%80%E5%BC%8F%E6%9C%B1%E9%BA%97%E8%92%A8%E7%A9%BF%E6%83%85%E4%BE%B6%E8%A3%9D%E6%94%BE%E9%96%83-%E9%80%80%E5%B1%85%E7%89%86%E9%82%8A%E5%AE%88%E5%80%99%E5%A4%AA%E5%A4%AA%E8%B6%85%E9%AB%94%E8%B2%BC",
-     "s": "香港01"
-    },
-    {
-     "t": "劉德華香港紅館20場跨年開唱！鄭秀文驚喜現身合唱《獨自去偷歡》！",
-     "u": "https://www.juksy.com/article/158971",
-     "s": "JUKSY 街星"
-    },
-    {
-     "t": "劉德華、朱麗蒨罕見合體放閃！相伴近40年依舊甜蜜 天王寵妻舉動全被拍",
-     "u": "https://tw.news.yahoo.com/%E5%8A%89%E5%BE%B7%E8%8F%AF-%E6%9C%B1%E9%BA%97%E8%92%A8%E7%BD%95%E8%A6%8B%E5%90%88%E9%AB%94%E6%94%BE%E9%96%83-%E7%9B%B8%E4%BC%B4%E8%BF%9140%E5%B9%B4%E4%BE%9D%E8%88%8A%E7%94%9C%E8%9C%9C-%E5%A4%A9%E7%8E%8B%E5%AF%B5%E5%A6%BB%E8%88%89%E5%8B%95%E5%85%A8%E8%A2%AB%E6%8B%8D-080700955.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "劉德華",
-   "q": "劉德華"
-  },
-  {
-   "kw": "國民quiz",
-   "traffic": "200+",
-   "start": "2026-12-18T21:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkHmy-ijRghvGLIcgP-2Z1qMgckrA1lS5IjtOQTAvQDt13tlXn2dfgb5mFQk8",
-   "news": [
-    {
-     "t": "Netflix日劇《國民Quiz》12/17上線！山田孝之化身主持人KK，8000臨演撐起狂熱現場！",
-     "u": "https://www.juksy.com/article/158956",
-     "s": "JUKSY 街星"
-    },
-    {
-     "t": "Netflix 反烏托邦日劇《國民Quiz》全球上線：贏了實現任何願望，輸了直接送去強制勞動！",
-     "u": "https://woman.udn.com/woman/story/123164/9944981",
-     "s": "udn 女子漾"
-    },
-    {
-     "t": "突破道德底線的終極問答《國民 Quiz》見證平凡人在絕境中的覺醒反擊",
-     "u": "https://livio.com.tw/267676/",
-     "s": "Livio生活網"
-    }
-   ],
-   "cat": "",
-   "label": "國民quiz",
-   "q": "國民quiz"
-  },
-  {
-   "kw": "川普與習近平在g20峰會後共進晚餐,並談及售中非頂規晶片、ai安全護欄與伊朗局勢的最新消息是什麼?",
-   "traffic": "200+",
-   "start": "2026-12-18T21:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "〈陸股盤後〉美國願售中國非頂規晶片 三大指數漲跌互見",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyMG4yVFZqYVlvYU9GaE1Mbk4wTnAzZHRTV1RrZnV3UlRWamhIRmp4cTM4MlBZbmFpM19yZDZKRXE2OWdJQnJiVGs4RE1QQnM?oc=5",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "〈陸股盤後〉美國願售中國非頂規晶片 三大指數漲跌互見",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DTGR1Uk9BX1daMjJPS2kycFNkVi1QcWtIR0RXSGFZemYtLTljZmcxTzl4amYwRHdUbEJrNUhqRG9RMGZBb0pfYmwzT0NjYXBJbk1BYmViVmxMWDgtN2pjaThEM0w?oc=5",
-     "s": "TradingView"
-    },
-    {
-     "t": "川普曝川習晚宴內幕！美願售中國非頂規晶片 習近平相當敬重黃仁勳",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QUENfSEtlN1VDMmxOTDE0MlJPMGpvTklMTU16cjB6NjdkWmFxR1kwVGVjc3RaQjBEaVYzREtPY3l3VXl0N3ZIN3RLRko4X1E?oc=5",
-     "s": "鉅亨網"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "〈陸股盤後〉美國願售中國非頂規晶片 三大指數漲跌互見",
-   "q": "〈陸股盤後〉美國願售中國非頂規晶片 三大指數漲跌互見",
-   "nt": "2026-12-18T21:59+08:00"
-  },
-  {
-   "kw": "中信 兄弟",
-   "traffic": "200+",
-   "start": "2026-12-18T14:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR9m0s5ru0VoNiUospIRzA1y_jrT4kt8BjS400l6vLX14Q67wYCCW_LpNvN9Y",
-   "news": [
-    {
-     "t": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利",
-     "u": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E5%85%84%E5%BC%9F-%E7%BE%85%E6%88%88%E8%88%87%E5%8B%9D%E9%A8%8E%E5%A3%AB%E6%9C%89%E6%A9%9F%E6%9C%83%E5%9B%9E%E6%AD%B8-%E9%9B%99%E6%96%B9%E6%BA%9D%E9%80%9A%E5%BE%88%E9%A0%86%E5%88%A9-041315270.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利| TSNA",
-     "u": "https://today.line.me/tw/v3/article/QwkEBQV",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利",
-     "u": "https://life.tw/article/%E4%B8%AD%E4%BF%A1%E5%85%84%E5%BC%9F-%E7%BE%85%E6%88%88%E8%88%87%E5%8B%9D%E9%A8%8E%E5%A3%AB%E6%9C%89%E6%A9%9F%E6%9C%83%E5%9B%9E%E6%AD%B8-%E9%9B%99%E6%96%B9%E6%BA%9D%E9%80%9A%E5%BE%88%E9%A0%86%E5%88%A9-3271209",
-     "s": "LIFE 生活網"
-    }
-   ],
-   "cat": "",
-   "label": "中信兄弟",
-   "q": "中信兄弟"
-  },
-  {
-   "kw": "2317",
-   "traffic": "200+",
-   "start": "2026-12-18T14:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "鴻海（2317）旗下鴻佰傳輝達晶片失竊，營運與出口管制有何影響？",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1cUo5T2w3cW0yMjNJLUpfYUxhclduNUtxdTA2RjFpNGNFUHpOb1NMWUk5LVNsRnFJZ2VESUc2dW1VQ1Y5a045MVZGMENyVXpDd3pMVmpPSl9Sb1ZOdVJxSndXUDJlUQ?oc=5",
-     "s": "口袋證券"
-    },
-    {
-     "t": "2317 鴻海 - 台揚下市「最後交易日小漲」！ 5萬股民不怕變廢紙、不離不棄- 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUV0NKVVJxbUp5QS1WdXdBNDZFRG9SSWZkTjZocTI5c1ZUWmVHRHN5TDRqSTA3eGdHVmJmeER4M0RhTUM4NGJjVHp5Vzl3M2tkbFpGOXR5Qzc?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "【即時新聞】鴻海無懼旗下鴻佰晶片盜賣事件干擾，股價盤中最高攻上221元！",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnVxNTdxNmphbC1ZV3plVzg5bXFnTGY2WkRlbG9OQnVoU3dSWDZQT2Y3eWd5cEtWcHJKREVQZXRkWERMenE2Uk1VbXI4Q3hienUtb19MRTVNMjR5QURkTU5hbjB4UU5qUXFlYTl4Y3p4Q0VEdWhYWmU2d0s1V1hSQWMyNVdRaWJaSTZLOXA2V2M?oc=5",
-     "s": "CMoney投資網誌"
-    }
-   ],
-   "cat": "stock",
-   "label": "鴻海 2317",
-   "q": "2317",
-   "nt": "2026-12-18T14:44+08:00"
-  },
-  {
-   "kw": "高盛",
-   "traffic": "200+",
-   "start": "2026-12-18T14:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqEtwFdlY3PpODrn58Tuq2nJ4Iw9VzUUQuastECFeiUz5dKKI9f7qhFy7fjbA",
-   "news": [
-    {
-     "t": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-     "u": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%9C%8B%E8%B7%8C%E9%81%B8%E6%93%87%E6%AC%8A-%E4%B8%8D%E9%9D%88%E4%BA%86-%E9%AB%98%E7%9B%9B%E8%AD%A6%E5%91%8A-%E9%80%9A%E8%86%A8%E6%9C%AA%E6%98%8E%E9%A1%AF%E9%99%8D%E6%BA%AB%E5%89%8D-fed%E9%9B%A3%E9%99%8D%E6%81%AF%E6%92%90%E7%BE%8E%E8%82%A1-032004750.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "聯準會主席表態不在意股市華爾街「聯準會賣權」預期破滅- 財經新聞",
-     "u": "https://news.pchome.com.tw/finance/sunmedia/20261217/index-79747782486774329003.html",
-     "s": "PChome Online 新聞"
-    },
-    {
-     "t": "聯準會還會托底嗎？歷史給了兩個答案：2027年看四個信號",
-     "u": "https://news.cnyes.com/news/id/6695878",
-     "s": "鉅亨網"
-    }
-   ],
-   "cat": "",
-   "label": "高盛",
-   "q": "高盛"
-  },
-  {
-   "kw": "溜馬 對 拓荒者",
-   "traffic": "200+",
-   "start": "2026-12-18T07:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "NBA運彩分析》進攻單調的拓荒者戰進攻強勢的溜馬 溜馬能繼續連勝？",
-     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5OeUdhMk0yWm4zZl80SkNFZER5SzY1N2RPekZMb0ZGX1laSnRrQ2dKcVhXV050dGllNHc2REF3Q0xnSlh1bkE?oc=5",
-     "s": "TSNA體育新聞團隊"
-    },
-    {
-     "t": "西亞卡姆23分鐘砍14分 溜馬129-106大勝勇士",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtTFFVejJhbGdpdzZUX1hnTU1mejh2RlRUVkNKdDB5bVNaVWM2MHBBNzdjWGZ0RTZFN2ZOTFBFdng2VGZMTkhFZFVsa053MlNNYmc?oc=5",
-     "s": "懂球帝"
-    },
-    {
-     "t": "台灣運彩AI分析》美國職籃費城76人vs達拉斯獨行俠 AI預測：76人主場很硬，他們能拿下勝利",
-     "u": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOVGpQMHZVYS1yQzd0dlVLa0h0ME5pbzdjTDZZdTRZaWFtUTRRb3NIdGlOS2RMUUdRNlJuOV9LOGNhbFB5ZlhRUVVmTWFXaUNENHRLLVo2ZjdKVmxyOEdLck5sTjRzdXhWUmQwU2JSVlhCZlBOMEs0M19MVzhyOGRBWW92Z0JRZTBuaUVNZUhObEVWVUNudHo2cUhLZWlFY2p6dklNWFY4Sm9lRzlNY2Y3QTlyR1VVTktqUWc3M29ib0Q4bmJmdllvbGVVdG9jenZwdDVJcmFNM0NlVS1rUTNIU3pkMWZMSktBdUJad2Z4a0t5RHQwbUo1Q1dsdXhzTUVRbUZjWU5wZXFLVXE3aDZocGpPQ1pTUkx0UmlCZnBuMDJKdUJVa292MkNoUFkzaXhkN0xpSEVEZDJTN0llMjlXdmJGQ211eGpnNDgxX0pGYzY2c09JSElJZlUwWWRxdWtjQmg5R0trVENOS1ZRaVI1TkF1RWExZlNWNkZWeERVMGgwMnhyako4RzNhRFdPV2ZZQzJsNHBZYlcyb1k0UFliM3RUN2hvMzVUdkpvZ2Zad1VuOHZKcEFUT2oxYXlOVWpYZkZETGZQV0tONVpmWUZiRl9vN3dsWGhqekZqMjh4YzJxY0tyTElPWHFKN244dFIyVzUtb242N3BMQ0E?oc=5",
-     "s": "Yahoo運動"
-    }
-   ],
-   "cat": "sports",
-   "label": "溜馬 vs 拓荒者",
-   "q": "溜馬 vs 拓荒者",
-   "nt": "2026-12-18T08:45+08:00"
-  },
-  {
-   "kw": "檢察官",
-   "traffic": "200+",
-   "start": "2026-12-18T07:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrF7UMBLup7nkYbAEM2oe6Z8M0MZH9MjnSwiZRdCg6383JV7jGbf0D5xQ1hxg",
-   "news": [
-    {
-     "t": "3檢察官接受業者飲酒、招待燒進國會 法務部長說話了",
-     "u": "https://udn.com/news/story/7321/9945862",
-     "s": "UDN"
-    },
-    {
-     "t": "3檢察官疑接受三顧公司招待 法務部長：分案調查、絕不護短",
-     "u": "https://news.ltn.com.tw/news/society/breakingnews/5675633",
-     "s": "自由時報"
-    },
-    {
-     "t": "3檢察官遭爆接受業者三顧招待 法務部長鄭銘謙：查有違規絕不護短",
-     "u": "https://tw.news.yahoo.com/3%E6%AA%A2%E5%AF%9F%E5%AE%98%E9%81%AD%E7%88%86%E6%8E%A5%E5%8F%97%E6%A5%AD%E8%80%85%E4%B8%89%E9%A1%A7%E6%8B%9B%E5%BE%85-%E6%B3%95%E5%8B%99%E9%83%A8%E9%95%B7%E9%84%AD%E9%8A%98%E8%AC%99-%E6%9F%A5%E6%9C%89%E9%81%95%E8%A6%8F%E7%B5%95%E4%B8%8D%E8%AD%B7%E7%9F%AD-070750372.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "檢察官",
-   "q": "檢察官"
   }
  ],
  "history": {
   "2026-12-19": [
+   {
+    "kw": "thời tiết",
+    "label": "thời tiết",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "台指期夜盤反彈重返39,000點大關的最新盤勢分析與後續展望",
+    "label": "台股漲逾千點後拉回收38437點 台積電收2125元",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "สภาพอากาศ",
+    "label": "สภาพอากาศ",
+    "traffic": "500+"
+   },
+   {
+    "kw": "盟立股價",
+    "label": "盟立股價",
+    "traffic": "500+"
+   },
    {
     "kw": "沙丘3",
     "label": "沙丘3",
@@ -805,6 +824,26 @@
    {
     "kw": "gemini helium",
     "label": "gemini helium",
+    "traffic": "200+"
+   },
+   {
+    "kw": "天气",
+    "label": "天气",
+    "traffic": "200+"
+   },
+   {
+    "kw": "台指期貨夜盤",
+    "label": "台指期貨夜盤",
+    "traffic": "200+"
+   },
+   {
+    "kw": "標普500指數",
+    "label": "標普500指數",
+    "traffic": "200+"
+   },
+   {
+    "kw": "那斯達克綜合指數",
+    "label": "那斯達克綜合指數",
     "traffic": "200+"
    }
   ],
