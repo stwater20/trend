@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 04:37",
- "updated_iso": "2026-12-18T04:37+08:00",
+ "updated": "2026-12-18 08:45",
+ "updated_iso": "2026-12-18T08:45+08:00",
  "items": [
   {
    "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
@@ -28,6 +28,32 @@
    "ask": 1,
    "label": "賴清德演說被2少校訕笑打斷 府：重視紀律",
    "q": "賴清德演說被2少校訕笑打斷 府：重視紀律"
+  },
+  {
+   "kw": "gemini",
+   "traffic": "2000+",
+   "start": "2026-12-18T07:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQfZwQ1ODPVU2fX29F11v4IXZVxhFm-07Rchn_9bGkAjDiuRPpE49CvyA_rAY",
+   "news": [
+    {
+     "t": "Advancing frontier cyber defense with Gemini Titanium",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "s": "blog.google"
+    },
+    {
+     "t": "Gemini Titanium: Frontier AI for Penetration Testing",
+     "u": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+     "s": "wiz.io"
+    },
+    {
+     "t": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+     "u": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+     "s": "The New Stack"
+    }
+   ],
+   "cat": "",
+   "label": "gemini",
+   "q": "gemini"
   },
   {
    "kw": "盧特尼克",
@@ -82,6 +108,32 @@
    "q": "茲卡病毒"
   },
   {
+   "kw": "76人 對 獨行俠",
+   "traffic": "1000+",
+   "start": "2026-12-18T07:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6lOlXPamDBEyZm6lfSzZH0138TsEtCrB9Znfvy4NP-yWz1X6m5284r3aIA6w",
+   "news": [
+    {
+     "t": "台灣運彩AI分析》美國職籃費城76人vs達拉斯獨行俠 AI預測：76人主場很硬，他們能拿下勝利",
+     "u": "https://tw.sports.yahoo.com/news/%E5%8F%B0%E7%81%A3%E9%81%8B%E5%BD%A9ai%E5%88%86%E6%9E%90-%E7%BE%8E%E5%9C%8B%E8%81%B7%E7%B1%83%E8%B2%BB%E5%9F%8E76%E4%BA%BAvs%E9%81%94%E6%8B%89%E6%96%AF%E7%8D%A8%E8%A1%8C%E4%BF%A0-ai%E9%A0%90%E6%B8%AC-76%E4%BA%BA%E4%B8%BB%E5%A0%B4%E5%BE%88%E7%A1%AC-%E4%BB%96%E5%80%91%E8%83%BD%E6%8B%BF%E4%B8%8B%E5%8B%9D%E5%88%A9-094216556.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "七六人力拚終結惡夢4連敗 今日賽事預告與轉播",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5676343",
+     "s": "自由體育"
+    },
+    {
+     "t": "NBA 12/18賽程》76人布朗復出迎戰弗拉格 約基奇率金塊戰老鷹 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6901704",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "sports",
+   "label": "76人 vs 獨行俠",
+   "q": "76人 vs 獨行俠"
+  },
+  {
    "kw": "美光科技",
    "traffic": "1000+",
    "start": "2026-12-17T14:50+08:00",
@@ -106,6 +158,87 @@
    "cat": "",
    "label": "美光科技",
    "q": "美光科技"
+  },
+  {
+   "kw": "京元電子",
+   "traffic": "500+",
+   "start": "2026-12-18T08:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "京元電子(2449) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwak1hVmtzeU1NdlB2UlB2S09uZ0xOT0VBdWNseklkcjM4MHVlc0VOa0ZYQ1ZCdV93UTJVZzlJV2RoaVFySEdJT2VkWUQ1RG81UWYw?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "京元電子深耕環境永續 榮獲苗栗縣環保局四項殊榮",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mamtkdC0ydHN3VmFVUU42QlRVNjdnM1huRUhIRlhzT29JUkVlNnRjTklkOTJQYjlfRDJ5MEgxMkllUDBTelEtT2hJMXdxeGhNR1FnWmk4dkJ2Z9IBX0FVX3lxTE5uamswUDlWd2NnZWJkeE1id1VZVVg0UGoyYlhTdkpHUS1JbW9zRDJIaHk5UnZaX1BoSnBfVGNSVVVaTTFWT2ZKSjZYcW5MakFXUjQyMVdnNXlZcURmc180?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "京元電子綠色採購、友善營建實踐永續獲苗縣4獎表揚| 地方",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ydkRsQzVVLUV6RmxOWWlRZmZBQzI0N3drNEVOSm91M1BXSmRDamtJNkFWR1lQVDBiR0NxUUxsSWtWR2xrMG9sYXRVOXhqSGt2V3dGUGtDNTFlQURCVm5N?oc=5",
+     "s": "中央社 CNA"
+    }
+   ],
+   "cat": "stock",
+   "label": "京元電子",
+   "q": "京元電子",
+   "nt": "2026-12-18T08:45+08:00"
+  },
+  {
+   "kw": "空氣品質",
+   "traffic": "500+",
+   "start": "2026-12-18T07:30+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "泰國空氣品質",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nZ1hkNEk0aG1zS0U2UEkxMHpwWmw5eTlEUDZFd05vNkNQUHRMUFpaOS1JcVJtM3ROLUdmTERqcXpjTVpoTFpLRFY2N2JnYW9vYlE3U3V6ZlI?oc=5",
+     "s": "IQAir"
+    },
+    {
+     "t": "花蓮縣光復鄉-(細)懸浮微粒監測資料",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDhWdXF4Q2VrWndGalJwbUVqVHZndldGcXhTc2tHaHJSdWV6aEZKZGRsWWtWbVhHTmZQR2JiV3I1dnctcWplVWxSVjY1dHVwbXhhM1VpVlNMQkdxLUlWWnN0OUpZYlpwQ3BRWk5nMkR5R1VRM05Ld0dvd1c3bk5STkpzN0NIdVdqcVE4YnBKWjY?oc=5",
+     "s": "空氣品質監測網"
+    },
+    {
+     "t": "花蓮表揚空品淨化區認養績優單位 7單位獲獎守護綠色家園",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSUVXNko2TGgwb0g0c0t6enhFX3F3dWVWRVVPWDc1dnJjU0RKXzZwRXZ2RHh6TzhWZXN6LTc5WHhFVXgxYV82amJ6Y25EX1VRN1ZZdGtJY2VoMzZGWFB1VUFqMzZNZTE5WWZuakxocnQ2RHlIdXYtSU9Rd21BUTdqWURjQzQ1cmJfc0ow?oc=5",
+     "s": "花蓮環境保護局"
+    }
+   ],
+   "cat": "",
+   "label": "空氣品質",
+   "q": "空氣品質",
+   "nt": "2026-12-18T08:45+08:00"
+  },
+  {
+   "kw": "分析師",
+   "traffic": "500+",
+   "start": "2026-12-18T07:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "別急著賣股票！分析師急喊：昨天砍的都在「阿呆谷」 背後原因曝光",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyc1NiWkxzT0dGWGRvQ1l0UDVuS2ZKQjhQSjlYcDI3ZGNvN2l5dVZGZDhxbVZGTzJmTURlQmZxMDl1RVVaV0JwaXZJMA?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "韓國三星電子、SK海力士明年恐見頂 分析師：「復甦可能要花30年」",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mbGhESEFzcFV2b2RPbjdYa3JLSDQ5OXQzczFYVDZOTnBDWl9yaU5jYk4xVko4OFRBcXdOT2lsUENuTHJfQ09BaVpNX3ppd1UyNW03X1l4eXN0SEYzMy0tTm1oQlgwcHo3NmcwSmZ6a2pQVThEOVlLRUdR?oc=5",
+     "s": "BigGo 財經"
+    },
+    {
+     "t": "鴿派升息…分析師：台股衝擊有限 房仲業：影響首購族",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rOUN1MFpsRGF6YmpQQlBhZ09sVmVaSmdRTms5dHlpZUZxZFp3TVNVT2x2V3Q0M2JnV2xoNE50em1EcWNIRUo1SF9vcU5TalZm0gFWQVVfeXFMT3VxRFZJQjFKZGFxdzR6ajhFTnVhb1dvV2ZWMzhoTmJTZ3pPeFkzWDBGaHNudVlnQno1cklfdkgwV0VwOXppLV92Z1dnZDg4V3UtWi1yV0E?oc=5",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "label": "分析師",
+   "q": "分析師",
+   "nt": "2026-12-18T08:45+08:00"
   },
   {
    "kw": "美光",
@@ -269,30 +402,57 @@
    "q": "肯德基紙包雞買一送一"
   },
   {
-   "kw": "蔡依林 演唱 會",
-   "traffic": "500+",
-   "start": "2026-12-17T08:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgnftAaFJTRiwkeXha100TkFUun5ik5KV8vC919OY2sfBK3gQkOkUDBMr7Dh4",
+   "kw": "溜馬 對 拓荒者",
+   "traffic": "200+",
+   "start": "2026-12-18T07:40+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "蔡依林大巨蛋搶票爆災情！遠大售票道歉了：補償方案、付款期限全說了",
-     "u": "https://stars.udn.com/star/story/10092/9944603",
-     "s": "噓！星聞"
+     "t": "NBA運彩分析》進攻單調的拓荒者戰進攻強勢的溜馬 溜馬能繼續連勝？",
+     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5OeUdhMk0yWm4zZl80SkNFZER5SzY1N2RPekZMb0ZGX1laSnRrQ2dKcVhXV050dGllNHc2REF3Q0xnSlh1bkE?oc=5",
+     "s": "TSNA體育新聞團隊"
     },
     {
-     "t": "蔡依林24萬張票才秒殺！被爆付款異常 售票系統道歉了",
-     "u": "https://news.tvbs.com.tw/entertainment/music/4066360",
-     "s": "TVBS新聞"
+     "t": "西亞卡姆23分鐘砍14分 溜馬129-106大勝勇士",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtTFFVejJhbGdpdzZUX1hnTU1mejh2RlRUVkNKdDB5bVNaVWM2MHBBNzdjWGZ0RTZFN2ZOTFBFdng2VGZMTkhFZFVsa053MlNNYmc?oc=5",
+     "s": "懂球帝"
     },
     {
-     "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
-     "u": "https://n.yam.com/Article/20261214224140",
-     "s": "蕃新聞"
+     "t": "台灣運彩AI分析》美國職籃費城76人vs達拉斯獨行俠 AI預測：76人主場很硬，他們能拿下勝利",
+     "u": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOVGpQMHZVYS1yQzd0dlVLa0h0ME5pbzdjTDZZdTRZaWFtUTRRb3NIdGlOS2RMUUdRNlJuOV9LOGNhbFB5ZlhRUVVmTWFXaUNENHRLLVo2ZjdKVmxyOEdLck5sTjRzdXhWUmQwU2JSVlhCZlBOMEs0M19MVzhyOGRBWW92Z0JRZTBuaUVNZUhObEVWVUNudHo2cUhLZWlFY2p6dklNWFY4Sm9lRzlNY2Y3QTlyR1VVTktqUWc3M29ib0Q4bmJmdllvbGVVdG9jenZwdDVJcmFNM0NlVS1rUTNIU3pkMWZMSktBdUJad2Z4a0t5RHQwbUo1Q1dsdXhzTUVRbUZjWU5wZXFLVXE3aDZocGpPQ1pTUkx0UmlCZnBuMDJKdUJVa292MkNoUFkzaXhkN0xpSEVEZDJTN0llMjlXdmJGQ211eGpnNDgxX0pGYzY2c09JSElJZlUwWWRxdWtjQmg5R0trVENOS1ZRaVI1TkF1RWExZlNWNkZWeERVMGgwMnhyako4RzNhRFdPV2ZZQzJsNHBZYlcyb1k0UFliM3RUN2hvMzVUdkpvZ2Zad1VuOHZKcEFUT2oxYXlOVWpYZkZETGZQV0tONVpmWUZiRl9vN3dsWGhqekZqMjh4YzJxY0tyTElPWHFKN244dFIyVzUtb242N3BMQ0E?oc=5",
+     "s": "Yahoo運動"
+    }
+   ],
+   "cat": "sports",
+   "label": "溜馬 vs 拓荒者",
+   "q": "溜馬 vs 拓荒者",
+   "nt": "2026-12-18T08:45+08:00"
+  },
+  {
+   "kw": "檢察官",
+   "traffic": "200+",
+   "start": "2026-12-18T07:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrF7UMBLup7nkYbAEM2oe6Z8M0MZH9MjnSwiZRdCg6383JV7jGbf0D5xQ1hxg",
+   "news": [
+    {
+     "t": "3檢察官接受業者飲酒、招待燒進國會 法務部長說話了",
+     "u": "https://udn.com/news/story/7321/9945862",
+     "s": "UDN"
+    },
+    {
+     "t": "3檢察官疑接受三顧公司招待 法務部長：分案調查、絕不護短",
+     "u": "https://news.ltn.com.tw/news/society/breakingnews/5675633",
+     "s": "自由時報"
+    },
+    {
+     "t": "3檢察官遭爆接受業者三顧招待 法務部長鄭銘謙：查有違規絕不護短",
+     "u": "https://tw.news.yahoo.com/3%E6%AA%A2%E5%AF%9F%E5%AE%98%E9%81%AD%E7%88%86%E6%8E%A5%E5%8F%97%E6%A5%AD%E8%80%85%E4%B8%89%E9%A1%A7%E6%8B%9B%E5%BE%85-%E6%B3%95%E5%8B%99%E9%83%A8%E9%95%B7%E9%84%AD%E9%8A%98%E8%AC%99-%E6%9F%A5%E6%9C%89%E9%81%95%E8%A6%8F%E7%B5%95%E4%B8%8D%E8%AD%B7%E7%9F%AD-070750372.html",
+     "s": "Yahoo新聞"
     }
    ],
    "cat": "",
-   "label": "蔡依林演唱會",
-   "q": "蔡依林演唱會"
+   "label": "檢察官",
+   "q": "檢察官"
   },
   {
    "kw": "皇家阿維拉足球會 對 皇家馬德里",
@@ -512,11 +672,27 @@
    "traffic": "200+",
    "start": "2026-12-17T14:40+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "華城(1519) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tc2pkOS1Vem5SX3N4NGEzaVdkeGI5Tnk2TXNVRUtKUGlkekNoaHVieTZfUWMzQ1ZySnRBQi1mbG16aFNCQjliMXQ4SkUxdzI3cGZ3?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "【即時新聞】華城(1519)盤中強彈逾9%，最新營收創高法人買盤卡位！",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXMwRThReGJKN1ZpYkdvLTFualRFR1R3N1ZEQ25Qc2RMLTZFY09qNmo1dGEyXzlDOU1WM0hXVXk1NThUUWFrM0VFM0pjYVpoLTZkcS1lWGIxMF9NNGVUQ3JpbER2SEJwQkZxamJ0OGNKamx5bmE5ano2MmR2WGxPZ1BWVHowcjNObGRmQ3JYRlE?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "鉅亨速報 - Factset 最新調查：華城(1519-TW)目標價調降至780元，幅度約4.88%",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ibUpJNVFqOVdCWkFDRmVtT29kaEhFUV9xNU93SDQ0eHhHQUdyV2Zma1JFS3c5djRSV1ROZGtoWjFYdk5jMG5kYkdaR1VOMG15ZjNWWE1EZzhXeGdHUHctbUdtQnE?oc=5",
+     "s": "TradingView"
+    }
+   ],
    "cat": "stock",
    "label": "華城 1519",
    "q": "1519",
-   "nt": "2026-12-18T00:02+08:00"
+   "nt": "2026-12-18T08:45+08:00"
   },
   {
    "kw": "3653",
@@ -623,168 +799,20 @@
    "cat": "sports",
    "label": "pacers vs warriors",
    "q": "pacers vs warriors"
-  },
-  {
-   "kw": "籃網 對 獨行俠",
-   "traffic": "200+",
-   "start": "2026-12-17T08:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfaeDBeGyP0Mqvhq9BstyjGB1tX0RAOMGQtwNu2TZHtDL321zAFbsTIngx7Lo",
-   "news": [
-    {
-     "t": "LIVE DISCUSSION: Dallas Mavericks vs. Brooklyn Nets, 7:30 p.m. ET",
-     "u": "https://www.netsdaily.com/nets-discussion/117601/nets-mavericks-game-thread-december-16-2026",
-     "s": "NetsDaily"
-    },
-    {
-     "t": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
-     "u": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
-     "s": "CBS Sports"
-    },
-    {
-     "t": "NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies (December 16)",
-     "u": "https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16",
-     "s": "Action Network"
-    }
-   ],
-   "cat": "sports",
-   "label": "籃網 vs 獨行俠",
-   "q": "籃網 vs 獨行俠"
-  },
-  {
-   "kw": "friday影音",
-   "traffic": "100+",
-   "start": "2026-12-17T23:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "遠傳friDay影音2026年度收視排行榜出爐",
-     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZm9jaG5TTnc2R2FNbVJqd29FM2trZlRRSFF1OU00MkV0RHhGOUlNWDJ4a1FDRTJiRWNhUXRJdXJxZE5zLXo5RTkyTnZVaG91VTNQSm02WlIxOTNkS1hLdTdzdUNzby11Mmg1RGVIZnV4TDhDbkIwTE5OZXdUQ1NVWUUtY0h5N256a3FYREZ6dVdSMWJMZk1Mc2tkOUxPczBZQnNGTjlfdUVPZlVoZ0h0OXlvWlVveHl3LTI4VTh1dWFYcDE3Y20zWjl3VzBscmEwQW9ZZDdoaEdWZEVHa2NmTGZmM0FpeFloOVNmOXpjTDdEdlBtZi05RnFUdW4?oc=5",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "遠傳friDay影音2026年度收視排行榜出爐獨家內容包辦總榜七席《殺手媽咪》奪冠",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wRDNYZU01aHNjeWkzb1FiYXpIYnB6SVhYVVBSRHJjcHhDeF9yOTlaV0tNNF9MSTFTVk02SFREYjlOV0ZLQ25oWWlrQ1FIVVJrdXc?oc=5",
-     "s": "Zeek玩家誌"
-    },
-    {
-     "t": "孔曉振《殺手媽咪》奪年度冠軍 friDay 影音韓劇韓綜稱霸",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnk1aWJzWWVBV1QtUzFxUk5ydHhSVGQyVms4eXhaNHo1Z3AtVW96UDZOdmNtU0JPZ2hoZlYwVE9ZTDNrZW9VX0daMS1mQk92ZkRmbkM0b0ZoY3Nia0FDR3ZseGFYTmpQLWVPU3RKa2h3a0M1UVo4TEVNUERJMjhfXzZIcUtQQ1RrLXE4MGNSdw?oc=5",
-     "s": "PChome Online 新聞"
-    }
-   ],
-   "nt": "2026-12-18T00:02+08:00",
-   "cat": "",
-   "label": "friday影音",
-   "q": "friday影音"
-  },
-  {
-   "kw": "馬拉松博覽會",
-   "traffic": "100+",
-   "start": "2026-12-17T22:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFo9YBieHX8GW6zPnehOddGKMS3HpXxRkXc0NsqBB3VlhUt0I7u5yOlAxnKA",
-   "news": [
-    {
-     "t": "台北馬女性破四人數5年翻倍：數據帶你看誰在跑、跑多快",
-     "u": "https://www.thenewslens.com/article/271646",
-     "s": "TNL The News Lens 關鍵評論網"
-    },
-    {
-     "t": "臺北馬拉松博覽會登場 sNug打造獨立試衣間供跑者專業試穿",
-     "u": "https://tw.news.yahoo.com/%E8%87%BA%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E5%8D%9A%E8%A6%BD%E6%9C%83%E7%99%BB%E5%A0%B4-snug%E6%89%93%E9%80%A0%E7%8D%A8%E7%AB%8B%E8%A9%A6%E8%A1%A3%E9%96%93%E4%BE%9B%E8%B7%91%E8%80%85%E5%B0%88%E6%A5%AD%E8%A9%A6%E7%A9%BF-055513240.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "2026臺北馬交管懶人包》12/19、12/20封路 公車、捷運資訊一次看 | 綜合 | 運動",
-     "u": "https://www.nownews.com/news/6901601",
-     "s": "NOWnews今日新聞"
-    }
-   ],
-   "cat": "",
-   "label": "馬拉松博覽會",
-   "q": "馬拉松博覽會"
-  },
-  {
-   "kw": "microsoft",
-   "traffic": "100+",
-   "start": "2026-12-17T22:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnFTZ6tWuF8uFaK1YsEeJXNhEjFw6Hj5a3aM9m93qyZMHgQ5xMxUER1dVEdVo",
-   "news": [
-    {
-     "t": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/microsoft-one-stock-retirees-never-203748317.html",
-     "s": "Yahoo Finance"
-    },
-    {
-     "t": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm",
-     "u": "https://www.barchart.com/story/news/9287000/how-to-play-msft-stock-as-microsoft-faces-a-perfect-storm",
-     "s": "Barchart.com"
-    },
-    {
-     "t": "Microsoft Stock At $422: Can Your Money Wait Years?",
-     "u": "https://www.trefis.com/stock/msft/articles/635276/microsoft-stock-at-422-can-your-money-wait-years/2026-12-16",
-     "s": "Trefis"
-    }
-   ],
-   "cat": "",
-   "label": "microsoft",
-   "q": "microsoft"
-  },
-  {
-   "kw": "中央銀行",
-   "traffic": "100+",
-   "start": "2026-12-17T16:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "最新央行決議升息半碼！央行介紹！台灣央行總裁有誰？中央銀行功能有哪些？",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWxTYy1GcVlReGpSQjlUYXlITGdQWjFUajNCZkYwT3dpdnV0WllxcHJycFhLbUpta1lMQUg1U0l1a0JsNEtNOWZ0VkhuX3RKNDBsV0VRakxwcENxQmhHYWNPNU1WV0FlUm1fQUJYRVNtQ01aNWhmZ3dqQ3JzbVAydkhueDhvMkoxT0xBNnptWUt3MVI0TFBZNWZqSXl6ODFsRGlwd3B2QQ?oc=5",
-     "s": "StockFeel 股感"
-    },
-    {
-     "t": "結束連10凍！央行決議升息半碼 重貼現率寫18年新高",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xUHE1LTZ0a0I0R0tRaXA0Q3hLQVJNSjJJUGpMcDBidzZzdzJzeFpWOHk1OEFfb01MR2RkQnlCa0RsNEFWMDY2UThlelJKY3JLNVZZbUpITDFsa1p4Y3Zr0gFkQVVfeXFMTl84cjd2SU8xazB1RzhIenFCOEpfenVBVzFQZEJvX2U5VXctb3d4RERRS2xfcUVQdEVkcnBUQkRUdWxXaGpvRUpOSWFpY0VkczZ2V3dRcWVqY3o4Tjk2bmg3Q2J5Rg?oc=5",
-     "s": "自由財經"
-    },
-    {
-     "t": "利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RWXp6cU5ibGxPUkNBV2FCV2luTGVEaFEwNEl0STlVQWZ3bUR5bS0xYngtdFZJTHBtM2FzRnJ2WFgyRG14dGV1R1kwWE52cE1TMWfSAVBBVV95cUxOQU9FUjE3X3g3Wl9pY3pheEplXzhINUtlZDVvZW9GNFU0bDltbWJzc2VMcjdyT2Z0QU5GVmJFNjVFaGFLT09WMURUYjJGbnhBTw?oc=5",
-     "s": "ETtoday財經雲"
-    }
-   ],
-   "cat": "",
-   "label": "中央銀行",
-   "q": "中央銀行",
-   "nt": "2026-12-18T00:02+08:00"
-  },
-  {
-   "kw": "張雅琳",
-   "traffic": "100+",
-   "start": "2026-12-17T15:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDErkehJeCXi5GVP9gkiIfNWvyWdVriLIIRUin5HBjl4HIiJ0jLSPj2YuCHcg",
-   "news": [
-    {
-     "t": "太扯！銅鑼燒昨被沈伯洋吃過 老闆今準備100個10分鐘秒殺",
-     "u": "https://news.ltn.com.tw/news/life/breakingnews/5674720",
-     "s": "自由時報"
-    },
-    {
-     "t": "不只炒冬粉！沈伯洋大方分享立法院私房美食油飯、炒麵、碗粿、四神湯樣樣推薦：每個星期二都是我開心的時光",
-     "u": "https://www.fountmedia.io/article/455179",
-     "s": "放言Fount Media"
-    },
-    {
-     "t": "沈伯洋邊開會邊吃銅鑼燒「直播放送」！網愛死：攝影師很懂",
-     "u": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E9%82%8A%E9%96%8B%E6%9C%83%E9%82%8A%E5%90%83%E9%8A%85%E9%91%BC%E7%87%92-%E7%9B%B4%E6%92%AD%E6%94%BE%E9%80%81-%E7%B6%B2%E6%84%9B%E6%AD%BB-%E6%94%9D%E5%BD%B1%E5%B8%AB%E5%BE%88%E6%87%82-073136552.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "張雅琳",
-   "q": "張雅琳"
   }
  ],
  "history": {
   "2026-12-18": [
+   {
+    "kw": "gemini",
+    "label": "gemini",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "76人 對 獨行俠",
+    "label": "76人 vs 獨行俠",
+    "traffic": "1000+"
+   },
    {
     "kw": "美光",
     "label": "美光",
@@ -796,6 +824,21 @@
     "traffic": "500+"
    },
    {
+    "kw": "京元電子",
+    "label": "京元電子",
+    "traffic": "500+"
+   },
+   {
+    "kw": "空氣品質",
+    "label": "空氣品質",
+    "traffic": "500+"
+   },
+   {
+    "kw": "分析師",
+    "label": "分析師",
+    "traffic": "500+"
+   },
+   {
     "kw": "皇家阿維拉足球會 對 皇家馬德里",
     "label": "皇家阿維拉足球會 vs 皇家馬德里",
     "traffic": "200+"
@@ -803,6 +846,16 @@
    {
     "kw": "美股大漲",
     "label": "美股大漲",
+    "traffic": "200+"
+   },
+   {
+    "kw": "溜馬 對 拓荒者",
+    "label": "溜馬 vs 拓荒者",
+    "traffic": "200+"
+   },
+   {
+    "kw": "檢察官",
+    "label": "檢察官",
     "traffic": "200+"
    }
   ],
