@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 08:45",
- "updated_iso": "2026-12-18T08:45+08:00",
+ "updated": "2026-12-18 14:44",
+ "updated_iso": "2026-12-18T14:44+08:00",
  "items": [
   {
    "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
@@ -28,6 +28,86 @@
    "ask": 1,
    "label": "賴清德演說被2少校訕笑打斷 府：重視紀律",
    "q": "賴清德演說被2少校訕笑打斷 府：重視紀律"
+  },
+  {
+   "kw": "2344",
+   "traffic": "2000+",
+   "start": "2026-12-18T13:50+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "【即時新聞】華邦電(2344)營收創高爆量下殺，這「2檔記憶體概念股」還能追嗎？",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWwwbHRSWmJjQTdfb0FFOUVUMW1qMnl5WXh6REFsak50bURpSmdxdFZHOU1XcW13eDQ0cUdkX193TUdmQ05udmlwNFUzaGU4cDBJR0JSMG1OMWxDNmRocGxYUHhQZ0piUFNoenBzRmJzTG9PeENsUEs3VmFkVXVZVmY2YVZmcENZX0lFdnk4X0M?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "盤中速報 - 華邦電(2344)股價殺至跌停，跌停價101.5元，成交117,243張",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jVFlYNWdFNElPd2tNSWJ1RGdUYkRTM2dyOW8yYlVxOVA1N3pQODRyMG9MZE5fMVRPSzRyQjJYemphWExSLXZpc3JvQQ?oc=5",
+     "s": "鉅亨網"
+    },
+    {
+     "t": "華邦電(2344) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40U3NpcENPd1hCdUppZGxQQU40X3BnX2FzVFplcHBYQnE3a3gzc2dNZXFiMHZDNWJ4dVk3Zm1lQmVxcE5kZ2FEdXN5SUZzNi13SmJB?oc=5",
+     "s": "CMoney"
+    }
+   ],
+   "cat": "stock",
+   "label": "華邦電 2344",
+   "q": "2344",
+   "nt": "2026-12-18T14:44+08:00"
+  },
+  {
+   "kw": "謝金河",
+   "traffic": "2000+",
+   "start": "2026-12-18T13:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "鴻佰盜賣輝達晶片「11人遭收押」謝金河：開始算台灣的帳了",
+     "u": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQQnhGMDh0Y2pHME15WUxxdVc1TVVBYmpSWkZVZmVmU3pHSlFSUGlUM3lMZVlIenJ0Mmw5Sm9NQjcwSm9rT0xMQVlSQzl4NDl3UW94X1dka3JFX3U1ZkNIY1l6aHBGaldiVFd1M0FSRnloRnl2UnZ1VEhpd05pemFXa3JtZGlWZ090N3JfVTIyMEtacHFweHdfREFNRUlRSG56MHlicnJ6OVZsT29PTnBFeWlfWHNDSVEwWXlnT1dRaVZTUkZiMVg5bFBMdnR3SE9CdjBaRndCb2pfcklIWDhkajBLSmMwaEZkWW9vd0tTUWplNmsyMjU5UTkxT0hCR1Y4UnJnek9iSnRDbEt5bEs5eGl5dlVIeVFFX09tWkthVDRpS1BZMjlXYVdYMHhINGdHTUVTYlM0Y2oxWDFYU3FMY3VfVk90SWgwTkNvUmxrbVFGN2VDSDBYaDdOaTlvekZoQzBuWUFLeVdiVmkzV0Z3YkFLdzdvQQ?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "謝金河：政治是經濟背後的刀刃！輝達晶片風暴延燒 台廠開始付出代價",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVR1B4MEtWLUE2QzBQWktCZGtTLWh4MVNqUUxrckpWMVRuQ0ZtRDdEOWN5dk5CRERxVGZWX2QxVEtzcXdEUzdrY2dtdGs2Y1FmX3haY3hCTmtnS0l1RVZKRWNsa2VtdUNxNVNnZUFwOUp4QnBXWldWNl96RQ?oc=5",
+     "s": "財訊"
+    },
+    {
+     "t": "美收緊晶片管制台廠剉咧等！謝金河從技嘉點到鴻佰 示警事情還沒完「開始算台灣的帳了」",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IYmh5RFowQjNucVJ3VmtkY1ZQdXhyQlMzMUtmcHJ1cDFIR1YxWUZmbjBvSHBsQnNrZ3ZtZzF3SzRkVkR6OTNDbmNxOHpsYjhsQjN6bzVGZnIwSnVPdjRN?oc=5",
+     "s": "工商時報"
+    }
+   ],
+   "cat": "",
+   "label": "謝金河",
+   "q": "謝金河",
+   "nt": "2026-12-18T14:44+08:00"
+  },
+  {
+   "kw": "大錢入港",
+   "traffic": "2000+",
+   "start": "2026-12-18T13:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyWWGZ8F9kEQsx0a-qFDozGhwk-NBuXZxGZUmOzSt8i8A_WWvT7zJcKKtfEsE",
+   "news": [
+    {
+     "t": "謝新達沒死！豬哥亮賀歲片暌違10年回來了：ㄟ唉就不會死",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5676693",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "豬哥亮真的復活了！經典台詞瘋狂吐槽　回憶殺重現",
+     "u": "https://stars.udn.com/star/story/10090/9948415",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "豬哥亮證實復活重回賀歲檔！《大錢入港》大玩諧音哏 吐槽王陽明「這句林北有版權」",
+     "u": "https://news.tvbs.com.tw/entertainment/movies/4067101",
+     "s": "TVBS新聞"
+    }
+   ],
+   "cat": "",
+   "label": "大錢入港",
+   "q": "大錢入港"
   },
   {
    "kw": "gemini",
@@ -82,32 +162,6 @@
    "q": "盧特尼克"
   },
   {
-   "kw": "茲卡病毒",
-   "traffic": "2000+",
-   "start": "2026-12-17T14:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzh9tl7AHMJInGOKhwD9xDospo92eWnGmwJVlEetQQHJkQPIjCEedzqEUabbU",
-   "news": [
-    {
-     "t": "史上首例！台中出現「本土茲卡病毒」 咬人狗坑步道列風險區",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B2%E4%B8%8A%E9%A6%96%E4%BE%8B-%E5%8F%B0%E4%B8%AD%E5%87%BA%E7%8F%BE-%E6%9C%AC%E5%9C%9F%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92-%E5%92%AC%E4%BA%BA%E7%8B%97%E5%9D%91%E6%AD%A5%E9%81%93%E5%88%97%E9%A2%A8%E9%9A%AA%E5%8D%80-062210712.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "國內出現首例本土茲卡病毒感染確定病例 三度就醫確認 住院治療中",
-     "u": "https://health.ltn.com.tw/article/breakingnews/5675688",
-     "s": "自由健康網"
-    },
-    {
-     "t": "台灣史上首例本土茲卡 疾管署：8成感染無症狀、孕婦染疫恐畸胎",
-     "u": "https://www.peoplenews.tw/articles/healthcare/73856",
-     "s": "民報"
-    }
-   ],
-   "cat": "",
-   "label": "茲卡病毒",
-   "q": "茲卡病毒"
-  },
-  {
    "kw": "76人 對 獨行俠",
    "traffic": "1000+",
    "start": "2026-12-18T07:20+08:00",
@@ -158,6 +212,33 @@
    "cat": "",
    "label": "美光科技",
    "q": "美光科技"
+  },
+  {
+   "kw": "2408",
+   "traffic": "500+",
+   "start": "2026-12-18T14:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "2408 南亞科- 牙科變得很弱勢啊！ - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0teW02cDR6YmJoUmRXenV2eldsMzVycGx5VkgzSXU2djZCMnZReEhDdU8yZFYwWmhNNlpRdkt3TlRxZzNqS0VWRDFmNVdDeXo3V3AyWXIzczc?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "南亞科、華邦電、旺宏、力積電…記憶體股一堆苦吞半根跌停，全因美光展望有3隱憂！想撿便宜看一關鍵",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUFfdzgyRUZTLU4xNGhobzBqX2g2RTVWT1JoZk91UzRHQTE0aUhNazd3c1M2R21yYmNQNnZqMHE3STNGa3ZBSWlleGQ4cG1jeUQ4anZGQXJTX2hNX3JHSGJpTlZFRU9GTzRXWVphZXdoM0V1bExLeEpmN0NDOFI3NA?oc=5",
+     "s": "今周刊"
+    },
+    {
+     "t": "記憶體三雄熄火 族群一片綠油油！剩「這2檔小兵」獨撐大局",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81RzJweWFETXFaZGxjNXlKdDJtckt3aUxzVUg5S0pKbXdaT0NiSDd2ZVNTWUdSYUlvUzZUNXc4R0dQeVJvUDR3WDhiTQ?oc=5",
+     "s": "三立新聞"
+    }
+   ],
+   "cat": "stock",
+   "label": "南亞科 2408",
+   "q": "2408",
+   "nt": "2026-12-18T14:44+08:00"
   },
   {
    "kw": "京元電子",
@@ -376,30 +457,83 @@
    "nt": "2026-12-18T00:02+08:00"
   },
   {
-   "kw": "肯德基 紙 包 雞 買 一 送 一",
-   "traffic": "500+",
-   "start": "2026-12-17T09:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-aIXfki7HB4t-FzwYho2ASDvmZbQRgx-mj9yctc7oP1oQjfJ2Er8ybqg998",
+   "kw": "中信 兄弟",
+   "traffic": "200+",
+   "start": "2026-12-18T14:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR9m0s5ru0VoNiUospIRzA1y_jrT4kt8BjS400l6vLX14Q67wYCCW_LpNvN9Y",
    "news": [
     {
-     "t": "店員拜託別點！肯德基「紙包雞買1送1」要等90分鐘 網友氣炸：做不出來就不要賣",
-     "u": "https://tw.news.yahoo.com/%E5%BA%97%E5%93%A1%E6%8B%9C%E8%A8%97%E5%88%A5%E9%BB%9E-%E8%82%AF%E5%BE%B7%E5%9F%BA-%E7%B4%99%E5%8C%85%E9%9B%9E%E8%B2%B71%E9%80%811-%E8%A6%81%E7%AD%8990%E5%88%86%E9%90%98-%E7%B6%B2%E5%8F%8B%E6%B0%A3%E7%82%B8-113438680.html",
-     "s": "Yahoo新聞"
+     "t": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利",
+     "u": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E5%85%84%E5%BC%9F-%E7%BE%85%E6%88%88%E8%88%87%E5%8B%9D%E9%A8%8E%E5%A3%AB%E6%9C%89%E6%A9%9F%E6%9C%83%E5%9B%9E%E6%AD%B8-%E9%9B%99%E6%96%B9%E6%BA%9D%E9%80%9A%E5%BE%88%E9%A0%86%E5%88%A9-041315270.html",
+     "s": "Yahoo運動"
     },
     {
-     "t": "肯德基突改規則！優惠碼50550紙包雞買一送一限線上：現場不開放 | 生活消費 | 生活",
-     "u": "https://www.nownews.com/news/6901374",
-     "s": "NOWnews今日新聞"
+     "t": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利| TSNA",
+     "u": "https://today.line.me/tw/v3/article/QwkEBQV",
+     "s": "LINE TODAY"
     },
     {
-     "t": "肯德基年末限時優惠！蛋撻買6送6、紙包雞買1送1",
-     "u": "https://www.cardu.com.tw/epoint/detail.php?67154",
-     "s": "卡優新聞網"
+     "t": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利",
+     "u": "https://life.tw/article/%E4%B8%AD%E4%BF%A1%E5%85%84%E5%BC%9F-%E7%BE%85%E6%88%88%E8%88%87%E5%8B%9D%E9%A8%8E%E5%A3%AB%E6%9C%89%E6%A9%9F%E6%9C%83%E5%9B%9E%E6%AD%B8-%E9%9B%99%E6%96%B9%E6%BA%9D%E9%80%9A%E5%BE%88%E9%A0%86%E5%88%A9-3271209",
+     "s": "LIFE 生活網"
     }
    ],
    "cat": "",
-   "label": "肯德基紙包雞買一送一",
-   "q": "肯德基紙包雞買一送一"
+   "label": "中信兄弟",
+   "q": "中信兄弟"
+  },
+  {
+   "kw": "2317",
+   "traffic": "200+",
+   "start": "2026-12-18T14:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "鴻海（2317）旗下鴻佰傳輝達晶片失竊，營運與出口管制有何影響？",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1cUo5T2w3cW0yMjNJLUpfYUxhclduNUtxdTA2RjFpNGNFUHpOb1NMWUk5LVNsRnFJZ2VESUc2dW1VQ1Y5a045MVZGMENyVXpDd3pMVmpPSl9Sb1ZOdVJxSndXUDJlUQ?oc=5",
+     "s": "口袋證券"
+    },
+    {
+     "t": "2317 鴻海 - 台揚下市「最後交易日小漲」！ 5萬股民不怕變廢紙、不離不棄- 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUV0NKVVJxbUp5QS1WdXdBNDZFRG9SSWZkTjZocTI5c1ZUWmVHRHN5TDRqSTA3eGdHVmJmeER4M0RhTUM4NGJjVHp5Vzl3M2tkbFpGOXR5Qzc?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "【即時新聞】鴻海無懼旗下鴻佰晶片盜賣事件干擾，股價盤中最高攻上221元！",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnVxNTdxNmphbC1ZV3plVzg5bXFnTGY2WkRlbG9OQnVoU3dSWDZQT2Y3eWd5cEtWcHJKREVQZXRkWERMenE2Uk1VbXI4Q3hienUtb19MRTVNMjR5QURkTU5hbjB4UU5qUXFlYTl4Y3p4Q0VEdWhYWmU2d0s1V1hSQWMyNVdRaWJaSTZLOXA2V2M?oc=5",
+     "s": "CMoney投資網誌"
+    }
+   ],
+   "cat": "stock",
+   "label": "鴻海 2317",
+   "q": "2317",
+   "nt": "2026-12-18T14:44+08:00"
+  },
+  {
+   "kw": "高盛",
+   "traffic": "200+",
+   "start": "2026-12-18T14:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqEtwFdlY3PpODrn58Tuq2nJ4Iw9VzUUQuastECFeiUz5dKKI9f7qhFy7fjbA",
+   "news": [
+    {
+     "t": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
+     "u": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%9C%8B%E8%B7%8C%E9%81%B8%E6%93%87%E6%AC%8A-%E4%B8%8D%E9%9D%88%E4%BA%86-%E9%AB%98%E7%9B%9B%E8%AD%A6%E5%91%8A-%E9%80%9A%E8%86%A8%E6%9C%AA%E6%98%8E%E9%A1%AF%E9%99%8D%E6%BA%AB%E5%89%8D-fed%E9%9B%A3%E9%99%8D%E6%81%AF%E6%92%90%E7%BE%8E%E8%82%A1-032004750.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "聯準會主席表態不在意股市華爾街「聯準會賣權」預期破滅- 財經新聞",
+     "u": "https://news.pchome.com.tw/finance/sunmedia/20261217/index-79747782486774329003.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "聯準會還會托底嗎？歷史給了兩個答案：2027年看四個信號",
+     "u": "https://news.cnyes.com/news/id/6695878",
+     "s": "鉅亨網"
+    }
+   ],
+   "cat": "",
+   "label": "高盛",
+   "q": "高盛"
   },
   {
    "kw": "溜馬 對 拓荒者",
@@ -666,139 +800,6 @@
    "cat": "",
    "label": "日經平均指數",
    "q": "日經平均指數"
-  },
-  {
-   "kw": "1519",
-   "traffic": "200+",
-   "start": "2026-12-17T14:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "華城(1519) 個股概覽 | 個股 - 股市",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tc2pkOS1Vem5SX3N4NGEzaVdkeGI5Tnk2TXNVRUtKUGlkekNoaHVieTZfUWMzQ1ZySnRBQi1mbG16aFNCQjliMXQ4SkUxdzI3cGZ3?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "【即時新聞】華城(1519)盤中強彈逾9%，最新營收創高法人買盤卡位！",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXMwRThReGJKN1ZpYkdvLTFualRFR1R3N1ZEQ25Qc2RMLTZFY09qNmo1dGEyXzlDOU1WM0hXVXk1NThUUWFrM0VFM0pjYVpoLTZkcS1lWGIxMF9NNGVUQ3JpbER2SEJwQkZxamJ0OGNKamx5bmE5ano2MmR2WGxPZ1BWVHowcjNObGRmQ3JYRlE?oc=5",
-     "s": "CMoney投資網誌"
-    },
-    {
-     "t": "鉅亨速報 - Factset 最新調查：華城(1519-TW)目標價調降至780元，幅度約4.88%",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ibUpJNVFqOVdCWkFDRmVtT29kaEhFUV9xNU93SDQ0eHhHQUdyV2Zma1JFS3c5djRSV1ROZGtoWjFYdk5jMG5kYkdaR1VOMG15ZjNWWE1EZzhXeGdHUHctbUdtQnE?oc=5",
-     "s": "TradingView"
-    }
-   ],
-   "cat": "stock",
-   "label": "華城 1519",
-   "q": "1519",
-   "nt": "2026-12-18T08:45+08:00"
-  },
-  {
-   "kw": "3653",
-   "traffic": "200+",
-   "start": "2026-12-17T14:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "【12:43 即時新聞】健策(3653)亮燈漲停，高價股族群買盤聚焦",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWVtRFJnOWVUNmhOUGc1RmdsRG1KVWdJWHVmUklVV042WmhIRDBQaU1iVl9hVlM5X1BDZEtfWlRXWWhCUTBONlpzQlpIZWE1RXN0QzVkUjZ6LTU0eFJtVjhyMGFNdmhLWk9mQ0g1eEE1d0Nzc3ZFNGRxQmZrY0FoeC1YZVA2emVZNXU2SWxB?oc=5",
-     "s": "CMoney投資網誌"
-    },
-    {
-     "t": "3653 健策 - 12/17 談主-今天稍微忙一點簡單說一下，儘管有判斷到一個... - 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TaDhubktlN3NKUEtLRlE3TDB2emtuTkhTd3owTmpBclpnMUctamJMbWk5c1BVSDE4eXVsUHBrRjFhR2dpbWlIMHRwTy1ta0RoWFUtWjJCQVg?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "3653 健策 - 恭喜有這檔的同學 - 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sa3BTMTlvM1pTcHlLRVFxUmNpbGdQZzZTaU1lSmdJZV9XRzdiSmVyYXV0TFB6ZUNQU19uYS1qQlB0R05WdHpEMjVKZ1VMb3l4cGNPQ1F4S1k?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "stock",
-   "label": "健策 3653",
-   "q": "3653",
-   "nt": "2026-12-18T00:02+08:00"
-  },
-  {
-   "kw": "6285",
-   "traffic": "200+",
-   "start": "2026-12-17T09:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "啟碁(6285) 個股概覽 | 個股 - 股市",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5V0FBWS1PbUc3MHRnbXAyWGlZZVh5YTJaanc0YnprdFV1d192RUo1bjQ1OWkzWWJkUjZZVXNyTndnRlhyVnVyaU02MjdGS2NhcDhn?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "啟碁（6285）：衛星訂單撐底，企業網通添新動能",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DdUdkRTZYcnF3QzcwS25aQ21hVkZSalBoTnZCTmZSeHQ3aVJkOFBXak1tWTl4aXZZbUpqVFk2dzcwNVVXXzJjQUxWc1FXeVJKcnVLWmpMX3NHTDRsRkxyT3Z4OXdicERLeDA0bUZ1MA?oc=5",
-     "s": "理財周刊"
-    },
-    {
-     "t": "【即時新聞】啟碁(6285)爆量飆漲近10%，這「4檔網通概念股」買氣爆棚！",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOempkT0ZBMFNrZ1hIcE85Xzh5VDhBRmVvVUJRWjRlc3dWc29QcUttWm4tSHNJaGRlZkl2ekxvMkhPTEhTRzY0RFNFb21iMjhDVkVIOEgzeWZjQmRTcnFlRzJ1OVFHVE14SWRaRzBWTGFsaVN2Mzlmd3U4bmtHeEFsdEpIbmc2WGVfUnQ4THViUGU?oc=5",
-     "s": "CMoney投資網誌"
-    }
-   ],
-   "cat": "stock",
-   "label": "啟碁 6285",
-   "q": "6285",
-   "nt": "2026-12-18T00:02+08:00"
-  },
-  {
-   "kw": "火箭 對 公鹿",
-   "traffic": "200+",
-   "start": "2026-12-17T09:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPRv3Xw8sENwRQiAEIMkly0FC3FCP4jTj7Kra6zsTol1UvHBVucicqy3TACkM",
-   "news": [
-    {
-     "t": "[流言板]官方公布骑士vs魔术裁判名单：主裁斯科特-福斯特",
-     "u": "https://m.hupu.com/bbs/644697380.html",
-     "s": "虎扑体育网"
-    },
-    {
-     "t": "ESPN预测明日胜率：4连败的骑士48.2% 连续大胜76人的魔术51.8%",
-     "u": "http://m.zhibo8.com/news/web/nba/2026-12-16/6b2232aadb5fbnative.htm",
-     "s": "直播吧手机版"
-    },
-    {
-     "t": "骑士伤病报告：汤姆林因后背受伤无法出场(2026年12月17日)",
-     "u": "https://www.qiumiwu.com/news/2063569511390",
-     "s": "球迷屋"
-    }
-   ],
-   "cat": "sports",
-   "label": "火箭 vs 公鹿",
-   "q": "火箭 vs 公鹿"
-  },
-  {
-   "kw": "pacers vs warriors",
-   "traffic": "200+",
-   "start": "2026-12-17T08:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrzg6nkZGTJeeq1jVUgOfzbOX7nn6cmpQbxtOoZtLxRs7sB5QaPv_KzaMyCPs",
-   "news": [
-    {
-     "t": "Stephen Curry officially ruled out vs. Pacers with right elbow issue",
-     "u": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-officially-ruled-out-vs-pacers-with-right-elbow-issue-213553866.html",
-     "s": "Yahoo Sports"
-    },
-    {
-     "t": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
-     "u": "https://www.oddschecker.com/us/insight/nba/cng205-20261216-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-indiana-pacers",
-     "s": "Oddschecker"
-    },
-    {
-     "t": "Steph Curry Injured, Latest on Warriors Star's Status and Earliest Date for Return",
-     "u": "https://bleacherreport.com/articles/25541779-steph-curry-injured-latest-warriors-stars-status-and-earliest-date-return",
-     "s": "Bleacher Report"
-    }
-   ],
-   "cat": "sports",
-   "label": "pacers vs warriors",
-   "q": "pacers vs warriors"
   }
  ],
  "history": {
@@ -806,6 +807,21 @@
    {
     "kw": "gemini",
     "label": "gemini",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "2344",
+    "label": "華邦電 2344",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "謝金河",
+    "label": "謝金河",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "大錢入港",
+    "label": "大錢入港",
     "traffic": "2000+"
    },
    {
@@ -839,6 +855,11 @@
     "traffic": "500+"
    },
    {
+    "kw": "2408",
+    "label": "南亞科 2408",
+    "traffic": "500+"
+   },
+   {
     "kw": "皇家阿維拉足球會 對 皇家馬德里",
     "label": "皇家阿維拉足球會 vs 皇家馬德里",
     "traffic": "200+"
@@ -856,6 +877,21 @@
    {
     "kw": "檢察官",
     "label": "檢察官",
+    "traffic": "200+"
+   },
+   {
+    "kw": "中信 兄弟",
+    "label": "中信兄弟",
+    "traffic": "200+"
+   },
+   {
+    "kw": "2317",
+    "label": "鴻海 2317",
+    "traffic": "200+"
+   },
+   {
+    "kw": "高盛",
+    "label": "高盛",
     "traffic": "200+"
    }
   ],
