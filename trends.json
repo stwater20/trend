@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 21:59",
- "updated_iso": "2026-12-18T21:59+08:00",
+ "updated": "2026-12-19 02:59",
+ "updated_iso": "2026-12-19T02:59+08:00",
  "items": [
   {
    "kw": "明天的天氣",
@@ -27,6 +27,59 @@
    "cat": "",
    "label": "明天的天氣",
    "q": "明天的天氣"
+  },
+  {
+   "kw": "股利",
+   "traffic": "5000+",
+   "start": "2026-12-18T22:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9o16q8vjNShSwvq0IanxNCMUa6A8UUoe-7hztBS1GT-FvSX6lOcrlXXkXIxA",
+   "news": [
+    {
+     "t": "僅花3天！00919填息達陣 162萬投資人息利雙收",
+     "u": "https://tw.stock.yahoo.com/news/%E5%83%85%E8%8A%B13%E5%A4%A9%EF%BC%8100919%E5%A1%AB%E6%81%AF%E9%81%94%E9%99%A3-162%E8%90%AC%E6%8A%95%E8%B3%87%E4%BA%BA%E6%81%AF%E5%88%A9%E9%9B%99%E6%94%B6-014525301.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "00918一張年配5180元超車00878、00919！9月息還沒填、高息能撐多久？除息後這樣買更聰明，月領1~10萬張數本金一表看",
+     "u": "https://www.businesstoday.com.tw/article/category/183013/post/202612170032/",
+     "s": "今周刊"
+    },
+    {
+     "t": "年化配息率飆近22%！「這檔」配1.55元卻免課稅 除息首日漲逾1%暫貼息",
+     "u": "https://inews.setn.com/news/1958071",
+     "s": "三立新聞"
+    }
+   ],
+   "cat": "",
+   "label": "股利",
+   "q": "股利"
+  },
+  {
+   "kw": "12月18日大樂透第115000115期及今彩539開獎號碼與派彩結果",
+   "traffic": "2000+",
+   "start": "2026-12-18T23:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpLt9uGKc5ZzGbT4irdZAmgzJ6RE_IJGjPjMUA9haYg0PDr2_ZKWPLswjdNJU",
+   "news": [
+    {
+     "t": "大樂透12/18頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一次對 | 生活消費 | 生活",
+     "u": "https://www.nownews.com/news/6901994",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "大樂透1.54億頭獎開出2注！ 雙北幸運兒各抱7748萬",
+     "u": "https://fnc.ebc.net.tw/fncnews/headline/224792",
+     "s": "東森電視"
+    },
+    {
+     "t": "大樂透最新獎號出爐！保證1億來了 快拿彩券對獎",
+     "u": "https://udn.com/news/story/7266/9949316",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "大樂透12/18頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一次對 | 生活消費 | 生活",
+   "q": "大樂透12/18頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一次對 | 生活消費 | 生活"
   },
   {
    "kw": "日本地震",
@@ -213,32 +266,6 @@
    "q": "gemini"
   },
   {
-   "kw": "盧特尼克",
-   "traffic": "2000+",
-   "start": "2026-12-17T22:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSASdOUl22qER4WI0zcc5OLiXJhOmc-gOBAinLlowc5uoLhbhAOUW5vrFZ0bOs",
-   "news": [
-    {
-     "t": "盧特尼克作證替輝達背書！黃仁勳暫獲喘息",
-     "u": "https://tw.news.yahoo.com/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E4%BD%9C%E8%AD%89%E6%9B%BF%E8%BC%9D%E9%81%94%E8%83%8C%E6%9B%B8-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9A%AB%E7%8D%B2%E5%96%98%E6%81%AF-151547603.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "黃仁勳風暴越燒越大！不只盧特尼克 美議員將矛頭指向FBI",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5676264",
-     "s": "自由財經"
-    },
-    {
-     "t": "出席參議院作證盧特尼克：黃樂很快就會被起訴| 黃仁勳回歸輝達| 全球",
-     "u": "https://udn.com/news/story/125066/9947206",
-     "s": "UDN"
-    }
-   ],
-   "cat": "",
-   "label": "盧特尼克",
-   "q": "盧特尼克"
-  },
-  {
    "kw": "weather tomorrow",
    "traffic": "1000+",
    "start": "2026-12-18T20:40+08:00",
@@ -316,6 +343,32 @@
    "cat": "sports",
    "label": "76人 vs 獨行俠",
    "q": "76人 vs 獨行俠"
+  },
+  {
+   "kw": "全炫茂",
+   "traffic": "500+",
+   "start": "2026-12-18T21:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiRppZ2kBWpsQOcx2Fl_G667GL-rrQF9ediiZgc8cp9pJJkrCrpH09O7IvZHc",
+   "news": [
+    {
+     "t": "【官方】\"多产\"全贤穆毫无压力……《全贤穆计划5》确定18日回归",
+     "u": "https://www.starnewskorea.com/zh/broadcast-show/2026/12/15/2026121510513750153",
+     "s": "스타뉴스"
+    },
+    {
+     "t": "全炫茂，第五季开播即获演艺圈明星祝福……李灿元、U-Know Yunho 表达再出演意愿[全炫茂计划5]",
+     "u": "https://www.starnewskorea.com/zh/broadcast-show/2026/12/18/2026121821044663335",
+     "s": "스타뉴스"
+    },
+    {
+     "t": "新浪网·",
+     "u": "https://www.sina.cn/news/detail/5377044263470849.html",
+     "s": "手机新浪网"
+    }
+   ],
+   "cat": "",
+   "label": "全炫茂",
+   "q": "全炫茂"
   },
   {
    "kw": "曾盈富",
@@ -452,112 +505,134 @@
    "nt": "2026-12-18T08:45+08:00"
   },
   {
-   "kw": "美光",
-   "traffic": "500+",
-   "start": "2026-12-18T01:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ0ttDKIr5yx7laQwLNHNsULkMztmBI-FAlURUGyy6b44TXRHDXSGSCzDEx2U",
+   "kw": "沙丘3",
+   "traffic": "200+",
+   "start": "2026-12-19T01:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1pWDvdwqT1eTEPEKyhv7l3VBra4hhtllCHtI--mx1IP0eyTItKh-0E07ZI8",
    "news": [
     {
-     "t": "美光財報料展現強勁成長 華爾街卻緊張不安？",
-     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E8%B2%A1%E5%A0%B1%E6%96%99%E5%B1%95%E7%8F%BE%E5%BC%B7%E5%8B%81%E6%88%90%E9%95%B7-%E8%8F%AF%E7%88%BE%E8%A1%97%E5%8D%BB%E7%B7%8A%E5%BC%B5%E4%B8%8D%E5%AE%89-020009294.html",
-     "s": "Yahoo股市"
+     "t": "「沙丘3」大陸試映場突取消 傳甜茶劇中造型觸動中共敏感地雷",
+     "u": "https://udn.com/news/story/7332/9949393",
+     "s": "UDN"
     },
     {
-     "t": "法人預期美光財測維持正向 HBM4市占率貼近整體 DRAM 水準",
-     "u": "https://money.udn.com/money/story/5612/9946588?from=edn_related_storybottom",
-     "s": "經濟日報"
+     "t": "《沙丘3》瘋傳遭中國撤檔！疑造型像達賴喇嘛 影迷全崩潰",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5677361",
+     "s": "自由娛樂"
     },
     {
-     "t": "美光高點回檔32% 2027年前撿便宜好時機？",
-     "u": "https://inews.setn.com/news/1957289",
-     "s": "三立新聞"
+     "t": "只說戲服靈感取自達賴喇嘛就踩紅線！《沙丘：第三部》中國試映急喊卡退票 上映生變數",
+     "u": "https://www.mirrormedia.mg/external/mirrordaily_104850",
+     "s": "鏡週刊Mirror Media"
     }
    ],
    "cat": "",
-   "label": "美光",
-   "q": "美光"
+   "label": "沙丘3",
+   "q": "沙丘3"
   },
   {
-   "kw": "高鐵訂票",
-   "traffic": "500+",
-   "start": "2026-12-18T00:00+08:00",
-   "pic": "",
+   "kw": "gemini helium",
+   "traffic": "200+",
+   "start": "2026-12-19T00:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm_6luc1KHmszxSN8QQvs4tsazz5hpt5ayOk04hBXntDjKO9EB1rkN7tqshI",
    "news": [
     {
-     "t": "台灣高鐵東京簽約增購12組N700ST！249億元換7成運能，尖峰最快5分鐘一班！",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9peXczaXRKa0JLWFpRLV9Ub3FCWFFld09VMlZzLUpKWk5qU3RjMmpKM0ZrQnJMdW9nMEZaZkV3TFZVbEJ2R2RHYWJFd2c?oc=5",
+     "t": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+     "u": "https://9to5google.com/2026/12/18/gemini-helium/",
+     "s": "9to5Google"
+    },
+    {
+     "t": "Gemini Helium vs Gemini 4 Hydrogen: Same Rate Card",
+     "u": "https://www.orcarouter.ai/blog/gemini-helium-vs-gemini-4-hydrogen",
+     "s": "OrcaRouter"
+    },
+    {
+     "t": "Gemini Helium Benchmarks, Cost and Capabilities",
+     "u": "https://www.vals.ai/models/google_gemini-helium",
+     "s": "Vals AI"
+    }
+   ],
+   "cat": "",
+   "label": "gemini helium",
+   "q": "gemini helium"
+  },
+  {
+   "kw": "x戰警",
+   "traffic": "200+",
+   "start": "2026-12-18T23:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtpMUxF0zmC0FNtcE_NWN6m6FGFL-9oRhQMOyHJCpgQB3-xSgNcT64XyqHjFQ",
+   "news": [
+    {
+     "t": "X戰警全新選角總整理！亞當崔佛耍梗爆雷反派身份笑翻全場",
+     "u": "https://www.juksy.com/article/158289",
      "s": "JUKSY 街星"
     },
     {
-     "t": "2027 春節返鄉交通懶人包｜台鐵 1/4、高鐵 1/5 開賣，離島機票、客運、船票時程一次看",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oRWUycHFqd1I2UUcxcDZmeTVtLTJPVV81NjRuNGlpSjZfZzA4U2xjT3EtYWhDRk5xMXRsMmdBV0dUSjF6OUZIQkV4dkVxWFpJMDloQUFfUnNxMkZtaHNTRA?oc=5",
-     "s": "經理人"
-    },
-    {
-     "t": "高鐵新車增購案拍板 台、日產政界多位大咖見證",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wS25qQjBwMWpGaTRucWlXWmVMMFVtSGIwVW8zZVFMUlRaUGloLTdOMWl6NG5hN090bkhkN2VqNnMzZ1g4bFR3cUNBSzEyUmdTOGxUMVFGcEVsSFVGV05KbXhseFZ1QWFYRDFHcndR?oc=5",
-     "s": "中時新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "高鐵訂票",
-   "q": "高鐵訂票",
-   "nt": "2026-12-18T04:37+08:00"
-  },
-  {
-   "kw": "土地銀行紓困貸款",
-   "traffic": "500+",
-   "start": "2026-12-17T22:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrZMRYNk6PuckXyBKSPI08-ntz8LWfOSMKJVpl2_pTs_kd3TSXYc451ytSE7g",
-   "news": [
-    {
-     "t": "勞保紓困貸款12/18起開辦每人最高可貸10萬元| 生活",
-     "u": "https://www.cna.com.tw/news/ahel/202612170035.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "勞工10萬「救命錢」明早8點起開辦！　3管道、4項資格一次看",
-     "u": "https://finance.ettoday.net/news/3290148",
-     "s": "ETtoday財經雲"
-    },
-    {
-     "t": "勞工領錢了！勞保局1筆錢「每人最高10萬元」12/18起全台都能領， 紓困貸款條件一次看",
-     "u": "https://www.storm.mg/lifestyle/11191762",
+     "t": "《復聯5》評價兩極！網揪「4大缺點」：角色塞爆、台詞全在解說劇情、 像兩小時預告片",
+     "u": "https://www.storm.mg/lifestyle/11192086",
      "s": "風傳媒"
-    }
-   ],
-   "nt": "2026-12-18T00:02+08:00",
-   "cat": "",
-   "label": "土地銀行紓困貸款",
-   "q": "土地銀行紓困貸款"
-  },
-  {
-   "kw": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
-   "traffic": "500+",
-   "start": "2026-12-17T22:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "台積電未來3年藏「雙面劇本」！外媒看好股價上看這數字 最慘結局曝光",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LU29VTW5rMDFFRk53aHpPOVJOTERHOVFlRG5XMkE2NUVVQ1JleExXREd6THY3MEYxWjNZR1NObGRVU0V2bW1tSWtqVmdCRlVSYU1PUTRibGU5UG83ZG1v0gFkQVVfeXFMTUZ5aE9qYWtIMlU0S2dBOXllNzlGMFkteDRrTXp1cEI0SVhuUGNJTUg0cTVUbnc3T0ZoQWVfQ0pTTTJRZGtuU1g4MHRER3VCUHp5akJFY05NbC1MRlVlOGFzTFFheA?oc=5",
-     "s": "自由財經"
     },
     {
-     "t": "台積電3年後預估股價曝！外媒分析「3情境」恐迎最慘結局",
-     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcG5FcVUxd1R5R0xkRElaZG1sOEN3SFJxVUttVlpsOVpfM3VvdUl1dUZSVllsc19CMEtsU1o4U1V4TDZscmY5RVR5akx2cVhnd0dXc092cHd1VWFOdGZCeERYdmJPbFJUT1E1b0lQLUZpNDh3Nnd6bDFSRjJ6X0FiQ0pOOVh5QXQ1S01NVnRsb0dxWmlVNWJBYWZyUzh0TWIxTTZFZFY1c0N4amVLekpvYkhRZm5WYk5TbExqNFBLcTdWSEU4WjZLRlZHNW1JLVBUOU5ZaVJ1YWJaVXJCRjdOZXdON1QtUWxzLUd3UjlpUnBSMkxKWDNUaHVZVkhTVlRQbW1wRlFxUkRCbEhtRE1WLXpqMHJyQ25JTUx3cVRfbXJLeXVDZGR4Y0pMTFZxUTFKUVVuV3YtTFhNTklDOVdlUG13TVllRUpkRjZzWHlYTE5Ed2lPcjd4YnNFVHlGWW1XcUE?oc=5",
+     "t": "《復仇者聯盟：末日崛起》評價創漫威最低！導演喊話：觀眾不想看打安全牌的電影",
+     "u": "https://tw.news.yahoo.com/%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B%E8%A9%95%E5%83%B9%E5%89%B5%E6%BC%AB%E5%A8%81%E6%9C%80%E4%BD%8E%EF%BC%81%E5%B0%8E%E6%BC%94%E6%9B%9D%E3%80%8A%E7%84%A1%E9%99%90%E4%B9%8B%E6%88%B0%E3%80%8B%E7%95%B6%E5%B9%B4%E4%B9%9F%E6%9B%BE%E9%81%AD%E6%89%B9%E8%A9%95-082331212.html",
      "s": "Yahoo新聞"
-    },
-    {
-     "t": "台積電2029年股價多少？外媒估目標價450美元 但「這一情況」恐跌回300美元 | 蕭宥宸 | 新聞",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ub25oWkI5c08tZkFvd1lMaTdNYUxHcGlMVFhVWU5fTy1lNlA1bmNOMjkzc3Q3WU1zZDFhTGI3VFdrbGx5eTlzN2RpQjRIZw?oc=5",
-     "s": "風傳媒"
     }
    ],
-   "nt": "2026-12-18T00:02+08:00",
    "cat": "",
-   "ask": 1,
-   "label": "台積電未來3年藏「雙面劇本」！外媒看好股價上看這數字 最慘結局曝光",
-   "q": "台積電未來3年藏「雙面劇本」！外媒看好股價上看這數字 最慘結局曝光"
+   "label": "x戰警",
+   "q": "x戰警"
+  },
+  {
+   "kw": "劉德華",
+   "traffic": "200+",
+   "start": "2026-12-18T23:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSUNpE7TeL68RhZXdoHyLm_1_FyjWW1VOLJKTXx_guOPo52rS3UktAvZ4PXKE",
+   "news": [
+    {
+     "t": "劉德華紅館拜神儀式朱麗蒨穿情侶裝放閃 退居牆邊守候太太超體貼",
+     "u": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60423406/%E5%8A%89%E5%BE%B7%E8%8F%AF%E7%B4%85%E9%A4%A8%E6%8B%9C%E7%A5%9E%E5%84%80%E5%BC%8F%E6%9C%B1%E9%BA%97%E8%92%A8%E7%A9%BF%E6%83%85%E4%BE%B6%E8%A3%9D%E6%94%BE%E9%96%83-%E9%80%80%E5%B1%85%E7%89%86%E9%82%8A%E5%AE%88%E5%80%99%E5%A4%AA%E5%A4%AA%E8%B6%85%E9%AB%94%E8%B2%BC",
+     "s": "香港01"
+    },
+    {
+     "t": "劉德華香港紅館20場跨年開唱！鄭秀文驚喜現身合唱《獨自去偷歡》！",
+     "u": "https://www.juksy.com/article/158971",
+     "s": "JUKSY 街星"
+    },
+    {
+     "t": "劉德華、朱麗蒨罕見合體放閃！相伴近40年依舊甜蜜 天王寵妻舉動全被拍",
+     "u": "https://tw.news.yahoo.com/%E5%8A%89%E5%BE%B7%E8%8F%AF-%E6%9C%B1%E9%BA%97%E8%92%A8%E7%BD%95%E8%A6%8B%E5%90%88%E9%AB%94%E6%94%BE%E9%96%83-%E7%9B%B8%E4%BC%B4%E8%BF%9140%E5%B9%B4%E4%BE%9D%E8%88%8A%E7%94%9C%E8%9C%9C-%E5%A4%A9%E7%8E%8B%E5%AF%B5%E5%A6%BB%E8%88%89%E5%8B%95%E5%85%A8%E8%A2%AB%E6%8B%8D-080700955.html",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "cat": "",
+   "label": "劉德華",
+   "q": "劉德華"
+  },
+  {
+   "kw": "國民quiz",
+   "traffic": "200+",
+   "start": "2026-12-18T21:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkHmy-ijRghvGLIcgP-2Z1qMgckrA1lS5IjtOQTAvQDt13tlXn2dfgb5mFQk8",
+   "news": [
+    {
+     "t": "Netflix日劇《國民Quiz》12/17上線！山田孝之化身主持人KK，8000臨演撐起狂熱現場！",
+     "u": "https://www.juksy.com/article/158956",
+     "s": "JUKSY 街星"
+    },
+    {
+     "t": "Netflix 反烏托邦日劇《國民Quiz》全球上線：贏了實現任何願望，輸了直接送去強制勞動！",
+     "u": "https://woman.udn.com/woman/story/123164/9944981",
+     "s": "udn 女子漾"
+    },
+    {
+     "t": "突破道德底線的終極問答《國民 Quiz》見證平凡人在絕境中的覺醒反擊",
+     "u": "https://livio.com.tw/267676/",
+     "s": "Livio生活網"
+    }
+   ],
+   "cat": "",
+   "label": "國民quiz",
+   "q": "國民quiz"
   },
   {
    "kw": "川普與習近平在g20峰會後共進晚餐,並談及售中非頂規晶片、ai安全護欄與伊朗局勢的最新消息是什麼?",
@@ -718,94 +793,31 @@
    "cat": "",
    "label": "檢察官",
    "q": "檢察官"
-  },
-  {
-   "kw": "皇家阿維拉足球會 對 皇家馬德里",
-   "traffic": "200+",
-   "start": "2026-12-18T04:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "國王盃1/16決賽：皇馬客戰阿維拉，摩連奴輪換_足球新聞",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CSEhxYnZMWllzLWcwOUZBcXZ0VUx6bTFxbnNXYUVkazJsaHdQcW4yNV96ekFXYkRWTVZRekU2bFdXTTVLWjFiaUpBaGFvWXpzWFE?oc=5",
-     "s": "懂球帝"
-    },
-    {
-     "t": "皇家阿維拉VS 皇家馬德里｜ 賽事中心",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1STDhxYmxEb1pJOGZ1REhVR3BQVGxFRnZwU1ZJMGRJVVEyLTN4ZHhUOU5rbmQ0c0xLa1hHQUY2LV8xM18zTTFSdGZ5c2p5c21XaTQ2THJ4QUJ4Yk9zX0JYaDRYMDRMZzFJU0l2V0lhR1EwOUdzOXc?oc=5",
-     "s": "Now Sports"
-    },
-    {
-     "t": "皇馬國王盃輪換：摩連奴預計讓七名主力休戰_足球新聞",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SVHlPLTVEaEhPNFVDaDk0UW41SGRtWUNGOHh0SlNGTVRQQUhrSEdTem9UMEpJaF9QVXhUVld2M3ZNVWFxV1hGZkl4ZndTYmNpM2c?oc=5",
-     "s": "懂球帝"
-    }
-   ],
-   "cat": "sports",
-   "label": "皇家阿維拉足球會 vs 皇家馬德里",
-   "q": "皇家阿維拉足球會 vs 皇家馬德里",
-   "nt": "2026-12-18T04:37+08:00"
-  },
-  {
-   "kw": "美股大漲",
-   "traffic": "200+",
-   "start": "2026-12-18T02:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmBoVreELMh5vq8Q2DAmc7RFqv4b-w4ebIe2YAw3xpR_EVO7Eue54GD1aj4-I",
-   "news": [
-    {
-     "t": "郭哲榮「飆股五虎將」發威！這2檔開盤不到10分鐘漲停 喊低點已到迎神龍擺尾",
-     "u": "https://tw.stock.yahoo.com/news/%E9%83%AD%E5%93%B2%E6%A6%AE-%E9%A3%86%E8%82%A1%E4%BA%94%E8%99%8E%E5%B0%87-%E7%99%BC%E5%A8%81-%E9%80%992%E6%AA%94%E9%96%8B%E7%9B%A4%E4%B8%8D%E5%88%B010%E5%88%86%E9%90%98%E6%BC%B2%E5%81%9C-%E5%96%8A%E4%BD%8E%E9%BB%9E%E5%B7%B2%E5%88%B0%E8%BF%8E%E7%A5%9E%E9%BE%8D%E6%93%BA%E5%B0%BE-091200364.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "台指期夜盤上半場開高走高 多空交戰39K、挑戰月線 | 期貨市場 | 期貨",
-     "u": "https://money.udn.com/money/story/11112/9947132",
-     "s": "經濟日報"
-    },
-    {
-     "t": "2天強彈逾2100點「外資還在空」達人示警：今晚別大意",
-     "u": "https://news.ebc.net.tw/news/business/586073",
-     "s": "東森新聞"
-    }
-   ],
-   "cat": "",
-   "label": "美股大漲",
-   "q": "美股大漲"
-  },
-  {
-   "kw": "新光人壽",
-   "traffic": "200+",
-   "start": "2026-12-17T23:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "落實普惠金融 新光人壽X南洋台灣姊妹會提升移民工識詐力",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95R0FMbW9MZkFjbkNncXNUekpOamw0YWpxVXI0Y3FNU0FXMTBxWWdvNWc1dkJqNVFITkY0SUZMdlY4RFhjR3VzVS1STFRoMElCbUtjc0hlVHU?oc=5",
-     "s": "Rti 中央廣播電臺"
-    },
-    {
-     "t": "金管會調查出爐！台壽54萬筆個資遭竊 新壽546人電子保單遭下載",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPeWZQVkRETUozV3JqdmNQU08wOFI3SFNrT3prQWUxUTJTQm9mSmpRc2V0MkFTSHRBMWlBRjAwbDJiV1dVakQzQ0UyZnMwWjdLcUZ6SE5zcGt3SkxjSk9J0gFkQVVfeXFMTWxkbHhfNllWdWFvbUVjTklUR195QkMtWWZSVXRZdjhsWE11eVdHc2JTZ1NRdFE0Y2FaMmRlUUdDTGE2NG5aVzJhWDZxbzlOa2R1bWVYVENkT3ljZGUxT1Vid19Weg?oc=5",
-     "s": "自由財經"
-    },
-    {
-     "t": "新光人壽11月獲利亮眼 股債震盪展現獲利韌性",
-     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaVBUczlnY1luQVpIZzc5ZnRvZ2ZPbFlZSnZuQ3NkakMxT0xLWVFQcEhHTGYyQ1pOaFZTRF80SkhFWHdFeEU0LUxOajBfdDluZWw5UUpZZXJGVkJlT1hjV2NsSDBvNG5SM0gxS2tzOWVWUXowZkcwM0JOcllPQdIBX0FVX3lxTE5JdjI5WXBrcEJ2TllCeUJKN1lrVWFfVEpsUG1iNUwwTUpXMk5TVEY2OU51MEZCX0FuZ0NER0FzTWc0bjd5LVN4aGQ0QWdRRE5XWkdkNzRvNXFCeE50ZEZz?oc=5",
-     "s": "經濟日報"
-    }
-   ],
-   "nt": "2026-12-18T00:02+08:00",
-   "cat": "",
-   "label": "新光人壽",
-   "q": "新光人壽"
   }
  ],
  "history": {
+  "2026-12-19": [
+   {
+    "kw": "沙丘3",
+    "label": "沙丘3",
+    "traffic": "200+"
+   },
+   {
+    "kw": "gemini helium",
+    "label": "gemini helium",
+    "traffic": "200+"
+   }
+  ],
   "2026-12-18": [
    {
     "kw": "明天的天氣",
     "label": "明天的天氣",
     "traffic": "50000+"
+   },
+   {
+    "kw": "股利",
+    "label": "股利",
+    "traffic": "5000+"
    },
    {
     "kw": "gemini",
@@ -840,6 +852,11 @@
    {
     "kw": "thời tiết ngày mai",
     "label": "thời tiết ngày mai",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "12月18日大樂透第115000115期及今彩539開獎號碼與派彩結果",
+    "label": "大樂透12/18頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一次對 | 生活消費 | 生活",
     "traffic": "2000+"
    },
    {
@@ -891,16 +908,6 @@
     "kw": "曾盈富",
     "label": "曾盈富",
     "traffic": "500+"
-   },
-   {
-    "kw": "皇家阿維拉足球會 對 皇家馬德里",
-    "label": "皇家阿維拉足球會 vs 皇家馬德里",
-    "traffic": "200+"
-   },
-   {
-    "kw": "美股大漲",
-    "label": "美股大漲",
-    "traffic": "200+"
    }
   ],
   "2026-12-17": [
@@ -1311,58 +1318,6 @@
     "kw": "館長",
     "traffic": "100+",
     "label": "館長"
-   }
-  ],
-  "2026-12-12": [
-   {
-    "kw": "選舉無效之訴",
-    "traffic": "5000+",
-    "label": "選舉無效之訴"
-   },
-   {
-    "kw": "比爾 蓋 茲",
-    "traffic": "5000+",
-    "label": "比爾蓋茲"
-   },
-   {
-    "kw": "補貼",
-    "traffic": "2000+",
-    "label": "補貼"
-   },
-   {
-    "kw": "華航明年元旦起停售機上免稅品並轉向電商平台的詳細原因與服務調整",
-    "traffic": "500+",
-    "label": "華航明年元旦起停售機上免稅品並轉向電商平台的詳細原因與服務調整"
-   },
-   {
-    "kw": "頭 等 艙",
-    "traffic": "500+",
-    "label": "頭等艙"
-   },
-   {
-    "kw": "經濟 衰退",
-    "traffic": "200+",
-    "label": "經濟衰退"
-   },
-   {
-    "kw": "黄仁勋",
-    "traffic": "200+",
-    "label": "黄仁勋"
-   },
-   {
-    "kw": "戰鬥機",
-    "traffic": "200+",
-    "label": "戰鬥機"
-   },
-   {
-    "kw": "許宇甄",
-    "traffic": "100+",
-    "label": "許宇甄"
-   },
-   {
-    "kw": "松山文創園區",
-    "traffic": "100+",
-    "label": "松山文創園區"
    }
   ]
  }
