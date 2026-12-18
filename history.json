@@ -2,6 +2,11 @@
  "days": {
   "2026-12-18": [
    {
+    "kw": "明天的天氣",
+    "label": "明天的天氣",
+    "traffic": "50000+"
+   },
+   {
     "kw": "gemini",
     "label": "gemini",
     "traffic": "2000+"
@@ -22,8 +27,33 @@
     "traffic": "2000+"
    },
    {
+    "kw": "日本地震",
+    "label": "日本地震",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "cuaca besok",
+    "label": "cuaca besok",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "thời tiết ngày mai",
+    "label": "thời tiết ngày mai",
+    "traffic": "2000+"
+   },
+   {
     "kw": "76人 對 獨行俠",
     "label": "76人 vs 獨行俠",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "weather tomorrow",
+    "label": "weather tomorrow",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "外資",
+    "label": "外資",
     "traffic": "1000+"
    },
    {
@@ -57,6 +87,11 @@
     "traffic": "500+"
    },
    {
+    "kw": "曾盈富",
+    "label": "曾盈富",
+    "traffic": "500+"
+   },
+   {
     "kw": "皇家阿維拉足球會 對 皇家馬德里",
     "label": "皇家阿維拉足球會 vs 皇家馬德里",
     "traffic": "200+"
@@ -64,31 +99,6 @@
    {
     "kw": "美股大漲",
     "label": "美股大漲",
-    "traffic": "200+"
-   },
-   {
-    "kw": "溜馬 對 拓荒者",
-    "label": "溜馬 vs 拓荒者",
-    "traffic": "200+"
-   },
-   {
-    "kw": "檢察官",
-    "label": "檢察官",
-    "traffic": "200+"
-   },
-   {
-    "kw": "中信 兄弟",
-    "label": "中信兄弟",
-    "traffic": "200+"
-   },
-   {
-    "kw": "2317",
-    "label": "鴻海 2317",
-    "traffic": "200+"
-   },
-   {
-    "kw": "高盛",
-    "label": "高盛",
     "traffic": "200+"
    }
   ],
