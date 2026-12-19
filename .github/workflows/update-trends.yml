@@ -29,5 +29,20 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore: update trends $(TZ=Asia/Taipei date '+%F %H:%M')"
             git pull --rebase
-            git push
+            # Retry the same commit only on a transient transport or GitHub error.
+            # A concurrent push or a permissions error must still stop the job.
+            for attempt in 1 2 3; do
+              if output=$(git push 2>&1); then
+                printf '%s\n' "$output"
+                break
+              else
+                status=$?
+              fi
+              printf '%s\n' "$output" >&2
+              if (( attempt == 3 )) || ! grep -Eqi 'internal server error|bad gateway|service unavailable|gateway timeout|returned error: (500|502|503|504)([^0-9]|$)|connection (timed out|reset by peer)' <<< "$output"; then
+                exit "$status"
+              fi
+              echo "::warning::Transient push failure. Retrying the same commit in $((attempt * 10)) seconds."
+              sleep "$((attempt * 10))"
+            done
           fi
