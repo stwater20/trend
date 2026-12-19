@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 03:52",
- "updated_iso": "2026-12-20T03:52+08:00",
+ "updated": "2026-12-20 07:09",
+ "updated_iso": "2026-12-20T07:09+08:00",
  "items": [
   {
    "kw": "周榆修",
@@ -27,6 +27,43 @@
    "cat": "",
    "label": "周榆修",
    "q": "周榆修"
+  },
+  {
+   "kw": "黃樂",
+   "traffic": "2000+",
+   "start": "2026-12-20T06:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-dmHblT_JPvUQKpz3YGhWn4Y9XiZoJH1C1fD3VVXe2cfFhQpkYFALOwNjbqk",
+   "news": [
+    {
+     "t": "黃仁勳婚外情對象黃樂上海現身！遭禁止離境 知情人士：已被中共拋棄",
+     "u": "https://udn.com/news/story/125066/9949952",
+     "s": "UDN"
+    },
+    {
+     "t": "黃樂困上海！知情人士曝遭中共棄保",
+     "u": "https://tw.news.yahoo.com/%E9%BB%83%E6%A8%82%E5%9B%B0%E4%B8%8A%E6%B5%B7-%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%E6%9B%9D%E9%81%AD%E4%B8%AD%E5%85%B1%E6%A3%84%E4%BF%9D-033427583.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "黃樂傳砸30萬拜師「性商教母」外媒爆她遭限制出境「被中國拋棄了」",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5677651",
+     "s": "自由時報"
+    }
+   ],
+   "cat": "",
+   "label": "黃樂",
+   "q": "黃樂"
+  },
+  {
+   "kw": "cuaca hari ini",
+   "traffic": "2000+",
+   "start": "2026-12-20T05:50+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "label": "cuaca hari ini",
+   "q": "cuaca hari ini",
+   "nt": "2026-12-20T07:09+08:00"
   },
   {
    "kw": "請告訴我北海道規模7.4強震後,日本發布後續大地震警戒的最新消息與防災區域。",
@@ -109,32 +146,6 @@
    "q": "民眾黨黨代表"
   },
   {
-   "kw": "thời tiết",
-   "traffic": "2000+",
-   "start": "2026-12-19T06:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWbjL2mbc9Mzyp8-2pFBkf88uGog70myU24Zqz2J5CUYj_YWg87b83vx85TKI",
-   "news": [
-    {
-     "t": "Đợt rét buốt ở miền Bắc và miền Trung kéo dài đến khi nào?",
-     "u": "https://www.24h.com.vn/tin-tuc-trong-ngay/dot-ret-buot-o-mien-bac-va-mien-trung-keo-dai-den-khi-nao-c46a1820296.html",
-     "s": "Tin tức 24h"
-    },
-    {
-     "t": "Bản tin thời tiết 19h45 - 18/12/2026: Ngày mai, không khí lạnh mạnh về Bắc Bộ",
-     "u": "https://vtv.vn/the-thao/video/ban-tin-thoi-tiet-19h45-18-12-2026-ngay-mai-khong-khi-lanh-manh-ve-bac-bo-108704564.htm",
-     "s": "VTV.vn"
-    },
-    {
-     "t": "Hà Nội: Trời rét dưới 10°C, học sinh mầm non và tiểu học được nghỉ học",
-     "u": "https://doanhnghiepcuocsong.vn/ha-noi-troi-ret-duoi-10c-hoc-sinh-mam-non-va-tieu-hoc-duoc-nghi-hoc-a289224.html",
-     "s": "Doanh nghiệp Cuộc sống"
-    }
-   ],
-   "cat": "",
-   "label": "thời tiết",
-   "q": "thời tiết"
-  },
-  {
    "kw": "總統",
    "traffic": "1000+",
    "start": "2026-12-20T03:20+08:00",
@@ -211,32 +222,56 @@
    "q": "台指期夜盤又飆842點！外資買超207億卻連4日增空單與投信上演10萬口多空對決- 上市櫃"
   },
   {
-   "kw": "台指期夜盤反彈重返39,000點大關的最新盤勢分析與後續展望",
-   "traffic": "1000+",
-   "start": "2026-12-19T06:10+08:00",
-   "pic": "",
+   "kw": "weather",
+   "traffic": "500+",
+   "start": "2026-12-20T06:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsZb5c3L7zXPLM4naGiyk-ASHkd9Iz9-bOwAyJ3Esys5Yhy_TImYxpXUVdZb8",
    "news": [
     {
-     "t": "台股漲逾千點後拉回收38437點 台積電收2125元",
-     "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNQndSXzJQanpCcmJrbjNhSXpiRGFCZnJNMEdESlpCZnVmd1ZGdGwtc1lIbUtKWktES1UwLTlSNlROTnNDMUhLZjA5WFFiT3haYnNyWUJmYzZUcWxWaFR0WDRKM0NpZy1WR1hHaWswOElzanZtZVR3Xy1fNFg4SkFMdTJVbnM3X1dxNmxPOWp0bUhBYXRLdGJQNlBTcTY1bFMzeWJnbjlpcEhMc1ZOVDVkZEQ2Tm5ncWhOd1hkM0VGYzIyc3lXbE9nNS1fZkJ3YWJueHR3RWJzeG41UENNY2NvUFJuUnF1VnZzQjlncU1MNnJPaWtYR01JVGRpVUJ2Wmw2VUdOZEgzOVdFc2VpbUd4dllrZXZKRDVOZTR5bERCd0s?oc=5",
-     "s": "Yahoo新聞"
+     "t": "Meteorologist Predicts Warm Winter, Wet Growing Season Thanks To El Niño",
+     "u": "https://aberdeeninsider.com/meteorologist-predicts-warm-winter-wet-growing-season-thanks-to-el-nino/",
+     "s": "Aberdeen Insider"
     },
     {
-     "t": "12月17日盤前／川習釋善意點燃 AI 晶片買盤 費半勁揚 台股跌深反彈",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mYTBMalZiLUZSaUZTMllsdHZBUVF2V1ZwSTdzeHhZMUJrQlFlcmlwdEZYcGpHSTJTS0ZDdTMxa0FISGJmNnM0QXZBdTZrM2l2ZUFNeTduTlZaQdIBX0FVX3lxTE40QTZRSE9wb0RpM3A0ZFBXc1pFMzY2NUt4TmhQQTRkekFrTmtzUm5PS2Z4WG1TNFlpaFllNFB2VHdaaWw2dkVxOVZaQzlHRm5BalUtcWtrR1M3ZWlkdW5B?oc=5",
-     "s": "經濟日報"
+     "t": "NWS releases preliminary temperature outlook for January",
+     "u": "https://homepros.news/nws-releases-preliminary-temperature-outlook-for-january/",
+     "s": "Homepros"
     },
     {
-     "t": "📊 2026-12-18 台股社群輿情海巡日報｜理柴知道:法說最速報! - 方格子",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHelVUMjNWTVo3Q1RiMGFsRVF2QXdqU3BrVGd5QldsODV5aGJBZS1qamc0VmdGMHhyVW1wTndmbEFzbElqOEt0RGNZU29sZ1hDM2NoaE1GQmJNdUs3SVHSAWNBVV95cUxQT1JLTG0tSFR6dHczMU83UTlWZTRDV3hOV2g4RzUzd1ZSeUNORlpqOWlWOUN0VWctdWlXMVdweWQ1TkxkSVVjODdIcVZfS0ZXSGNHZmxSZnBzQ3BhS2hQZ1dKSGc?oc=5",
-     "s": "vocus"
+     "t": "Streak Of Mostly Warm Winters in U.S. Continues",
+     "u": "https://climateimpactcompany.com/gas-power-notes-mostly-warm-hdd-forecasts-for-the-u-s-2/",
+     "s": "Climate Impact Company"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "台股漲逾千點後拉回收38437點 台積電收2125元",
-   "q": "台股漲逾千點後拉回收38437點 台積電收2125元",
-   "nt": "2026-12-19T06:52+08:00"
+   "label": "weather",
+   "q": "weather"
+  },
+  {
+   "kw": "黃倩萍",
+   "traffic": "500+",
+   "start": "2026-12-20T06:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQDucl-eqpQGhgbo1uMg2RpWZZKz-8Dqug1vtdNI3PPhbNtQ-MbZX12o4DzqE",
+   "news": [
+    {
+     "t": "美女主播曝「8大限制潛規則」！黃倩萍告別23年老東家解放全說了",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5678024",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "黃倩萍卸下主播封印大解放！ 素顏逛夜市、玩交友軟體不怕被認出",
+     "u": "https://tw.news.yahoo.com/%E9%BB%83%E5%80%A9%E8%90%8D%E5%8D%B8%E4%B8%8B%E4%B8%BB%E6%92%AD%E5%B0%81%E5%8D%B0%E5%A4%A7%E8%A7%A3%E6%94%BE-%E7%B4%A0%E9%A1%8F%E9%80%9B%E5%A4%9C%E5%B8%82-%E7%8E%A9%E4%BA%A4%E5%8F%8B%E8%BB%9F%E9%AB%94%E4%B8%8D%E6%80%95%E8%A2%AB%E8%AA%8D%E5%87%BA-125455879.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "黃倩萍曝主播「潛規則禁令」 自嘲人生終於放鬆：可以玩Tinder了",
+     "u": "https://www.chinatimes.com/realtimenews/20261219002251-260404",
+     "s": "中時新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "黃倩萍",
+   "q": "黃倩萍"
   },
   {
    "kw": "泡麵",
@@ -372,56 +407,86 @@
    "nt": "2026-12-19T10:17+08:00"
   },
   {
-   "kw": "สภาพอากาศ",
-   "traffic": "500+",
-   "start": "2026-12-19T06:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS59EbMmNhFTQ4wfDA8ksQf_VKBVSlAxjXLQiRI1crN24h83rAKPEkiExTPsW0",
+   "kw": "天气",
+   "traffic": "200+",
+   "start": "2026-12-20T06:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuTp6cOn2ONn7lxUqPT5k-FufgKBoYAfLJl15j8VsKeh8GjtrHAIpSaE6EufY",
    "news": [
     {
-     "t": "กรมอุตุ เตือนฉบับ 4 อากาศหนาวเย็นบริเวณประเทศไทยตอนบน ไทยอุณหภูมิลดฮวบ 4-6 องศา วันที่ 20-24 ธ.ค.69",
-     "u": "https://today.line.me/th/v3/article/Op3XleE",
+     "t": "南投縣- 縣市預報",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10008&T=202612200500",
+     "s": "交通部中央氣象署"
+    },
+    {
+     "t": "南投縣- 縣市預報",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10008&T=202612191100",
+     "s": "交通部中央氣象署"
+    },
+    {
+     "t": "全台凍番薯！1地區「體感掉到剩1度」",
+     "u": "https://news.ebc.net.tw/news/living/586520",
+     "s": "東森新聞"
+    }
+   ],
+   "cat": "",
+   "label": "天气",
+   "q": "天气"
+  },
+  {
+   "kw": "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
+   "traffic": "200+",
+   "start": "2026-12-20T06:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNS3r8mxQj-0hMLZ2S2z_iqOq_PE4sJC2L7ZZTB2ecCkShhdA8_h37QuqPnM",
+   "news": [
+    {
+     "t": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod",
+     "u": "https://today.line.me/th/v3/article/l2LML8g",
      "s": "LINE TODAY"
     },
     {
-     "t": "ปภ.ประสานภาคเหนือ อีสาน และกลาง รับมืออากาศเย็นลงและลมแรง 20–24 ธ.ค.นี้ ส่วนภาคกลางและใต้ เฝ้าระวังคลื่นลมแรง",
-     "u": "https://thainews.prd.go.th/thainews/news/view/2560984/?bid=1",
-     "s": "NBT CONNEXT"
+     "t": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 20 ธ.ค.69",
+     "u": "https://www.thansettakij.com/sport/676224",
+     "s": "Thansettakij"
     },
     {
-     "t": "20-24 ธ.ค. ปภ.เตือนอากาศเย็นลง-ลมแรง ภาคกลาง-ใต้ระวังคลื่นลมแรง",
-     "u": "https://www.tnnthailand.com/earth/255374/",
-     "s": "TNN"
+     "t": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+     "u": "https://siamrath.co.th/sports/342702",
+     "s": "สยามรัฐ"
     }
    ],
    "cat": "",
-   "label": "สภาพอากาศ",
-   "q": "สภาพอากาศ"
+   "ask": 1,
+   "label": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod",
+   "q": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod"
   },
   {
-   "kw": "盟立股價",
-   "traffic": "500+",
-   "start": "2026-12-19T05:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-BgwdS1Y_0i6q7JRiomtZhwkfdSjagvd9vZtJbU8bQ_H3r_eeegpJaF6tgTc",
+   "kw": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力?",
+   "traffic": "200+",
+   "start": "2026-12-20T06:00+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "ask": 1,
+   "label": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力",
+   "q": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力",
+   "nt": "2026-12-20T07:09+08:00"
+  },
+  {
+   "kw": "国民年金",
+   "traffic": "200+",
+   "start": "2026-12-20T05:40+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "盟立 兩檔閃金光",
-     "u": "https://udn.com/news/story/7255/9949282",
-     "s": "UDN"
-    },
-    {
-     "t": "機器人集體暴動！和椿、盟立領軍5檔漲停 新代直衝1665元",
-     "u": "https://news.wearn.com/c2170448.html",
-     "s": "聚財網"
-    },
-    {
-     "t": "盟立擴半導體設備產能，機器人整機2027導入",
-     "u": "https://www.ttv.com.tw/finance/view/1220261709424A6BFA4C4C754F7D826EDEFD47D24CD74CE8/587",
-     "s": "台視全球資訊網"
+     "t": "勞保、勞退、國保年金 12 月入帳是這幾天！19 筆發放時間一次看",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKZEl3UDVueFZFMEVIUF8yS1RSYzE5amwwbGkta0pvNXktc2dfV29ZdXpMN2d2TmoyekpIbmJKeGN6UUxaUnJaOHBoeU9aUW12VjR5X3Q2UWdsQl82Q2xlMw?oc=5",
+     "s": "經理人"
     }
    ],
    "cat": "",
-   "label": "盟立股價",
-   "q": "盟立股價"
+   "label": "国民年金",
+   "q": "国民年金",
+   "nt": "2026-12-20T07:09+08:00"
   },
   {
    "kw": "man city vs hull city",
@@ -679,122 +744,58 @@
    "cat": "",
    "label": "twice",
    "q": "twice"
-  },
-  {
-   "kw": "凶宅",
-   "traffic": "200+",
-   "start": "2026-12-19T09:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo2efz_dIX2Su7AFBXwXPQebhHPOaRsp6GHCtHFIahJk27kAJhDx1GblUZAGs",
-   "news": [
-    {
-     "t": "砸近2千萬買房才知對門是凶宅 怒告屋主、房仲求償373萬全敗",
-     "u": "https://udn.com/news/story/7321/9949179",
-     "s": "UDN"
-    },
-    {
-     "t": "砸近2000萬買房！入住1年驚覺對面是凶宅 他怒告房仲、前屋主",
-     "u": "https://tw.news.yahoo.com/%E7%A0%B8%E8%BF%912000%E8%90%AC%E8%B2%B7%E6%88%BF-%E5%85%A5%E4%BD%8F1%E5%B9%B4%E9%A9%9A%E8%A6%BA%E5%B0%8D%E9%9D%A2%E6%98%AF%E5%87%B6%E5%AE%85-%E4%BB%96%E6%80%92%E5%91%8A%E6%88%BF%E4%BB%B2-%E5%89%8D%E5%B1%8B%E4%B8%BB-140900000.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "簽約勾「否」藏玄機！鄰居的話戳破真相前屋主判刑吐錢- 社會",
-     "u": "https://www.chinatimes.com/realtimenews/20261217000014-260402",
-     "s": "中時新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "凶宅",
-   "q": "凶宅"
-  },
-  {
-   "kw": "伺服器",
-   "traffic": "200+",
-   "start": "2026-12-19T09:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7tYKsheAKipHwYlHKEk2GZjZCcqaqzbevAkqOrFlHlk3HLZyQiGbvsNiZwlY",
-   "news": [
-    {
-     "t": "輝達只租不賣防堵轉運台廠與AI雲端業者影響一次看| 產經",
-     "u": "https://www.cna.com.tw/news/afe/202612190015.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "黃仁勳為何要輝達保留AI系統所有權？從賣設備轉向服務化，台灣如何掌握循環經濟契機？",
-     "u": "https://esg.businesstoday.com.tw/article/category/180689/post/202612160038",
-     "s": "今周刊"
-    },
-    {
-     "t": "輝達晶片只出租 考慮擴及美境內部分資料中心",
-     "u": "https://udn.com/news/story/125066/9949617",
-     "s": "UDN"
-    }
-   ],
-   "cat": "",
-   "label": "伺服器",
-   "q": "伺服器"
-  },
-  {
-   "kw": "美國",
-   "traffic": "200+",
-   "start": "2026-12-19T09:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6wh3qLu5PosTExF-m0N4kc1e2WvmypJ2WVGgEJZ4fVIaSpQE1AVYdrXoMShU",
-   "news": [
-    {
-     "t": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
-     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E9%BB%91%E5%90%8D%E5%96%AE%E6%96%B0%E5%A2%9E47%E5%80%8B%E5%AF%A6%E9%AB%94-%E5%8F%B0%E7%81%A3%E5%8D%A012%E7%AD%86-%E4%B8%8A%E6%AB%83%E5%BE%B7%E6%99%89-%E5%84%AA%E5%BF%85%E9%81%94%E5%8F%B0%E7%81%A3%E5%85%A5%E5%88%97-185935529.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "美商務部將全球47個實體列入黑名單！台灣10家企業、2名個人上榜",
-     "u": "https://udn.com/news/story/6811/9949807",
-     "s": "UDN"
-    },
-    {
-     "t": "美國宣布47實體列晶片管制黑名單！12家台企及個人入列",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5677471",
-     "s": "自由財經"
-    }
-   ],
-   "cat": "",
-   "label": "美國",
-   "q": "美國"
-  },
-  {
-   "kw": "投手",
-   "traffic": "200+",
-   "start": "2026-12-19T09:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoAno364I7vtsJidUzsIH_XERdn9mEvG5kOnkEt2xzacG6XLUCBMbPueB8xTs",
-   "news": [
-    {
-     "t": "MiLB》劉任右高額簽約金 明年度新秀第13、投手第1",
-     "u": "https://tw.sports.yahoo.com/news/milb-%E5%8A%89%E4%BB%BB%E5%8F%B3%E9%AB%98%E9%A1%8D%E7%B0%BD%E7%B4%84%E9%87%91-%E6%98%8E%E5%B9%B4%E5%BA%A6%E6%96%B0%E7%A7%80%E7%AC%AC13-%E6%8A%95%E6%89%8B%E7%AC%AC1-234446982.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "平鎮劉任右登美媒國際新秀榜第13名　球探評價「大聯盟前2輪」",
-     "u": "https://sports.ettoday.net/news/3291161",
-     "s": "ETtoday運動雲"
-    },
-    {
-     "t": "劉任右登美國國際新秀榜第13！球探評價大聯盟前2輪！",
-     "u": "https://www.juksy.com/article/159015",
-     "s": "JUKSY 街星"
-    }
-   ],
-   "cat": "",
-   "label": "投手",
-   "q": "投手"
   }
  ],
  "history": {
   "2026-12-20": [
+   {
+    "kw": "黃樂",
+    "label": "黃樂",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "cuaca hari ini",
+    "label": "cuaca hari ini",
+    "traffic": "2000+"
+   },
    {
     "kw": "總統",
     "label": "總統",
     "traffic": "1000+"
    },
    {
+    "kw": "weather",
+    "label": "weather",
+    "traffic": "500+"
+   },
+   {
+    "kw": "黃倩萍",
+    "label": "黃倩萍",
+    "traffic": "500+"
+   },
+   {
     "kw": "man city vs hull city",
     "label": "man city vs hull city",
+    "traffic": "200+"
+   },
+   {
+    "kw": "天气",
+    "label": "天气",
+    "traffic": "200+"
+   },
+   {
+    "kw": "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
+    "label": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod",
+    "traffic": "200+"
+   },
+   {
+    "kw": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力?",
+    "label": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力",
+    "traffic": "200+"
+   },
+   {
+    "kw": "国民年金",
+    "label": "国民年金",
     "traffic": "200+"
    }
   ],
