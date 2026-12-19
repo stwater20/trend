@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 06:52",
- "updated_iso": "2026-12-19T06:52+08:00",
+ "updated": "2026-12-19 10:17",
+ "updated_iso": "2026-12-19T10:17+08:00",
  "items": [
   {
    "kw": "明天的天氣",
@@ -266,32 +266,6 @@
    "q": "大錢入港"
   },
   {
-   "kw": "gemini",
-   "traffic": "2000+",
-   "start": "2026-12-18T07:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQfZwQ1ODPVU2fX29F11v4IXZVxhFm-07Rchn_9bGkAjDiuRPpE49CvyA_rAY",
-   "news": [
-    {
-     "t": "Advancing frontier cyber defense with Gemini Titanium",
-     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-     "s": "blog.google"
-    },
-    {
-     "t": "Gemini Titanium: Frontier AI for Penetration Testing",
-     "u": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
-     "s": "wiz.io"
-    },
-    {
-     "t": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
-     "u": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
-     "s": "The New Stack"
-    }
-   ],
-   "cat": "",
-   "label": "gemini",
-   "q": "gemini"
-  },
-  {
    "kw": "台指期夜盤反彈重返39,000點大關的最新盤勢分析與後續展望",
    "traffic": "1000+",
    "start": "2026-12-19T06:10+08:00",
@@ -373,30 +347,32 @@
    "nt": "2026-12-18T21:59+08:00"
   },
   {
-   "kw": "76人 對 獨行俠",
-   "traffic": "1000+",
-   "start": "2026-12-18T07:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6lOlXPamDBEyZm6lfSzZH0138TsEtCrB9Znfvy4NP-yWz1X6m5284r3aIA6w",
+   "kw": "川普稱台灣晶片是中國製造,這對台灣半導體地位與民主自治有何影響的最新報導",
+   "traffic": "500+",
+   "start": "2026-12-19T09:10+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "台灣運彩AI分析》美國職籃費城76人vs達拉斯獨行俠 AI預測：76人主場很硬，他們能拿下勝利",
-     "u": "https://tw.sports.yahoo.com/news/%E5%8F%B0%E7%81%A3%E9%81%8B%E5%BD%A9ai%E5%88%86%E6%9E%90-%E7%BE%8E%E5%9C%8B%E8%81%B7%E7%B1%83%E8%B2%BB%E5%9F%8E76%E4%BA%BAvs%E9%81%94%E6%8B%89%E6%96%AF%E7%8D%A8%E8%A1%8C%E4%BF%A0-ai%E9%A0%90%E6%B8%AC-76%E4%BA%BA%E4%B8%BB%E5%A0%B4%E5%BE%88%E7%A1%AC-%E4%BB%96%E5%80%91%E8%83%BD%E6%8B%BF%E4%B8%8B%E5%8B%9D%E5%88%A9-094216556.html",
-     "s": "Yahoo運動"
+     "t": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qUzNScFZUS0wxTUpPcnA1blhidU85ZjVSLXprWFliVkVHaFB0Y19pRE5pTHBwdHR2WTk3NXI2c3pOZEItajk5NXNjakg5bEU?oc=5",
+     "s": "鉅亨網"
     },
     {
-     "t": "七六人力拚終結惡夢4連敗 今日賽事預告與轉播",
-     "u": "https://sports.ltn.com.tw/news/breakingnews/5676343",
-     "s": "自由體育"
+     "t": "川普將台灣製造晶片稱為中國製造外媒：暗示台灣與中國生產無異| 兩岸要聞| 兩岸",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZX21KTFVQWFF3OTRjTU1EMExEeVZUUS1aNGxXTDNaRGdOV3FxTGFDeGZIUktTWXg1amxSV3U5eGNEMzh5T1puU2psVkFENjZw?oc=5",
+     "s": "UDN"
     },
     {
-     "t": "NBA 12/18賽程》76人布朗復出迎戰弗拉格 約基奇率金塊戰老鷹 | NBA | 運動",
-     "u": "https://www.nownews.com/news/6901704",
-     "s": "NOWnews今日新聞"
+     "t": "川普多次說晶片是中國製造！明明上一句才說是台灣製造！",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kTzYySGRadzhBcmk5cEE5VTh4UGFId0s1Mk90TDQ3YVVKUnBmUk0zSTRkcmVGQkJPZUY1c1FiZk1ibUp6Yk5oNmxIbk4?oc=5",
+     "s": "JUKSY 街星"
     }
    ],
-   "cat": "sports",
-   "label": "76人 vs 獨行俠",
-   "q": "76人 vs 獨行俠"
+   "cat": "",
+   "ask": 1,
+   "label": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
+   "q": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
+   "nt": "2026-12-19T10:17+08:00"
   },
   {
    "kw": "สภาพอากาศ",
@@ -530,85 +506,134 @@
    "nt": "2026-12-18T14:44+08:00"
   },
   {
-   "kw": "京元電子",
-   "traffic": "500+",
-   "start": "2026-12-18T08:00+08:00",
-   "pic": "",
+   "kw": "凶宅",
+   "traffic": "200+",
+   "start": "2026-12-19T09:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo2efz_dIX2Su7AFBXwXPQebhHPOaRsp6GHCtHFIahJk27kAJhDx1GblUZAGs",
    "news": [
     {
-     "t": "京元電子(2449) 個股概覽 | 個股 - 股市",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwak1hVmtzeU1NdlB2UlB2S09uZ0xOT0VBdWNseklkcjM4MHVlc0VOa0ZYQ1ZCdV93UTJVZzlJV2RoaVFySEdJT2VkWUQ1RG81UWYw?oc=5",
-     "s": "CMoney"
+     "t": "砸近2千萬買房才知對門是凶宅 怒告屋主、房仲求償373萬全敗",
+     "u": "https://udn.com/news/story/7321/9949179",
+     "s": "UDN"
     },
     {
-     "t": "京元電子深耕環境永續 榮獲苗栗縣環保局四項殊榮",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mamtkdC0ydHN3VmFVUU42QlRVNjdnM1huRUhIRlhzT29JUkVlNnRjTklkOTJQYjlfRDJ5MEgxMkllUDBTelEtT2hJMXdxeGhNR1FnWmk4dkJ2Z9IBX0FVX3lxTE5uamswUDlWd2NnZWJkeE1id1VZVVg0UGoyYlhTdkpHUS1JbW9zRDJIaHk5UnZaX1BoSnBfVGNSVVVaTTFWT2ZKSjZYcW5MakFXUjQyMVdnNXlZcURmc180?oc=5",
-     "s": "經濟日報"
+     "t": "砸近2000萬買房！入住1年驚覺對面是凶宅 他怒告房仲、前屋主",
+     "u": "https://tw.news.yahoo.com/%E7%A0%B8%E8%BF%912000%E8%90%AC%E8%B2%B7%E6%88%BF-%E5%85%A5%E4%BD%8F1%E5%B9%B4%E9%A9%9A%E8%A6%BA%E5%B0%8D%E9%9D%A2%E6%98%AF%E5%87%B6%E5%AE%85-%E4%BB%96%E6%80%92%E5%91%8A%E6%88%BF%E4%BB%B2-%E5%89%8D%E5%B1%8B%E4%B8%BB-140900000.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "京元電子綠色採購、友善營建實踐永續獲苗縣4獎表揚| 地方",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ydkRsQzVVLUV6RmxOWWlRZmZBQzI0N3drNEVOSm91M1BXSmRDamtJNkFWR1lQVDBiR0NxUUxsSWtWR2xrMG9sYXRVOXhqSGt2V3dGUGtDNTFlQURCVm5N?oc=5",
-     "s": "中央社 CNA"
-    }
-   ],
-   "cat": "stock",
-   "label": "京元電子",
-   "q": "京元電子",
-   "nt": "2026-12-18T08:45+08:00"
-  },
-  {
-   "kw": "空氣品質",
-   "traffic": "500+",
-   "start": "2026-12-18T07:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "泰國空氣品質",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nZ1hkNEk0aG1zS0U2UEkxMHpwWmw5eTlEUDZFd05vNkNQUHRMUFpaOS1JcVJtM3ROLUdmTERqcXpjTVpoTFpLRFY2N2JnYW9vYlE3U3V6ZlI?oc=5",
-     "s": "IQAir"
-    },
-    {
-     "t": "花蓮縣光復鄉-(細)懸浮微粒監測資料",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDhWdXF4Q2VrWndGalJwbUVqVHZndldGcXhTc2tHaHJSdWV6aEZKZGRsWWtWbVhHTmZQR2JiV3I1dnctcWplVWxSVjY1dHVwbXhhM1VpVlNMQkdxLUlWWnN0OUpZYlpwQ3BRWk5nMkR5R1VRM05Ld0dvd1c3bk5STkpzN0NIdVdqcVE4YnBKWjY?oc=5",
-     "s": "空氣品質監測網"
-    },
-    {
-     "t": "花蓮表揚空品淨化區認養績優單位 7單位獲獎守護綠色家園",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSUVXNko2TGgwb0g0c0t6enhFX3F3dWVWRVVPWDc1dnJjU0RKXzZwRXZ2RHh6TzhWZXN6LTc5WHhFVXgxYV82amJ6Y25EX1VRN1ZZdGtJY2VoMzZGWFB1VUFqMzZNZTE5WWZuakxocnQ2RHlIdXYtSU9Rd21BUTdqWURjQzQ1cmJfc0ow?oc=5",
-     "s": "花蓮環境保護局"
+     "t": "簽約勾「否」藏玄機！鄰居的話戳破真相前屋主判刑吐錢- 社會",
+     "u": "https://www.chinatimes.com/realtimenews/20261217000014-260402",
+     "s": "中時新聞網"
     }
    ],
    "cat": "",
-   "label": "空氣品質",
-   "q": "空氣品質",
-   "nt": "2026-12-18T08:45+08:00"
+   "label": "凶宅",
+   "q": "凶宅"
   },
   {
-   "kw": "分析師",
-   "traffic": "500+",
-   "start": "2026-12-18T07:00+08:00",
-   "pic": "",
+   "kw": "伺服器",
+   "traffic": "200+",
+   "start": "2026-12-19T09:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7tYKsheAKipHwYlHKEk2GZjZCcqaqzbevAkqOrFlHlk3HLZyQiGbvsNiZwlY",
    "news": [
     {
-     "t": "別急著賣股票！分析師急喊：昨天砍的都在「阿呆谷」 背後原因曝光",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyc1NiWkxzT0dGWGRvQ1l0UDVuS2ZKQjhQSjlYcDI3ZGNvN2l5dVZGZDhxbVZGTzJmTURlQmZxMDl1RVVaV0JwaXZJMA?oc=5",
-     "s": "三立新聞"
+     "t": "輝達只租不賣防堵轉運台廠與AI雲端業者影響一次看| 產經",
+     "u": "https://www.cna.com.tw/news/afe/202612190015.aspx",
+     "s": "中央社 CNA"
     },
     {
-     "t": "韓國三星電子、SK海力士明年恐見頂 分析師：「復甦可能要花30年」",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mbGhESEFzcFV2b2RPbjdYa3JLSDQ5OXQzczFYVDZOTnBDWl9yaU5jYk4xVko4OFRBcXdOT2lsUENuTHJfQ09BaVpNX3ppd1UyNW03X1l4eXN0SEYzMy0tTm1oQlgwcHo3NmcwSmZ6a2pQVThEOVlLRUdR?oc=5",
-     "s": "BigGo 財經"
+     "t": "黃仁勳為何要輝達保留AI系統所有權？從賣設備轉向服務化，台灣如何掌握循環經濟契機？",
+     "u": "https://esg.businesstoday.com.tw/article/category/180689/post/202612160038",
+     "s": "今周刊"
     },
     {
-     "t": "鴿派升息…分析師：台股衝擊有限 房仲業：影響首購族",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rOUN1MFpsRGF6YmpQQlBhZ09sVmVaSmdRTms5dHlpZUZxZFp3TVNVT2x2V3Q0M2JnV2xoNE50em1EcWNIRUo1SF9vcU5TalZm0gFWQVVfeXFMT3VxRFZJQjFKZGFxdzR6ajhFTnVhb1dvV2ZWMzhoTmJTZ3pPeFkzWDBGaHNudVlnQno1cklfdkgwV0VwOXppLV92Z1dnZDg4V3UtWi1yV0E?oc=5",
+     "t": "輝達晶片只出租 考慮擴及美境內部分資料中心",
+     "u": "https://udn.com/news/story/125066/9949617",
      "s": "UDN"
     }
    ],
    "cat": "",
-   "label": "分析師",
-   "q": "分析師",
-   "nt": "2026-12-18T08:45+08:00"
+   "label": "伺服器",
+   "q": "伺服器"
+  },
+  {
+   "kw": "美國",
+   "traffic": "200+",
+   "start": "2026-12-19T09:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6wh3qLu5PosTExF-m0N4kc1e2WvmypJ2WVGgEJZ4fVIaSpQE1AVYdrXoMShU",
+   "news": [
+    {
+     "t": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E9%BB%91%E5%90%8D%E5%96%AE%E6%96%B0%E5%A2%9E47%E5%80%8B%E5%AF%A6%E9%AB%94-%E5%8F%B0%E7%81%A3%E5%8D%A012%E7%AD%86-%E4%B8%8A%E6%AB%83%E5%BE%B7%E6%99%89-%E5%84%AA%E5%BF%85%E9%81%94%E5%8F%B0%E7%81%A3%E5%85%A5%E5%88%97-185935529.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美商務部將全球47個實體列入黑名單！台灣10家企業、2名個人上榜",
+     "u": "https://udn.com/news/story/6811/9949807",
+     "s": "UDN"
+    },
+    {
+     "t": "美國宣布47實體列晶片管制黑名單！12家台企及個人入列",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5677471",
+     "s": "自由財經"
+    }
+   ],
+   "cat": "",
+   "label": "美國",
+   "q": "美國"
+  },
+  {
+   "kw": "投手",
+   "traffic": "200+",
+   "start": "2026-12-19T09:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoAno364I7vtsJidUzsIH_XERdn9mEvG5kOnkEt2xzacG6XLUCBMbPueB8xTs",
+   "news": [
+    {
+     "t": "MiLB》劉任右高額簽約金 明年度新秀第13、投手第1",
+     "u": "https://tw.sports.yahoo.com/news/milb-%E5%8A%89%E4%BB%BB%E5%8F%B3%E9%AB%98%E9%A1%8D%E7%B0%BD%E7%B4%84%E9%87%91-%E6%98%8E%E5%B9%B4%E5%BA%A6%E6%96%B0%E7%A7%80%E7%AC%AC13-%E6%8A%95%E6%89%8B%E7%AC%AC1-234446982.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "平鎮劉任右登美媒國際新秀榜第13名　球探評價「大聯盟前2輪」",
+     "u": "https://sports.ettoday.net/news/3291161",
+     "s": "ETtoday運動雲"
+    },
+    {
+     "t": "劉任右登美國國際新秀榜第13！球探評價大聯盟前2輪！",
+     "u": "https://www.juksy.com/article/159015",
+     "s": "JUKSY 街星"
+    }
+   ],
+   "cat": "",
+   "label": "投手",
+   "q": "投手"
+  },
+  {
+   "kw": "民眾黨",
+   "traffic": "200+",
+   "start": "2026-12-19T09:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOYAGv1sPNnVvGDf_qDSmR9u4yXMCIPqzIOOF7PtMnJyx4WJ1Lo0qNNwOLDWk",
+   "news": [
+    {
+     "t": "民眾黨2028總統人選3月出爐！黃國昌：時程未與國民黨串通 只是剛好一致",
+     "u": "https://tw.news.yahoo.com/%E6%B0%91%E7%9C%BE%E9%BB%A82028%E7%B8%BD%E7%B5%B1%E4%BA%BA%E9%81%B83%E6%9C%88%E5%87%BA%E7%88%90-%E9%BB%83%E5%9C%8B%E6%98%8C-%E6%99%82%E7%A8%8B%E6%9C%AA%E8%88%87%E5%9C%8B%E6%B0%91%E9%BB%A8%E4%B8%B2%E9%80%9A-%E5%8F%AA%E6%98%AF%E5%89%9B%E5%A5%BD-%E8%87%B4-232733078.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "新聞內幕／藍白合陷信任赤字 揭黃國昌喊價2028三盤算",
+     "u": "https://www.mirrormedia.mg/story/20261214inv002",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "捐總統提名 黃國昌向社會徵才",
+     "u": "https://udn.com/news/story/125082/9947369",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "label": "民眾黨",
+   "q": "民眾黨"
   },
   {
    "kw": "天气",
@@ -766,32 +791,6 @@
    "cat": "",
    "label": "gemini helium",
    "q": "gemini helium"
-  },
-  {
-   "kw": "x戰警",
-   "traffic": "200+",
-   "start": "2026-12-18T23:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtpMUxF0zmC0FNtcE_NWN6m6FGFL-9oRhQMOyHJCpgQB3-xSgNcT64XyqHjFQ",
-   "news": [
-    {
-     "t": "X戰警全新選角總整理！亞當崔佛耍梗爆雷反派身份笑翻全場",
-     "u": "https://www.juksy.com/article/158289",
-     "s": "JUKSY 街星"
-    },
-    {
-     "t": "《復聯5》評價兩極！網揪「4大缺點」：角色塞爆、台詞全在解說劇情、 像兩小時預告片",
-     "u": "https://www.storm.mg/lifestyle/11192086",
-     "s": "風傳媒"
-    },
-    {
-     "t": "《復仇者聯盟：末日崛起》評價創漫威最低！導演喊話：觀眾不想看打安全牌的電影",
-     "u": "https://tw.news.yahoo.com/%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B%E8%A9%95%E5%83%B9%E5%89%B5%E6%BC%AB%E5%A8%81%E6%9C%80%E4%BD%8E%EF%BC%81%E5%B0%8E%E6%BC%94%E6%9B%9D%E3%80%8A%E7%84%A1%E9%99%90%E4%B9%8B%E6%88%B0%E3%80%8B%E7%95%B6%E5%B9%B4%E4%B9%9F%E6%9B%BE%E9%81%AD%E6%89%B9%E8%A9%95-082331212.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "x戰警",
-   "q": "x戰警"
   }
  ],
  "history": {
@@ -814,6 +813,11 @@
    {
     "kw": "盟立股價",
     "label": "盟立股價",
+    "traffic": "500+"
+   },
+   {
+    "kw": "川普稱台灣晶片是中國製造,這對台灣半導體地位與民主自治有何影響的最新報導",
+    "label": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
     "traffic": "500+"
    },
    {
@@ -844,6 +848,31 @@
    {
     "kw": "那斯達克綜合指數",
     "label": "那斯達克綜合指數",
+    "traffic": "200+"
+   },
+   {
+    "kw": "凶宅",
+    "label": "凶宅",
+    "traffic": "200+"
+   },
+   {
+    "kw": "伺服器",
+    "label": "伺服器",
+    "traffic": "200+"
+   },
+   {
+    "kw": "美國",
+    "label": "美國",
+    "traffic": "200+"
+   },
+   {
+    "kw": "投手",
+    "label": "投手",
+    "traffic": "200+"
+   },
+   {
+    "kw": "民眾黨",
+    "label": "民眾黨",
     "traffic": "200+"
    }
   ],
