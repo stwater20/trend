@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 10:17",
- "updated_iso": "2026-12-19T10:17+08:00",
+ "updated": "2026-12-19 17:23",
+ "updated_iso": "2026-12-19T17:23+08:00",
  "items": [
   {
    "kw": "明天的天氣",
@@ -27,6 +27,32 @@
    "cat": "",
    "label": "明天的天氣",
    "q": "明天的天氣"
+  },
+  {
+   "kw": "周榆修",
+   "traffic": "5000+",
+   "start": "2026-12-19T15:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBCAnau-GWUUpcFwyyIqxDulkIxYHUZAiHh-WGxkfah1hvi85NgYog7ZsWfM",
+   "news": [
+    {
+     "t": "快評》新北副市長被拔官？ 劉和然新的戰略位置透露侯友宜「再戰2028」！",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5677710",
+     "s": "自由時報"
+    },
+    {
+     "t": "李四川小內閣亮相 洪孟楷點名肯定這3人：有戰力、有衝勁",
+     "u": "https://www.chinatimes.com/realtimenews/20261219002366-260407",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "周榆修入列李四川小內閣！陳世軒喊非政治利益算計：監督不會打折| 要聞",
+     "u": "https://www.nownews.com/news/6902172",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "",
+   "label": "周榆修",
+   "q": "周榆修"
   },
   {
    "kw": "股利",
@@ -186,86 +212,6 @@
    "q": "thời tiết ngày mai"
   },
   {
-   "kw": "2344",
-   "traffic": "2000+",
-   "start": "2026-12-18T13:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "【即時新聞】華邦電(2344)營收創高爆量下殺，這「2檔記憶體概念股」還能追嗎？",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWwwbHRSWmJjQTdfb0FFOUVUMW1qMnl5WXh6REFsak50bURpSmdxdFZHOU1XcW13eDQ0cUdkX193TUdmQ05udmlwNFUzaGU4cDBJR0JSMG1OMWxDNmRocGxYUHhQZ0piUFNoenBzRmJzTG9PeENsUEs3VmFkVXVZVmY2YVZmcENZX0lFdnk4X0M?oc=5",
-     "s": "CMoney投資網誌"
-    },
-    {
-     "t": "盤中速報 - 華邦電(2344)股價殺至跌停，跌停價101.5元，成交117,243張",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jVFlYNWdFNElPd2tNSWJ1RGdUYkRTM2dyOW8yYlVxOVA1N3pQODRyMG9MZE5fMVRPSzRyQjJYemphWExSLXZpc3JvQQ?oc=5",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "華邦電(2344) 個股概覽 | 個股 - 股市",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40U3NpcENPd1hCdUppZGxQQU40X3BnX2FzVFplcHBYQnE3a3gzc2dNZXFiMHZDNWJ4dVk3Zm1lQmVxcE5kZ2FEdXN5SUZzNi13SmJB?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "stock",
-   "label": "華邦電 2344",
-   "q": "2344",
-   "nt": "2026-12-18T14:44+08:00"
-  },
-  {
-   "kw": "謝金河",
-   "traffic": "2000+",
-   "start": "2026-12-18T13:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "鴻佰盜賣輝達晶片「11人遭收押」謝金河：開始算台灣的帳了",
-     "u": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQQnhGMDh0Y2pHME15WUxxdVc1TVVBYmpSWkZVZmVmU3pHSlFSUGlUM3lMZVlIenJ0Mmw5Sm9NQjcwSm9rT0xMQVlSQzl4NDl3UW94X1dka3JFX3U1ZkNIY1l6aHBGaldiVFd1M0FSRnloRnl2UnZ1VEhpd05pemFXa3JtZGlWZ090N3JfVTIyMEtacHFweHdfREFNRUlRSG56MHlicnJ6OVZsT29PTnBFeWlfWHNDSVEwWXlnT1dRaVZTUkZiMVg5bFBMdnR3SE9CdjBaRndCb2pfcklIWDhkajBLSmMwaEZkWW9vd0tTUWplNmsyMjU5UTkxT0hCR1Y4UnJnek9iSnRDbEt5bEs5eGl5dlVIeVFFX09tWkthVDRpS1BZMjlXYVdYMHhINGdHTUVTYlM0Y2oxWDFYU3FMY3VfVk90SWgwTkNvUmxrbVFGN2VDSDBYaDdOaTlvekZoQzBuWUFLeVdiVmkzV0Z3YkFLdzdvQQ?oc=5",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "謝金河：政治是經濟背後的刀刃！輝達晶片風暴延燒 台廠開始付出代價",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVR1B4MEtWLUE2QzBQWktCZGtTLWh4MVNqUUxrckpWMVRuQ0ZtRDdEOWN5dk5CRERxVGZWX2QxVEtzcXdEUzdrY2dtdGs2Y1FmX3haY3hCTmtnS0l1RVZKRWNsa2VtdUNxNVNnZUFwOUp4QnBXWldWNl96RQ?oc=5",
-     "s": "財訊"
-    },
-    {
-     "t": "美收緊晶片管制台廠剉咧等！謝金河從技嘉點到鴻佰 示警事情還沒完「開始算台灣的帳了」",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IYmh5RFowQjNucVJ3VmtkY1ZQdXhyQlMzMUtmcHJ1cDFIR1YxWUZmbjBvSHBsQnNrZ3ZtZzF3SzRkVkR6OTNDbmNxOHpsYjhsQjN6bzVGZnIwSnVPdjRN?oc=5",
-     "s": "工商時報"
-    }
-   ],
-   "cat": "",
-   "label": "謝金河",
-   "q": "謝金河",
-   "nt": "2026-12-18T14:44+08:00"
-  },
-  {
-   "kw": "大錢入港",
-   "traffic": "2000+",
-   "start": "2026-12-18T13:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyWWGZ8F9kEQsx0a-qFDozGhwk-NBuXZxGZUmOzSt8i8A_WWvT7zJcKKtfEsE",
-   "news": [
-    {
-     "t": "謝新達沒死！豬哥亮賀歲片暌違10年回來了：ㄟ唉就不會死",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5676693",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "豬哥亮真的復活了！經典台詞瘋狂吐槽　回憶殺重現",
-     "u": "https://stars.udn.com/star/story/10090/9948415",
-     "s": "噓！星聞"
-    },
-    {
-     "t": "豬哥亮證實復活重回賀歲檔！《大錢入港》大玩諧音哏 吐槽王陽明「這句林北有版權」",
-     "u": "https://news.tvbs.com.tw/entertainment/movies/4067101",
-     "s": "TVBS新聞"
-    }
-   ],
-   "cat": "",
-   "label": "大錢入港",
-   "q": "大錢入港"
-  },
-  {
    "kw": "台指期夜盤反彈重返39,000點大關的最新盤勢分析與後續展望",
    "traffic": "1000+",
    "start": "2026-12-19T06:10+08:00",
@@ -345,6 +291,32 @@
    "label": "外資",
    "q": "外資",
    "nt": "2026-12-18T21:59+08:00"
+  },
+  {
+   "kw": "台北市小內閣",
+   "traffic": "500+",
+   "start": "2026-12-19T16:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7UWehMzjAW90vFh1gS08Y0djkhQF03GuvNpRfgszfrIEqF1SrDgQkRc-STS4",
+   "news": [
+    {
+     "t": "蔣萬安挖角陳其邁人馬！劉建邦證實選後接1通電話 北上原因曝光",
+     "u": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E6%8C%96%E8%A7%92%E9%99%B3%E5%85%B6%E9%82%81%E4%BA%BA%E9%A6%AC-%E5%8A%89%E5%BB%BA%E9%82%A6%E8%AD%89%E5%AF%A6%E9%81%B8%E5%BE%8C%E6%8E%A51%E9%80%9A%E9%9B%BB%E8%A9%B1-%E5%8C%97%E4%B8%8A%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-051616480.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "蔣萬安小內閣換了教育局長 下個是社會局長？姚淑文：大概心裡都知道",
+     "u": "https://udn.com/news/story/125082/9950371",
+     "s": "UDN"
+    },
+    {
+     "t": "留任北市府社會局長？姚淑文：在任何地方都可回饋社會| 地方",
+     "u": "https://www.cna.com.tw/news/aloc/202612190105.aspx",
+     "s": "中央社 CNA"
+    }
+   ],
+   "cat": "",
+   "label": "台北市小內閣",
+   "q": "台北市小內閣"
   },
   {
    "kw": "川普稱台灣晶片是中國製造,這對台灣半導體地位與民主自治有何影響的最新報導",
@@ -479,31 +451,110 @@
    "q": "曾盈富"
   },
   {
-   "kw": "2408",
-   "traffic": "500+",
-   "start": "2026-12-18T14:00+08:00",
+   "kw": "欣 興 電子",
+   "traffic": "200+",
+   "start": "2026-12-19T16:50+08:00",
    "pic": "",
    "news": [
     {
-     "t": "2408 南亞科- 牙科變得很弱勢啊！ - 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0teW02cDR6YmJoUmRXenV2eldsMzVycGx5VkgzSXU2djZCMnZReEhDdU8yZFYwWmhNNlpRdkt3TlRxZzNqS0VWRDFmNVdDeXo3V3AyWXIzczc?oc=5",
+     "t": "手握欣興、臻鼎大單！「PCB鑽針大廠」北桃擴大投資 瞄準半導體與高階電子需求",
+     "u": "https://news.google.com/rss/articles/CBMizANBVV95cUxNWTB6bXo4QVk3bXFsMTN4V1A3Y1lUdmJId0t5YmE4ZWk4dTJMZEZ4TFBlbmhKT0I0STZmMC1HcWNWZ2JxM2JUWUVZdnZtSVlLTi0wRldnVl9xZl9zRzJwNGVOOVpMeEJwOVZESUh2MkhmckVDU0hZMDUzczN0MUphYjNUN2tYdldob1hyeHk3X1VYWXEyVXNUYVpENlRUWXNnM01LWmZRWkNLT2R4RHlrSm05R3NOdXJKNkFyemxWcWthdFQ1NFdYVFNUUjFfRndmNDNnaFZZeDByXzhMNXN0VHBOSHNaS3hWTnUwazV5MVY3TlBkdG1XSnNZTnhFNDZnLWVfN2JlZS1CZzdnVWpnblFuQWxaeEsySU9vR2l5cldqZnhmYjV5Z0liMnRLS29DMm93OW5iM2ROQUwta25Wcl8zc2ZpTHRpQ1lFRWI2Q2dDZ2xYREtDNlU3R1RKQXloUTUxb1RiaGkwOUtjdnhRR0ZjM2NlSllxQWFpdFFjbFdOSGhLQjgtOFhPV3ItZDFrRVg3Q01sNG9jOV80SWRWRkx1NDZ4UjBmd0h1UmxPMHNTQnAxVzAxWERsRURFanVOX1c0eUEzTDBKSnpO?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "欣興(3037) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hSEhBeXd5cXJnSU9YOFc4OEl4a0VRTGNyYTBtVllQVUFleGhPRGdsOHdMNUFNNzV5dmVhRm82M3VqSnFpWHZkblBCTjA5aDJmU05j?oc=5",
      "s": "CMoney"
     },
     {
-     "t": "南亞科、華邦電、旺宏、力積電…記憶體股一堆苦吞半根跌停，全因美光展望有3隱憂！想撿便宜看一關鍵",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUFfdzgyRUZTLU4xNGhobzBqX2g2RTVWT1JoZk91UzRHQTE0aUhNazd3c1M2R21yYmNQNnZqMHE3STNGa3ZBSWlleGQ4cG1jeUQ4anZGQXJTX2hNX3JHSGJpTlZFRU9GTzRXWVphZXdoM0V1bExLeEpmN0NDOFI3NA?oc=5",
-     "s": "今周刊"
-    },
-    {
-     "t": "記憶體三雄熄火 族群一片綠油油！剩「這2檔小兵」獨撐大局",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81RzJweWFETXFaZGxjNXlKdDJtckt3aUxzVUg5S0pKbXdaT0NiSDd2ZVNTWUdSYUlvUzZUNXc4R0dQeVJvUDR3WDhiTQ?oc=5",
-     "s": "三立新聞"
+     "t": "欣興、南電、台光電、華通、聯茂...PCB七雄1次評官股最推「這3家」：目標價EPS全說了- 上市櫃",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94QkdNdHVXTXRBRTh6Zk1IY0JvOWpPcUpYSHAxcHh3c3MzLVJBNWVndEhGTTEyeHI2bDJ2eEVSMm1ITXZPeVFXNVJlcHk1WldfYWZqcldfNXZIc09KWkJnWVM3dWtWdmRJNXc?oc=5",
+     "s": "旺得富理財網"
     }
    ],
-   "cat": "stock",
-   "label": "南亞科 2408",
-   "q": "2408",
-   "nt": "2026-12-18T14:44+08:00"
+   "cat": "",
+   "label": "欣興電子",
+   "q": "欣興電子",
+   "nt": "2026-12-19T17:23+08:00"
+  },
+  {
+   "kw": "富邦人壽",
+   "traffic": "200+",
+   "start": "2026-12-19T15:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "及早防詐！富邦人壽逾1.6萬保戶申請指定聯絡人 7成投保時就完成約定",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XWG1sa1FQbWYzYnhUYlBGUXJaMGRzMC1KLTVvVTVvcExKS09nNXFjeHpIaGRlODFnckJ1SUFJZmRtVElPRk1GRjBCNzVaVTg?oc=5",
+     "s": "鉅亨網"
+    },
+    {
+     "t": "《富邦人壽UBA》壓制對手單節只拿4分 輔仁大學團隊戰力再提升",
+     "u": "https://news.google.com/rss/articles/CBMihANBVV95cUxOdUdzXzlkUXl2QUhqU0ZXOEptcEFiWm5YaXBhdmJIeVVCcU5VTnc4OE1mcXFGcmFFc1VJWHRMOGpEMGxMYlVpbDZDTFVsQWZ2Qmk0bWxDWmt5VnZHQkNKc0hDZUhNdnBFaS03Zkp2NmZGaFR0ZnV2OWlZWXpxNXk4V2c2eUEzS254V1FBYTZLekJOQm5KX0VNeUhwbi1GZzBMcTlGcjNldjNNelVkck1WaV9uZURLRzgtblZjS0FYWXhTTVB3cWpVLXZSbTF6c0xUWkJkV3VKbHZLRjFkeDVVNDg4R2dxUzZkQWk3SkE4NmV6WW9obVN3T09Fb2hLTUVxYkx2dENObHNfTmljUmFVQ085d0l3eEhNV3JjdDVzT3FEd2wxTEwxUWJkN0lfS0poNTk2SzJlTmVXcFB6UF9STE5DdjFtdUoyN1BrVHNVenVsUlNXb3drQ3E4bVBYaURnRlMydzJOX21jY2xwRnRRSGx6Y0YwdW9PN3VuRXcwdHhjVVl6?oc=5",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "及早防詐！富邦人壽逾1.6萬保戶申請指定聯絡人7成投保時就完成約定- 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81NDNhUndTQXdnZ1FhOXJ0X0hiLUFPcFNQa3kwZ1FwMGdWSFRudWlhbVNnZjJaN29nX2pGZ1ZIaHluYWUzSkpTbFI1bXhKcklEWThKOGI3bHY?oc=5",
+     "s": "CMoney"
+    }
+   ],
+   "cat": "",
+   "label": "富邦人壽",
+   "q": "富邦人壽",
+   "nt": "2026-12-19T17:23+08:00"
+  },
+  {
+   "kw": "top",
+   "traffic": "200+",
+   "start": "2026-12-19T14:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZtsRyPH-s6YSgBeq041A2Em3ukE7HzDetCQQz6A8JvCKPE3jV2MS9qde5UnQ",
+   "news": [
+    {
+     "t": "Trump’s top aide set up special units in Europe to deny visa applications",
+     "u": "https://www.politico.com/news/2026/12/18/trumps-top-aide-set-up-special-units-in-europe-to-deny-visa-applications",
+     "s": "Politico"
+    },
+    {
+     "t": "Trump puts travelers who support trans youth healthcare on the same visa screening list as sex traffickers",
+     "u": "https://www.advocate.com/politics/immigration/trump-visa-transgender-care-scrutiny",
+     "s": "Advocate.com"
+    },
+    {
+     "t": "Trump signs executive order to ban trans rights supporters from getting visas to enter US",
+     "u": "https://www.lgbtqnation.com/2026/12/signs-executive-order-to-ban-trans-rights-supporters-from-getting-visas-to-enter-us/",
+     "s": "LGBTQ Nation"
+    }
+   ],
+   "cat": "",
+   "label": "top",
+   "q": "top"
+  },
+  {
+   "kw": "twice",
+   "traffic": "200+",
+   "start": "2026-12-19T14:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFDb5XQASnz3Dg_PreKROs8hKwRORISrXD9t6Xs21pvRh_2Ctbz-fflzNLMhU",
+   "news": [
+    {
+     "t": "IVHD celebrates holiday toy donation from Francilia’s Twice the Love Foundation",
+     "u": "https://www.ivpressonline.com/news/ivhd-celebrates-holiday-toy-donation-from-francilia-s-twice-the-love-foundation/article_12bd5ae3-c360-49c0-ba90-3fed1afe87e5.html",
+     "s": "Imperial Valley Press Online"
+    },
+    {
+     "t": "Kupka scores twice as IceHogs beat Moose for fourth straight road win",
+     "u": "https://www.rockfordnewsfirst.com/2026/12/19/kupka-scores-twice-icehogs-beat-moose-fourth-straight-road-win/",
+     "s": "WIFR"
+    },
+    {
+     "t": "Blackhawks' Dominic Toninato: Three points in AHL win",
+     "u": "https://www.cbssports.com/fantasy/hockey/news/blackhawks-dominic-toninato-three-points-in-ahl-win/",
+     "s": "CBS Sports"
+    }
+   ],
+   "cat": "",
+   "label": "twice",
+   "q": "twice"
   },
   {
    "kw": "凶宅",
@@ -739,62 +790,15 @@
    "cat": "",
    "label": "那斯達克綜合指數",
    "q": "那斯達克綜合指數"
-  },
-  {
-   "kw": "沙丘3",
-   "traffic": "200+",
-   "start": "2026-12-19T01:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1pWDvdwqT1eTEPEKyhv7l3VBra4hhtllCHtI--mx1IP0eyTItKh-0E07ZI8",
-   "news": [
-    {
-     "t": "「沙丘3」大陸試映場突取消 傳甜茶劇中造型觸動中共敏感地雷",
-     "u": "https://udn.com/news/story/7332/9949393",
-     "s": "UDN"
-    },
-    {
-     "t": "《沙丘3》瘋傳遭中國撤檔！疑造型像達賴喇嘛 影迷全崩潰",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5677361",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "只說戲服靈感取自達賴喇嘛就踩紅線！《沙丘：第三部》中國試映急喊卡退票 上映生變數",
-     "u": "https://www.mirrormedia.mg/external/mirrordaily_104850",
-     "s": "鏡週刊Mirror Media"
-    }
-   ],
-   "cat": "",
-   "label": "沙丘3",
-   "q": "沙丘3"
-  },
-  {
-   "kw": "gemini helium",
-   "traffic": "200+",
-   "start": "2026-12-19T00:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm_6luc1KHmszxSN8QQvs4tsazz5hpt5ayOk04hBXntDjKO9EB1rkN7tqshI",
-   "news": [
-    {
-     "t": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-     "u": "https://9to5google.com/2026/12/18/gemini-helium/",
-     "s": "9to5Google"
-    },
-    {
-     "t": "Gemini Helium vs Gemini 4 Hydrogen: Same Rate Card",
-     "u": "https://www.orcarouter.ai/blog/gemini-helium-vs-gemini-4-hydrogen",
-     "s": "OrcaRouter"
-    },
-    {
-     "t": "Gemini Helium Benchmarks, Cost and Capabilities",
-     "u": "https://www.vals.ai/models/google_gemini-helium",
-     "s": "Vals AI"
-    }
-   ],
-   "cat": "",
-   "label": "gemini helium",
-   "q": "gemini helium"
   }
  ],
  "history": {
   "2026-12-19": [
+   {
+    "kw": "周榆修",
+    "label": "周榆修",
+    "traffic": "5000+"
+   },
    {
     "kw": "thời tiết",
     "label": "thời tiết",
@@ -818,6 +822,11 @@
    {
     "kw": "川普稱台灣晶片是中國製造,這對台灣半導體地位與民主自治有何影響的最新報導",
     "label": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
+    "traffic": "500+"
+   },
+   {
+    "kw": "台北市小內閣",
+    "label": "台北市小內閣",
     "traffic": "500+"
    },
    {
@@ -873,6 +882,16 @@
    {
     "kw": "民眾黨",
     "label": "民眾黨",
+    "traffic": "200+"
+   },
+   {
+    "kw": "欣 興 電子",
+    "label": "欣興電子",
+    "traffic": "200+"
+   },
+   {
+    "kw": "富邦人壽",
+    "label": "富邦人壽",
     "traffic": "200+"
    }
   ],
