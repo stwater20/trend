@@ -7,6 +7,11 @@
     "traffic": "100000+"
    },
    {
+    "kw": "明天的天氣",
+    "label": "明天的天氣",
+    "traffic": "100000+"
+   },
+   {
     "kw": "黃樂",
     "label": "黃樂",
     "traffic": "2000+"
@@ -32,6 +37,21 @@
     "traffic": "2000+"
    },
    {
+    "kw": "weather tomorrow",
+    "label": "weather tomorrow",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "thời tiết ngày mai",
+    "label": "thời tiết ngày mai",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "cuaca besok",
+    "label": "cuaca besok",
+    "traffic": "2000+"
+   },
+   {
     "kw": "總統",
     "label": "總統",
     "traffic": "1000+"
@@ -49,6 +69,11 @@
    {
     "kw": "劉和然",
     "label": "劉和然",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "印尼 移 工 抗議",
+    "label": "印尼移工抗議",
     "traffic": "1000+"
    },
    {
@@ -72,34 +97,9 @@
     "traffic": "500+"
    },
    {
-    "kw": "man city vs hull city",
-    "label": "man city vs hull city",
-    "traffic": "200+"
-   },
-   {
-    "kw": "天气",
-    "label": "天气",
-    "traffic": "200+"
-   },
-   {
-    "kw": "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
-    "label": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod",
-    "traffic": "200+"
-   },
-   {
-    "kw": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力?",
-    "label": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力",
-    "traffic": "200+"
-   },
-   {
-    "kw": "国民年金",
-    "label": "国民年金",
-    "traffic": "200+"
-   },
-   {
-    "kw": "白宮",
-    "label": "白宮",
-    "traffic": "200+"
+    "kw": "請告訴我粿粿近況與范姜彥豐離婚官司的最新進展",
+    "label": "粿粿婚變神隱多時！哥哥鬆口談王子泛淚揭她真實近況| 影視",
+    "traffic": "500+"
    }
   ],
   "2026-12-19": [
