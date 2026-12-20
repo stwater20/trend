@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 23:17",
- "updated_iso": "2026-12-20T23:17+08:00",
+ "updated": "2026-12-21 04:09",
+ "updated_iso": "2026-12-21T04:09+08:00",
  "items": [
   {
    "kw": "明天的天氣",
@@ -54,6 +54,33 @@
    "ask": 1,
    "label": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了",
    "q": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了"
+  },
+  {
+   "kw": "施崇棠說明華碩主動暫停東南亞ai伺服器出貨、優先供貨歐美雲端客戶及未遭輝達斷供的最新消息",
+   "traffic": "2000+",
+   "start": "2026-12-20T23:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnAeDxc9ktR5qwCDwWRhcvfstGvvRJN6mLw2grIqHYMPnrEY28OVo44sSSLOo",
+   "news": [
+    {
+     "t": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」",
+     "u": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E5%B0%BE%E7%89%995%E3%80%8B%E5%93%A1%E5%B7%A5%E5%97%A8%E7%BF%BB%EF%BC%81%E6%96%BD%E5%B4%87%E6%A3%A0%E5%AE%A3%E5%B8%83%E5%A2%9E%E7%99%BC2%E5%80%8B%E6%9C%88%E7%8D%8E%E9%87%91%E3%80%81%E7%B8%BD%E9%A1%8D%E9%80%BE17%E5%84%84%E5%85%83-%E5%96%8A%E8%A9%B1%E3%80%8C%E5%85%A8%E5%8A%9B%E6%93%81%E6%8A%B1ai%E3%80%8D-155223807.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "華碩兩大策略應對 PC 市場逆風",
+     "u": "https://money.udn.com/money/story/5612/9952124",
+     "s": "經濟日報"
+    },
+    {
+     "t": "華碩看好實體AI、人形機器人，多項產品研發中",
+     "u": "https://www.moneydj.com/z/DJA/News/DJANewsDetail_19929E0B-4077-4F29-8F1A-DF94D264742A.djhtm",
+     "s": "MoneyDJ"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」",
+   "q": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」"
   },
   {
    "kw": "weather tomorrow",
@@ -252,6 +279,58 @@
    "nt": "2026-12-20T23:17+08:00"
   },
   {
+   "kw": "arsenal vs man utd",
+   "traffic": "1000+",
+   "start": "2026-12-21T00:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn-lcmP8qZgYOpOZHA2HsnvspeE7-kaYHk4Lg0wn0G7j5NnalnrNdE_C3G2to",
+   "news": [
+    {
+     "t": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+     "u": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+     "s": "BBC"
+    },
+    {
+     "t": "Arsenal 3-2 Manchester United: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+     "s": "The Guardian"
+    },
+    {
+     "t": "Team news: Konsa and Hincapie come into defence",
+     "u": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
+     "s": "Arsenal.com"
+    }
+   ],
+   "cat": "sports",
+   "label": "arsenal vs man utd",
+   "q": "arsenal vs man utd"
+  },
+  {
+   "kw": "兵工廠 對 曼聯",
+   "traffic": "1000+",
+   "start": "2026-12-21T00:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtK9s_1XrWIEfIDLMokiu6rUSNUuqDpPqIQiX1WimIZOHKTuLrJm6xEYJt3Y",
+   "news": [
+    {
+     "t": "英超》2比3負於工廠 曼聯淪為英超墊球隊",
+     "u": "https://tw.sports.yahoo.com/news/%E8%8B%B1%E8%B6%85-2%E6%AF%943%E8%B2%A0%E6%96%BC%E5%B7%A5%E5%BB%A0-%E6%9B%BC%E8%81%AF%E6%B7%AA%E7%82%BA%E8%8B%B1%E8%B6%85%E5%A2%8A%E7%90%83%E9%9A%8A-185705795.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "賽前分析",
+     "u": "https://football.on.cc/cnt/news/newa/20261220/fbnewa0101x0.html",
+     "s": "波經"
+    },
+    {
+     "t": "英超賽事分析》曼聯客場一勝難求 兵工廠坐擁主場有望大勝 | 麗台運動",
+     "u": "https://today.line.me/tw/v3/article/JPLz1pP",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "sports",
+   "label": "兵工廠 vs 曼聯",
+   "q": "兵工廠 vs 曼聯"
+  },
+  {
    "kw": "印尼 移 工 抗議",
    "traffic": "1000+",
    "start": "2026-12-20T21:30+08:00",
@@ -357,31 +436,57 @@
    "q": "劉和然"
   },
   {
-   "kw": "總統",
-   "traffic": "1000+",
-   "start": "2026-12-20T03:20+08:00",
-   "pic": "",
+   "kw": "英超",
+   "traffic": "500+",
+   "start": "2026-12-21T02:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT004tabtq_Xe-pL27I3SCgCnfUHKb_sKR98qPnpyHms3Z-Fzd-rRmiOzNxYCE",
    "news": [
     {
-     "t": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM19PcXVsbTIzMmpUMUFhblFXUDNHRXA4akhNRXJJRUtrMF8tNzFCNTRpeVVXeG41NkZfWVN4YTR3OWhmaFBNaEVZWTNjWElY?oc=5",
-     "s": "中華民國總統府"
+     "t": "[流言板]英超最新降级赔率：伊镇曼城考文垂前三，曼联第七",
+     "u": "https://bbs.hupu.com/644806735.html",
+     "s": "虎扑"
     },
     {
-     "t": "萬斯成保守派大會焦點，醞釀競選總統",
-     "u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPblIwazF2ci1VY0szZm94UEJOUnFYYmNHdm9Sdi1JT3YtV09PNUgySHdFdGVVS1JpN3V1SEdCWG9wWm9YeUMwVFNpQ1V4UDhNa0VSZmxzYUxRdWI1Q2FpSkQzOTFabDM0VXJsR25vTzdDQldfanJZbGw0cGVaUVE0NXhLMnNnTG1vX3Nwdl9kTE1YUFg5UWo1azUwN1l5V1A4VUJrWVBMWXFtMXFSTy00M29hbFN4UHVKbzVhbllSWGthNjdnbnJSbks1bUR5Skp3QjRXell0VGtEWm9ocWJrS2l2WDhmN29nWWhRLTNUWWFNdHQ2MC15ZGotX0xPZjhyYVlDSGg2bzFrTDRDOG11NTd5SlUwLXhlcEd5eFJQUjhTNllzS1VXTjJ4dw?oc=5",
-     "s": "RFI"
+     "t": "断崖式下滑！曼联今年5月还是世界排名前六球队，现跌至全球第44",
+     "u": "https://m.sohu.com/a/1117392245_362070?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
     },
     {
-     "t": "星期人物／「局外人」李斯納德 要問鼎法國總統大位",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TaWVQdFUtUG5uQ0VqT01GeEhCRFlXRjB1OGxUWkRPTmlzRHdhNHVRaVBLajF3YkNRNmZ1N1JlVjZJV01JVUJqdFFONVZ2Wk5O0gFWQVVfeXFMTzBhWW5GdlFQc3ZiUzZfNVU3WGZYM3c1Q3VRaVVzWHZRM2NwQUMzMm1hcmp6cndaVk9IbTJORnBXaEhIb0ZfVzljUUVvaVIyVHdXOTdXZ0E?oc=5",
-     "s": "UDN"
+     "t": "[流言板]BBC：英冠高层已在设想曼联曼城都降级，会带来什么影响",
+     "u": "https://bbs.hupu.com/644742510.html",
+     "s": "虎扑"
+    }
+   ],
+   "cat": "sports",
+   "label": "英超",
+   "q": "英超"
+  },
+  {
+   "kw": "arsenal đấu với man utd",
+   "traffic": "500+",
+   "start": "2026-12-21T00:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYPak7PDQp1WSNNmuca7U-B_HdHOX_h5LYRKb-jhQRg_n0xFoHb16dPBgLboQ",
+   "news": [
+    {
+     "t": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
+     "u": "https://yeuthethao.net.vn/arsenal-3-2-man-united-phao-thu-co-3-diem-d907051.html",
+     "s": "yeuthethao.net.vn"
+    },
+    {
+     "t": "Thống kê trái ngược giữa Mikel Arteta và Mauricio Pochettino",
+     "u": "https://bongda24h.vn/bong-da-anh/thong-ke-trai-nguoc-giua-mikel-arteta-va-mauricio-pochettino-172-467665.html",
+     "s": "Bongda24h"
+    },
+    {
+     "t": "Haaland 'bức xúc hộ' Arsenal sau trận gặp MU",
+     "u": "https://bongdaplus.vn/ngoai-hang-anh/haaland-buc-xuc-ho-arsenal-sau-tran-gap-mu-5323702612.html",
+     "s": "Tạp chí Bóng đá"
     }
    ],
    "cat": "",
-   "label": "總統",
-   "q": "總統",
-   "nt": "2026-12-20T03:35+08:00"
+   "ask": 1,
+   "label": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
+   "q": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm"
   },
   {
    "kw": "請告訴我粿粿近況與范姜彥豐離婚官司的最新進展",
@@ -516,6 +621,111 @@
    "q": "黃倩萍"
   },
   {
+   "kw": "張麗善",
+   "traffic": "200+",
+   "start": "2026-12-21T02:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "再一次服務雲林人？傳張麗善卸任後北漂 新職是李四川副市長",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SE1mQV9HS3BJVkVnR09nV3NEeEhPWWJHLVN6UE1PNVZwS25JcmNveEJYS2ZRbGdVcWM2dlI2NjdBM25PVDJULTRpZzE2UEFNZXhn0gFYQVVfeXFMTWMtWkFnZGZDeUFEc0pFWDllQzBPbnlRaWZHY2d1ZVQ5cm5ZdzhraXdxWm1JTExiSFdLcHUxRFJSczc1X01lWHhua3BZS1R0QlZ6ZmhrdUNPdQ?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "傳將接任新北市第三位副市長 張麗善回應了",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNTmFQT01GS0J0SEJ0M2NyazZuc3dUd1pPaFE4dzFzN3kyUDFfWUFsZnZwemY1U21HWG00enYySFRQd2ZyTHROa0JWSVFPa3IwQ3FpenA0RzJISWVwdGVrV1NFSm13MzBRb1g2SXh3?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "【新北第三位副市長傳是她接任！ 張麗善回應了】\n張麗善回應了  （#起啵）",
+     "u": "https://news.google.com/rss/articles/CBMisANBVV95cUxPMFVlRGNBTWFyOEx3RE0yQ2p2YlpsTlBlQVo3SFZyWWJ5S3JTZUR6ZWhxVkt5cHdLRFFBTTJoTVFFQ291NlVFOVhwcG1vXzc1WXNIMFFNYkQzMy1zMVQ1amlPbWxaNTlsNGt5M1oyR1RualNseVhzSWVjY2sxaktHSmFpcjZaLTNrNnhmbWdPZ0xOcHc2ZWJsUnJ0UG9Ba0Rrc0diQ3JVRk1IMjZFQmtLTl9ERXE2WG1kZm16VklqNXBVVjV1UjMwNEdodWRvLWFfUFYzUnoydnYxYy12LWxqX09jX25kOE9ITTMxaEtrR3ZwSkFBYm1SZWZmYXVDQ3ZFdEczaUMyeHVMLUlCcXlvS2tKT2k4azNYVnREeFU3Z3RpRWIyYUdlZE5RNUgyZDRBVVZnRmhtM3pTMWgyOXJnaW1jUnhiLVM2Tm84RTF6ZFNFdmlHRGs4eVkxeFJKQ0lIUkk3aTVKSEFXTTJTWHh6U0ZQY0R6SEQtTUF4M0JkeWJtUTRTT1RIVGhfd0tKQ1lIek40WVZEak5JenVERjhnR1pvZmdMSENzVG4xNEIwdWk?oc=5",
+     "s": "Facebook"
+    }
+   ],
+   "cat": "",
+   "label": "張麗善",
+   "q": "張麗善",
+   "nt": "2026-12-21T04:09+08:00"
+  },
+  {
+   "kw": "曼聯",
+   "traffic": "200+",
+   "start": "2026-12-21T01:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5I2z4m5in5FveDSgvIABB_HVt3aklak2AYbjRnv4msrTHZh0vzZi3R1EjZ4c",
+   "news": [
+    {
+     "t": "[流言板]内维尔：波切蒂诺或已为曼联找到出路；阿森纳有些暮气沉沉",
+     "u": "https://bbs.hupu.com/644806562.html",
+     "s": "虎扑"
+    },
+    {
+     "t": "措利斯：打入英超首球感觉特别好，我心里清楚进球迟早会来",
+     "u": "https://m.qie.tv/news/app/share/20260396987701.html",
+     "s": "企鹅体育"
+    },
+    {
+     "t": "本·怀特：赛前就预料到比赛会很困难，我很享受现在的状态",
+     "u": "http://m.zhibo8.com/news/web/zuqiu/2026-12-21/6b2822de7a11cnative.htm",
+     "s": "直播吧手机版"
+    }
+   ],
+   "cat": "",
+   "label": "曼聯",
+   "q": "曼聯"
+  },
+  {
+   "kw": "อาร์เซนอล พบ แมนยู",
+   "traffic": "200+",
+   "start": "2026-12-21T00:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzSEug1AB7Z7XGJnzx7AFwleEQ3LUFkipindXxLbzqKCIsTLRyEjIS00TFhc",
+   "news": [
+    {
+     "t": "บรูโน แฟร์นานเดส มั่นใจ แมนยู ไม่ตกชั้นแม้เป็นทีมบ๊วยพรีเมียร์ลีกช่วงคริสต์มาส",
+     "u": "https://today.line.me/th/v3/article/60mrz89",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+     "u": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999",
+     "s": "Thairath.co.th"
+    },
+    {
+     "t": "ตำนานผีรวมพลเชียร์ทีมรัก! แต่จบไม่สวย บุกพ่ายปืนใหญ่ 2-3 “ริโอ” รับไม่ได้ เห็นผีจมบ๊วยของตาราง",
+     "u": "https://mgronline.com/sport/detail/9690000119556",
+     "s": "ผู้จัดการออนไลน์"
+    }
+   ],
+   "cat": "",
+   "label": "อาร์เซนอล พบ แมนยู",
+   "q": "อาร์เซนอล พบ แมนยู"
+  },
+  {
+   "kw": "高雄停水",
+   "traffic": "200+",
+   "start": "2026-12-20T23:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9OEJjRa_h8wpI65XTeMJgtykZ1aoxRFldCMZ0Z9itvDGKYiFfBgZNxEQx9Q4",
+   "news": [
+    {
+     "t": "快儲水！配合高捷工程自來水管線遷移 這些區域明起停水最長32小時",
+     "u": "https://udn.com/news/story/7327/9951263",
+     "s": "udn"
+    },
+    {
+     "t": "快儲水！高雄12/21起停水、降壓32小時 10區18萬戶加水站看這裡",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5678710",
+     "s": "自由時報"
+    },
+    {
+     "t": "高雄「停水32小時」12/21凌晨起 18萬戶快儲水",
+     "u": "https://www.teepr.com/1972414/teepr/%E5%BF%AB%E5%84%B2%E6%B0%B4%EF%BC%81%E9%AB%98%E9%9B%841221%E8%B5%B7%E5%81%9C%E6%B0%B4%E3%80%81%E9%99%8D%E5%A3%9332%E5%B0%8F%E6%99%8210%E5%8D%8018%E8%90%AC%E6%88%B6%E5%8A%A0%E6%B0%B4%E7%AB%99%E7%9C%8B/",
+     "s": "TEEPR 亮新聞"
+    }
+   ],
+   "cat": "",
+   "label": "高雄停水",
+   "q": "高雄停水"
+  },
+  {
    "kw": "館長豬肉酥",
    "traffic": "200+",
    "start": "2026-12-20T22:50+08:00",
@@ -567,220 +777,46 @@
    "label": "館長直播",
    "q": "館長直播",
    "nt": "2026-12-20T23:17+08:00"
-  },
-  {
-   "kw": "概念股",
-   "traffic": "200+",
-   "start": "2026-12-20T16:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQblsWHcg5eNF4ja_8QAH_jqYHKSPnosITiK7J-DJ3i-k1hQrAQEXyo2iMkAtw",
-   "news": [
-    {
-     "t": "台股破底翻確立短底 AI概念股續扮主流",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5678522",
-     "s": "自由財經"
-    },
-    {
-     "t": "台股回彈「股票沒起色」？邱沁宜曝關鍵原因",
-     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%9B%9E%E5%BD%88-%E8%82%A1%E7%A5%A8%E6%B2%92%E8%B5%B7%E8%89%B2-%E9%82%B1%E6%B2%81%E5%AE%9C%E6%9B%9D%E9%97%9C%E9%8D%B5%E5%8E%9F%E5%9B%A0-062443697.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "雙捶打樁，台股指數的日K線有機會組成大小W底?",
-     "u": "https://news.wearn.com/c2171188.html",
-     "s": "聚財網"
-    }
-   ],
-   "cat": "",
-   "label": "概念股",
-   "q": "概念股"
-  },
-  {
-   "kw": "彰化火災",
-   "traffic": "200+",
-   "start": "2026-12-20T16:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "疑電焊不慎引發火警 線西塑膠廠貨櫃倉庫燒近1小時",
-     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkUEJKa3RUWXdPOXBPSExSUTA1c1ozaHlBWkV2QjJnNG01c3d4MnFBRVF6M2RNRXFUMWhUQzY4a2w4bUc5dGJyblFvUVVQWll5UTFNUjA1TQ?oc=5",
-     "s": "觀傳媒"
-    },
-    {
-     "t": "新／暗夜淪火海！嘉義惡火延燒3戶",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3S1VGUk5wczQwbUZSS0VwMlRfMmh1dkFwOFBlWFd0VzdxaDcxbC1ONTlCbjk3Z08yLUpSWVNxc2tPWlozRTdGMXlOM3o4dllzSUc4Vk90U1p2MWk3?oc=5",
-     "s": "鏡週刊Mirror Media"
-    },
-    {
-     "t": "2026彰化歲末演唱會 不畏風雨歡樂迎新的一年",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVHNKUkdxQkFuWllRMWcxRnBjTmVnNWZEVjF6MWV0OTZ1eWZScHdrZ0UyWWl3ZWQtVDVxd1N4bkw2NGtmd1JiWFAxb282Z1F2ZWc?oc=5",
-     "s": "蕃新聞"
-    }
-   ],
-   "cat": "",
-   "label": "彰化火災",
-   "q": "彰化火災",
-   "nt": "2026-12-20T16:20+08:00"
-  },
-  {
-   "kw": "拖吊車",
-   "traffic": "200+",
-   "start": "2026-12-20T15:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMs4Mcq_SsS7aoktbzsUbOmnHo-_6Wmdi0J7a1oetwUzFHmb5IfbWF094RX54",
-   "news": [
-    {
-     "t": "合歡山武嶺「全吊式拖吊」進駐 首戰成效曝",
-     "u": "https://news.ltn.com.tw/news/life/breakingnews/5678317",
-     "s": "自由時報"
-    },
-    {
-     "t": "解決武嶺違停亂象！「全吊式」拖吊車進駐…警方首週取締戰績曝光",
-     "u": "https://tw.news.yahoo.com/%E8%A7%A3%E6%B1%BA%E6%AD%A6%E5%B6%BA%E9%81%95%E5%81%9C%E4%BA%82%E8%B1%A1-%E5%85%A8%E5%90%8A%E5%BC%8F-%E6%8B%96%E5%90%8A%E8%BB%8A%E9%80%B2%E9%A7%90-%E8%AD%A6%E6%96%B9%E9%A6%96%E9%80%B1%E5%8F%96%E7%B7%A0%E6%88%B0%E7%B8%BE%E6%9B%9D%E5%85%89-043900819.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "合歡山武嶺湧追雪人潮！警方取締違停開3罰單台14甲線傍晚封路- 生活",
-     "u": "https://www.ctee.com.tw/news/20261220700484-431401",
-     "s": "工商時報"
-    }
-   ],
-   "cat": "",
-   "label": "拖吊車",
-   "q": "拖吊車"
-  },
-  {
-   "kw": "徐佳瑩演唱會",
-   "traffic": "200+",
-   "start": "2026-12-20T14:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5lp_0BNZoXoeLILoHxdwDOJriQzg3z90AB6XQPSwkTT8wE3dBDK3Kya48DnA",
-   "news": [
-    {
-     "t": "徐佳瑩拋驚喜粉絲嗨 明年4月台北小巨蛋唱兩天｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "u": "https://news.tvbs.com.tw/videos/bJoc4dTklIA",
-     "s": "TVBS新聞"
-    },
-    {
-     "t": "徐佳瑩喜事連發！42歲生日宣布小巨蛋開唱 售票時間資訊一次看",
-     "u": "https://tw.news.yahoo.com/%E5%BE%90%E4%BD%B3%E7%91%A9%E5%96%9C%E4%BA%8B%E9%80%A3%E7%99%BC-42%E6%AD%B2%E7%94%9F%E6%97%A5%E5%AE%A3%E5%B8%83%E5%B0%8F%E5%B7%A8%E8%9B%8B%E9%96%8B%E5%94%B1-%E5%94%AE%E7%A5%A8%E6%99%82%E9%96%93%E8%B3%87%E8%A8%8A-%E6%AC%A1%E7%9C%8B-045100113.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "徐佳瑩明年4月小巨蛋連唱2天！9種票價、1/9 ibon實名制搶票 | 音樂 | 娛樂",
-     "u": "https://www.nownews.com/news/6902343",
-     "s": "NOWnews今日新聞"
-    }
-   ],
-   "cat": "",
-   "label": "徐佳瑩演唱會",
-   "q": "徐佳瑩演唱會"
-  },
-  {
-   "kw": "麗星郵輪",
-   "traffic": "200+",
-   "start": "2026-12-20T13:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "海象差 驚見探索星號玻璃破裂 走道積水 麗星郵輪：已應變、安全無虞",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43NEVKZEo1Sk0wZE9WNUNDeFRNbEZ1Wjk1ZmpVR2lZdFZLN0NtNUhFLVJVUGVZLWtHd21vSnY0RHp0T0Z0aVZMZFV4MlhqbW9t0gFWQVVfeXFMTUE5QlNBeDlTNDQzdERpSmJBQkFHX3F1aEhuQU1EWDVPWWNwT1ZIRDZYM3ByY3I0Y2pSYUxwcnhCX0plRzdIZUhlM2taQlpxdlRGNkR5b1E?oc=5",
-     "s": "udn"
-    },
-    {
-     "t": "麗星郵輪遇強浪　海景房玻璃裂開、走廊積水！官方急發聲",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpc1pycGdrb3VBQVlBeWFNcGc5Ni13dW1JbEFFSEVadVBNOWdTYVh6TzdwNlVKRGxpdW1tVWNWdWdkRW9sTkZ0YllfVE5udmR2MUptV0VWX1VLTWVQdHfSAUtBVV95cUxOY1daUXlsQU0tUmYtckxsOV9NVnhaX3R3VV92TjVKSi1BcFB6ZGlpUTcxY2R0UW9McUg0Mi1mVG1IeGo1OXVaQU5pT0k?oc=5",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "出航遇強浪…麗星郵輪「海景房玻璃裂開、走廊積水」 官方這樣說",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YU09Db29Tb1NEZEx4LW5QWFotRHMzaGxNb2M3NWxGc2dBNER6clQ2QmxscEwtcDE2UG1FQWgwbk9JdmxWMkZxcFBKc3ZCd3pNdnJVVThIa0F3ZW8?oc=5",
-     "s": "鏡週刊Mirror Media"
-    }
-   ],
-   "cat": "",
-   "label": "麗星郵輪",
-   "q": "麗星郵輪",
-   "nt": "2026-12-20T16:20+08:00"
-  },
-  {
-   "kw": "孫易磊",
-   "traffic": "200+",
-   "start": "2026-12-20T13:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfKFZJ3GhoRJlXRBU1Pvdl1Wj0s83xSwwyS9WBoUJV1VksacAN0IBKk2w_VPo",
-   "news": [
-    {
-     "t": "棒球／孫易磊年薪估升至2000萬日圓 加薪增幅暫居火腿全隊第一",
-     "u": "https://tw.sports.yahoo.com/news/%E6%A3%92%E7%90%83-%E5%AD%AB%E6%98%93%E7%A3%8A%E5%B9%B4%E8%96%AA%E4%BC%B0%E5%8D%87%E8%87%B32000%E8%90%AC%E6%97%A5%E5%9C%93-%E5%8A%A0%E8%96%AA%E5%A2%9E%E5%B9%85%E6%9A%AB%E5%B1%85%E7%81%AB%E8%85%BF%E5%85%A8%E9%9A%8A%E7%AC%AC-005228665.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "日職》火腿新星孫易磊年薪暴漲3倍！加薪幅度全隊最高",
-     "u": "https://sports.ltn.com.tw/news/breakingnews/5678357",
-     "s": "自由體育"
-    },
-    {
-     "t": "日職／孫易磊薪水漲幅全隊最高！明年推估年薪2000萬日圓",
-     "u": "https://udn.com/news/story/7001/9951546",
-     "s": "UDN"
-    }
-   ],
-   "cat": "",
-   "label": "孫易磊",
-   "q": "孫易磊"
-  },
-  {
-   "kw": "白宮",
-   "traffic": "200+",
-   "start": "2026-12-20T09:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "川普曝白宮查獲極敏感文件！下令延長中國介選調查",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFN0djYVYwdXdfXzBrdFhFS0tYY2FxMVE3ZnUyU2tUTEpVV3FTTUNkM3FhZklodUZYOTIzaGNCYzBUUnNXSHFtWW8yWnBzOVho0gFWQVVfeXFMTWhHeFJtcnhweUt1ZFltVG5KdHNpT2t3c1JPOVEyZzdqRUpHQy1YamJWWExBdHdOQWZqQzRGNVd1b1NodlhVbHlnckxwRUNRc1ZINXoza3c?oc=5",
-     "s": "UDN"
-    },
-    {
-     "t": "川普要求白宮專案小組續查中國是否干預2020大選至2027年！他發文稱找到「極為敏感的文件，必須公諸於世」",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jSHNLZXk3a2RLTWd1RlR3TzR1X1A1UloxLUpKR18wVUJGRlJheGJ6UXVUalhJY3QwUVVBal9hUG9GWkEzVWg1WTJ1bkNfZw?oc=5",
-     "s": "風傳媒"
-    },
-    {
-     "t": "川普稱台灣晶片「中國製造」　白宮官員說話了",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TQndIOFFWbGIwVFlObTRrTndUZFlRRjFzNUxPcndzUExFeUNxQ2dwWC1XVzlyeEk3Y0ZkcUNNTUdKWHc1ZGV2YdIBTEFVX3lxTE15OVhTWUJ3VVhDeXBiUGI2V0hmamtqd0xOTFBhU1N3T0JqTmdDeVMxYzVJUnpWSHBZNlpDS0x0bmF3MFhfdlpMUENZMTg?oc=5",
-     "s": "三立新聞"
-    }
-   ],
-   "cat": "",
-   "label": "白宮",
-   "q": "白宮",
-   "nt": "2026-12-20T09:59+08:00"
-  },
-  {
-   "kw": "桑德蘭 對 水晶宮",
-   "traffic": "100+",
-   "start": "2026-12-20T22:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9zvg-g5LWGjG4vVKFX5drwm6G1TbuE_B8nBo0Lu2ELXyxMeBx1oCH9U-Miyg",
-   "news": [
-    {
-     "t": "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream",
-     "u": "https://www.skysports.com/football/live-blog/13610658/sunderland-vs-crystal-palace-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-     "s": "Sky Sports"
-    },
-    {
-     "t": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
-     "u": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
-     "s": "BBC"
-    },
-    {
-     "t": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
-     "u": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
-     "s": "Sports Mole"
-    }
-   ],
-   "cat": "sports",
-   "label": "桑德蘭 vs 水晶宮",
-   "q": "桑德蘭 vs 水晶宮"
   }
  ],
  "history": {
+  "2026-12-21": [
+   {
+    "kw": "arsenal vs man utd",
+    "label": "arsenal vs man utd",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "兵工廠 對 曼聯",
+    "label": "兵工廠 vs 曼聯",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "英超",
+    "label": "英超",
+    "traffic": "500+"
+   },
+   {
+    "kw": "arsenal đấu với man utd",
+    "label": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
+    "traffic": "500+"
+   },
+   {
+    "kw": "張麗善",
+    "label": "張麗善",
+    "traffic": "200+"
+   },
+   {
+    "kw": "曼聯",
+    "label": "曼聯",
+    "traffic": "200+"
+   },
+   {
+    "kw": "อาร์เซนอล พบ แมนยู",
+    "label": "อาร์เซนอล พบ แมนยู",
+    "traffic": "200+"
+   }
+  ],
   "2026-12-20": [
    {
     "kw": "請告訴我冷氣團南下造成台北氣溫驟降及氣象署發布低溫特報的最新天氣資訊",
@@ -833,6 +869,11 @@
     "traffic": "2000+"
    },
    {
+    "kw": "施崇棠說明華碩主動暫停東南亞ai伺服器出貨、優先供貨歐美雲端客戶及未遭輝達斷供的最新消息",
+    "label": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」",
+    "traffic": "2000+"
+   },
+   {
     "kw": "總統",
     "label": "總統",
     "traffic": "1000+"
@@ -875,11 +916,6 @@
    {
     "kw": "獨行俠 對 公牛",
     "label": "獨行俠 vs 公牛",
-    "traffic": "500+"
-   },
-   {
-    "kw": "請告訴我粿粿近況與范姜彥豐離婚官司的最新進展",
-    "label": "粿粿婚變神隱多時！哥哥鬆口談王子泛淚揭她真實近況| 影視",
     "traffic": "500+"
    }
   ],
@@ -1341,58 +1377,6 @@
     "kw": "興富發",
     "traffic": "100+",
     "label": "興富發"
-   }
-  ],
-  "2026-12-14": [
-   {
-    "kw": "ig",
-    "traffic": "5000+",
-    "label": "ig"
-   },
-   {
-    "kw": "大巨蛋",
-    "traffic": "1000+",
-    "label": "大巨蛋"
-   },
-   {
-    "kw": "台灣銀行澄清護盤台積電慘賠百億的最新相關新聞與說明",
-    "traffic": "500+",
-    "label": "台灣銀行澄清護盤台積電慘賠百億"
-   },
-   {
-    "kw": "海鯤號潛艦",
-    "traffic": "200+",
-    "label": "海鯤號潛艦"
-   },
-   {
-    "kw": "戰爭",
-    "traffic": "200+",
-    "label": "戰爭"
-   },
-   {
-    "kw": "大胃王",
-    "traffic": "200+",
-    "label": "大胃王"
-   },
-   {
-    "kw": "欣 興",
-    "traffic": "200+",
-    "label": "欣興"
-   },
-   {
-    "kw": "五人制棒球",
-    "traffic": "100+",
-    "label": "五人制棒球"
-   },
-   {
-    "kw": "葉澤山",
-    "traffic": "100+",
-    "label": "葉澤山"
-   },
-   {
-    "kw": "芝加哥音樂劇",
-    "traffic": "100+",
-    "label": "芝加哥音樂劇"
    }
   ]
  }
