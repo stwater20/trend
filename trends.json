@@ -1,32 +1,33 @@
 {
- "updated": "2026-12-20 09:59",
- "updated_iso": "2026-12-20T09:59+08:00",
+ "updated": "2026-12-20 16:20",
+ "updated_iso": "2026-12-20T16:20+08:00",
  "items": [
   {
-   "kw": "周榆修",
-   "traffic": "5000+",
-   "start": "2026-12-19T15:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBCAnau-GWUUpcFwyyIqxDulkIxYHUZAiHh-WGxkfah1hvi85NgYog7ZsWfM",
+   "kw": "請告訴我冷氣團南下造成台北氣溫驟降及氣象署發布低溫特報的最新天氣資訊",
+   "traffic": "100000+",
+   "start": "2026-12-20T13:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMNRPFJ2nSf_LTY7KbVbj16fZpngL_LUhh6C-TwEB5Wq_fdEonM3M_hXVsorY",
    "news": [
     {
-     "t": "快評》新北副市長被拔官？ 劉和然新的戰略位置透露侯友宜「再戰2028」！",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5677710",
+     "t": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了",
+     "u": "https://tw.news.yahoo.com/%E8%A1%9B%E6%98%9F%E9%9B%B2%E5%9C%96%E9%A9%9A%E8%A6%8B-%E8%B6%85%E9%95%B7-%E6%A2%9D%E7%99%BD-%E7%B1%A0%E7%BD%A9%E5%85%A8%E5%8F%B0%E7%81%A3-%E7%B2%89%E5%B0%88-074500189.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "雲圖曝數千公里壯觀「冷暖結界」！ 粉專：冷氣團真正威力還在後頭",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5678428",
      "s": "自由時報"
     },
     {
-     "t": "李四川小內閣亮相 洪孟楷點名肯定這3人：有戰力、有衝勁",
-     "u": "https://www.chinatimes.com/realtimenews/20261219002366-260407",
-     "s": "中時新聞網"
-    },
-    {
-     "t": "周榆修入列李四川小內閣！陳世軒喊非政治利益算計：監督不會打折| 要聞",
-     "u": "https://www.nownews.com/news/6902172",
-     "s": "NOWnews今日新聞"
+     "t": "入冬首波大陸冷氣團報到 今晚至明晨中部以北跌破14℃",
+     "u": "https://news.pts.org.tw/article/840787",
+     "s": "公視新聞"
     }
    ],
    "cat": "",
-   "label": "周榆修",
-   "q": "周榆修"
+   "ask": 1,
+   "label": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了",
+   "q": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了"
   },
   {
    "kw": "2026台北馬拉松在低溫雨勢中開跑,有哪些最新賽況、國際好手表現與交通疏運資訊?",
@@ -144,7 +145,7 @@
    "cat": "",
    "label": "cuaca hari ini",
    "q": "cuaca hari ini",
-   "nt": "2026-12-20T07:09+08:00"
+   "nt": "2026-12-20T16:20+08:00"
   },
   {
    "kw": "請告訴我北海道規模7.4強震後,日本發布後續大地震警戒的最新消息與防災區域。",
@@ -225,6 +226,85 @@
    "cat": "",
    "label": "民眾黨黨代表",
    "q": "民眾黨黨代表"
+  },
+  {
+   "kw": "新聞",
+   "traffic": "1000+",
+   "start": "2026-12-20T16:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE7vHXZLKkJ9Dpad3b-j68hCXM6uCjhjwNZ37UsSv3ZAw0_KjbkfqfNstkSQ8",
+   "news": [
+    {
+     "t": "ドジャースフロント入りのロハス氏 大谷翔平に期待「負担管理をしっかりやっていくことが必要」",
+     "u": "https://www.nikkansports.com/baseball/mlb/photonews/photonews_nsInc_202612190000942-1.html",
+     "s": "日刊スポーツ"
+    },
+    {
+     "t": "WELCOME BACK TO YOKOHAMA！宗佑磨選手の直筆サイン入りグッズが当たるキャンペーンを実施！",
+     "u": "https://www.baystars.co.jp/news/2026/12/1216_04.php",
+     "s": "横浜DeNAベイスターズ"
+    },
+    {
+     "t": "宗、母校で野球教室に参加",
+     "u": "https://www.shimotsuke.co.jp/articles/-/1481403",
+     "s": "下野新聞社"
+    }
+   ],
+   "cat": "",
+   "label": "新聞",
+   "q": "新聞"
+  },
+  {
+   "kw": "腎",
+   "traffic": "1000+",
+   "start": "2026-12-20T15:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "冬天起床太猛竟傷腎！研究：血壓驟升使腎惡化風險增2.35倍",
+     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1taUdBSUFTZTVycWFCYTEwWW1XaXpBdUFCcXM1SFFKNUJ6cnkyTV84SUpPWTJYRFAzdUZQRzJqNS1Bc0VwalE?oc=5",
+     "s": "早安健康"
+    },
+    {
+     "t": "36歲男不菸不酒 「這些小確幸」養出70歲腎！年輕人都中",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1neFhXT0tRN3hGMjVwUkxUZ09rcklObExkNnp0S2VZbmN4aU8wLVkzcnJ3YUd6SWtkbWttU2ptakRpVE5oUWhwMS1GVlU?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "醫揭肥胖、三高連鎖風險 小心腎功能悄悄下降",
+     "u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOc21UWmpVZ3UxMXlxVWM1bmlZZnlLSkRZOTBCUVIxVG1IR2JlQTZNbE85Uk5kYnhrNHVnQ0pBeDVjTDBlSldFVmVEelVPaS1zZmU0bU1mWEdqMDd6c0pyWGhTS2ZyRUR6UkFoSXJWWG5UWjYtb0Y1T0I4ejRSWWhMbHFrM1k2YjZTWTNwWG1Ba0k5cTZ2bzhXMUo5VDc5cmw1VFNra29kN3VfRkRpc0pnTmJBWXV2X2RTc01OWTJEREdNX04tTmVLUXdtcnJYdzdnQU5MOVBpSFBaY2FIenh4S3IwNGtyNDhHcGFocGZQejF2Q0ZHOGw0dzhCMWlsbVFpVmFYMGR3Y3VzTEpFU1FWMEs5VFM2dzQtT0J6d3JsU2NCMGZSSHpOME0zWUpMOEtsY1FfaFVYTk9adw?oc=5",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "cat": "",
+   "label": "腎",
+   "q": "腎",
+   "nt": "2026-12-20T16:20+08:00"
+  },
+  {
+   "kw": "劉和然",
+   "traffic": "1000+",
+   "start": "2026-12-20T14:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0VYT07OZ3TMSJP4pfS6Kt7WDF9lYBYInhAz92KAlGm5Z8e1-VjhARqa98nC4",
+   "news": [
+    {
+     "t": "李四川重用30歲楊智伃！林子宇：相信她的表現「可受公評」",
+     "u": "https://tw.news.yahoo.com/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E9%87%8D%E7%94%A830%E6%AD%B2%E6%A5%8A%E6%99%BA%E4%BC%83-%E6%9E%97%E5%AD%90%E5%AE%87-%E7%9B%B8%E4%BF%A1%E5%A5%B9%E7%9A%84%E8%A1%A8%E7%8F%BE-%E5%8F%AF%E5%8F%97%E5%85%AC%E8%A9%95-024222851.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "劉和然轉任成關鍵活棋？暗藏侯友宜「再戰2028」訊號",
+     "u": "https://news.ebc.net.tw/news/politics/586561",
+     "s": "東森新聞"
+    },
+    {
+     "t": "為何找周榆修當副市長？學者揭李四川小內閣3大算盤：這招讓他後勢看漲 | 張庭維 | 新聞",
+     "u": "https://www.storm.mg/article/11192609",
+     "s": "風傳媒"
+    }
+   ],
+   "cat": "",
+   "label": "劉和然",
+   "q": "劉和然"
   },
   {
    "kw": "總統",
@@ -512,6 +592,164 @@
    "q": "台北市小內閣"
   },
   {
+   "kw": "概念股",
+   "traffic": "200+",
+   "start": "2026-12-20T16:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQblsWHcg5eNF4ja_8QAH_jqYHKSPnosITiK7J-DJ3i-k1hQrAQEXyo2iMkAtw",
+   "news": [
+    {
+     "t": "台股破底翻確立短底 AI概念股續扮主流",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5678522",
+     "s": "自由財經"
+    },
+    {
+     "t": "台股回彈「股票沒起色」？邱沁宜曝關鍵原因",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%9B%9E%E5%BD%88-%E8%82%A1%E7%A5%A8%E6%B2%92%E8%B5%B7%E8%89%B2-%E9%82%B1%E6%B2%81%E5%AE%9C%E6%9B%9D%E9%97%9C%E9%8D%B5%E5%8E%9F%E5%9B%A0-062443697.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "雙捶打樁，台股指數的日K線有機會組成大小W底?",
+     "u": "https://news.wearn.com/c2171188.html",
+     "s": "聚財網"
+    }
+   ],
+   "cat": "",
+   "label": "概念股",
+   "q": "概念股"
+  },
+  {
+   "kw": "彰化火災",
+   "traffic": "200+",
+   "start": "2026-12-20T16:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "疑電焊不慎引發火警 線西塑膠廠貨櫃倉庫燒近1小時",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkUEJKa3RUWXdPOXBPSExSUTA1c1ozaHlBWkV2QjJnNG01c3d4MnFBRVF6M2RNRXFUMWhUQzY4a2w4bUc5dGJyblFvUVVQWll5UTFNUjA1TQ?oc=5",
+     "s": "觀傳媒"
+    },
+    {
+     "t": "新／暗夜淪火海！嘉義惡火延燒3戶",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3S1VGUk5wczQwbUZSS0VwMlRfMmh1dkFwOFBlWFd0VzdxaDcxbC1ONTlCbjk3Z08yLUpSWVNxc2tPWlozRTdGMXlOM3o4dllzSUc4Vk90U1p2MWk3?oc=5",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "2026彰化歲末演唱會 不畏風雨歡樂迎新的一年",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVHNKUkdxQkFuWllRMWcxRnBjTmVnNWZEVjF6MWV0OTZ1eWZScHdrZ0UyWWl3ZWQtVDVxd1N4bkw2NGtmd1JiWFAxb282Z1F2ZWc?oc=5",
+     "s": "蕃新聞"
+    }
+   ],
+   "cat": "",
+   "label": "彰化火災",
+   "q": "彰化火災",
+   "nt": "2026-12-20T16:20+08:00"
+  },
+  {
+   "kw": "拖吊車",
+   "traffic": "200+",
+   "start": "2026-12-20T15:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMs4Mcq_SsS7aoktbzsUbOmnHo-_6Wmdi0J7a1oetwUzFHmb5IfbWF094RX54",
+   "news": [
+    {
+     "t": "合歡山武嶺「全吊式拖吊」進駐 首戰成效曝",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5678317",
+     "s": "自由時報"
+    },
+    {
+     "t": "解決武嶺違停亂象！「全吊式」拖吊車進駐…警方首週取締戰績曝光",
+     "u": "https://tw.news.yahoo.com/%E8%A7%A3%E6%B1%BA%E6%AD%A6%E5%B6%BA%E9%81%95%E5%81%9C%E4%BA%82%E8%B1%A1-%E5%85%A8%E5%90%8A%E5%BC%8F-%E6%8B%96%E5%90%8A%E8%BB%8A%E9%80%B2%E9%A7%90-%E8%AD%A6%E6%96%B9%E9%A6%96%E9%80%B1%E5%8F%96%E7%B7%A0%E6%88%B0%E7%B8%BE%E6%9B%9D%E5%85%89-043900819.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "合歡山武嶺湧追雪人潮！警方取締違停開3罰單台14甲線傍晚封路- 生活",
+     "u": "https://www.ctee.com.tw/news/20261220700484-431401",
+     "s": "工商時報"
+    }
+   ],
+   "cat": "",
+   "label": "拖吊車",
+   "q": "拖吊車"
+  },
+  {
+   "kw": "徐佳瑩演唱會",
+   "traffic": "200+",
+   "start": "2026-12-20T14:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5lp_0BNZoXoeLILoHxdwDOJriQzg3z90AB6XQPSwkTT8wE3dBDK3Kya48DnA",
+   "news": [
+    {
+     "t": "徐佳瑩拋驚喜粉絲嗨 明年4月台北小巨蛋唱兩天｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "u": "https://news.tvbs.com.tw/videos/bJoc4dTklIA",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "徐佳瑩喜事連發！42歲生日宣布小巨蛋開唱 售票時間資訊一次看",
+     "u": "https://tw.news.yahoo.com/%E5%BE%90%E4%BD%B3%E7%91%A9%E5%96%9C%E4%BA%8B%E9%80%A3%E7%99%BC-42%E6%AD%B2%E7%94%9F%E6%97%A5%E5%AE%A3%E5%B8%83%E5%B0%8F%E5%B7%A8%E8%9B%8B%E9%96%8B%E5%94%B1-%E5%94%AE%E7%A5%A8%E6%99%82%E9%96%93%E8%B3%87%E8%A8%8A-%E6%AC%A1%E7%9C%8B-045100113.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "徐佳瑩明年4月小巨蛋連唱2天！9種票價、1/9 ibon實名制搶票 | 音樂 | 娛樂",
+     "u": "https://www.nownews.com/news/6902343",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "",
+   "label": "徐佳瑩演唱會",
+   "q": "徐佳瑩演唱會"
+  },
+  {
+   "kw": "麗星郵輪",
+   "traffic": "200+",
+   "start": "2026-12-20T13:50+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "海象差 驚見探索星號玻璃破裂 走道積水 麗星郵輪：已應變、安全無虞",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43NEVKZEo1Sk0wZE9WNUNDeFRNbEZ1Wjk1ZmpVR2lZdFZLN0NtNUhFLVJVUGVZLWtHd21vSnY0RHp0T0Z0aVZMZFV4MlhqbW9t0gFWQVVfeXFMTUE5QlNBeDlTNDQzdERpSmJBQkFHX3F1aEhuQU1EWDVPWWNwT1ZIRDZYM3ByY3I0Y2pSYUxwcnhCX0plRzdIZUhlM2taQlpxdlRGNkR5b1E?oc=5",
+     "s": "udn"
+    },
+    {
+     "t": "麗星郵輪遇強浪　海景房玻璃裂開、走廊積水！官方急發聲",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpc1pycGdrb3VBQVlBeWFNcGc5Ni13dW1JbEFFSEVadVBNOWdTYVh6TzdwNlVKRGxpdW1tVWNWdWdkRW9sTkZ0YllfVE5udmR2MUptV0VWX1VLTWVQdHfSAUtBVV95cUxOY1daUXlsQU0tUmYtckxsOV9NVnhaX3R3VV92TjVKSi1BcFB6ZGlpUTcxY2R0UW9McUg0Mi1mVG1IeGo1OXVaQU5pT0k?oc=5",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "出航遇強浪…麗星郵輪「海景房玻璃裂開、走廊積水」 官方這樣說",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YU09Db29Tb1NEZEx4LW5QWFotRHMzaGxNb2M3NWxGc2dBNER6clQ2QmxscEwtcDE2UG1FQWgwbk9JdmxWMkZxcFBKc3ZCd3pNdnJVVThIa0F3ZW8?oc=5",
+     "s": "鏡週刊Mirror Media"
+    }
+   ],
+   "cat": "",
+   "label": "麗星郵輪",
+   "q": "麗星郵輪",
+   "nt": "2026-12-20T16:20+08:00"
+  },
+  {
+   "kw": "孫易磊",
+   "traffic": "200+",
+   "start": "2026-12-20T13:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfKFZJ3GhoRJlXRBU1Pvdl1Wj0s83xSwwyS9WBoUJV1VksacAN0IBKk2w_VPo",
+   "news": [
+    {
+     "t": "棒球／孫易磊年薪估升至2000萬日圓 加薪增幅暫居火腿全隊第一",
+     "u": "https://tw.sports.yahoo.com/news/%E6%A3%92%E7%90%83-%E5%AD%AB%E6%98%93%E7%A3%8A%E5%B9%B4%E8%96%AA%E4%BC%B0%E5%8D%87%E8%87%B32000%E8%90%AC%E6%97%A5%E5%9C%93-%E5%8A%A0%E8%96%AA%E5%A2%9E%E5%B9%85%E6%9A%AB%E5%B1%85%E7%81%AB%E8%85%BF%E5%85%A8%E9%9A%8A%E7%AC%AC-005228665.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "日職》火腿新星孫易磊年薪暴漲3倍！加薪幅度全隊最高",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5678357",
+     "s": "自由體育"
+    },
+    {
+     "t": "日職／孫易磊薪水漲幅全隊最高！明年推估年薪2000萬日圓",
+     "u": "https://udn.com/news/story/7001/9951546",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "label": "孫易磊",
+   "q": "孫易磊"
+  },
+  {
    "kw": "白宮",
    "traffic": "200+",
    "start": "2026-12-20T09:00+08:00",
@@ -537,218 +775,15 @@
    "label": "白宮",
    "q": "白宮",
    "nt": "2026-12-20T09:59+08:00"
-  },
-  {
-   "kw": "離婚",
-   "traffic": "200+",
-   "start": "2026-12-20T08:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRY5zm-8I2MU4BQM-gD45WHNXtS2M3q90fgQKpgocFKYoBH4CcIPqmAAjrRHI8",
-   "news": [
-    {
-     "t": "野々村友紀子氏「若い頃からいいなと…」 家族の明るい未来と理想の夫婦像を告白！「家族総出で頑張る」（スポニチアネックス）",
-     "u": "https://news.yahoo.co.jp/articles/7d10326b84b86e1f3352531028c1043fcb30c9d5",
-     "s": "Yahoo!ニュース"
-    },
-    {
-     "t": "元国民的アイドルの経営者夫、すぐ妊活できない本当の理由を涙ながらに告白「仮に子どもが『難しいです』ってなったら…」",
-     "u": "https://www.chiba-tv.com/plus/detail/2026122338963",
-     "s": "千葉テレビ放送株式会社"
-    },
-    {
-     "t": "15歳差のフラメンコ夫婦が舞台で抱擁 野々村友紀子さん「感動しちゃった」",
-     "u": "https://mamari.jp/88070",
-     "s": "ママリ"
-    }
-   ],
-   "cat": "",
-   "label": "離婚",
-   "q": "離婚"
-  },
-  {
-   "kw": "老鷹 對 魔術",
-   "traffic": "200+",
-   "start": "2026-12-20T08:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "NBA運彩分析》12/20 魔術傷兵潮又逢背靠背負擔重 老鷹趁隙出擊拉抬主場戰績",
-     "u": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPWmswWDRMWURLUkFOVklkN2FCR1NHMGVlZVlDTy1zX3hsMHZUVUM3V3JYYzJJTWJBOUEwbEEzc3QyR184ZzlTRzRtR0hZMUtURWpCalhndVlWOHF1b0dyajlzbzlZUTlNdjlwa0ZPR216LWMxWGdzUjJycjRzbWFnQ3lvdjVXcXhDeWRPYXRraG1NOXZONGhONnhobnluaGJOOWpWb0Z6d2Jjb2lvUTUxSDRNR2RjNWhiZmdEV3IxSURvOUNuMV9CcU9rbWkzcW01MHctUnJ4bzBUOTBrY0VoTW5CZ2cwdVJaTnNNanhiaENPd1FEOHYxOHVkMUl3VlpsZzJzdFhUTUo3M3pUczl2NlloOTVOTXlzWDFnYlRCOFQwVFcybzRRWHQxcFNSOHY4VkFTeVNTOTBkWGNmblY3SXJReDFvRWxXcUxPVWxZUC03RkRMSFBheVdEX0FQZE1GX2p3MVFmUEhnNG1lUU1MNUpWVmtfNHJjMkdMaV9Xa3RWU2JvRXRYU1pBd29mN3VkQld4ZnlzSVhxSk9sOGVGXzMtUXgxQjRIdzYza0RQYlZURGpwdm4zeVVMQWJJdXJMYjBTSzFYa09ySGo1RFRsSw?oc=5",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "2-1戰勝侯城，曼城近17次英超對陣升班馬保持全勝",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qMGkxSlhnaUZHaThWX2s3ZW1NWE5GWThEV3k2aUpjeXFzZTU1dXFyTWMtaHVoeUVoZkEweUZTRXJUUU9ZdVBaQWIyQ2ZsSFFBUmQtWXRKT082ams?oc=5",
-     "s": "懂球帝"
-    }
-   ],
-   "cat": "sports",
-   "label": "老鷹 vs 魔術",
-   "q": "老鷹 vs 魔術",
-   "nt": "2026-12-20T09:59+08:00"
-  },
-  {
-   "kw": "桌球",
-   "traffic": "200+",
-   "start": "2026-12-20T08:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR30HANNwtWDWHlHoBQE7St_Fsq04F-7ggRzsCWnmFtLTwShqFE-YO1m9j3r6A",
-   "news": [
-    {
-     "t": "T聯賽》讓2追3驚天大逆轉！林昀儒回歸獨拿2點 率木下東京穩坐龍頭",
-     "u": "https://tw.sports.yahoo.com/news/t%E8%81%AF%E8%B3%BD-%E8%AE%932%E8%BF%BD3%E9%A9%9A%E5%A4%A9%E5%A4%A7%E9%80%86%E8%BD%89-%E6%9E%97%E6%98%80%E5%84%92%E5%9B%9E%E6%AD%B8%E7%8D%A8%E6%8B%BF2%E9%BB%9E-%E7%8E%87%E6%9C%A8%E4%B8%8B%E6%9D%B1%E4%BA%AC%E7%A9%A9%E5%9D%90%E9%BE%8D%E9%A0%AD-074816023.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "林昀儒T聯賽最神一球！33拍來回對抽 球迷讚嘆：根本是神仙打架 | 綜合 | 運動",
-     "u": "https://www.nownews.com/news/6902191",
-     "s": "NOWnews今日新聞"
-    },
-    {
-     "t": "桌球／台灣好手林昀儒重返T聯賽單日2勝 木下東京3比1退金澤穩坐龍頭",
-     "u": "https://news.vocofm.com/%E9%AB%94%E8%82%B2%E6%96%B0%E8%81%9E/223018/",
-     "s": "VOCO News"
-    }
-   ],
-   "cat": "",
-   "label": "桌球",
-   "q": "桌球"
-  },
-  {
-   "kw": "鄭亨敦",
-   "traffic": "200+",
-   "start": "2026-12-20T07:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKTDGuLyvXwKG7zDKKUkP76xspSmabs-YwkoDDkQ6-TfMmV7ACTNy-e5jlm1M",
-   "news": [
-    {
-     "t": "親手刪掉GD電話號碼！鄭亨敦吐鼻酸真相：我感覺好像太過利用他了 | 日韓 | 娛樂",
-     "u": "https://www.nownews.com/news/6902239",
-     "s": "NOWnews今日新聞"
-    },
-    {
-     "t": "鄭亨敦自曝與GD斷聯！曾共奪最佳情侶獎…現親手刪電話號碼 背後原因令人鼻酸",
-     "u": "https://www.mirrormedia.mg/external/mirrordaily_104978",
-     "s": "鏡週刊Mirror Media"
-    },
-    {
-     "t": "自爆斷聯GD！大咖男星早刪除電話號碼「覺得利用他」揭背後原因- 股市爆料同學會",
-     "u": "https://www.cmoney.tw/forum/article/191975674",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "",
-   "label": "鄭亨敦",
-   "q": "鄭亨敦"
-  },
-  {
-   "kw": "天气",
-   "traffic": "200+",
-   "start": "2026-12-20T06:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuTp6cOn2ONn7lxUqPT5k-FufgKBoYAfLJl15j8VsKeh8GjtrHAIpSaE6EufY",
-   "news": [
-    {
-     "t": "南投縣- 縣市預報",
-     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10008&T=202612200500",
-     "s": "交通部中央氣象署"
-    },
-    {
-     "t": "南投縣- 縣市預報",
-     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10008&T=202612191100",
-     "s": "交通部中央氣象署"
-    },
-    {
-     "t": "全台凍番薯！1地區「體感掉到剩1度」",
-     "u": "https://news.ebc.net.tw/news/living/586520",
-     "s": "東森新聞"
-    }
-   ],
-   "cat": "",
-   "label": "天气",
-   "q": "天气"
-  },
-  {
-   "kw": "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
-   "traffic": "200+",
-   "start": "2026-12-20T06:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNS3r8mxQj-0hMLZ2S2z_iqOq_PE4sJC2L7ZZTB2ecCkShhdA8_h37QuqPnM",
-   "news": [
-    {
-     "t": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod",
-     "u": "https://today.line.me/th/v3/article/l2LML8g",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 20 ธ.ค.69",
-     "u": "https://www.thansettakij.com/sport/676224",
-     "s": "Thansettakij"
-    },
-    {
-     "t": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-     "u": "https://siamrath.co.th/sports/342702",
-     "s": "สยามรัฐ"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod",
-   "q": "ลิเวอร์พูลเปิดบ้านเฉือนชัยสเปอร์สศึก พรีเมียร์ลีก - กักโปฮีโร่เหมายิง 2 ประตู | Khaosod"
-  },
-  {
-   "kw": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力?",
-   "traffic": "200+",
-   "start": "2026-12-20T06:00+08:00",
-   "pic": "",
-   "news": [],
-   "cat": "",
-   "ask": 1,
-   "label": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力",
-   "q": "分析師看好台股年底挑戰4萬點,點名哪些機器人與資安概念股具有補漲潛力",
-   "nt": "2026-12-20T07:09+08:00"
-  },
-  {
-   "kw": "国民年金",
-   "traffic": "200+",
-   "start": "2026-12-20T05:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "勞保、勞退、國保年金 12 月入帳是這幾天！19 筆發放時間一次看",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKZEl3UDVueFZFMEVIUF8yS1RSYzE5amwwbGkta0pvNXktc2dfV29ZdXpMN2d2TmoyekpIbmJKeGN6UUxaUnJaOHBoeU9aUW12VjR5X3Q2UWdsQl82Q2xlMw?oc=5",
-     "s": "經理人"
-    }
-   ],
-   "cat": "",
-   "label": "国民年金",
-   "q": "国民年金",
-   "nt": "2026-12-20T07:09+08:00"
-  },
-  {
-   "kw": "man city vs hull city",
-   "traffic": "200+",
-   "start": "2026-12-20T01:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLSLhS1LbQe1pxA4fsKmMWTE-wsPS4jtcDpt_cfgemGZSd0AeEVOKr4Lum-uk",
-   "news": [
-    {
-     "t": "Premier League: Haaland heads Man City ahead against Hull and Bournemouth lead",
-     "u": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
-     "s": "BBC"
-    },
-    {
-     "t": "Manchester City 2-1 Hull, Leeds 3-0 Fulham: Premier League, EFL and more – as it happened",
-     "u": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-     "s": "The Guardian"
-    },
-    {
-     "t": "Goland tied Alan Shearer's record in the English Premier League",
-     "u": "https://ua.news/en/sport/goland-povtoriv-rekord-alana-shirera-v-angliiskii-premier-lizi",
-     "s": "UA.NEWS"
-    }
-   ],
-   "cat": "sports",
-   "label": "man city vs hull city",
-   "q": "man city vs hull city"
   }
  ],
  "history": {
   "2026-12-20": [
+   {
+    "kw": "請告訴我冷氣團南下造成台北氣溫驟降及氣象署發布低溫特報的最新天氣資訊",
+    "label": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了",
+    "traffic": "100000+"
+   },
    {
     "kw": "黃樂",
     "label": "黃樂",
@@ -777,6 +812,21 @@
    {
     "kw": "總統",
     "label": "總統",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "新聞",
+    "label": "新聞",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "腎",
+    "label": "腎",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "劉和然",
+    "label": "劉和然",
     "traffic": "1000+"
    },
    {
@@ -827,26 +877,6 @@
    {
     "kw": "白宮",
     "label": "白宮",
-    "traffic": "200+"
-   },
-   {
-    "kw": "離婚",
-    "label": "離婚",
-    "traffic": "200+"
-   },
-   {
-    "kw": "老鷹 對 魔術",
-    "label": "老鷹 vs 魔術",
-    "traffic": "200+"
-   },
-   {
-    "kw": "桌球",
-    "label": "桌球",
-    "traffic": "200+"
-   },
-   {
-    "kw": "鄭亨敦",
-    "label": "鄭亨敦",
     "traffic": "200+"
    }
   ],
