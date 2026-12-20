@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-21 04:09",
- "updated_iso": "2026-12-21T04:09+08:00",
+ "updated": "2026-12-21 07:40",
+ "updated_iso": "2026-12-21T07:40+08:00",
  "items": [
+  {
+   "kw": "交通部中央氣象署",
+   "traffic": "100000+",
+   "start": "2026-12-21T06:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcbvRus0a4apjmRDguYeoFKWgrmDTTm1WjONLiJrx_L2ymfOuA2UibUpXMNQ",
+   "news": [
+    {
+     "t": "一圖看懂一週天氣》新北等5縣市防10度低溫 週二回暖、週五冷氣團再襲",
+     "u": "https://tw.news.yahoo.com/%E5%9C%96%E7%9C%8B%E6%87%82-%E9%80%B1%E5%A4%A9%E6%B0%A3-%E6%96%B0%E5%8C%97%E7%AD%895%E7%B8%A3%E5%B8%82%E9%98%B210%E5%BA%A6%E4%BD%8E%E6%BA%AB-%E9%80%B1%E4%BA%8C%E5%9B%9E%E6%9A%96-%E9%80%B1%E4%BA%94%E5%86%B7%E6%B0%A3%E5%9C%98%E5%86%8D%E8%A5%B2-220500804.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "更強大冷空氣！　聖誕節又急凍",
+     "u": "https://www.ettoday.net/news/20261221/3292110.htm",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
+     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612200008/",
+     "s": "今周刊"
+    }
+   ],
+   "cat": "",
+   "label": "交通部中央氣象署",
+   "q": "交通部中央氣象署"
+  },
   {
    "kw": "明天的天氣",
    "traffic": "100000+",
@@ -215,68 +241,57 @@
    "nt": "2026-12-20T09:59+08:00"
   },
   {
-   "kw": "美國股市",
-   "traffic": "2000+",
-   "start": "2026-12-20T07:40+08:00",
+   "kw": "輝達",
+   "traffic": "1000+",
+   "start": "2026-12-21T07:20+08:00",
    "pic": "",
    "news": [
     {
-     "t": "美國股市費半兩天暴漲15%，華爾街警告恐是「熊市反彈」",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnZLYnVWa2Y2Q01NeTZkd2lBbXNzQWl0QjFmcFFMMlBKbFV6Zk9UWmpyR2ZnQkRKZ0wtcDFleE1XS2FKdllsMXVZbXotLTFUVDJ5OWpTWW5nZTJfMzd2cVF5N2NpSTM2NEtoVnZjNy1PUkVRaEJvMUNndVBRX1hIQQ?oc=5",
-     "s": "TEEPR 亮新聞"
-    },
-    {
-     "t": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
-     "u": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5",
-     "s": "永豐金證券"
-    },
-    {
-     "t": "美股高估值示警 機構估未來十年年化報酬恐腰斬至 4.6%",
-     "u": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5",
+     "t": "黃仁勳領導地位、中國市場成變數！外媒示警輝達5大危機 台灣供應恐面臨考驗",
+     "u": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQWVdKd2NXMjVfcG9CRkdBYUV4TnhHcm5uSXBVaFdRNXZHX0g3Nk0zd3JMbHdyaXlpNjRpYnNmMk42bG5NM2YyZm9NeGlwR2l6Uks3bHQxdnZhSUVlbGZhLWE3eHhGYzJqZDZwMkpZZ09DTFJLVWVjTllzeXBzbGNGSVZpNEI5NU5pZzFPRERGVVk5bFYzZmxSanhkSXVfXzJudnI3dHpwVFlVWlVvRDlOdE1IZFVEdEItb3FDRUZmQTRxVGtYN2hnTUhpWFlhOTRYTHpOVXlaZU5MZWsxNnU2U3ZScFZtNzBaVFZxcVBqMWpDRjYyYlJNbnVmUjBTWThWVTBQMlpVZWlBUEpHMGp3N1pNR0ZzMzVaaDZyejhHblpObEhWb3RJUzhRRkZlSkNIdUstNy1lT0ZNQ1JnX1VtczJTbXE1WmxKTjNTVlFXN3VtNmtuZ1N5dkdGdVFYdmZlLXQwYUhkejBJMkZiOEhkOC1VZlV0TWpyYjhKbzd5SW9UaWhzcFFLU09lTUZRR2dTLWV1UVo3SVg3bUpCMjdicWRoc05ST0xySExIT2tXU2ZxVkRCWVNjZ0ltN1BvRDR5cy1pTjkxUXgtRXNEM2pCeHRpOWg1OXZNMHgzUzVORDI?oc=5",
      "s": "Yahoo股市"
+    },
+    {
+     "t": "【即時新聞】輝達(NVDA)等巨頭齊轟！Anthropic大漲12%市值破2兆，封鎖AI預訓練爆爭議",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVM3d19sRXVWdTJmNmtPa2FhMGpWRmxlOVQ3QTBoNnBvTFVtMW1JQ3p0UVZ2bXA1cGRld3B0bVVkQkZLWmUwLXVaMWZCTlRnZ2xMcS0zaG85a09xUzk4MEhVdnk4VVhqQXdjYXRkX1JxT25pNTg2UW1HblNOVUlfaHJ0SWtxa2Q2Ym4tUEhUOGY?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05ZHl6Zjc4c3hpNDItY2pBTTRwLWlGUmF2czFDdjByVEotU0hTNU9JYVRRR1V3UDREOERvd0l5bFIwdWF0aDVtemVZTHNuOGM?oc=5",
+     "s": "鉅亨網"
     }
    ],
    "cat": "",
-   "label": "美國股市",
-   "q": "美國股市",
-   "nt": "2026-12-20T09:59+08:00"
+   "label": "輝達",
+   "q": "輝達",
+   "nt": "2026-12-21T07:40+08:00"
   },
   {
-   "kw": "黃樂",
-   "traffic": "2000+",
-   "start": "2026-12-20T06:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-dmHblT_JPvUQKpz3YGhWn4Y9XiZoJH1C1fD3VVXe2cfFhQpkYFALOwNjbqk",
+   "kw": "退休",
+   "traffic": "1000+",
+   "start": "2026-12-21T06:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKjbnZnN9gnWKZPfPDtTQOLILRbVuIeI9wazWzTAgVEXvb60-0nPdEVbncMC8",
    "news": [
     {
-     "t": "黃仁勳婚外情對象黃樂上海現身！遭禁止離境 知情人士：已被中共拋棄",
-     "u": "https://udn.com/news/story/125066/9949952",
-     "s": "UDN"
+     "t": "川普政府補貼1,000美元退休金 如何申領",
+     "u": "https://www.epochtimes.com/b5/26/12/20/n14910901.htm",
+     "s": "大紀元"
     },
     {
-     "t": "黃樂困上海！知情人士曝遭中共棄保",
-     "u": "https://tw.news.yahoo.com/%E9%BB%83%E6%A8%82%E5%9B%B0%E4%B8%8A%E6%B5%B7-%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%E6%9B%9D%E9%81%AD%E4%B8%AD%E5%85%B1%E6%A3%84%E4%BF%9D-033427583.html",
+     "t": "58歲公務提早退休卻越來越富 8年後帳戶驚見破億資產：多到不知怎麼花",
+     "u": "https://tw.news.yahoo.com/58%E6%AD%B2%E5%85%AC%E5%8B%99%E6%8F%90%E6%97%A9%E9%80%80%E4%BC%91%E5%8D%BB%E8%B6%8A%E4%BE%86%E8%B6%8A%E5%AF%8C-8%E5%B9%B4%E5%BE%8C%E5%B8%B3%E6%88%B6%E9%A9%9A%E8%A6%8B%E7%A0%B4%E5%84%84%E8%B3%87%E7%94%A2-%E5%A4%9A%E5%88%B0%E4%B8%8D%E7%9F%A5%E6%80%8E%E9%BA%BC%E8%8A%B1-020000566.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "黃樂傳砸30萬拜師「性商教母」外媒爆她遭限制出境「被中國拋棄了」",
-     "u": "https://news.ltn.com.tw/news/world/breakingnews/5677651",
-     "s": "自由時報"
+     "t": "58歲提早退休成富翁！日夫妻擁2000萬資產 曝另類晚年煩惱",
+     "u": "https://news.tvbs.com.tw/world/4067927",
+     "s": "TVBS新聞"
     }
    ],
    "cat": "",
-   "label": "黃樂",
-   "q": "黃樂"
-  },
-  {
-   "kw": "cuaca hari ini",
-   "traffic": "2000+",
-   "start": "2026-12-20T05:50+08:00",
-   "pic": "",
-   "news": [],
-   "cat": "",
-   "label": "cuaca hari ini",
-   "q": "cuaca hari ini",
-   "nt": "2026-12-20T23:17+08:00"
+   "label": "退休",
+   "q": "退休"
   },
   {
    "kw": "arsenal vs man utd",
@@ -436,6 +451,60 @@
    "q": "劉和然"
   },
   {
+   "kw": "暫停交易",
+   "traffic": "500+",
+   "start": "2026-12-21T07:10+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "股民注意了！「這大廠」今起暫停交易 重大訊息待揭曉",
+     "u": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNYktiMzRHQ2FINlpPeHpOdURzZ2sweUNKWk04T1JaYWpIb0xKWjR2OTBSSEJtUzl2aGxSd0t1Z0o2QmNmdEpnc00weGFyLVgyYVVWRHJhVEhwOTRJX0FpLUQ5eFdlN2pmX3U2MTRqbTJHR2tkZnQydjFaVzB4NjNDaUdOeXdEN2lab0oxclI5aGJhRnZ5dmNGUlY3b3FNTUFEaHB0TGhoazlsQ2ltMk1Xb2w0cGdrczIzVjNPcEhQUkFURDBFUEx4Rk1Bb185UkE0S2RFZU5iZTJkODYwemRrd2I1MWFvNlNWbkJZWGR6dExTWFlVS1ZhTDFWcTdhOXBGdVhXWTRDS29qajZhRzBMUjdXbEV3cVNHR1M4alpfR1hKUUp0bTZteGgxa2t1dHNfSDBxNnkyQ3JDVG5wNHA2YTdSb0c3Yy1ac21EbVQzODQ2OFE?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "股民注意了！「這大廠」今起暫停交易 重大訊息待揭曉",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0walp1TUlEbnlxR3VNaER3YlFMWnNaaklYcnhHZllKRzZxMHVXdlN5a09yS2dTTVIyMUVJVktxVkVBUlRkUVplb0VQRQ?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "【盤前】台指夜盤飆842點 台股今拚續攻",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vOW9EYjNpakpYdjJ3SVBCaHB1TVhsMVJUNElFeU1PTXZNQjl2bmtYTDJjT2E1ZzVBWHZOVkxIalNqay1uT3NyOURKb3M3djdMc3QwQzVDNFRON1da?oc=5",
+     "s": "鏡週刊Mirror Media"
+    }
+   ],
+   "cat": "",
+   "label": "暫停交易",
+   "q": "暫停交易",
+   "nt": "2026-12-21T07:40+08:00"
+  },
+  {
+   "kw": "銅 箔",
+   "traffic": "500+",
+   "start": "2026-12-21T06:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "董事會拍板砸130億！「PCB銅箔大廠」前11月營收暴增5成 赴馬來西亞建廠搶攻AI商機",
+     "u": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOQXJYQURiMkRLWDJaU2FZdVZnV3NHSm8yLTVlblBLd25Dc1JUeHhaVnEzR3BtcFZJbi1MTGNod1I3a1lzS00xSVZHWG5BdGhmR3BqRURlOTN3YWRNa0xCMklwVmxoS0tRNFk0YnRkeUFmSUFyTFlvOHR5S3pMdHUxdmhTWXZqQjc5WjJtRldFSzBXU2swazVfSXI2eDVjS1FGZV9vQUN2Nms2M2FOM2NnMTkxQjBTWWhaTC1YR2ZnSTRtaTg2VkFlV29JUHA0ZFRVcFZMS2t4VWxORFBxMHZUTVg2RkV3ZUVuWExCYVhieS1zM21DMDdoVTQyQXBPY1hxdWx4Mll4WGxVOENzaUZGdFJaem9GN3NQRHpWRlFxSjlxUGpNc3h0bWNHemlnaENCazlJMzE0UVJxWm1Ha1ExOHhTeWZLN1dtamJKVU8wQ3Rac0RBWDZ1RmpDYU11YmcxRVdqWV9teWk5Y2t2a0U5N0R1UmNSVWRybEZiZkxHc1dYUkJGTXJaV05FdGt2SFZydTVpRmVUd09aaEZJY1h5Y2x2a28zTVdrNjRjRmFsQWhnUGEtLUx6djVZeUJrbGJtVjh3X05jajNzdw?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "金居馬來西亞銅箔廠投資上限 130 億元 預計分三年投入",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CRTlxZnZObXlPNzF4eXFaN0R6YnhVMndaUm14ci1HNFo1UGRDQjZIcXJ3dVVmMjM4cTE0M3FoTXJTSnZyZDZvVUw5MTJTVFNVeWtuNy1yZmEtSFdCalE?oc=5",
+     "s": "鉅聞天下"
+    },
+    {
+     "t": "台光電前3季狂賺逾8個股本！玻璃纖維缺貨引爆漲價潮 法人點名「這檔」台股反彈恐承壓",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wbHVaU3duLXRXZnhJMmt5TFE1Vk9pQldEOElZQWF4dGN6bEhWRExVRTdkdFl2S2RqQjhyb2VtNTNNM0R5TDMzckN6QQ?oc=5",
+     "s": "FTNN 新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "銅箔",
+   "q": "銅箔",
+   "nt": "2026-12-21T07:40+08:00"
+  },
+  {
    "kw": "英超",
    "traffic": "500+",
    "start": "2026-12-21T02:30+08:00",
@@ -569,56 +638,68 @@
    "q": "獨行俠 vs 公牛"
   },
   {
-   "kw": "weather",
-   "traffic": "500+",
-   "start": "2026-12-20T06:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsZb5c3L7zXPLM4naGiyk-ASHkd9Iz9-bOwAyJ3Esys5Yhy_TImYxpXUVdZb8",
+   "kw": "熱火 對 國王",
+   "traffic": "200+",
+   "start": "2026-12-21T07:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJQ5_ZUC_513SEpkNTs7S6SMwqXSbhHuRrfMzzxph0NUIrOnEY-IKj-LV8mWQ",
    "news": [
     {
-     "t": "Meteorologist Predicts Warm Winter, Wet Growing Season Thanks To El Niño",
-     "u": "https://aberdeeninsider.com/meteorologist-predicts-warm-winter-wet-growing-season-thanks-to-el-nino/",
-     "s": "Aberdeen Insider"
+     "t": "NBA》曾嗆「字母哥」加盟後熱火會很爛 格林承認看走眼、林書豪看好未來",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E6%9B%BE%E5%97%86-%E5%AD%97%E6%AF%8D%E5%93%A5-%E5%8A%A0%E7%9B%9F%E5%BE%8C%E7%86%B1%E7%81%AB%E6%9C%83%E5%BE%88%E7%88%9B-%E6%A0%BC%E6%9E%97%E6%89%BF%E8%AA%8D%E7%9C%8B%E8%B5%B0%E7%9C%BC-034200037.html",
+     "s": "Yahoo運動"
     },
     {
-     "t": "NWS releases preliminary temperature outlook for January",
-     "u": "https://homepros.news/nws-releases-preliminary-temperature-outlook-for-january/",
-     "s": "Homepros"
+     "t": "【馬刺 vs 鵜鶘】NBA 直播 LIVE 線上看，12/21 美國職籃線上轉播",
+     "u": "https://applealmond.com/posts/336449",
+     "s": "蘋果仁"
     },
     {
-     "t": "Streak Of Mostly Warm Winters in U.S. Continues",
-     "u": "https://climateimpactcompany.com/gas-power-notes-mostly-warm-hdd-forecasts-for-the-u-s-2/",
-     "s": "Climate Impact Company"
+     "t": "看NBA要裝第四台？緯來、愛爾達、官方串流費用比較 這樣看最省 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6902165",
+     "s": "NOWnews今日新聞"
     }
    ],
-   "cat": "",
-   "label": "weather",
-   "q": "weather"
+   "cat": "sports",
+   "label": "熱火 vs 國王",
+   "q": "熱火 vs 國王"
   },
   {
-   "kw": "黃倩萍",
-   "traffic": "500+",
-   "start": "2026-12-20T06:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQDucl-eqpQGhgbo1uMg2RpWZZKz-8Dqug1vtdNI3PPhbNtQ-MbZX12o4DzqE",
+   "kw": "klasemen deportivo vs real madrid",
+   "traffic": "200+",
+   "start": "2026-12-21T07:00+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "sports",
+   "ask": 1,
+   "label": "klasemen deportivo vs real madrid",
+   "q": "klasemen deportivo vs real madrid",
+   "nt": "2026-12-21T07:40+08:00"
+  },
+  {
+   "kw": "anthropic",
+   "traffic": "200+",
+   "start": "2026-12-21T06:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwlmlB_8dkpjUn5DrvnZ_d0PLleq4OQi0h-kuqCuvtILL8USH-IWkbdJeOsWE",
    "news": [
     {
-     "t": "美女主播曝「8大限制潛規則」！黃倩萍告別23年老東家解放全說了",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5678024",
-     "s": "自由娛樂"
+     "t": "Expanding our safeguards on AI research",
+     "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "s": "Anthropic"
     },
     {
-     "t": "黃倩萍卸下主播封印大解放！ 素顏逛夜市、玩交友軟體不怕被認出",
-     "u": "https://tw.news.yahoo.com/%E9%BB%83%E5%80%A9%E8%90%8D%E5%8D%B8%E4%B8%8B%E4%B8%BB%E6%92%AD%E5%B0%81%E5%8D%B0%E5%A4%A7%E8%A7%A3%E6%94%BE-%E7%B4%A0%E9%A1%8F%E9%80%9B%E5%A4%9C%E5%B8%82-%E7%8E%A9%E4%BA%A4%E5%8F%8B%E8%BB%9F%E9%AB%94%E4%B8%8D%E6%80%95%E8%A2%AB%E8%AA%8D%E5%87%BA-125455879.html",
-     "s": "Yahoo新聞"
+     "t": "Jensen is coming for you, Dario: Internet backs Nvidia CEO's open-source push amid Claude curbs",
+     "u": "https://www.indiatoday.in/technology/story/nvidia-anthropic-ai-row-jensen-huang-backs-open-weight-models-3065230-2026-12-20",
+     "s": "India Today"
     },
     {
-     "t": "黃倩萍曝主播「潛規則禁令」 自嘲人生終於放鬆：可以玩Tinder了",
-     "u": "https://www.chinatimes.com/realtimenews/20261219002251-260404",
-     "s": "中時新聞網"
+     "t": "The MIT + NO CLAUDE license bans Anthropic from using the code, 11,000 stars already",
+     "u": "https://pasqualepillitteri.it/en/news/44675/mit-no-claude-license-bans-anthropic-code",
+     "s": "Pasquale Pillitteri"
     }
    ],
    "cat": "",
-   "label": "黃倩萍",
-   "q": "黃倩萍"
+   "label": "anthropic",
+   "q": "anthropic"
   },
   {
    "kw": "張麗善",
@@ -698,89 +779,15 @@
    "cat": "",
    "label": "อาร์เซนอล พบ แมนยู",
    "q": "อาร์เซนอล พบ แมนยู"
-  },
-  {
-   "kw": "高雄停水",
-   "traffic": "200+",
-   "start": "2026-12-20T23:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9OEJjRa_h8wpI65XTeMJgtykZ1aoxRFldCMZ0Z9itvDGKYiFfBgZNxEQx9Q4",
-   "news": [
-    {
-     "t": "快儲水！配合高捷工程自來水管線遷移 這些區域明起停水最長32小時",
-     "u": "https://udn.com/news/story/7327/9951263",
-     "s": "udn"
-    },
-    {
-     "t": "快儲水！高雄12/21起停水、降壓32小時 10區18萬戶加水站看這裡",
-     "u": "https://news.ltn.com.tw/news/life/breakingnews/5678710",
-     "s": "自由時報"
-    },
-    {
-     "t": "高雄「停水32小時」12/21凌晨起 18萬戶快儲水",
-     "u": "https://www.teepr.com/1972414/teepr/%E5%BF%AB%E5%84%B2%E6%B0%B4%EF%BC%81%E9%AB%98%E9%9B%841221%E8%B5%B7%E5%81%9C%E6%B0%B4%E3%80%81%E9%99%8D%E5%A3%9332%E5%B0%8F%E6%99%8210%E5%8D%8018%E8%90%AC%E6%88%B6%E5%8A%A0%E6%B0%B4%E7%AB%99%E7%9C%8B/",
-     "s": "TEEPR 亮新聞"
-    }
-   ],
-   "cat": "",
-   "label": "高雄停水",
-   "q": "高雄停水"
-  },
-  {
-   "kw": "館長豬肉酥",
-   "traffic": "200+",
-   "start": "2026-12-20T22:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs1Iv4xVWMPYGgJ84f4AwGy8oBKwhUJ-BYXY-gGYas6jDv4rT9pCmnHkmebZw",
-   "news": [
-    {
-     "t": "「豬肉酥賣出40萬包」銷售第1名！館長反擊：有問題我早就被抓了",
-     "u": "https://www.ettoday.net/news/20261220/3291912.htm",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "赴中賣「古早味豬肉酥」遭台人打臉！館長「秀銷量」反擊",
-     "u": "https://tw.news.yahoo.com/%E8%B5%B4%E4%B8%AD%E8%B3%A3-%E5%8F%A4%E6%97%A9%E5%91%B3%E8%B1%AC%E8%82%89%E9%85%A5-%E9%81%AD%E5%8F%B0%E4%BA%BA%E6%89%93%E8%87%89-%E9%A4%A8%E9%95%B7-%E7%A7%80%E9%8A%B7%E9%87%8F-082153351.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "赴中賣「阿里山高粱酒」充斥盜版AI 館長不爽怒發聲",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5672835",
-     "s": "自由娛樂"
-    }
-   ],
-   "cat": "",
-   "label": "館長豬肉酥",
-   "q": "館長豬肉酥"
-  },
-  {
-   "kw": "館長直播",
-   "traffic": "200+",
-   "start": "2026-12-20T21:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "赴中賣「古早味豬肉酥」遭台人打臉！館長「秀銷量」反擊",
-     "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUjhHRnQ1bkRWWVpNbHBUSDNZcjNxeU5qVWJYMkZUT0M3MXpqbS1kQTIxZjZDT2ZaZVBxZG1TbmI3T2JPQTJnUzZvZ2FOSkFySFpJYVpwSmM4cHkzSzhpNWdRQ0I4aVJCMm93UnRmLWx0eDYxeXJlSlhnOGVMd2hRM2E0aWNxUTFvTWQ4X1A0VUFCbHJ5WmNudGtqVVJGWWhaZnNpbXJINUNBX0dXNk9MUUlHY1pkcGpGcHU5djVha2I1dW5sTFJSdXR3T3Q0a2FmMlB2R0FIVDJNbUthTHM5MXY2RHB2aFFudk9ieDYyZTdnV05TeTJwbnVIQlc5bTRPYV9NLVFPc1BlcTI0N1puTVB5S2xRX2s1OENxekNSaVJtWTdCdjBjaFdSOFlFX3ZnY25aWDdoaEt1N3ZR?oc=5",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "94要客訴 / 韓國瑜嗆國家機器！館長：讓你知道騙人下場",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90MU02dm9SYnlpNUcyZUljWldkb21kSy1LR2pVNHZ4d1FjTm9PTFJNZzI5clFIZlBFQy1JRTRKNG5icURvS3ZuXzhQa1Jwb1ZrSTdj?oc=5",
-     "s": "三立新聞"
-    },
-    {
-     "t": "殺兩警改判無期 賴清德當年說「當總統要淘汰恐龍法官」",
-     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObkE2a25pRFMxaDRvVWdybDM0ZkUwdWFrQ3l2Q3JQNEk1RzJSSVBfN1UyOGgxMDVIRkNhNWxobkM3dVFldDRNcndlTGVpQmdwWHk5ckZRSVF1M2h6NFEwLWgyWkdYeWRlcFdCYVJHZzI3ajdzdDN4amd4clpWNDJ5RVJHTQ?oc=5",
-     "s": "壹蘋新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "館長直播",
-   "q": "館長直播",
-   "nt": "2026-12-20T23:17+08:00"
   }
  ],
  "history": {
   "2026-12-21": [
+   {
+    "kw": "交通部中央氣象署",
+    "label": "交通部中央氣象署",
+    "traffic": "100000+"
+   },
    {
     "kw": "arsenal vs man utd",
     "label": "arsenal vs man utd",
@@ -792,6 +799,16 @@
     "traffic": "1000+"
    },
    {
+    "kw": "輝達",
+    "label": "輝達",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "退休",
+    "label": "退休",
+    "traffic": "1000+"
+   },
+   {
     "kw": "英超",
     "label": "英超",
     "traffic": "500+"
@@ -799,6 +816,16 @@
    {
     "kw": "arsenal đấu với man utd",
     "label": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
+    "traffic": "500+"
+   },
+   {
+    "kw": "暫停交易",
+    "label": "暫停交易",
+    "traffic": "500+"
+   },
+   {
+    "kw": "銅 箔",
+    "label": "銅箔",
     "traffic": "500+"
    },
    {
@@ -814,6 +841,21 @@
    {
     "kw": "อาร์เซนอล พบ แมนยู",
     "label": "อาร์เซนอล พบ แมนยู",
+    "traffic": "200+"
+   },
+   {
+    "kw": "熱火 對 國王",
+    "label": "熱火 vs 國王",
+    "traffic": "200+"
+   },
+   {
+    "kw": "klasemen deportivo vs real madrid",
+    "label": "klasemen deportivo vs real madrid",
+    "traffic": "200+"
+   },
+   {
+    "kw": "anthropic",
+    "label": "anthropic",
     "traffic": "200+"
    }
   ],

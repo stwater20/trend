@@ -2,6 +2,11 @@
  "days": {
   "2026-12-21": [
    {
+    "kw": "交通部中央氣象署",
+    "label": "交通部中央氣象署",
+    "traffic": "100000+"
+   },
+   {
     "kw": "arsenal vs man utd",
     "label": "arsenal vs man utd",
     "traffic": "1000+"
@@ -12,6 +17,16 @@
     "traffic": "1000+"
    },
    {
+    "kw": "輝達",
+    "label": "輝達",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "退休",
+    "label": "退休",
+    "traffic": "1000+"
+   },
+   {
     "kw": "英超",
     "label": "英超",
     "traffic": "500+"
@@ -19,6 +34,16 @@
    {
     "kw": "arsenal đấu với man utd",
     "label": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
+    "traffic": "500+"
+   },
+   {
+    "kw": "暫停交易",
+    "label": "暫停交易",
+    "traffic": "500+"
+   },
+   {
+    "kw": "銅 箔",
+    "label": "銅箔",
     "traffic": "500+"
    },
    {
@@ -34,6 +59,21 @@
    {
     "kw": "อาร์เซนอล พบ แมนยู",
     "label": "อาร์เซนอล พบ แมนยู",
+    "traffic": "200+"
+   },
+   {
+    "kw": "熱火 對 國王",
+    "label": "熱火 vs 國王",
+    "traffic": "200+"
+   },
+   {
+    "kw": "klasemen deportivo vs real madrid",
+    "label": "klasemen deportivo vs real madrid",
+    "traffic": "200+"
+   },
+   {
+    "kw": "anthropic",
+    "label": "anthropic",
     "traffic": "200+"
    }
   ],
