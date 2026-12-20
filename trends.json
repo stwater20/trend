@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 07:09",
- "updated_iso": "2026-12-20T07:09+08:00",
+ "updated": "2026-12-20 09:59",
+ "updated_iso": "2026-12-20T09:59+08:00",
  "items": [
   {
    "kw": "周榆修",
@@ -27,6 +27,87 @@
    "cat": "",
    "label": "周榆修",
    "q": "周榆修"
+  },
+  {
+   "kw": "2026台北馬拉松在低溫雨勢中開跑,有哪些最新賽況、國際好手表現與交通疏運資訊?",
+   "traffic": "2000+",
+   "start": "2026-12-20T09:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK06rCYbOnftM35Xn5VmpSfQR2PnQSExzC9HWY-5Dn-mqoVcq9GeqzaX7SIGo",
+   "news": [
+    {
+     "t": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E4%BB%8A%E6%99%A8%E7%99%BB%E5%A0%B4-2-8%E8%90%AC%E8%B7%91%E8%80%85%E9%BD%8A%E8%81%9A-%E4%BA%A4%E7%AE%A1-%E6%9B%BF%E4%BB%A3%E9%81%93%E8%B7%AF%E7%9C%8B%E9%80%99%E8%A3%A1-000202412.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "2026台北馬拉松雨中開跑 蔣萬安鳴槍為跑者加油",
+     "u": "https://udn.com/news/story/7005/9951016",
+     "s": "UDN"
+    },
+    {
+     "t": "臺北馬早餐跑1.2萬人登場！首度結合早餐市集 李洋現身鳴槍",
+     "u": "https://news.ebc.net.tw/news/sport/586407",
+     "s": "東森新聞"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡",
+   "q": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡"
+  },
+  {
+   "kw": "花蓮縣",
+   "traffic": "2000+",
+   "start": "2026-12-20T07:50+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "花蓮縣政府借鏡沖繩農產加值經驗 探索農業創新與跨產業合作契機",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbWNKRVdjYjlFbWlGbXhlN1IwSTRrV09hM3E4Z3NNRGpKOGpnbzVvNV94UzRDanJ3LVI1cVo5Y1Nuc2hlM1QwVVpBOVY0UlVGb3JPbi1aM2F3RzNlT2FxVHFJWkZxTmV2?oc=5",
+     "s": "元丰傳媒"
+    },
+    {
+     "t": "選前承諾花蓮普發2萬元 游淑貞拚3月發放、至少一半在地消費",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vUTktN0E5SU14R1hfU3M2bE5Ncl82WnlYc3VXUDZLMEtOYzcxOWtQMDV6bWxmTjl6bDVMd2wxbUloRlhQa2dPeE43NmdBYmNN0gFWQVVfeXFMT2lCTUJyYWpFMG5McDAyS2FCOEN4bTJsYVg2V0R1czNfU0MxRFBJWC11UHhSZkllWHFwUzNGS3h3QXVCVm1yUk5JLVQ3djF3d1R3WTZST1E?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "黃紹明高票連任花蓮縣退伍軍人協會理事長 新屆理監事名單出爐",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zQmZyOUlxZ1F2SWgwNFZvcVlkaThUUFBoWWFrNUNBS2pySnd2UkRXZWFPV1pzS29RaWZYeXY2aUhQUm1YazNFZmROalpzd2Q2eWJVQkxna2ZGdThNVXJjcHpoNA?oc=5",
+     "s": "波新聞"
+    }
+   ],
+   "cat": "",
+   "label": "花蓮縣",
+   "q": "花蓮縣",
+   "nt": "2026-12-20T09:59+08:00"
+  },
+  {
+   "kw": "美國股市",
+   "traffic": "2000+",
+   "start": "2026-12-20T07:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "美國股市費半兩天暴漲15%，華爾街警告恐是「熊市反彈」",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnZLYnVWa2Y2Q01NeTZkd2lBbXNzQWl0QjFmcFFMMlBKbFV6Zk9UWmpyR2ZnQkRKZ0wtcDFleE1XS2FKdllsMXVZbXotLTFUVDJ5OWpTWW5nZTJfMzd2cVF5N2NpSTM2NEtoVnZjNy1PUkVRaEJvMUNndVBRX1hIQQ?oc=5",
+     "s": "TEEPR 亮新聞"
+    },
+    {
+     "t": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
+     "u": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5",
+     "s": "永豐金證券"
+    },
+    {
+     "t": "美股高估值示警 機構估未來十年年化報酬恐腰斬至 4.6%",
+     "u": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5",
+     "s": "Yahoo股市"
+    }
+   ],
+   "cat": "",
+   "label": "美國股市",
+   "q": "美國股市",
+   "nt": "2026-12-20T09:59+08:00"
   },
   {
    "kw": "黃樂",
@@ -222,6 +303,58 @@
    "q": "台指期夜盤又飆842點！外資買超207億卻連4日增空單與投信上演10萬口多空對決- 上市櫃"
   },
   {
+   "kw": "金塊 對 湖人",
+   "traffic": "500+",
+   "start": "2026-12-20T09:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyRtgwn12QlTsLU4sfTusN9Rj6UwhgK0FXT1Pve1Sl8pPQ0uB_BHTfGTM6yj0",
+   "news": [
+    {
+     "t": "NBA》金塊新同學首秀碰頭湖人？「歐陸雙星」Doncic、Jokic本季首度對決",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E9%87%91%E5%A1%8A%E6%96%B0%E5%90%8C%E5%AD%B8%E9%A6%96%E7%A7%80%E7%A2%B0%E9%A0%AD%E6%B9%96%E4%BA%BA-%E6%AD%90%E9%99%B8%E9%9B%99%E6%98%9F-doncic-jokic%E6%9C%AC%E5%AD%A3%E9%A6%96%E5%BA%A6%E5%B0%8D%E6%B1%BA-114115844.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA 12/20賽程》唐西奇vs約基奇歐洲雙雄開戰！湖人背靠背打金塊 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6902160",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "Luka Doncic右小腿挫傷 確定缺席湖人對金塊之戰 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/peM2xx6",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "sports",
+   "label": "金塊 vs 湖人",
+   "q": "金塊 vs 湖人"
+  },
+  {
+   "kw": "獨行俠 對 公牛",
+   "traffic": "500+",
+   "start": "2026-12-20T08:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJ1gPSeRpbExt9GDJGCmpp6fpUKqtnuriDBtreTyTnhDKDwVDDLhXpmoZ5Ew",
+   "news": [
+    {
+     "t": "NBA》Flagg 19歲最後一戰能再破30分嗎？ 獨行俠迎戰公牛挑戰LeBron紀錄",
+     "u": "https://tw.sports.yahoo.com/news/nba-flagg-19%E6%AD%B2%E6%9C%80%E5%BE%8C-%E6%88%B0%E8%83%BD%E5%86%8D%E7%A0%B430%E5%88%86%E5%97%8E-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%85%AC%E7%89%9B%E6%8C%91%E6%88%B0lebron%E7%B4%80%E9%8C%84-094435714.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA》在詹皇面前砍生涯首度大三元獲肯定！James盛讚Flagg：我是他的忠實球迷",
+     "u": "https://sport.vl.com.tw/newspage01.aspx?sno=88796",
+     "s": "緯來體育台"
+    },
+    {
+     "t": "馬克西拆彈３分球 轟垮獨行俠",
+     "u": "https://www.cdns.com.tw/articles/1507757",
+     "s": "中華新聞雲／中華日報"
+    }
+   ],
+   "cat": "sports",
+   "label": "獨行俠 vs 公牛",
+   "q": "獨行俠 vs 公牛"
+  },
+  {
    "kw": "weather",
    "traffic": "500+",
    "start": "2026-12-20T06:30+08:00",
@@ -379,32 +512,131 @@
    "q": "台北市小內閣"
   },
   {
-   "kw": "川普稱台灣晶片是中國製造,這對台灣半導體地位與民主自治有何影響的最新報導",
-   "traffic": "500+",
-   "start": "2026-12-19T09:10+08:00",
+   "kw": "白宮",
+   "traffic": "200+",
+   "start": "2026-12-20T09:00+08:00",
    "pic": "",
    "news": [
     {
-     "t": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qUzNScFZUS0wxTUpPcnA1blhidU85ZjVSLXprWFliVkVHaFB0Y19pRE5pTHBwdHR2WTk3NXI2c3pOZEItajk5NXNjakg5bEU?oc=5",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "川普將台灣製造晶片稱為中國製造外媒：暗示台灣與中國生產無異| 兩岸要聞| 兩岸",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZX21KTFVQWFF3OTRjTU1EMExEeVZUUS1aNGxXTDNaRGdOV3FxTGFDeGZIUktTWXg1amxSV3U5eGNEMzh5T1puU2psVkFENjZw?oc=5",
+     "t": "川普曝白宮查獲極敏感文件！下令延長中國介選調查",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFN0djYVYwdXdfXzBrdFhFS0tYY2FxMVE3ZnUyU2tUTEpVV3FTTUNkM3FhZklodUZYOTIzaGNCYzBUUnNXSHFtWW8yWnBzOVho0gFWQVVfeXFMTWhHeFJtcnhweUt1ZFltVG5KdHNpT2t3c1JPOVEyZzdqRUpHQy1YamJWWExBdHdOQWZqQzRGNVd1b1NodlhVbHlnckxwRUNRc1ZINXoza3c?oc=5",
      "s": "UDN"
     },
     {
-     "t": "川普多次說晶片是中國製造！明明上一句才說是台灣製造！",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kTzYySGRadzhBcmk5cEE5VTh4UGFId0s1Mk90TDQ3YVVKUnBmUk0zSTRkcmVGQkJPZUY1c1FiZk1ibUp6Yk5oNmxIbk4?oc=5",
-     "s": "JUKSY 街星"
+     "t": "川普要求白宮專案小組續查中國是否干預2020大選至2027年！他發文稱找到「極為敏感的文件，必須公諸於世」",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jSHNLZXk3a2RLTWd1RlR3TzR1X1A1UloxLUpKR18wVUJGRlJheGJ6UXVUalhJY3QwUVVBal9hUG9GWkEzVWg1WTJ1bkNfZw?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "川普稱台灣晶片「中國製造」　白宮官員說話了",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TQndIOFFWbGIwVFlObTRrTndUZFlRRjFzNUxPcndzUExFeUNxQ2dwWC1XVzlyeEk3Y0ZkcUNNTUdKWHc1ZGV2YdIBTEFVX3lxTE15OVhTWUJ3VVhDeXBiUGI2V0hmamtqd0xOTFBhU1N3T0JqTmdDeVMxYzVJUnpWSHBZNlpDS0x0bmF3MFhfdlpMUENZMTg?oc=5",
+     "s": "三立新聞"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
-   "q": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
-   "nt": "2026-12-19T10:17+08:00"
+   "label": "白宮",
+   "q": "白宮",
+   "nt": "2026-12-20T09:59+08:00"
+  },
+  {
+   "kw": "離婚",
+   "traffic": "200+",
+   "start": "2026-12-20T08:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRY5zm-8I2MU4BQM-gD45WHNXtS2M3q90fgQKpgocFKYoBH4CcIPqmAAjrRHI8",
+   "news": [
+    {
+     "t": "野々村友紀子氏「若い頃からいいなと…」 家族の明るい未来と理想の夫婦像を告白！「家族総出で頑張る」（スポニチアネックス）",
+     "u": "https://news.yahoo.co.jp/articles/7d10326b84b86e1f3352531028c1043fcb30c9d5",
+     "s": "Yahoo!ニュース"
+    },
+    {
+     "t": "元国民的アイドルの経営者夫、すぐ妊活できない本当の理由を涙ながらに告白「仮に子どもが『難しいです』ってなったら…」",
+     "u": "https://www.chiba-tv.com/plus/detail/2026122338963",
+     "s": "千葉テレビ放送株式会社"
+    },
+    {
+     "t": "15歳差のフラメンコ夫婦が舞台で抱擁 野々村友紀子さん「感動しちゃった」",
+     "u": "https://mamari.jp/88070",
+     "s": "ママリ"
+    }
+   ],
+   "cat": "",
+   "label": "離婚",
+   "q": "離婚"
+  },
+  {
+   "kw": "老鷹 對 魔術",
+   "traffic": "200+",
+   "start": "2026-12-20T08:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "NBA運彩分析》12/20 魔術傷兵潮又逢背靠背負擔重 老鷹趁隙出擊拉抬主場戰績",
+     "u": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPWmswWDRMWURLUkFOVklkN2FCR1NHMGVlZVlDTy1zX3hsMHZUVUM3V3JYYzJJTWJBOUEwbEEzc3QyR184ZzlTRzRtR0hZMUtURWpCalhndVlWOHF1b0dyajlzbzlZUTlNdjlwa0ZPR216LWMxWGdzUjJycjRzbWFnQ3lvdjVXcXhDeWRPYXRraG1NOXZONGhONnhobnluaGJOOWpWb0Z6d2Jjb2lvUTUxSDRNR2RjNWhiZmdEV3IxSURvOUNuMV9CcU9rbWkzcW01MHctUnJ4bzBUOTBrY0VoTW5CZ2cwdVJaTnNNanhiaENPd1FEOHYxOHVkMUl3VlpsZzJzdFhUTUo3M3pUczl2NlloOTVOTXlzWDFnYlRCOFQwVFcybzRRWHQxcFNSOHY4VkFTeVNTOTBkWGNmblY3SXJReDFvRWxXcUxPVWxZUC03RkRMSFBheVdEX0FQZE1GX2p3MVFmUEhnNG1lUU1MNUpWVmtfNHJjMkdMaV9Xa3RWU2JvRXRYU1pBd29mN3VkQld4ZnlzSVhxSk9sOGVGXzMtUXgxQjRIdzYza0RQYlZURGpwdm4zeVVMQWJJdXJMYjBTSzFYa09ySGo1RFRsSw?oc=5",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "2-1戰勝侯城，曼城近17次英超對陣升班馬保持全勝",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qMGkxSlhnaUZHaThWX2s3ZW1NWE5GWThEV3k2aUpjeXFzZTU1dXFyTWMtaHVoeUVoZkEweUZTRXJUUU9ZdVBaQWIyQ2ZsSFFBUmQtWXRKT082ams?oc=5",
+     "s": "懂球帝"
+    }
+   ],
+   "cat": "sports",
+   "label": "老鷹 vs 魔術",
+   "q": "老鷹 vs 魔術",
+   "nt": "2026-12-20T09:59+08:00"
+  },
+  {
+   "kw": "桌球",
+   "traffic": "200+",
+   "start": "2026-12-20T08:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR30HANNwtWDWHlHoBQE7St_Fsq04F-7ggRzsCWnmFtLTwShqFE-YO1m9j3r6A",
+   "news": [
+    {
+     "t": "T聯賽》讓2追3驚天大逆轉！林昀儒回歸獨拿2點 率木下東京穩坐龍頭",
+     "u": "https://tw.sports.yahoo.com/news/t%E8%81%AF%E8%B3%BD-%E8%AE%932%E8%BF%BD3%E9%A9%9A%E5%A4%A9%E5%A4%A7%E9%80%86%E8%BD%89-%E6%9E%97%E6%98%80%E5%84%92%E5%9B%9E%E6%AD%B8%E7%8D%A8%E6%8B%BF2%E9%BB%9E-%E7%8E%87%E6%9C%A8%E4%B8%8B%E6%9D%B1%E4%BA%AC%E7%A9%A9%E5%9D%90%E9%BE%8D%E9%A0%AD-074816023.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "林昀儒T聯賽最神一球！33拍來回對抽 球迷讚嘆：根本是神仙打架 | 綜合 | 運動",
+     "u": "https://www.nownews.com/news/6902191",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "桌球／台灣好手林昀儒重返T聯賽單日2勝 木下東京3比1退金澤穩坐龍頭",
+     "u": "https://news.vocofm.com/%E9%AB%94%E8%82%B2%E6%96%B0%E8%81%9E/223018/",
+     "s": "VOCO News"
+    }
+   ],
+   "cat": "",
+   "label": "桌球",
+   "q": "桌球"
+  },
+  {
+   "kw": "鄭亨敦",
+   "traffic": "200+",
+   "start": "2026-12-20T07:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKTDGuLyvXwKG7zDKKUkP76xspSmabs-YwkoDDkQ6-TfMmV7ACTNy-e5jlm1M",
+   "news": [
+    {
+     "t": "親手刪掉GD電話號碼！鄭亨敦吐鼻酸真相：我感覺好像太過利用他了 | 日韓 | 娛樂",
+     "u": "https://www.nownews.com/news/6902239",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "鄭亨敦自曝與GD斷聯！曾共奪最佳情侶獎…現親手刪電話號碼 背後原因令人鼻酸",
+     "u": "https://www.mirrormedia.mg/external/mirrordaily_104978",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "自爆斷聯GD！大咖男星早刪除電話號碼「覺得利用他」揭背後原因- 股市爆料同學會",
+     "u": "https://www.cmoney.tw/forum/article/191975674",
+     "s": "CMoney"
+    }
+   ],
+   "cat": "",
+   "label": "鄭亨敦",
+   "q": "鄭亨敦"
   },
   {
    "kw": "天气",
@@ -513,237 +745,6 @@
    "cat": "sports",
    "label": "man city vs hull city",
    "q": "man city vs hull city"
-  },
-  {
-   "kw": "离婚",
-   "traffic": "200+",
-   "start": "2026-12-19T23:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROqwf49yijepkF7TrD-TblgSI1JPRP4b_sbPSn5ewz0oFQ80SyNnCU5E4Gra4",
-   "news": [
-    {
-     "t": "高迪大美：离婚案落幕",
-     "u": "https://3g.china.com/act/ent/11005281/20261218/50059403.html",
-     "s": "中华网"
-    },
-    {
-     "t": "高迪大美正式离婚 晒离婚判决书引发网友讨论",
-     "u": "https://weibo.com/2/detail/5377293358989764?utm_source=star",
-     "s": "微博"
-    },
-    {
-     "t": "网红高迪大美离婚后续！ 男方晒账户余额，声称自己只剩一辆一两万的车，以及几百万欠款，49元余额，随后被扒细节",
-     "u": "https://m.sohu.com/a/1116636684_120182701?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "Sohu"
-    }
-   ],
-   "cat": "",
-   "label": "离婚",
-   "q": "离婚"
-  },
-  {
-   "kw": "鄭秀文",
-   "traffic": "200+",
-   "start": "2026-12-19T23:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7t_Q1Z2AfoFLDKaclXlPB_dmtRlSXvaxNZbj8Y21_qJx3pXRmOrsjXTRjNaQ",
-   "news": [
-    {
-     "t": "劉德華紅館開唱 罕見公開與朱麗蒨結婚照！揭曉結婚日期「雙膝跪地」",
-     "u": "https://stars.udn.com/star/story/10092/9950230",
-     "s": "噓！星聞"
-    },
-    {
-     "t": "劉德華女兒長大了！14歲劉向蕙美罕見公開露面 美貌氣質神似媽媽朱麗蒨",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5678009",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "65歲劉德華開唱突喊「女兒不要我了」 罕談14歲愛女揭父親真實心聲",
-     "u": "https://tw.news.yahoo.com/65%E6%AD%B2%E5%8A%89%E5%BE%B7%E8%8F%AF%E9%96%8B%E5%94%B1%E7%AA%81%E5%96%8A-%E5%A5%B3%E5%85%92%E4%B8%8D%E8%A6%81%E6%88%91%E4%BA%86-%E7%BD%95%E8%AB%8714%E6%AD%B2%E6%84%9B%E5%A5%B3%E6%8F%AD%E7%88%B6%E8%A6%AA%E7%9C%9F%E5%AF%A6%E5%BF%83%E8%81%B2-070000181.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "鄭秀文",
-   "q": "鄭秀文"
-  },
-  {
-   "kw": "防彈少年團",
-   "traffic": "200+",
-   "start": "2026-12-19T22:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1X9oL16uDyK3F8WTra6yz5tAKsZG3egetY8hsK8AOhaQW2BtDO4UZgbhOWVk",
-   "news": [
-    {
-     "t": "梁傑財告別式11歲兒送別父親！BTS罕見7人同步哀悼 RM痛心寫下：願你安息",
-     "u": "https://tw.news.yahoo.com/%E6%A2%81%E5%82%91%E8%B2%A1%E5%91%8A%E5%88%A5%E5%BC%8F11%E6%AD%B2%E5%85%92%E9%80%81%E5%88%A5%E7%88%B6%E8%A6%AA-bts%E7%BD%95%E8%A6%8B7%E4%BA%BA%E5%90%8C%E6%AD%A5%E5%93%80%E6%82%BC-rm%E7%97%9B%E5%BF%83%E5%AF%AB%E4%B8%8B-%E9%A1%98%E4%BD%A0%E5%AE%89%E6%81%AF-080109827.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "梁傑財葬禮／11歲兒子思念爸爸 手捧靈位悲送最後一程",
-     "u": "https://udn.com/news/story/6813/9949955",
-     "s": "UDN"
-    },
-    {
-     "t": "梁傑財告別式 政要出席民眾要求修法",
-     "u": "https://www.cna.com.tw/video/foreign/4357960",
-     "s": "中央社 CNA"
-    }
-   ],
-   "cat": "",
-   "label": "防彈少年團",
-   "q": "防彈少年團"
-  },
-  {
-   "kw": "台北馬拉松路線圖",
-   "traffic": "200+",
-   "start": "2026-12-19T21:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiG8gyl10vMA58OSoBe41Rq2zQULNucFyNP1zzN9dbconeJ_y9dzhmKXwBlCg",
-   "news": [
-    {
-     "t": "臺北馬邁40週年 邀全民為跑者喝采",
-     "u": "https://tw.sports.yahoo.com/video/%E8%87%BA%E5%8C%97%E9%A6%AC%E9%82%8140%E9%80%B1%E5%B9%B4-%E9%82%80%E5%85%A8%E6%B0%91%E7%82%BA%E8%B7%91%E8%80%85%E5%96%9D%E9%87%87-092048500.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "路跑》台北馬早餐跑1.2萬人參戰 李洋為跑者加油",
-     "u": "https://sports.ltn.com.tw/news/breakingnews/5677632",
-     "s": "自由體育"
-    },
-    {
-     "t": "富邦金控Run For Green®「邦助計畫」打造運動公益生態圈",
-     "u": "https://www.cdns.com.tw/articles/1507859",
-     "s": "中華新聞雲／中華日報"
-    }
-   ],
-   "cat": "",
-   "label": "台北馬拉松路線圖",
-   "q": "台北馬拉松路線圖"
-  },
-  {
-   "kw": "張菲",
-   "traffic": "200+",
-   "start": "2026-12-19T21:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrYU--8pnJ22WrLVbIx4GyJXGA24HFK8iP5aN7X98bbWlL0ki6Io31GqzdUYs",
-   "news": [
-    {
-     "t": "深夜打高爾夫「巧遇74歲張菲」 他親獲大哥真傳：被打通任督二脈了",
-     "u": "https://tw.news.yahoo.com/%E6%B7%B1%E5%A4%9C%E6%89%93%E9%AB%98%E7%88%BE%E5%A4%AB-%E5%B7%A7%E9%81%8774%E6%AD%B2%E5%BC%B5%E8%8F%B2-%E4%BB%96%E8%A6%AA%E7%8D%B2%E5%A4%A7%E5%93%A5%E7%9C%9F%E5%82%B3-%E8%A2%AB%E6%89%93%E9%80%9A%E4%BB%BB%E7%9D%A3%E4%BA%8C%E8%84%88%E4%BA%86-091304026.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "張菲近況曝光！高爾夫球場親自教球 網讚他私底下最沒架子",
-     "u": "https://news.videoland.com.tw/article/ceea51f9-3272-498f-a6a1-9bac83b09f48.html",
-     "s": "緯來新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "張菲",
-   "q": "張菲"
-  },
-  {
-   "kw": "欣 興 電子",
-   "traffic": "200+",
-   "start": "2026-12-19T16:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "手握欣興、臻鼎大單！「PCB鑽針大廠」北桃擴大投資 瞄準半導體與高階電子需求",
-     "u": "https://news.google.com/rss/articles/CBMizANBVV95cUxNWTB6bXo4QVk3bXFsMTN4V1A3Y1lUdmJId0t5YmE4ZWk4dTJMZEZ4TFBlbmhKT0I0STZmMC1HcWNWZ2JxM2JUWUVZdnZtSVlLTi0wRldnVl9xZl9zRzJwNGVOOVpMeEJwOVZESUh2MkhmckVDU0hZMDUzczN0MUphYjNUN2tYdldob1hyeHk3X1VYWXEyVXNUYVpENlRUWXNnM01LWmZRWkNLT2R4RHlrSm05R3NOdXJKNkFyemxWcWthdFQ1NFdYVFNUUjFfRndmNDNnaFZZeDByXzhMNXN0VHBOSHNaS3hWTnUwazV5MVY3TlBkdG1XSnNZTnhFNDZnLWVfN2JlZS1CZzdnVWpnblFuQWxaeEsySU9vR2l5cldqZnhmYjV5Z0liMnRLS29DMm93OW5iM2ROQUwta25Wcl8zc2ZpTHRpQ1lFRWI2Q2dDZ2xYREtDNlU3R1RKQXloUTUxb1RiaGkwOUtjdnhRR0ZjM2NlSllxQWFpdFFjbFdOSGhLQjgtOFhPV3ItZDFrRVg3Q01sNG9jOV80SWRWRkx1NDZ4UjBmd0h1UmxPMHNTQnAxVzAxWERsRURFanVOX1c0eUEzTDBKSnpO?oc=5",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "欣興(3037) 個股概覽 | 個股 - 股市",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hSEhBeXd5cXJnSU9YOFc4OEl4a0VRTGNyYTBtVllQVUFleGhPRGdsOHdMNUFNNzV5dmVhRm82M3VqSnFpWHZkblBCTjA5aDJmU05j?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "欣興、南電、台光電、華通、聯茂...PCB七雄1次評官股最推「這3家」：目標價EPS全說了- 上市櫃",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94QkdNdHVXTXRBRTh6Zk1IY0JvOWpPcUpYSHAxcHh3c3MzLVJBNWVndEhGTTEyeHI2bDJ2eEVSMm1ITXZPeVFXNVJlcHk1WldfYWZqcldfNXZIc09KWkJnWVM3dWtWdmRJNXc?oc=5",
-     "s": "旺得富理財網"
-    }
-   ],
-   "cat": "",
-   "label": "欣興電子",
-   "q": "欣興電子",
-   "nt": "2026-12-19T17:23+08:00"
-  },
-  {
-   "kw": "富邦人壽",
-   "traffic": "200+",
-   "start": "2026-12-19T15:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "及早防詐！富邦人壽逾1.6萬保戶申請指定聯絡人 7成投保時就完成約定",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XWG1sa1FQbWYzYnhUYlBGUXJaMGRzMC1KLTVvVTVvcExKS09nNXFjeHpIaGRlODFnckJ1SUFJZmRtVElPRk1GRjBCNzVaVTg?oc=5",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "《富邦人壽UBA》壓制對手單節只拿4分 輔仁大學團隊戰力再提升",
-     "u": "https://news.google.com/rss/articles/CBMihANBVV95cUxOdUdzXzlkUXl2QUhqU0ZXOEptcEFiWm5YaXBhdmJIeVVCcU5VTnc4OE1mcXFGcmFFc1VJWHRMOGpEMGxMYlVpbDZDTFVsQWZ2Qmk0bWxDWmt5VnZHQkNKc0hDZUhNdnBFaS03Zkp2NmZGaFR0ZnV2OWlZWXpxNXk4V2c2eUEzS254V1FBYTZLekJOQm5KX0VNeUhwbi1GZzBMcTlGcjNldjNNelVkck1WaV9uZURLRzgtblZjS0FYWXhTTVB3cWpVLXZSbTF6c0xUWkJkV3VKbHZLRjFkeDVVNDg4R2dxUzZkQWk3SkE4NmV6WW9obVN3T09Fb2hLTUVxYkx2dENObHNfTmljUmFVQ085d0l3eEhNV3JjdDVzT3FEd2wxTEwxUWJkN0lfS0poNTk2SzJlTmVXcFB6UF9STE5DdjFtdUoyN1BrVHNVenVsUlNXb3drQ3E4bVBYaURnRlMydzJOX21jY2xwRnRRSGx6Y0YwdW9PN3VuRXcwdHhjVVl6?oc=5",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "及早防詐！富邦人壽逾1.6萬保戶申請指定聯絡人7成投保時就完成約定- 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81NDNhUndTQXdnZ1FhOXJ0X0hiLUFPcFNQa3kwZ1FwMGdWSFRudWlhbVNnZjJaN29nX2pGZ1ZIaHluYWUzSkpTbFI1bXhKcklEWThKOGI3bHY?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "",
-   "label": "富邦人壽",
-   "q": "富邦人壽",
-   "nt": "2026-12-19T17:23+08:00"
-  },
-  {
-   "kw": "top",
-   "traffic": "200+",
-   "start": "2026-12-19T14:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZtsRyPH-s6YSgBeq041A2Em3ukE7HzDetCQQz6A8JvCKPE3jV2MS9qde5UnQ",
-   "news": [
-    {
-     "t": "Trump’s top aide set up special units in Europe to deny visa applications",
-     "u": "https://www.politico.com/news/2026/12/18/trumps-top-aide-set-up-special-units-in-europe-to-deny-visa-applications",
-     "s": "Politico"
-    },
-    {
-     "t": "Trump puts travelers who support trans youth healthcare on the same visa screening list as sex traffickers",
-     "u": "https://www.advocate.com/politics/immigration/trump-visa-transgender-care-scrutiny",
-     "s": "Advocate.com"
-    },
-    {
-     "t": "Trump signs executive order to ban trans rights supporters from getting visas to enter US",
-     "u": "https://www.lgbtqnation.com/2026/12/signs-executive-order-to-ban-trans-rights-supporters-from-getting-visas-to-enter-us/",
-     "s": "LGBTQ Nation"
-    }
-   ],
-   "cat": "",
-   "label": "top",
-   "q": "top"
-  },
-  {
-   "kw": "twice",
-   "traffic": "200+",
-   "start": "2026-12-19T14:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFDb5XQASnz3Dg_PreKROs8hKwRORISrXD9t6Xs21pvRh_2Ctbz-fflzNLMhU",
-   "news": [
-    {
-     "t": "IVHD celebrates holiday toy donation from Francilia’s Twice the Love Foundation",
-     "u": "https://www.ivpressonline.com/news/ivhd-celebrates-holiday-toy-donation-from-francilia-s-twice-the-love-foundation/article_12bd5ae3-c360-49c0-ba90-3fed1afe87e5.html",
-     "s": "Imperial Valley Press Online"
-    },
-    {
-     "t": "Kupka scores twice as IceHogs beat Moose for fourth straight road win",
-     "u": "https://www.rockfordnewsfirst.com/2026/12/19/kupka-scores-twice-icehogs-beat-moose-fourth-straight-road-win/",
-     "s": "WIFR"
-    },
-    {
-     "t": "Blackhawks' Dominic Toninato: Three points in AHL win",
-     "u": "https://www.cbssports.com/fantasy/hockey/news/blackhawks-dominic-toninato-three-points-in-ahl-win/",
-     "s": "CBS Sports"
-    }
-   ],
-   "cat": "",
-   "label": "twice",
-   "q": "twice"
   }
  ],
  "history": {
@@ -759,6 +760,21 @@
     "traffic": "2000+"
    },
    {
+    "kw": "2026台北馬拉松在低溫雨勢中開跑,有哪些最新賽況、國際好手表現與交通疏運資訊?",
+    "label": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "花蓮縣",
+    "label": "花蓮縣",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "美國股市",
+    "label": "美國股市",
+    "traffic": "2000+"
+   },
+   {
     "kw": "總統",
     "label": "總統",
     "traffic": "1000+"
@@ -771,6 +787,16 @@
    {
     "kw": "黃倩萍",
     "label": "黃倩萍",
+    "traffic": "500+"
+   },
+   {
+    "kw": "金塊 對 湖人",
+    "label": "金塊 vs 湖人",
+    "traffic": "500+"
+   },
+   {
+    "kw": "獨行俠 對 公牛",
+    "label": "獨行俠 vs 公牛",
     "traffic": "500+"
    },
    {
@@ -796,6 +822,31 @@
    {
     "kw": "国民年金",
     "label": "国民年金",
+    "traffic": "200+"
+   },
+   {
+    "kw": "白宮",
+    "label": "白宮",
+    "traffic": "200+"
+   },
+   {
+    "kw": "離婚",
+    "label": "離婚",
+    "traffic": "200+"
+   },
+   {
+    "kw": "老鷹 對 魔術",
+    "label": "老鷹 vs 魔術",
+    "traffic": "200+"
+   },
+   {
+    "kw": "桌球",
+    "label": "桌球",
+    "traffic": "200+"
+   },
+   {
+    "kw": "鄭亨敦",
+    "label": "鄭亨敦",
     "traffic": "200+"
    }
   ],
