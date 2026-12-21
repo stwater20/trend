@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 07:40",
- "updated_iso": "2026-12-21T07:40+08:00",
+ "updated": "2026-12-21 13:52",
+ "updated_iso": "2026-12-21T13:52+08:00",
  "items": [
   {
    "kw": "交通部中央氣象署",
@@ -55,31 +55,31 @@
    "q": "明天的天氣"
   },
   {
-   "kw": "請告訴我冷氣團南下造成台北氣溫驟降及氣象署發布低溫特報的最新天氣資訊",
-   "traffic": "100000+",
-   "start": "2026-12-20T13:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMNRPFJ2nSf_LTY7KbVbj16fZpngL_LUhh6C-TwEB5Wq_fdEonM3M_hXVsorY",
+   "kw": "長者",
+   "traffic": "2000+",
+   "start": "2026-12-21T13:40+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了",
-     "u": "https://tw.news.yahoo.com/%E8%A1%9B%E6%98%9F%E9%9B%B2%E5%9C%96%E9%A9%9A%E8%A6%8B-%E8%B6%85%E9%95%B7-%E6%A2%9D%E7%99%BD-%E7%B1%A0%E7%BD%A9%E5%85%A8%E5%8F%B0%E7%81%A3-%E7%B2%89%E5%B0%88-074500189.html",
-     "s": "Yahoo新聞"
+     "t": "長輩健保費免繳了嗎？16縣市自動代繳、中央補助仍卡關，各地規定一次看",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrODN1djZRdlpVc1RUMzd2amZ1b0VVUHQ5UUl1SVY0ek1haFNsZGdrY0pYMjRxb00xQTdoSmFoNnQ2a19fZlk0UTBTSHlLbU5yeHhZQ3M4enU2Q0FLbklJTQ?oc=5",
+     "s": "經理人"
     },
     {
-     "t": "雲圖曝數千公里壯觀「冷暖結界」！ 粉專：冷氣團真正威力還在後頭",
-     "u": "https://news.ltn.com.tw/news/life/breakingnews/5678428",
-     "s": "自由時報"
+     "t": "長輩不用繳健保費了！16縣市宣布「免申請直接全額代繳」， 全台各縣市補助加碼一文看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BVGE5aTFaTUthLXQxZXgyVjNmVjFGOGxIXzdFakM0MGFCOURTODZTVEdndG55cGdNeFVzOGFvMUFCVFVoc2ZWVnRET1h2SllU?oc=5",
+     "s": "風傳媒"
     },
     {
-     "t": "入冬首波大陸冷氣團報到 今晚至明晨中部以北跌破14℃",
-     "u": "https://news.pts.org.tw/article/840787",
-     "s": "公視新聞"
+     "t": "雲林65歲以上長者明年起免繳健保費14.4萬人受惠 張麗善：盼政策延續",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xZlktSk1mM2Yta3BONTlvWDNOc28xbmRKMy1PVkNrd3VqbVllNXdGRW9rQl9ENGpJR2lRMkN3VEZHeS0xV3E3MHZOVzJuTV9oSFlKUldPQlRmaXFhendYcVRYLVFQWnlLOWpBMlR5RVVvZ9IBVkFVX3lxTFBaM0dfRU00SllOTC1QcThBXzhvbFdwWlJ3RnhRc2NHRlFfOXhKczVPeFc0OTltOWxKVU5PUGxSbnZxbWxIencxVjNZNF9BTU15aS1vUUF3?oc=5",
+     "s": "UDN"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了",
-   "q": "衛星雲圖驚見「超長一條白」 籠罩全台灣！粉專：冷氣團真正威力要來了"
+   "label": "長者",
+   "q": "長者",
+   "nt": "2026-12-21T13:52+08:00"
   },
   {
    "kw": "施崇棠說明華碩主動暫停東南亞ai伺服器出貨、優先供貨歐美雲端客戶及未遭輝達斷供的最新消息",
@@ -185,60 +185,6 @@
    "cat": "",
    "label": "cuaca besok",
    "q": "cuaca besok"
-  },
-  {
-   "kw": "2026台北馬拉松在低溫雨勢中開跑,有哪些最新賽況、國際好手表現與交通疏運資訊?",
-   "traffic": "2000+",
-   "start": "2026-12-20T09:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK06rCYbOnftM35Xn5VmpSfQR2PnQSExzC9HWY-5Dn-mqoVcq9GeqzaX7SIGo",
-   "news": [
-    {
-     "t": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E4%BB%8A%E6%99%A8%E7%99%BB%E5%A0%B4-2-8%E8%90%AC%E8%B7%91%E8%80%85%E9%BD%8A%E8%81%9A-%E4%BA%A4%E7%AE%A1-%E6%9B%BF%E4%BB%A3%E9%81%93%E8%B7%AF%E7%9C%8B%E9%80%99%E8%A3%A1-000202412.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "2026台北馬拉松雨中開跑 蔣萬安鳴槍為跑者加油",
-     "u": "https://udn.com/news/story/7005/9951016",
-     "s": "UDN"
-    },
-    {
-     "t": "臺北馬早餐跑1.2萬人登場！首度結合早餐市集 李洋現身鳴槍",
-     "u": "https://news.ebc.net.tw/news/sport/586407",
-     "s": "東森新聞"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡",
-   "q": "台北馬拉松今晨登場！2.8萬跑者齊聚 交管、替代道路看這裡"
-  },
-  {
-   "kw": "花蓮縣",
-   "traffic": "2000+",
-   "start": "2026-12-20T07:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "花蓮縣政府借鏡沖繩農產加值經驗 探索農業創新與跨產業合作契機",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbWNKRVdjYjlFbWlGbXhlN1IwSTRrV09hM3E4Z3NNRGpKOGpnbzVvNV94UzRDanJ3LVI1cVo5Y1Nuc2hlM1QwVVpBOVY0UlVGb3JPbi1aM2F3RzNlT2FxVHFJWkZxTmV2?oc=5",
-     "s": "元丰傳媒"
-    },
-    {
-     "t": "選前承諾花蓮普發2萬元 游淑貞拚3月發放、至少一半在地消費",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vUTktN0E5SU14R1hfU3M2bE5Ncl82WnlYc3VXUDZLMEtOYzcxOWtQMDV6bWxmTjl6bDVMd2wxbUloRlhQa2dPeE43NmdBYmNN0gFWQVVfeXFMT2lCTUJyYWpFMG5McDAyS2FCOEN4bTJsYVg2V0R1czNfU0MxRFBJWC11UHhSZkllWHFwUzNGS3h3QXVCVm1yUk5JLVQ3djF3d1R3WTZST1E?oc=5",
-     "s": "UDN"
-    },
-    {
-     "t": "黃紹明高票連任花蓮縣退伍軍人協會理事長 新屆理監事名單出爐",
-     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zQmZyOUlxZ1F2SWgwNFZvcVlkaThUUFBoWWFrNUNBS2pySnd2UkRXZWFPV1pzS29RaWZYeXY2aUhQUm1YazNFZmROalpzd2Q2eWJVQkxna2ZGdThNVXJjcHpoNA?oc=5",
-     "s": "波新聞"
-    }
-   ],
-   "cat": "",
-   "label": "花蓮縣",
-   "q": "花蓮縣",
-   "nt": "2026-12-20T09:59+08:00"
   },
   {
    "kw": "輝達",
@@ -451,6 +397,32 @@
    "q": "劉和然"
   },
   {
+   "kw": "三星 galaxy z 系列",
+   "traffic": "500+",
+   "start": "2026-12-21T13:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStNi6J5ENRWxWcEoOJBtAj60zx9Fz-Nfu_0ik5B7dEpJKRaEmwlUIiUhzH5ME",
+   "news": [
+    {
+     "t": "三星寬版摺疊Z Fold8再創新低價！256GB與512GB該選誰？12月價格走勢一次看",
+     "u": "https://www.sogi.com.tw/articles/samsung-galaxy-z-fold8-sale/6270352",
+     "s": "SOGI 手機王"
+    },
+    {
+     "t": "12GB版三星Galaxy Z Fold7福利機大砍27210元 256GB容量、2億畫素鏡頭、原廠活動展示機#折疊機(254930)",
+     "u": "https://www.cool3c.com/article/254930",
+     "s": "Cool3c"
+    },
+    {
+     "t": "三星第二代三折機設計定調？ 傳螢幕放大、放棄Z字型續採雙側內折",
+     "u": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=778643",
+     "s": "DIGITIMES"
+    }
+   ],
+   "cat": "",
+   "label": "三星 galaxy z 系列",
+   "q": "三星 galaxy z 系列"
+  },
+  {
    "kw": "暫停交易",
    "traffic": "500+",
    "start": "2026-12-21T07:10+08:00",
@@ -586,56 +558,137 @@
    "nt": "2026-12-20T23:17+08:00"
   },
   {
-   "kw": "金塊 對 湖人",
-   "traffic": "500+",
-   "start": "2026-12-20T09:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyRtgwn12QlTsLU4sfTusN9Rj6UwhgK0FXT1Pve1Sl8pPQ0uB_BHTfGTM6yj0",
+   "kw": "欣 興",
+   "traffic": "200+",
+   "start": "2026-12-21T13:10+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "NBA》金塊新同學首秀碰頭湖人？「歐陸雙星」Doncic、Jokic本季首度對決",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E9%87%91%E5%A1%8A%E6%96%B0%E5%90%8C%E5%AD%B8%E9%A6%96%E7%A7%80%E7%A2%B0%E9%A0%AD%E6%B9%96%E4%BA%BA-%E6%AD%90%E9%99%B8%E9%9B%99%E6%98%9F-doncic-jokic%E6%9C%AC%E5%AD%A3%E9%A6%96%E5%BA%A6%E5%B0%8D%E6%B1%BA-114115844.html",
-     "s": "Yahoo運動"
+     "t": "欣興、景碩、南電…新一輪漲價潮要來了？ABF載板明年供需缺口恐近25％ 2大日本材料成瓶頸- 上市櫃",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZ3kyczB6ZENPbTl5eW1WMDFMaEc1czRaSlM5cUR5cFQxZkJvRm4yY01WOUZiTEUzWVBhV0U3WVExMy1nSzFwWnRPX1IxRmk2dXhqVUk5dDQ1dm45M1pEUW1xbjZpbW5heVE?oc=5",
+     "s": "旺得富理財網"
     },
     {
-     "t": "NBA 12/20賽程》唐西奇vs約基奇歐洲雙雄開戰！湖人背靠背打金塊 | NBA | 運動",
-     "u": "https://www.nownews.com/news/6902160",
-     "s": "NOWnews今日新聞"
+     "t": "年底作帳行情將啟動！台光電、欣興、健鼎誰最有戲？ 分析師揭反彈關鍵價位",
+     "u": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPckVvUVBVLWk1VktQajRQcm9sV0NCNURVX1FSU3liODdxVFMtWTFDNlpub1g0MzU4X0s3cFhnMHFkNFRLM29hSm0zWXNHVy00VF9HT1k2MnQ2V081SHVITi1sWG03UVJtMkdQUjRSdkJ6MW1mLXBXSGxXMGZEU3h1bXZpRjhTdjh5c3FRYlktdzRtU3pTeUR6QkF0cml5QTFPcl85T0REeS16c0QzdGt4TEtlZWIzMDRsSk0tQnltOWQwU1E1bjVpQnJBVjVjcVJmOWplTC1FU1hpVWlLaFRCTDdQV0RqS3Raa2FDM0xOV01xRVh3dGNQWWlHaG5ONE9zaDQzbzFCZ1diYzVtejlZQnEyWDU1c3otQzBkY1hnSGh1djBXQUlhcjJMSHJJdG9ESXowRzJtMDdYWUN1SWYzVFZ0WWVLcGlyQVU1Z052WUxoSWc0VkJjNG4xWll3T1FPRU9hQ0ZEOTNjNFhFRFgtbUU1bnJ1cUxNN1h0bVNjMmVPaGIwaklGeFF3UFBzZ3FQZGE0MEVuR3hSYi1PZ2ZxNkVHZWNUNWs4ZTVrMzB4UUVwOEswSHI4YmRaQUZQWEExMlpnaFZUcFo?oc=5",
+     "s": "Yahoo股市"
     },
     {
-     "t": "Luka Doncic右小腿挫傷 確定缺席湖人對金塊之戰 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/peM2xx6",
-     "s": "LINE TODAY"
+     "t": "3037 欣興- 這次反彈到多少，本人預測目標值864至900，拭目以待 - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWnFmLUZkLVBqeGdjNGJ2V05Ua25CTE9xU0NKSlR5YVI3U3pfd21YdzJCWW82NzZnMWJpWHA2Sk5SV0dmRkhmOGVvM0pwM0RSam9KOUVEZ08?oc=5",
+     "s": "CMoney"
     }
    ],
-   "cat": "sports",
-   "label": "金塊 vs 湖人",
-   "q": "金塊 vs 湖人"
+   "cat": "stock",
+   "label": "欣興",
+   "q": "欣興",
+   "nt": "2026-12-21T13:52+08:00"
   },
   {
-   "kw": "獨行俠 對 公牛",
-   "traffic": "500+",
-   "start": "2026-12-20T08:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJ1gPSeRpbExt9GDJGCmpp6fpUKqtnuriDBtreTyTnhDKDwVDDLhXpmoZ5Ew",
+   "kw": "邱復生",
+   "traffic": "200+",
+   "start": "2026-12-21T12:50+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "NBA》Flagg 19歲最後一戰能再破30分嗎？ 獨行俠迎戰公牛挑戰LeBron紀錄",
-     "u": "https://tw.sports.yahoo.com/news/nba-flagg-19%E6%AD%B2%E6%9C%80%E5%BE%8C-%E6%88%B0%E8%83%BD%E5%86%8D%E7%A0%B430%E5%88%86%E5%97%8E-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%85%AC%E7%89%9B%E6%8C%91%E6%88%B0lebron%E7%B4%80%E9%8C%84-094435714.html",
-     "s": "Yahoo運動"
+     "t": "自家億元宅6折遭拍走！　邱復生反讚買方：有眼光",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJemJLZmwybEdZVGEyb1JScUo0Zjd1N1czNzR4OXhKcTdIcjFIeDkxMGduY2FBMnFyWXFvb2tOazkycTRJUzhYU3ZmV0lRZkXSAU5BVV95cUxOYnlsLTVodFhqTm1qSnRnOXVueHJ2VXZIRVo1cDlMSWxVU0Q3bkVBUVgxSzVaaEZORkV2Rld3WVBiN0c0Tk9KQWFMZTB1Q1E?oc=5",
+     "s": "ETtoday房產雲"
     },
     {
-     "t": "NBA》在詹皇面前砍生涯首度大三元獲肯定！James盛讚Flagg：我是他的忠實球迷",
-     "u": "https://sport.vl.com.tw/newspage01.aspx?sno=88796",
-     "s": "緯來體育台"
+     "t": "邱復生大安區住處四拍9501萬拍出 連三拍流標、成交價約一拍底價6成",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXbUl0S0RwMmVaRFRnVVY2WEU3ZFIwbEdpc3o2b05pVGx4ck9GWE1aLXdzUGtEWmRRNm9nVG96bnBpZF9zLXF0Ng?oc=5",
+     "s": "PeoPo 公民新聞"
     },
     {
-     "t": "馬克西拆彈３分球 轟垮獨行俠",
-     "u": "https://www.cdns.com.tw/articles/1507757",
-     "s": "中華新聞雲／中華日報"
+     "t": "獨家／住家1.5億法拍！邱復生樂觀談人生：租屋就好！我還要開創自媒體",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5aXJIaDRYOGU4Qk8xQjlQczdLV0c3MlRPY01yYlVCcXdfVDJwY2xhaUUyRW02QUdlU3ZlbGZxeHp0ZXRiSVRZUdIBTEFVX3lxTE1ObzhrQXBXd2lacjY4WXNUU0hJR0cxcmlvSEZBeW5KOXR3QTNCVDZxR0x5WS1aZUZKOGEtTl9YaVMzaVNOQ3ZUSnFFaVE?oc=5",
+     "s": "三立新聞"
     }
    ],
-   "cat": "sports",
-   "label": "獨行俠 vs 公牛",
-   "q": "獨行俠 vs 公牛"
+   "cat": "",
+   "label": "邱復生",
+   "q": "邱復生",
+   "nt": "2026-12-21T13:52+08:00"
+  },
+  {
+   "kw": "openai",
+   "traffic": "200+",
+   "start": "2026-12-21T12:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSko-sYyOjujQa-cr9A8nMJn6ynHNbQoejqaD3F4QYKAxLcLmWbOG8bVZwdN2w",
+   "news": [
+    {
+     "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "s": "CNBC"
+    },
+    {
+     "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding | CNN Business",
+     "u": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+     "s": "CNN"
+    },
+    {
+     "t": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+     "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "s": "Reuters"
+    }
+   ],
+   "cat": "",
+   "label": "openai",
+   "q": "openai"
+  },
+  {
+   "kw": "漏洞",
+   "traffic": "200+",
+   "start": "2026-12-21T12:30+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WY01lRThFSDB6Q2lGaHFEM05KdnBxay0xUE9RMVVZYldGRU5vTHR0cDIxZEt6OW9NTDZ2VjVFM25kRERlQlZMWTN5aXF6UQ?oc=5",
+     "s": "iThome"
+    },
+    {
+     "t": "Linux 核心漏洞 Dirty Wrap 攻擊程式公開，一般使用者可取得 root 權限",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXJiMkcwWEtRNFFZQVI0dXYwNjJHYlR0NXZrM1ZZY3M0aTgxN3h4LS0yM0xua2lpbHI1V3BHRlNKaXhPM2FzUDBmQmxFQ0xaTi0yY2JkZnkwWndYVVFhSGtFVkZiNE9XQWJmOFR5YUJTcUdNdjJLRXZhWFF6TXRic21n?oc=5",
+     "s": "資安人科技網"
+    },
+    {
+     "t": "Microsoft Edge 多個漏洞",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObk92RGZxUGRabGxVSi1MdEoyazdEcjV4Yl9zcUYybEpJdkVfT2tHYUl1WmIzUEN1YVlOUEZmWjN2Rk53MmNXUy1kclRYaEJYSzRaeUVqQmVtQlQzVmxqUVN1ZlA0djdXRHpISUVjcVJSU1RSMUExaFpyXzV4TnlUeHhvYVdPS0g0ZXNCaG9oSjMwTWZEbF8w?oc=5",
+     "s": "Hong Kong Computer Emergency Response Team Coordination Centre"
+    }
+   ],
+   "cat": "",
+   "label": "漏洞",
+   "q": "漏洞",
+   "nt": "2026-12-21T13:52+08:00"
+  },
+  {
+   "kw": "警大",
+   "traffic": "200+",
+   "start": "2026-12-21T12:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA61yT2E4CMshxjwoswGn3aIj2sMz9nVnc3jAHeLiDEEgLwCHDYMxuz8aaswA",
+   "news": [
+    {
+     "t": "胞弟殉職兇嫌卻逃死！凃怡婷搬蔡英文昔日金句 淚訴：下次投票多想想",
+     "u": "https://tw.news.yahoo.com/%E8%83%9E%E5%BC%9F%E6%AE%89%E8%81%B7%E5%85%87%E5%AB%8C%E5%8D%BB%E9%80%83%E6%AD%BB-%E5%87%83%E6%80%A1%E5%A9%B7%E6%90%AC%E8%94%A1%E8%8B%B1%E6%96%87%E6%98%94%E6%97%A5%E9%87%91%E5%8F%A5-%E6%B7%9A%E8%A8%B4-%E4%B8%8B%E6%AC%A1%E6%8A%95%E7%A5%A8%E5%A4%9A%E6%83%B3%E6%83%B3-044100018.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "殺警案兇手林信吾改判無期 台南高分檢提三審上訴",
+     "u": "https://news.pts.org.tw/article/840882",
+     "s": "公視新聞"
+    },
+    {
+     "t": "「酒癮」讓殺警犯逃死刑？ 莊瑞雄促檢討精神障礙鑑定制度",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5679127",
+     "s": "自由時報"
+    }
+   ],
+   "cat": "",
+   "label": "警大",
+   "q": "警大"
   },
   {
    "kw": "熱火 對 國王",
@@ -673,7 +726,7 @@
    "ask": 1,
    "label": "klasemen deportivo vs real madrid",
    "q": "klasemen deportivo vs real madrid",
-   "nt": "2026-12-21T07:40+08:00"
+   "nt": "2026-12-21T13:52+08:00"
   },
   {
    "kw": "anthropic",
@@ -727,58 +780,6 @@
    "label": "張麗善",
    "q": "張麗善",
    "nt": "2026-12-21T04:09+08:00"
-  },
-  {
-   "kw": "曼聯",
-   "traffic": "200+",
-   "start": "2026-12-21T01:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5I2z4m5in5FveDSgvIABB_HVt3aklak2AYbjRnv4msrTHZh0vzZi3R1EjZ4c",
-   "news": [
-    {
-     "t": "[流言板]内维尔：波切蒂诺或已为曼联找到出路；阿森纳有些暮气沉沉",
-     "u": "https://bbs.hupu.com/644806562.html",
-     "s": "虎扑"
-    },
-    {
-     "t": "措利斯：打入英超首球感觉特别好，我心里清楚进球迟早会来",
-     "u": "https://m.qie.tv/news/app/share/20260396987701.html",
-     "s": "企鹅体育"
-    },
-    {
-     "t": "本·怀特：赛前就预料到比赛会很困难，我很享受现在的状态",
-     "u": "http://m.zhibo8.com/news/web/zuqiu/2026-12-21/6b2822de7a11cnative.htm",
-     "s": "直播吧手机版"
-    }
-   ],
-   "cat": "",
-   "label": "曼聯",
-   "q": "曼聯"
-  },
-  {
-   "kw": "อาร์เซนอล พบ แมนยู",
-   "traffic": "200+",
-   "start": "2026-12-21T00:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzSEug1AB7Z7XGJnzx7AFwleEQ3LUFkipindXxLbzqKCIsTLRyEjIS00TFhc",
-   "news": [
-    {
-     "t": "บรูโน แฟร์นานเดส มั่นใจ แมนยู ไม่ตกชั้นแม้เป็นทีมบ๊วยพรีเมียร์ลีกช่วงคริสต์มาส",
-     "u": "https://today.line.me/th/v3/article/60mrz89",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
-     "u": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999",
-     "s": "Thairath.co.th"
-    },
-    {
-     "t": "ตำนานผีรวมพลเชียร์ทีมรัก! แต่จบไม่สวย บุกพ่ายปืนใหญ่ 2-3 “ริโอ” รับไม่ได้ เห็นผีจมบ๊วยของตาราง",
-     "u": "https://mgronline.com/sport/detail/9690000119556",
-     "s": "ผู้จัดการออนไลน์"
-    }
-   ],
-   "cat": "",
-   "label": "อาร์เซนอล พบ แมนยู",
-   "q": "อาร์เซนอล พบ แมนยู"
   }
  ],
  "history": {
@@ -787,6 +788,11 @@
     "kw": "交通部中央氣象署",
     "label": "交通部中央氣象署",
     "traffic": "100000+"
+   },
+   {
+    "kw": "長者",
+    "label": "長者",
+    "traffic": "2000+"
    },
    {
     "kw": "arsenal vs man utd",
@@ -829,6 +835,11 @@
     "traffic": "500+"
    },
    {
+    "kw": "三星 galaxy z 系列",
+    "label": "三星 galaxy z 系列",
+    "traffic": "500+"
+   },
+   {
     "kw": "張麗善",
     "label": "張麗善",
     "traffic": "200+"
@@ -856,6 +867,21 @@
    {
     "kw": "anthropic",
     "label": "anthropic",
+    "traffic": "200+"
+   },
+   {
+    "kw": "欣 興",
+    "label": "欣興",
+    "traffic": "200+"
+   },
+   {
+    "kw": "邱復生",
+    "label": "邱復生",
+    "traffic": "200+"
+   },
+   {
+    "kw": "openai",
+    "label": "openai",
     "traffic": "200+"
    }
   ],
