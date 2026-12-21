@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-21 23:43",
- "updated_iso": "2026-12-21T23:43+08:00",
+ "updated": "2026-12-22 07:05",
+ "updated_iso": "2026-12-22T07:05+08:00",
  "items": [
-  {
-   "kw": "交通部中央氣象署",
-   "traffic": "100000+",
-   "start": "2026-12-21T06:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcbvRus0a4apjmRDguYeoFKWgrmDTTm1WjONLiJrx_L2ymfOuA2UibUpXMNQ",
-   "news": [
-    {
-     "t": "一圖看懂一週天氣》新北等5縣市防10度低溫 週二回暖、週五冷氣團再襲",
-     "u": "https://tw.news.yahoo.com/%E5%9C%96%E7%9C%8B%E6%87%82-%E9%80%B1%E5%A4%A9%E6%B0%A3-%E6%96%B0%E5%8C%97%E7%AD%895%E7%B8%A3%E5%B8%82%E9%98%B210%E5%BA%A6%E4%BD%8E%E6%BA%AB-%E9%80%B1%E4%BA%8C%E5%9B%9E%E6%9A%96-%E9%80%B1%E4%BA%94%E5%86%B7%E6%B0%A3%E5%9C%98%E5%86%8D%E8%A5%B2-220500804.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "更強大冷空氣！　聖誕節又急凍",
-     "u": "https://www.ettoday.net/news/20261221/3292110.htm",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
-     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612200008/",
-     "s": "今周刊"
-    }
-   ],
-   "cat": "",
-   "label": "交通部中央氣象署",
-   "q": "交通部中央氣象署"
-  },
   {
    "kw": "交通部中央氣象局",
    "traffic": "10000+",
@@ -79,6 +53,58 @@
    "cat": "",
    "label": "楊麒令",
    "q": "楊麒令"
+  },
+  {
+   "kw": "標普500指數",
+   "traffic": "2000+",
+   "start": "2026-12-22T06:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEpitws-OhFD-QszKxNsqRksYh4kmCvrozlZfwks8-9FP5nv21KFWN-oU7DmA",
+   "news": [
+    {
+     "t": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%B1-%E7%9B%A4%E4%B8%AD%E8%B5%B0%E6%8F%9A-%E6%A8%99%E6%99%AE500%E8%88%87%E9%82%A3%E6%96%AF%E9%81%94%E5%85%8B%E6%8C%91%E6%88%B0%E9%80%A3%E5%9B%9B%E7%B4%85-223641530.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美股收盤／標普連四漲創去年4月來最大四日漲幅 10年期殖利率突破5%",
+     "u": "https://udn.com/news/story/6811/9954464",
+     "s": "UDN"
+    },
+    {
+     "t": "《美股》Anthropic、資安與PQC概念股飆那指揚- 新聞",
+     "u": "https://m.moneydj.com/news/hot/c5e7ca1c-d6d8-46de-a4ac-7c66563befa4",
+     "s": "MoneyDJ"
+    }
+   ],
+   "cat": "",
+   "label": "標普500指數",
+   "q": "標普500指數"
+  },
+  {
+   "kw": "美國",
+   "traffic": "2000+",
+   "start": "2026-12-22T05:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbvQaB_1oDViefllLiPb_CPn27dXFTGLvgWRXKFu8G8CAevd4ylyNyGifm3QU",
+   "news": [
+    {
+     "t": "美國擬收緊對中晶片管制 輝達為何還能漲？",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%93%AC%E6%94%B6%E7%B7%8A%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E8%BC%9D%E9%81%94%E7%82%BA%E4%BD%95%E9%82%84%E8%83%BD%E6%BC%B2-183002694.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美最嚴晶片法案 切斷中國獲AI算力",
+     "u": "https://ec.ltn.com.tw/article/paper/1783156",
+     "s": "自由財經"
+    },
+    {
+     "t": "川普內閣鬥爭實境秀 一文看商務部長和財政部長宿怨從何來？",
+     "u": "https://www.upmedia.mg/tw/international/headlines/277487",
+     "s": "上報Up Media"
+    }
+   ],
+   "cat": "",
+   "label": "美國",
+   "q": "美國"
   },
   {
    "kw": "星 宇 航空",
@@ -134,31 +160,30 @@
    "nt": "2026-12-21T13:52+08:00"
   },
   {
-   "kw": "施崇棠說明華碩主動暫停東南亞ai伺服器出貨、優先供貨歐美雲端客戶及未遭輝達斷供的最新消息",
-   "traffic": "2000+",
-   "start": "2026-12-20T23:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnAeDxc9ktR5qwCDwWRhcvfstGvvRJN6mLw2grIqHYMPnrEY28OVo44sSSLOo",
+   "kw": "台 股",
+   "traffic": "1000+",
+   "start": "2026-12-22T06:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWjsLDA3FOMzGufEKYeWMWcRmHx3otsp-AncPnKNGAHpahqfvcoPuq4ed3sD8",
    "news": [
     {
-     "t": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」",
-     "u": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E5%B0%BE%E7%89%995%E3%80%8B%E5%93%A1%E5%B7%A5%E5%97%A8%E7%BF%BB%EF%BC%81%E6%96%BD%E5%B4%87%E6%A3%A0%E5%AE%A3%E5%B8%83%E5%A2%9E%E7%99%BC2%E5%80%8B%E6%9C%88%E7%8D%8E%E9%87%91%E3%80%81%E7%B8%BD%E9%A1%8D%E9%80%BE17%E5%84%84%E5%85%83-%E5%96%8A%E8%A9%B1%E3%80%8C%E5%85%A8%E5%8A%9B%E6%93%81%E6%8A%B1ai%E3%80%8D-155223807.html",
-     "s": "Yahoo股市"
+     "t": "權值F4齊衝台股年底作帳行情發燒- 日報",
+     "u": "https://www.ctee.com.tw/news/20261222700040-439901",
+     "s": "工商時報"
     },
     {
-     "t": "華碩兩大策略應對 PC 市場逆風",
-     "u": "https://money.udn.com/money/story/5612/9952124",
-     "s": "經濟日報"
+     "t": "盤勢分析》大漲站上月線 後續仍需放量",
+     "u": "https://ec.ltn.com.tw/article/paper/1783244",
+     "s": "自由財經"
     },
     {
-     "t": "華碩看好實體AI、人形機器人，多項產品研發中",
-     "u": "https://www.moneydj.com/z/DJA/News/DJANewsDetail_19929E0B-4077-4F29-8F1A-DF94D264742A.djhtm",
-     "s": "MoneyDJ"
+     "t": "AI股發力 台指期夜盤一度重登40K大關",
+     "u": "https://udn.com/news/story/7255/9954010",
+     "s": "UDN"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」",
-   "q": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」"
+   "label": "台股",
+   "q": "台股"
   },
   {
    "kw": "美国",
@@ -214,82 +239,51 @@
    "nt": "2026-12-21T07:40+08:00"
   },
   {
-   "kw": "退休",
-   "traffic": "1000+",
-   "start": "2026-12-21T06:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKjbnZnN9gnWKZPfPDtTQOLILRbVuIeI9wazWzTAgVEXvb60-0nPdEVbncMC8",
+   "kw": "光 通訊",
+   "traffic": "500+",
+   "start": "2026-12-22T06:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK4TZh4ExABVdI_mM1joc6Wgra2Gr1otsUGzkKYMQ7nMO_iIpKGSMJSH7lwQY",
    "news": [
     {
-     "t": "川普政府補貼1,000美元退休金 如何申領",
-     "u": "https://www.epochtimes.com/b5/26/12/20/n14910901.htm",
-     "s": "大紀元"
+     "t": "矽光子漲不停！「這檔」連3漲23.5%同波若威、聯鈞漲停 光聖飆破9%、眾達及IET也噴8%",
+     "u": "https://tw.stock.yahoo.com/news/%E7%9F%BD%E5%85%89%E5%AD%90%E6%BC%B2%E4%B8%8D%E5%81%9C-%E9%80%99%E6%AA%94-%E9%80%A33%E6%BC%B223-5-%E5%90%8C%E6%B3%A2%E8%8B%A5%E5%A8%81-022500963.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "58歲公務提早退休卻越來越富 8年後帳戶驚見破億資產：多到不知怎麼花",
-     "u": "https://tw.news.yahoo.com/58%E6%AD%B2%E5%85%AC%E5%8B%99%E6%8F%90%E6%97%A9%E9%80%80%E4%BC%91%E5%8D%BB%E8%B6%8A%E4%BE%86%E8%B6%8A%E5%AF%8C-8%E5%B9%B4%E5%BE%8C%E5%B8%B3%E6%88%B6%E9%A9%9A%E8%A6%8B%E7%A0%B4%E5%84%84%E8%B3%87%E7%94%A2-%E5%A4%9A%E5%88%B0%E4%B8%8D%E7%9F%A5%E6%80%8E%E9%BA%BC%E8%8A%B1-020000566.html",
-     "s": "Yahoo新聞"
+     "t": "華星光 兩檔閃亮",
+     "u": "https://money.udn.com/money/story/5739/9953973",
+     "s": "經濟日報"
     },
     {
-     "t": "58歲提早退休成富翁！日夫妻擁2000萬資產 曝另類晚年煩惱",
-     "u": "https://news.tvbs.com.tw/world/4067927",
-     "s": "TVBS新聞"
+     "t": "AI光通訊盤中火力全開！華星光、波若威、聯鈞3檔亮燈",
+     "u": "https://news.wearn.com/c2171841.html",
+     "s": "聚財網"
     }
    ],
    "cat": "",
-   "label": "退休",
-   "q": "退休"
+   "label": "光通訊",
+   "q": "光通訊"
   },
   {
-   "kw": "arsenal vs man utd",
-   "traffic": "1000+",
-   "start": "2026-12-21T00:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn-lcmP8qZgYOpOZHA2HsnvspeE7-kaYHk4Lg0wn0G7j5NnalnrNdE_C3G2to",
+   "kw": "彩票",
+   "traffic": "500+",
+   "start": "2026-12-22T05:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHry4dLHhPswZCwEp7ZheRPylekx9OcZ8aWUg5JJdssCQGgwXlR5d9j-V9IIQ",
    "news": [
     {
-     "t": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-     "u": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-     "s": "BBC"
+     "t": "退休男子误以为奖金被冒领，吓到喘不过气，中了3万美元却进了急诊！（美中报导）",
+     "u": "http://www.uschinews.com/static/content/WHT/2026-12-21/1584676195407106048.html",
+     "s": "美中報導"
     },
     {
-     "t": "Arsenal 3-2 Manchester United: Premier League – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-     "s": "The Guardian"
-    },
-    {
-     "t": "Team news: Konsa and Hincapie come into defence",
-     "u": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
-     "s": "Arsenal.com"
+     "t": "財政部：11月份全國共銷售彩票578億元 同比增長9.9% 作者 智通財經",
+     "u": "https://hk.investing.com/news/stock-market-news/article-1813544",
+     "s": "Investing.com 香港 - 股市報價& 財經新聞"
     }
    ],
-   "cat": "sports",
-   "label": "arsenal vs man utd",
-   "q": "arsenal vs man utd"
-  },
-  {
-   "kw": "兵工廠 對 曼聯",
-   "traffic": "1000+",
-   "start": "2026-12-21T00:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtK9s_1XrWIEfIDLMokiu6rUSNUuqDpPqIQiX1WimIZOHKTuLrJm6xEYJt3Y",
-   "news": [
-    {
-     "t": "英超》2比3負於工廠 曼聯淪為英超墊球隊",
-     "u": "https://tw.sports.yahoo.com/news/%E8%8B%B1%E8%B6%85-2%E6%AF%943%E8%B2%A0%E6%96%BC%E5%B7%A5%E5%BB%A0-%E6%9B%BC%E8%81%AF%E6%B7%AA%E7%82%BA%E8%8B%B1%E8%B6%85%E5%A2%8A%E7%90%83%E9%9A%8A-185705795.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "賽前分析",
-     "u": "https://football.on.cc/cnt/news/newa/20261220/fbnewa0101x0.html",
-     "s": "波經"
-    },
-    {
-     "t": "英超賽事分析》曼聯客場一勝難求 兵工廠坐擁主場有望大勝 | 麗台運動",
-     "u": "https://today.line.me/tw/v3/article/JPLz1pP",
-     "s": "LINE TODAY"
-    }
-   ],
-   "cat": "sports",
-   "label": "兵工廠 vs 曼聯",
-   "q": "兵工廠 vs 曼聯"
+   "cat": "",
+   "label": "彩票",
+   "q": "彩票"
   },
   {
    "kw": "三星 galaxy z 系列",
@@ -345,84 +339,82 @@
    "nt": "2026-12-21T07:40+08:00"
   },
   {
-   "kw": "銅 箔",
-   "traffic": "500+",
-   "start": "2026-12-21T06:40+08:00",
-   "pic": "",
+   "kw": "溫度",
+   "traffic": "200+",
+   "start": "2026-12-22T06:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROdqIHYI_uCQ16VT5bCu36Kb1J2MjdVYDVUT_TM_EN13dt_0pIydnFrZQ_me0",
    "news": [
     {
-     "t": "董事會拍板砸130億！「PCB銅箔大廠」前11月營收暴增5成 赴馬來西亞建廠搶攻AI商機",
-     "u": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOQXJYQURiMkRLWDJaU2FZdVZnV3NHSm8yLTVlblBLd25Dc1JUeHhaVnEzR3BtcFZJbi1MTGNod1I3a1lzS00xSVZHWG5BdGhmR3BqRURlOTN3YWRNa0xCMklwVmxoS0tRNFk0YnRkeUFmSUFyTFlvOHR5S3pMdHUxdmhTWXZqQjc5WjJtRldFSzBXU2swazVfSXI2eDVjS1FGZV9vQUN2Nms2M2FOM2NnMTkxQjBTWWhaTC1YR2ZnSTRtaTg2VkFlV29JUHA0ZFRVcFZMS2t4VWxORFBxMHZUTVg2RkV3ZUVuWExCYVhieS1zM21DMDdoVTQyQXBPY1hxdWx4Mll4WGxVOENzaUZGdFJaem9GN3NQRHpWRlFxSjlxUGpNc3h0bWNHemlnaENCazlJMzE0UVJxWm1Ha1ExOHhTeWZLN1dtamJKVU8wQ3Rac0RBWDZ1RmpDYU11YmcxRVdqWV9teWk5Y2t2a0U5N0R1UmNSVWRybEZiZkxHc1dYUkJGTXJaV05FdGt2SFZydTVpRmVUd09aaEZJY1h5Y2x2a28zTVdrNjRjRmFsQWhnUGEtLUx6djVZeUJrbGJtVjh3X05jajNzdw?oc=5",
-     "s": "Yahoo股市"
+     "t": "桃園大溪與復興亮「橙燈」低溫特報 市府落實防寒整備與宣導",
+     "u": "https://tw.news.yahoo.com/%E6%A1%83%E5%9C%92%E5%A4%A7%E6%BA%AA%E8%88%87%E5%BE%A9%E8%88%88%E4%BA%AE-%E6%A9%99%E7%87%88-%E4%BD%8E%E6%BA%AB%E7%89%B9%E5%A0%B1-%E5%B8%82%E5%BA%9C%E8%90%BD%E5%AF%A6%E9%98%B2%E5%AF%92%E6%95%B4%E5%82%99%E8%88%87%E5%AE%A3%E5%B0%8E-094521457.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "金居馬來西亞銅箔廠投資上限 130 億元 預計分三年投入",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CRTlxZnZObXlPNzF4eXFaN0R6YnhVMndaUm14ci1HNFo1UGRDQjZIcXJ3dVVmMjM4cTE0M3FoTXJTSnZyZDZvVUw5MTJTVFNVeWtuNy1yZmEtSFdCalE?oc=5",
-     "s": "鉅聞天下"
+     "t": "桃園大溪、復興低溫特報！市府啟動 跨局處防寒整備應變機制",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5679791",
+     "s": "自由時報"
     },
     {
-     "t": "台光電前3季狂賺逾8個股本！玻璃纖維缺貨引爆漲價潮 法人點名「這檔」台股反彈恐承壓",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wbHVaU3duLXRXZnhJMmt5TFE1Vk9pQldEOElZQWF4dGN6bEhWRExVRTdkdFl2S2RqQjhyb2VtNTNNM0R5TDMzckN6QQ?oc=5",
-     "s": "FTNN 新聞網"
+     "t": "大溪復興低溫橙色特報 桃園市府啟動跨局處防寒應變",
+     "u": "https://n.yam.com/Article/20261221832390",
+     "s": "蕃新聞"
     }
    ],
    "cat": "",
-   "label": "銅箔",
-   "q": "銅箔",
-   "nt": "2026-12-21T07:40+08:00"
+   "label": "溫度",
+   "q": "溫度"
   },
   {
-   "kw": "英超",
-   "traffic": "500+",
-   "start": "2026-12-21T02:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT004tabtq_Xe-pL27I3SCgCnfUHKb_sKR98qPnpyHms3Z-Fzd-rRmiOzNxYCE",
+   "kw": "chelsea vs aston villa",
+   "traffic": "200+",
+   "start": "2026-12-22T05:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrzx2x_idnm4RZl5OGpBLYCCTfmSu94H02Ra7pxfECIzyMWsd5oJacTRaVdN0",
    "news": [
     {
-     "t": "[流言板]英超最新降级赔率：伊镇曼城考文垂前三，曼联第七",
-     "u": "https://bbs.hupu.com/644806735.html",
-     "s": "虎扑"
+     "t": "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
+     "u": "https://weaintgotnohistory.sbnation.com/premier-league/175025/chelsea-fans-preferred-lineup-against-aston-villa-lets-try-it-without-a-striker",
+     "s": "We Ain't Got No History"
     },
     {
-     "t": "断崖式下滑！曼联今年5月还是世界排名前六球队，现跌至全球第44",
-     "u": "https://m.sohu.com/a/1117392245_362070?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "搜狐网"
+     "t": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
+     "u": "https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html",
+     "s": "Yahoo Sports"
     },
     {
-     "t": "[流言板]BBC：英冠高层已在设想曼联曼城都降级，会带来什么影响",
-     "u": "https://bbs.hupu.com/644742510.html",
-     "s": "虎扑"
+     "t": "Chelsea and Aston Villa meet at Stamford Bridge + Salah returns to Trabzonspor",
+     "u": "https://enterpriseam.com/egypt/2026/12/21/chelsea-and-aston-villa-meet-at-stamford-bridge-salah-returns-to-trabzonspor/",
+     "s": "EnterpriseAM"
     }
    ],
    "cat": "sports",
-   "label": "英超",
-   "q": "英超"
+   "label": "chelsea vs aston villa",
+   "q": "chelsea vs aston villa"
   },
   {
-   "kw": "arsenal đấu với man utd",
-   "traffic": "500+",
-   "start": "2026-12-21T00:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYPak7PDQp1WSNNmuca7U-B_HdHOX_h5LYRKb-jhQRg_n0xFoHb16dPBgLboQ",
+   "kw": "เชลซี พบ แอสตันวิลลา",
+   "traffic": "200+",
+   "start": "2026-12-22T05:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrUi1KnsG5iVrKCLBche9KHj7-Q4o6gEcDtzFQ7qx1BoQdhpbYWVaq7g4fvas",
    "news": [
     {
-     "t": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
-     "u": "https://yeuthethao.net.vn/arsenal-3-2-man-united-phao-thu-co-3-diem-d907051.html",
-     "s": "yeuthethao.net.vn"
+     "t": "เชลซีโดนวีเออาร์ริบประตู 2 หน ก่อนแพ้คาบ้านต่อแอสตัน วิลลา ในเกม พรีเมียร์ลีก | Khaosod",
+     "u": "https://today.line.me/th/v3/article/x26nN3n",
+     "s": "LINE TODAY"
     },
     {
-     "t": "Thống kê trái ngược giữa Mikel Arteta và Mauricio Pochettino",
-     "u": "https://bongda24h.vn/bong-da-anh/thong-ke-trai-nguoc-giua-mikel-arteta-va-mauricio-pochettino-172-467665.html",
-     "s": "Bongda24h"
+     "t": "การคาดการณ์ผลการแข่งขันระหว่างเชลซีกับแอสตันวิลล่า: เกมที่เต็มไปด้วยประตูมากมาย",
+     "u": "https://www.vietnam.vn/th/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
+     "s": "Vietnam.vn"
     },
     {
-     "t": "Haaland 'bức xúc hộ' Arsenal sau trận gặp MU",
-     "u": "https://bongdaplus.vn/ngoai-hang-anh/haaland-buc-xuc-ho-arsenal-sau-tran-gap-mu-5323702612.html",
-     "s": "Tạp chí Bóng đá"
+     "t": "ผลฟุตบอลพรีเมียร์ลีก : อาลิซอน เหมาเบิ้ล แอสตัน วิลล่า 10 คน บุกเชือด เชลซี คาเดอะ บริดจ์ 2-0",
+     "u": "https://www.sportingnews.com/th/football/news/live-watch-chelsea-vs-aston-villa-premier-league-2026-27/02e4bcfbf1861e89da6cf40d",
+     "s": "Sporting News"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
-   "q": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm"
+   "label": "เชลซี พบ แอสตันวิลลา",
+   "q": "เชลซี พบ แอสตันวิลลา"
   },
   {
    "kw": "anthropic 股價",
@@ -715,21 +707,9 @@
    "q": "熱火 vs 國王"
   },
   {
-   "kw": "klasemen deportivo vs real madrid",
-   "traffic": "200+",
-   "start": "2026-12-21T07:00+08:00",
-   "pic": "",
-   "news": [],
-   "cat": "sports",
-   "ask": 1,
-   "label": "klasemen deportivo vs real madrid",
-   "q": "klasemen deportivo vs real madrid",
-   "nt": "2026-12-21T23:43+08:00"
-  },
-  {
-   "kw": "anthropic",
-   "traffic": "200+",
-   "start": "2026-12-21T06:30+08:00",
+   "kw": "opus 5.6",
+   "traffic": "100+",
+   "start": "2026-12-22T06:30+08:00",
    "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwlmlB_8dkpjUn5DrvnZ_d0PLleq4OQi0h-kuqCuvtILL8USH-IWkbdJeOsWE",
    "news": [
     {
@@ -738,49 +718,100 @@
      "s": "Anthropic"
     },
     {
-     "t": "Jensen is coming for you, Dario: Internet backs Nvidia CEO's open-source push amid Claude curbs",
-     "u": "https://www.indiatoday.in/technology/story/nvidia-anthropic-ai-row-jensen-huang-backs-open-weight-models-3065230-2026-12-20",
-     "s": "India Today"
+     "t": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+     "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "s": "Interconnects AI"
     },
     {
-     "t": "The MIT + NO CLAUDE license bans Anthropic from using the code, 11,000 stars already",
-     "u": "https://pasqualepillitteri.it/en/news/44675/mit-no-claude-license-bans-anthropic-code",
-     "s": "Pasquale Pillitteri"
+     "t": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "u": "https://tech.yahoo.com/ai/claude/articles/anthropic-releases-sonnet-opus-models-193000805.html",
+     "s": "Yahoo Tech"
     }
    ],
    "cat": "",
-   "label": "anthropic",
-   "q": "anthropic"
+   "label": "opus 5.6",
+   "q": "opus 5.6"
   },
   {
-   "kw": "張麗善",
-   "traffic": "200+",
-   "start": "2026-12-21T02:40+08:00",
-   "pic": "",
+   "kw": "指數股票型基金",
+   "traffic": "100+",
+   "start": "2026-12-22T05:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIYJT1jmQrx-xrkFE60q_IdV8zolfL9VvCskPWqgonSM1DRvgOyYo6XJDhTU",
    "news": [
     {
-     "t": "再一次服務雲林人？傳張麗善卸任後北漂 新職是李四川副市長",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SE1mQV9HS3BJVkVnR09nV3NEeEhPWWJHLVN6UE1PNVZwS25JcmNveEJYS2ZRbGdVcWM2dlI2NjdBM25PVDJULTRpZzE2UEFNZXhn0gFYQVVfeXFMTWMtWkFnZGZDeUFEc0pFWDllQzBPbnlRaWZHY2d1ZVQ5cm5ZdzhraXdxWm1JTExiSFdLcHUxRFJSczc1X01lWHhua3BZS1R0QlZ6ZmhrdUNPdQ?oc=5",
-     "s": "UDN"
+     "t": "ETF最後一碼藏秘密！專家拆解「8大類英文字母」 這3種買錯恐賠慘",
+     "u": "https://inews.setn.com/news/1959493",
+     "s": "三立新聞"
     },
     {
-     "t": "傳將接任新北市第三位副市長 張麗善回應了",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNTmFQT01GS0J0SEJ0M2NyazZuc3dUd1pPaFE4dzFzN3kyUDFfWUFsZnZwemY1U21HWG00enYySFRQd2ZyTHROa0JWSVFPa3IwQ3FpenA0RzJISWVwdGVrV1NFSm13MzBRb1g2SXh3?oc=5",
-     "s": "中時新聞網"
+     "t": "ETF最後一碼藏秘密！專家拆解「8大類英文字母」　這3種買錯恐賠慘",
+     "u": "https://www.setn.com/news/1959493",
+     "s": "三立新聞"
     },
     {
-     "t": "【新北第三位副市長傳是她接任！ 張麗善回應了】\n張麗善回應了  （#起啵）",
-     "u": "https://news.google.com/rss/articles/CBMisANBVV95cUxPMFVlRGNBTWFyOEx3RE0yQ2p2YlpsTlBlQVo3SFZyWWJ5S3JTZUR6ZWhxVkt5cHdLRFFBTTJoTVFFQ291NlVFOVhwcG1vXzc1WXNIMFFNYkQzMy1zMVQ1amlPbWxaNTlsNGt5M1oyR1RualNseVhzSWVjY2sxaktHSmFpcjZaLTNrNnhmbWdPZ0xOcHc2ZWJsUnJ0UG9Ba0Rrc0diQ3JVRk1IMjZFQmtLTl9ERXE2WG1kZm16VklqNXBVVjV1UjMwNEdodWRvLWFfUFYzUnoydnYxYy12LWxqX09jX25kOE9ITTMxaEtrR3ZwSkFBYm1SZWZmYXVDQ3ZFdEczaUMyeHVMLUlCcXlvS2tKT2k4azNYVnREeFU3Z3RpRWIyYUdlZE5RNUgyZDRBVVZnRmhtM3pTMWgyOXJnaW1jUnhiLVM2Tm84RTF6ZFNFdmlHRGs4eVkxeFJKQ0lIUkk3aTVKSEFXTTJTWHh6U0ZQY0R6SEQtTUF4M0JkeWJtUTRTT1RIVGhfd0tKQ1lIek40WVZEak5JenVERjhnR1pvZmdMSENzVG4xNEIwdWk?oc=5",
-     "s": "Facebook"
+     "t": "ETF最後一碼藏秘密！專家揭8大類英文字母",
+     "u": "https://www.mirrormedia.mg/external/setn_1959493",
+     "s": "鏡週刊Mirror Media"
     }
    ],
    "cat": "",
-   "label": "張麗善",
-   "q": "張麗善",
-   "nt": "2026-12-21T04:09+08:00"
+   "label": "指數股票型基金",
+   "q": "指數股票型基金"
   }
  ],
  "history": {
+  "2026-12-22": [
+   {
+    "kw": "標普500指數",
+    "label": "標普500指數",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "美國",
+    "label": "美國",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "台 股",
+    "label": "台股",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "光 通訊",
+    "label": "光通訊",
+    "traffic": "500+"
+   },
+   {
+    "kw": "彩票",
+    "label": "彩票",
+    "traffic": "500+"
+   },
+   {
+    "kw": "溫度",
+    "label": "溫度",
+    "traffic": "200+"
+   },
+   {
+    "kw": "chelsea vs aston villa",
+    "label": "chelsea vs aston villa",
+    "traffic": "200+"
+   },
+   {
+    "kw": "เชลซี พบ แอสตันวิลลา",
+    "label": "เชลซี พบ แอสตันวิลลา",
+    "traffic": "200+"
+   },
+   {
+    "kw": "opus 5.6",
+    "label": "opus 5.6",
+    "traffic": "100+"
+   },
+   {
+    "kw": "指數股票型基金",
+    "label": "指數股票型基金",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-21": [
    {
     "kw": "交通部中央氣象署",
@@ -1391,58 +1422,6 @@
     "kw": "ai",
     "traffic": "100+",
     "label": "ai"
-   }
-  ],
-  "2026-12-15": [
-   {
-    "kw": "00919除息日",
-    "traffic": "1000+",
-    "label": "00919除息日"
-   },
-   {
-    "kw": "正達",
-    "traffic": "500+",
-    "label": "正達"
-   },
-   {
-    "kw": "中華資安",
-    "traffic": "500+",
-    "label": "中華資安"
-   },
-   {
-    "kw": "爵士 對 灰狼",
-    "traffic": "200+",
-    "label": "爵士 vs 灰狼"
-   },
-   {
-    "kw": "雷虎",
-    "traffic": "200+",
-    "label": "雷虎"
-   },
-   {
-    "kw": "skydive",
-    "traffic": "200+",
-    "label": "skydive"
-   },
-   {
-    "kw": "獨行俠 對 公鹿",
-    "traffic": "200+",
-    "label": "獨行俠 vs 公鹿"
-   },
-   {
-    "kw": "grizzlies vs warriors",
-    "traffic": "100+",
-    "label": "grizzlies vs warriors"
-   },
-   {
-    "kw": "税",
-    "traffic": "100+",
-    "label": "税"
-   },
-   {
-    "kw": "興富發",
-    "traffic": "100+",
-    "label": "興富發"
    }
   ]
  }

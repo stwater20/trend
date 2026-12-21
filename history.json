@@ -1,5 +1,57 @@
 {
  "days": {
+  "2026-12-22": [
+   {
+    "kw": "標普500指數",
+    "label": "標普500指數",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "美國",
+    "label": "美國",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "台 股",
+    "label": "台股",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "光 通訊",
+    "label": "光通訊",
+    "traffic": "500+"
+   },
+   {
+    "kw": "彩票",
+    "label": "彩票",
+    "traffic": "500+"
+   },
+   {
+    "kw": "溫度",
+    "label": "溫度",
+    "traffic": "200+"
+   },
+   {
+    "kw": "chelsea vs aston villa",
+    "label": "chelsea vs aston villa",
+    "traffic": "200+"
+   },
+   {
+    "kw": "เชลซี พบ แอสตันวิลลา",
+    "label": "เชลซี พบ แอสตันวิลลา",
+    "traffic": "200+"
+   },
+   {
+    "kw": "opus 5.6",
+    "label": "opus 5.6",
+    "traffic": "100+"
+   },
+   {
+    "kw": "指數股票型基金",
+    "label": "指數股票型基金",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-21": [
    {
     "kw": "交通部中央氣象署",
@@ -610,58 +662,6 @@
     "kw": "ai",
     "traffic": "100+",
     "label": "ai"
-   }
-  ],
-  "2026-12-15": [
-   {
-    "kw": "00919除息日",
-    "traffic": "1000+",
-    "label": "00919除息日"
-   },
-   {
-    "kw": "正達",
-    "traffic": "500+",
-    "label": "正達"
-   },
-   {
-    "kw": "中華資安",
-    "traffic": "500+",
-    "label": "中華資安"
-   },
-   {
-    "kw": "爵士 對 灰狼",
-    "traffic": "200+",
-    "label": "爵士 vs 灰狼"
-   },
-   {
-    "kw": "雷虎",
-    "traffic": "200+",
-    "label": "雷虎"
-   },
-   {
-    "kw": "skydive",
-    "traffic": "200+",
-    "label": "skydive"
-   },
-   {
-    "kw": "獨行俠 對 公鹿",
-    "traffic": "200+",
-    "label": "獨行俠 vs 公鹿"
-   },
-   {
-    "kw": "grizzlies vs warriors",
-    "traffic": "100+",
-    "label": "grizzlies vs warriors"
-   },
-   {
-    "kw": "税",
-    "traffic": "100+",
-    "label": "税"
-   },
-   {
-    "kw": "興富發",
-    "traffic": "100+",
-    "label": "興富發"
    }
   ]
  }
