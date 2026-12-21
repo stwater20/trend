@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 13:52",
- "updated_iso": "2026-12-21T13:52+08:00",
+ "updated": "2026-12-21 23:43",
+ "updated_iso": "2026-12-21T23:43+08:00",
  "items": [
   {
    "kw": "交通部中央氣象署",
@@ -29,30 +29,82 @@
    "q": "交通部中央氣象署"
   },
   {
-   "kw": "明天的天氣",
-   "traffic": "100000+",
-   "start": "2026-12-20T20:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbSxlUzroc3JqJZE9rYScUFZ25Igr_w0fX8cNgyXDwuUVaYe_yFZ95wlBTxMs",
+   "kw": "交通部中央氣象局",
+   "traffic": "10000+",
+   "start": "2026-12-21T22:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuTp6cOn2ONn7lxUqPT5k-FufgKBoYAfLJl15j8VsKeh8GjtrHAIpSaE6EufY",
    "news": [
     {
-     "t": "非常寒冷！新北、桃園等5縣市低溫特報 今明下探10℃",
-     "u": "https://tw.news.yahoo.com/%E9%9D%9E%E5%B8%B8%E5%AF%92%E5%86%B7%EF%BC%81%E6%96%B0%E5%8C%97%E3%80%81%E6%A1%83%E5%9C%92%E7%AD%895%E7%B8%A3%E5%B8%82%E4%BD%8E%E6%BA%AB%E7%89%B9%E5%A0%B1-%E4%BB%8A%E6%98%8E%E4%B8%8B%E6%8E%A210%E2%84%83-032541747.html",
-     "s": "Yahoo新聞"
+     "t": "縣市預報 - 彰化縣",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10007&T=202612211700",
+     "s": "交通部中央氣象署"
     },
     {
-     "t": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
-     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612200008/",
-     "s": "今周刊"
+     "t": "縣市預報 - 新北市",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=65&T=202612211100",
+     "s": "交通部中央氣象署"
     },
     {
-     "t": "一夜急凍！鄭明典驚「沒見過降這麼快」 這天起才回暖",
-     "u": "https://news.ebc.net.tw/news/living/586617",
-     "s": "東森新聞"
+     "t": "嘉義縣- 縣市預報",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10010&T=202612211100",
+     "s": "交通部中央氣象署"
     }
    ],
    "cat": "",
-   "label": "明天的天氣",
-   "q": "明天的天氣"
+   "label": "交通部中央氣象局",
+   "q": "交通部中央氣象局"
+  },
+  {
+   "kw": "楊麒令",
+   "traffic": "5000+",
+   "start": "2026-12-21T23:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-xsZWJL7tEvGUpoSb_G4zgHGYuuGRUXkvmqi5_n9UtlYadng8HHY-Lf3iFJU",
+   "news": [
+    {
+     "t": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5679768",
+     "s": "自由財經"
+    },
+    {
+     "t": "廣達伺服器大將楊麒令明年1/4退休繼任人選待拍板| 產經",
+     "u": "https://www.cna.com.tw/news/afe/202612210297.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "廣達AI伺服器霸業不是偶然 總舵手楊麒令當年做了這個關鍵決定",
+     "u": "https://tw.news.yahoo.com/%E5%BB%A3%E9%81%94ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%9C%B8%E6%A5%AD%E4%B8%8D%E6%98%AF%E5%81%B6%E7%84%B6-%E7%B8%BD%E8%88%B5%E6%89%8B%E6%A5%8A%E9%BA%92%E4%BB%A4%E7%95%B6%E5%B9%B4%E5%81%9A%E4%BA%86%E9%80%99%E5%80%8B%E9%97%9C%E9%8D%B5%E6%B1%BA%E5%AE%9A-124700489.html",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "cat": "",
+   "label": "楊麒令",
+   "q": "楊麒令"
+  },
+  {
+   "kw": "星 宇 航空",
+   "traffic": "2000+",
+   "start": "2026-12-21T23:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNPefmYak1aLSlR4VwX_Gv6jWDmLf-g9w37rzdZcXxQ0XuaxOdQbunFGAhdMc",
+   "news": [
+    {
+     "t": "星宇航空元旦獻上頭等、商務艙全新饗宴 星級餐飲、頂級香檳雙重升級",
+     "u": "https://www.cna.com.tw/business/chinese/453590",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "星宇航空全新菜單！攜米其林一星「好嶼」 商務、頭等艙元旦上菜 | 生活焦點 | 要聞",
+     "u": "https://www.nownews.com/news/6902508",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "星宇航空元旦頭等、商務艙全新饗宴 星級餐飲、頂級香檳雙重升級",
+     "u": "https://news.wearn.com/c2171814.html",
+     "s": "聚財網"
+    }
+   ],
+   "cat": "stock",
+   "label": "星宇航空",
+   "q": "星宇航空"
   },
   {
    "kw": "長者",
@@ -109,82 +161,30 @@
    "q": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」"
   },
   {
-   "kw": "weather tomorrow",
-   "traffic": "2000+",
-   "start": "2026-12-20T20:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMW7DGEcGjficS3DB-rdtXuotcxSbSWbvcuq0pMC2TL5UAVuk-Y-lpJrstrUQ",
+   "kw": "美国",
+   "traffic": "1000+",
+   "start": "2026-12-21T22:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSUCYfBUXCfoLB_TYLk0N_lw1mSGqZ1M094PuGYvJn-J-lm99Y0BKjnl-g_g0",
    "news": [
     {
-     "t": "NCM forecasts rain, further drop in temperatures",
-     "u": "https://www.wam.ae/en/article/c3tba3v-ncm-forecasts-rain-further-drop-temperatures",
-     "s": "www.wam.ae"
+     "t": "台股唯一下殺跳水股！「這大廠」1原因被列美出口管制名單…公司說法曝光 開盤亮跌停",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%94%AF-%E4%B8%8B%E6%AE%BA%E8%B7%B3%E6%B0%B4%E8%82%A1-%E9%80%99%E5%A4%A7%E5%BB%A0-1%E5%8E%9F%E5%9B%A0%E8%A2%AB%E5%88%97%E7%BE%8E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%8D%E5%96%AE-%E5%85%AC%E5%8F%B8%E8%AA%AA%E6%B3%95%E6%9B%9D%E5%85%89-011700386.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "UAE Just Hit Its Coldest Temperature Of The Season At 2.1°C",
-     "u": "https://lovin.co/dubai/en/news/uae-just-hit-its-coldest-temperature-of-the-season-at-2-1c/",
-     "s": "lovin.co"
+     "t": "遭美列入實體清單　台灣天虎國際物流聲明：與美超微事件無涉",
+     "u": "https://finance.ettoday.net/news/3292645",
+     "s": "ETtoday財經雲"
     },
     {
-     "t": "UAE winter weather: Jais Mountain records 2.1°C, signaling cooler days and outdoor escapes",
-     "u": "https://gulfnews.com/uae/ras-al-khaimah/uae-winter-jais-mountain-temperature-drops-to-2-1c-as-visitors-return-1.500790439",
-     "s": "Gulf News"
+     "t": "焦點股》智邦：美黑名單烏龍？急殺後拉回平盤",
+     "u": "https://stock.ltn.com.tw/article/rcv8q26qwcce",
+     "s": "自由時報"
     }
    ],
    "cat": "",
-   "label": "weather tomorrow",
-   "q": "weather tomorrow"
-  },
-  {
-   "kw": "thời tiết ngày mai",
-   "traffic": "2000+",
-   "start": "2026-12-20T20:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9iDD3Wu5xAjOMIyt4-bDdhK8GAIxuV4VQXZUsUQCHZqujk7mOr_ftR6w95dU",
-   "news": [
-    {
-     "t": "Khi nào miền Bắc chuyển nắng ấm dài ngày?",
-     "u": "https://www.24h.com.vn/tin-tuc-trong-ngay/khi-nao-mien-bac-chuyen-nang-am-dai-ngay-c46a1820732.html",
-     "s": "Tin tức 24h"
-    },
-    {
-     "t": "Nóng trên mạng tuần qua: Rét đậm, những tin buồn và nhiều vụ khởi tố",
-     "u": "https://vtv.vn/nong-tren-mang-tuan-qua-ret-dam-nhung-tin-buon-va-nhieu-vu-khoi-to-100261220181328211.htm",
-     "s": "VTV.vn"
-    },
-    {
-     "t": "Ảnh hưởng không khí lạnh, vùng núi cao Bắc Bộ có nơi dưới 5 độ C",
-     "u": "https://baotintuc.vn/anh-huong-khong-khi-lanh-vung-nui-cao-bac-bo-co-noi-duoi-5-do-c-post1412585.html",
-     "s": "Báo Tin tức và Dân tộc - TTXVN"
-    }
-   ],
-   "cat": "",
-   "label": "thời tiết ngày mai",
-   "q": "thời tiết ngày mai"
-  },
-  {
-   "kw": "cuaca besok",
-   "traffic": "2000+",
-   "start": "2026-12-20T20:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdXVNJi8b9BstuA51wjLEcke_7RcXT9MbRFpwOJcav-jCT3ZeVhDpCd9BqCE",
-   "news": [
-    {
-     "t": "Hujan Deras Rendam Daya-Perintis Makassar, BMKG Siaga hingga Akhir Desember",
-     "u": "https://www.sulawesipos.com/makassar/2026/12/20/hujan-deras-rendam-daya-perintis-makassar-bmkg-siaga-hingga-akhir-desember/",
-     "s": "SulawesiPos"
-    },
-    {
-     "t": "Makassar Masuk Zona Siaga Cuaca Ekstrem, BPBD Perkuat Kesiapsiagaan Banjir",
-     "u": "https://rakyatsulsel.fajar.co.id/2026/12/20/makassar-masuk-zona-siaga-cuaca-ekstrem-bpbd-perkuat-kesiapsiagaan-banjir/",
-     "s": "Rakyat Sulsel"
-    },
-    {
-     "t": "Waspada Gelombang Tinggi Saat Nataru di Perairan Makassar-Bone",
-     "u": "https://www.detik.com/sulsel/berita/d-8805168/waspada-gelombang-tinggi-saat-nataru-di-perairan-makassar-bone",
-     "s": "detikcom"
-    }
-   ],
-   "cat": "",
-   "label": "cuaca besok",
-   "q": "cuaca besok"
+   "label": "美国",
+   "q": "美国"
   },
   {
    "kw": "輝達",
@@ -290,111 +290,6 @@
    "cat": "sports",
    "label": "兵工廠 vs 曼聯",
    "q": "兵工廠 vs 曼聯"
-  },
-  {
-   "kw": "印尼 移 工 抗議",
-   "traffic": "1000+",
-   "start": "2026-12-20T21:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuWii2xTIHJZh_7NlDoppDddSx-85gf23pt91MDsccqUgr7r-xVL3XAgCjlu0",
-   "news": [
-    {
-     "t": "外籍看護月薪2萬元！移工喊加薪、雇主憂負擔加重 勞動部揭4大改革方向",
-     "u": "https://tw.stock.yahoo.com/news/%E5%A4%96%E7%B1%8D%E7%9C%8B%E8%AD%B7%E6%9C%88%E8%96%AA2%E8%90%AC%E5%85%83%EF%BC%81%E7%A7%BB%E5%B7%A5%E5%96%8A%E5%8A%A0%E8%96%AA%E3%80%81%E9%9B%87%E4%B8%BB%E6%86%82%E8%B2%A0%E6%93%94%E5%8A%A0%E9%87%8D-%E5%8B%9E%E5%8B%95%E9%83%A8%E6%8F%AD4%E5%A4%A7%E6%94%B9%E9%9D%A9%E6%96%B9%E5%90%91-071639900.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "83萬人有長照需求！移工爭勞權、雇主爭照護權雙雙上街，政府怎解？",
-     "u": "https://esg.gvm.com.tw/article/134332",
-     "s": "ESG遠見"
-    },
-    {
-     "t": "外籍移工並非台灣公民能上街抗議？移民署給答案",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5678670",
-     "s": "自由時報"
-    }
-   ],
-   "cat": "",
-   "label": "印尼移工抗議",
-   "q": "印尼移工抗議"
-  },
-  {
-   "kw": "新聞",
-   "traffic": "1000+",
-   "start": "2026-12-20T16:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE7vHXZLKkJ9Dpad3b-j68hCXM6uCjhjwNZ37UsSv3ZAw0_KjbkfqfNstkSQ8",
-   "news": [
-    {
-     "t": "ドジャースフロント入りのロハス氏 大谷翔平に期待「負担管理をしっかりやっていくことが必要」",
-     "u": "https://www.nikkansports.com/baseball/mlb/photonews/photonews_nsInc_202612190000942-1.html",
-     "s": "日刊スポーツ"
-    },
-    {
-     "t": "WELCOME BACK TO YOKOHAMA！宗佑磨選手の直筆サイン入りグッズが当たるキャンペーンを実施！",
-     "u": "https://www.baystars.co.jp/news/2026/12/1216_04.php",
-     "s": "横浜DeNAベイスターズ"
-    },
-    {
-     "t": "宗、母校で野球教室に参加",
-     "u": "https://www.shimotsuke.co.jp/articles/-/1481403",
-     "s": "下野新聞社"
-    }
-   ],
-   "cat": "",
-   "label": "新聞",
-   "q": "新聞"
-  },
-  {
-   "kw": "腎",
-   "traffic": "1000+",
-   "start": "2026-12-20T15:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "冬天起床太猛竟傷腎！研究：血壓驟升使腎惡化風險增2.35倍",
-     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1taUdBSUFTZTVycWFCYTEwWW1XaXpBdUFCcXM1SFFKNUJ6cnkyTV84SUpPWTJYRFAzdUZQRzJqNS1Bc0VwalE?oc=5",
-     "s": "早安健康"
-    },
-    {
-     "t": "36歲男不菸不酒 「這些小確幸」養出70歲腎！年輕人都中",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1neFhXT0tRN3hGMjVwUkxUZ09rcklObExkNnp0S2VZbmN4aU8wLVkzcnJ3YUd6SWtkbWttU2ptakRpVE5oUWhwMS1GVlU?oc=5",
-     "s": "三立新聞"
-    },
-    {
-     "t": "醫揭肥胖、三高連鎖風險 小心腎功能悄悄下降",
-     "u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOc21UWmpVZ3UxMXlxVWM1bmlZZnlLSkRZOTBCUVIxVG1IR2JlQTZNbE85Uk5kYnhrNHVnQ0pBeDVjTDBlSldFVmVEelVPaS1zZmU0bU1mWEdqMDd6c0pyWGhTS2ZyRUR6UkFoSXJWWG5UWjYtb0Y1T0I4ejRSWWhMbHFrM1k2YjZTWTNwWG1Ba0k5cTZ2bzhXMUo5VDc5cmw1VFNra29kN3VfRkRpc0pnTmJBWXV2X2RTc01OWTJEREdNX04tTmVLUXdtcnJYdzdnQU5MOVBpSFBaY2FIenh4S3IwNGtyNDhHcGFocGZQejF2Q0ZHOGw0dzhCMWlsbVFpVmFYMGR3Y3VzTEpFU1FWMEs5VFM2dzQtT0J6d3JsU2NCMGZSSHpOME0zWUpMOEtsY1FfaFVYTk9adw?oc=5",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "腎",
-   "q": "腎",
-   "nt": "2026-12-20T16:20+08:00"
-  },
-  {
-   "kw": "劉和然",
-   "traffic": "1000+",
-   "start": "2026-12-20T14:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0VYT07OZ3TMSJP4pfS6Kt7WDF9lYBYInhAz92KAlGm5Z8e1-VjhARqa98nC4",
-   "news": [
-    {
-     "t": "李四川重用30歲楊智伃！林子宇：相信她的表現「可受公評」",
-     "u": "https://tw.news.yahoo.com/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E9%87%8D%E7%94%A830%E6%AD%B2%E6%A5%8A%E6%99%BA%E4%BC%83-%E6%9E%97%E5%AD%90%E5%AE%87-%E7%9B%B8%E4%BF%A1%E5%A5%B9%E7%9A%84%E8%A1%A8%E7%8F%BE-%E5%8F%AF%E5%8F%97%E5%85%AC%E8%A9%95-024222851.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "劉和然轉任成關鍵活棋？暗藏侯友宜「再戰2028」訊號",
-     "u": "https://news.ebc.net.tw/news/politics/586561",
-     "s": "東森新聞"
-    },
-    {
-     "t": "為何找周榆修當副市長？學者揭李四川小內閣3大算盤：這招讓他後勢看漲 | 張庭維 | 新聞",
-     "u": "https://www.storm.mg/article/11192609",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "劉和然",
-   "q": "劉和然"
   },
   {
    "kw": "三星 galaxy z 系列",
@@ -530,32 +425,135 @@
    "q": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm"
   },
   {
-   "kw": "請告訴我粿粿近況與范姜彥豐離婚官司的最新進展",
-   "traffic": "500+",
-   "start": "2026-12-20T21:00+08:00",
-   "pic": "",
+   "kw": "anthropic 股價",
+   "traffic": "200+",
+   "start": "2026-12-21T23:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEb4a_WNeCEhvej-Uf2h5Xxtp5ESdhQsSIPN54A4C1K21iyDspbMtQ0VpqcMY",
    "news": [
     {
-     "t": "粿粿婚變神隱多時！哥哥鬆口談王子泛淚揭她真實近況| 影視",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdDFNUU5iYVl2RHUyZ2VuRGMyTklaazFzRk53S1hYYWZiX2ZtWDVUbzNsU2J4cVNTMERsMVR0MDlXODF2cTUxWHBIVmZGSGNXTDZySm01VExBSld0OWc?oc=5",
-     "s": "太報 TaiSounds"
+     "t": "AI重心跨向能源！Anthropic入列納指 專家揭4大核心供應鏈被帶飛",
+     "u": "https://news.cnyes.com/news/id/6700809",
+     "s": "鉅亨網"
     },
     {
-     "t": "王子待復出「粿粿神隱近況曝光」！親哥哽咽護航：誰欺負她我都受不了",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vM2NRWEJ5WVJmQ1BGelBIRXp2S0MtVWhsaHVNd09maFowbjdScVZjeU1WVFFoeEwtV1hxUW1JM1oxRV9QeDlVQU9xWTN4Qlc3b3JfOGwydDhaR05oU1RaTU5BcUpkN3JQVkNMSDR3?oc=5",
-     "s": "中時新聞網"
+     "t": "Anthropic納入那指100成分股 首日交易股價面臨考驗",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1058863",
+     "s": "Rti 中央廣播電臺"
     },
     {
-     "t": "粿粿失業近況曝！親哥罕露面「泛淚護妹」孫德榮當眾嗆聲范姜：來告我啊",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWh3a1NHeGVMd3lUSkl3dVdubXlrZDF1OUJLd0tTRWY2Z3VTWmM2WHhxLXpQMjVuZDNGNzUwUFZEUXNtTWZqSVJKR2lGamZWOUs1bEF6cUFqQjJ3c2VTajM4UWZ3SmRPNmlHcWV4R2ZVNTVzcG1iaDFWYXN0MnRhOC1OVzE0TzhWNkE?oc=5",
-     "s": "壹蘋新聞網"
+     "t": "被動買盤助攻 Anthropic市值飆破2兆美元 - 頭條新聞 - 新聞",
+     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1d1ffd11-9ef1-4d05-902b-46a8b1b590b9",
+     "s": "MoneyDJ"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "粿粿婚變神隱多時！哥哥鬆口談王子泛淚揭她真實近況| 影視",
-   "q": "粿粿婚變神隱多時！哥哥鬆口談王子泛淚揭她真實近況| 影視",
-   "nt": "2026-12-20T23:17+08:00"
+   "label": "anthropic 股價",
+   "q": "anthropic 股價"
+  },
+  {
+   "kw": "ant stock",
+   "traffic": "200+",
+   "start": "2026-12-21T23:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUrbYQsmUM4xkjzv7sDvcu2kvh9zBfVSQIQirRbP1vzDeHiYt8TznxQlbPOgQ",
+   "news": [
+    {
+     "t": "Market outlook for the week of 21st - 25th December",
+     "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/",
+     "s": "investingLive"
+    },
+    {
+     "t": "U.S. Inflation and Anthropic's Debut on the Nasdaq 100: What Investors Can Expect This Week",
+     "u": "https://en.oninvest.com/article/u-s-inflation-and-anthropic-s-debut-on-the-nasdaq-100-what-investors-can-expect-this-week",
+     "s": "Oninvest"
+    },
+    {
+     "t": "PCE Dec 23 and Q3 GDP, US Stocks in a Holiday Week",
+     "u": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
+     "s": "Gotrade"
+    }
+   ],
+   "cat": "",
+   "label": "ant stock",
+   "q": "ant stock"
+  },
+  {
+   "kw": "ant",
+   "traffic": "200+",
+   "start": "2026-12-21T23:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLTIAvUMp6aC-2kvycI4nvfHeThidh5j21_HnnCcFxBsjA_YuzpPfJMzH1Vos",
+   "news": [
+    {
+     "t": "Exclusive: Desert Ant Labs raises $23 million seed round to build powerful on-device AI",
+     "u": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+     "s": "Fortune"
+    },
+    {
+     "t": "Desert Ant Labs raises €21 million to bring more AI work onto phones and laptops",
+     "u": "https://superpowerdaily.com/posts/desert-ant-labs-raises-21-million-to-bring-more-ai-work-onto-phones-and-laptops",
+     "s": "Superpower Daily"
+    },
+    {
+     "t": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+     "u": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+     "s": "EU-Startups"
+    }
+   ],
+   "cat": "",
+   "label": "ant",
+   "q": "ant"
+  },
+  {
+   "kw": "警察",
+   "traffic": "200+",
+   "start": "2026-12-21T22:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDpEyUBxZ_yGrG1qO-njDXhY24tOHU_b8YUPVDiOdEHDWafngBH6dOr0ju8gA",
+   "news": [
+    {
+     "t": "一句「吃飯了嗎？」暖哭警察！85歲阿嬤錯過末班車 拖傷腿走400公尺求助",
+     "u": "https://tw.news.yahoo.com/%E5%8F%A5-%E5%90%83%E9%A3%AF%E4%BA%86%E5%97%8E-%E6%9A%96%E5%93%AD%E8%AD%A6%E5%AF%9F-85%E6%AD%B2%E9%98%BF%E5%AC%A4%E9%8C%AF%E9%81%8E%E6%9C%AB%E7%8F%AD%E8%BB%8A-%E6%8B%96%E5%82%B7%E8%85%BF%E8%B5%B0400%E5%85%AC%E5%B0%BA%E6%B1%82%E5%8A%A9-064927629.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "85歲老婦腿傷看診錯過末班公車 走400公尺到梧棲分駐所求助",
+     "u": "https://n.yam.com/Article/20261221297903",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "台中清水8旬老婦就醫錯過末班車！步行400公尺求助警 反問「吃飯了嗎」暖哭員警",
+     "u": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E6%B8%85%E6%B0%B48%E6%97%AC%E8%80%81%E5%A9%A6%E5%B0%B1%E9%86%AB%E9%8C%AF%E9%81%8E%E6%9C%AB%E7%8F%AD%E8%BB%8A-%E6%AD%A5%E8%A1%8C400%E5%85%AC%E5%B0%BA%E6%B1%82%E5%8A%A9%E8%AD%A6-%E5%8F%8D%E5%95%8F-3275150",
+     "s": "LIFE 生活網"
+    }
+   ],
+   "cat": "",
+   "label": "警察",
+   "q": "警察"
+  },
+  {
+   "kw": "無罪",
+   "traffic": "200+",
+   "start": "2026-12-21T22:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "捲貪瀆案無罪確定求償162萬　警官嘆：法院還能補償我什麼？",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LWVduT1lqUnBNcTJacGI0UlVGV1JRVnpnX2JLT3h5RUZCWmlXdUQwRUZPaXMtUFZkekR5RzJ6UWpYSXV5Tl84WmtTOWVFMXBTZTdLRmE0czZiVHg4Q3fSAUtBVV95cUxNb3ZyeFE5WWJWdWc4U04xenlGcExMRTFhTHZzM2xYUVJINnNCVEVMOEJEVXFPa280Q3kxVWRWTzRIQXA4ZGZWLU94QUE?oc=5",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "被控收賄羈押324天　前北市警所長無罪確定請求補償162萬",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05c3hJd3FUNUh0VzUxOE56cnhqN2tXamlSa3MycWhkRUNfOHktMElicVdjc19Jamc0d3JwSVFIal9qQnVhZlNuMW9acjZtNV9YeWV0WmNqamRNT1JiQ1lBbFp5MEdlWl9C0gFuQVVfeXFMUHRUaWIzbFJVUjI2b1pYc2ZUMEdpLWZxZXVWVzFKZzJFYzhaQmFOb2VsbDdNVlZEZWQtZGl1Z21DdU9YdWVNNlZXdzU2NGpidmdNcHkzYmdyTkdRaldveDZpbndiTG84M2lpdGNHZHc?oc=5",
+     "s": "自由時報"
+    },
+    {
+     "t": "警界生涯毀了！前所長包庇酒店案判無罪 羈押快一年求償162萬",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WX3pzbEt1V2hNblQ0X1ZfdHhSWjVHTVJTVV9hVi1nWXJxNHEtVEl2eXoyMXl0cFg4d3hVc0ktLW1Yb1VPY1J0WWt3S0Y2RmM?oc=5",
+     "s": "TVBS新聞"
+    }
+   ],
+   "cat": "",
+   "label": "無罪",
+   "q": "無罪",
+   "nt": "2026-12-21T23:43+08:00"
   },
   {
    "kw": "欣 興",
@@ -726,7 +724,7 @@
    "ask": 1,
    "label": "klasemen deportivo vs real madrid",
    "q": "klasemen deportivo vs real madrid",
-   "nt": "2026-12-21T13:52+08:00"
+   "nt": "2026-12-21T23:43+08:00"
   },
   {
    "kw": "anthropic",
@@ -790,8 +788,23 @@
     "traffic": "100000+"
    },
    {
+    "kw": "交通部中央氣象局",
+    "label": "交通部中央氣象局",
+    "traffic": "10000+"
+   },
+   {
+    "kw": "楊麒令",
+    "label": "楊麒令",
+    "traffic": "5000+"
+   },
+   {
     "kw": "長者",
     "label": "長者",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "星 宇 航空",
+    "label": "星宇航空",
     "traffic": "2000+"
    },
    {
@@ -812,6 +825,11 @@
    {
     "kw": "退休",
     "label": "退休",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "美国",
+    "label": "美国",
     "traffic": "1000+"
    },
    {
@@ -862,26 +880,6 @@
    {
     "kw": "klasemen deportivo vs real madrid",
     "label": "klasemen deportivo vs real madrid",
-    "traffic": "200+"
-   },
-   {
-    "kw": "anthropic",
-    "label": "anthropic",
-    "traffic": "200+"
-   },
-   {
-    "kw": "欣 興",
-    "label": "欣興",
-    "traffic": "200+"
-   },
-   {
-    "kw": "邱復生",
-    "label": "邱復生",
-    "traffic": "200+"
-   },
-   {
-    "kw": "openai",
-    "label": "openai",
     "traffic": "200+"
    }
   ],

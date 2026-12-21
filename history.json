@@ -7,8 +7,23 @@
     "traffic": "100000+"
    },
    {
+    "kw": "交通部中央氣象局",
+    "label": "交通部中央氣象局",
+    "traffic": "10000+"
+   },
+   {
+    "kw": "楊麒令",
+    "label": "楊麒令",
+    "traffic": "5000+"
+   },
+   {
     "kw": "長者",
     "label": "長者",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "星 宇 航空",
+    "label": "星宇航空",
     "traffic": "2000+"
    },
    {
@@ -29,6 +44,11 @@
    {
     "kw": "退休",
     "label": "退休",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "美国",
+    "label": "美国",
     "traffic": "1000+"
    },
    {
@@ -79,26 +99,6 @@
    {
     "kw": "klasemen deportivo vs real madrid",
     "label": "klasemen deportivo vs real madrid",
-    "traffic": "200+"
-   },
-   {
-    "kw": "anthropic",
-    "label": "anthropic",
-    "traffic": "200+"
-   },
-   {
-    "kw": "欣 興",
-    "label": "欣興",
-    "traffic": "200+"
-   },
-   {
-    "kw": "邱復生",
-    "label": "邱復生",
-    "traffic": "200+"
-   },
-   {
-    "kw": "openai",
-    "label": "openai",
     "traffic": "200+"
    }
   ],
