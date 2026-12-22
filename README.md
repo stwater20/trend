@@ -27,6 +27,7 @@
 | 📰 頭條版面 | 第一名直接列出相關新聞，二到四名圖文卡片；沒附新聞的關鍵字會自動從 Google 新聞補抓 |
 | 🧹 關鍵字整理 | 把「請告訴我…最新消息」這類 AI 提問改用新聞標題、接回被空格斷開的中文、股票代號換成公司名稱 |
 | 🗳️ 每日挑戰 | 每天 5 題、全站同一份題目（由前一天熱搜產生）；成績寫在戰帖連結裡，不用資料庫也能和朋友比 |
+| 🖼️ 每日預覽圖 | 每天自動畫一張當日題目圖與分享頁（`d/日期/`），戰帖貼到 LINE、Threads 會顯示當天題目 |
 | 🎮 熱度二選一 | 猜哪個關鍵字比較多人搜，記錄連對紀錄；另有「手氣不錯」隨機抽一則 |
 | 🗓️ 7 天回顧 | 錯過的熱搜一鍵回看（`history.json`） |
 | 🔎 分類、搜尋與排序 | 時事／股市／體育／新上榜分類，依熱度或時間排序、即時篩選 |
@@ -74,7 +75,7 @@ python3 -m http.server 8000
 1. Fork 這個 repo
 2. Settings → Pages → Source 選 `main` branch
 3. （選用）綁定自己的網域：Pages 設定填入 Custom domain，並到 DNS 加一筆 CNAME 指向 `<你的帳號>.github.io`
-4. 修改 `index.html` 與 `scripts/fetch_trends.py` 裡的網址與 GitHub repo
+4. 修改 `index.html`、`scripts/fetch_trends.py` 與 `scripts/share_card.py` 裡的網址與 GitHub repo
 
 ## 貢獻
 

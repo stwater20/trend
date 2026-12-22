@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>找不到這一頁｜台灣即時熱搜</title>
+<script>
+// 過期的戰帖（/d/日期/ 已清除）：帶回首頁，由首頁提示過期並改玩今天的題目
+const m = location.pathname.match(/^\/d\/(\d{8})\/?$/);
+if (m) location.replace("/" + (location.hash || "#c=" + m[1]));
+</script>
+<style>body { font-family: sans-serif; text-align: center; padding: 20vh 20px; background: #fff7ee; color: #23253a; } a { color: #d63a18; font-weight: 700; }</style>
+</head>
+<body><h1>找不到這一頁</h1><p><a href="/">回到台灣即時熱搜</a></p></body>
+</html>

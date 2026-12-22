@@ -12,6 +12,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
+import share_card
+
 RSS_URL = "https://trends.google.com/trending/rss?geo=TW"
 SITE_URL = "https://trend.sectools.tw/"
 NS = {"ht": "https://trends.google.com/trending/rss"}
@@ -20,6 +22,7 @@ POOL_HOURS = 24      # 熱搜池保留時間：RSS 一次只給約 10 筆，累�
 MAX_ITEMS = 30
 HISTORY_DAYS = 7
 DAILY_ROUNDS = 5     # 每日挑戰題數（index.html 的戰帖連結也用這個長度）
+DAILY_FREEZE_HOUR = 18  # 幾點後就把明天的題目定案並畫好預覽圖（午夜後不一定馬上有排程執行）
 DAILY_KEEP = 7       # 每日挑戰題目保留天數，讓幾天前的戰帖連結還能玩
 
 
@@ -262,11 +265,11 @@ def make_daily(days, date):
 
 
 def update_daily(daily, days, now):
-    """今天的題目一旦出現就不再更動（大家才會玩到同一份）；明天的每次重出，過了午夜自然定案。"""
+    """今天的題目一旦出現就不再更動（大家才會玩到同一份）；明天的每次重出，畫好預覽圖或過了午夜就定案。"""
     today, tomorrow = (f"{now + timedelta(days=n):%Y-%m-%d}" for n in (0, 1))
     daily = dict(daily)
     for date in (today, tomorrow):
-        if date == today and daily.get(date):
+        if daily.get(date) and (date == today or share_card.has_card(date)):
             continue
         qs = make_daily(days, date)
         if qs:
@@ -339,12 +342,15 @@ def main():
     for it in items:
         enrich(it, stocks)                          # 補到新聞後，整句提問改用新聞標題
     history = update_history(load_json("history.json", {}), items, stocks)
+    daily = update_daily(prev.get("daily", {}), history["days"], now)
+    card_days = [now] + ([now + timedelta(days=1)] if now.hour >= DAILY_FREEZE_HOUR else [])
     data = {
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "updated_iso": now.isoformat(timespec="minutes"),
         "items": items,
         "history": history["days"],
-        "daily": update_daily(prev.get("daily", {}), history["days"], now),
+        "daily": daily,
+        "cards": share_card.build(daily, [f"{d:%Y-%m-%d}" for d in card_days]),
     }
     with open("trends.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
