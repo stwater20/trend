@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 11:58",
- "updated_iso": "2026-12-22T11:58+08:00",
+ "updated": "2026-12-22 19:45",
+ "updated_iso": "2026-12-22T19:45+08:00",
  "items": [
   {
    "kw": "交通部中央氣象局",
@@ -53,6 +53,32 @@
    "cat": "",
    "label": "楊麒令",
    "q": "楊麒令"
+  },
+  {
+   "kw": "金價",
+   "traffic": "2000+",
+   "start": "2026-12-22T19:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOJawY3hJTXoGpnQn4UPpj6TCp7WjRFb__ouT2JiEKZmMiwqTf4a41wRHS6zo",
+   "news": [
+    {
+     "t": "金價大跳水！跌破3600美元 今年恐創13年最慘紀錄",
+     "u": "https://tw.news.yahoo.com/%E9%87%91%E5%83%B9%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E8%B7%8C%E7%A0%B43600%E7%BE%8E%E5%85%83-%E4%BB%8A%E5%B9%B4%E6%81%90%E5%89%B513%E5%B9%B4%E6%9C%80%E6%85%98%E7%B4%80%E9%8C%84-102700412.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "聯準會緊縮政策預計明年初見頂 逢低布局黃金 - 頭條新聞 - 新聞",
+     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d6a1a63d-5a52-414d-a849-67f7171ccf56",
+     "s": "MoneyDJ理財網"
+    },
+    {
+     "t": "《貴金屬》技術性賣壓 COMEX黃金下跌1.1% | MoneyDJ理財網",
+     "u": "https://today.line.me/tw/v3/article/DRqyNVp",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "",
+   "label": "金價",
+   "q": "金價"
   },
   {
    "kw": "標普500指數",
@@ -133,31 +159,30 @@
    "q": "星宇航空"
   },
   {
-   "kw": "長者",
-   "traffic": "2000+",
-   "start": "2026-12-21T13:40+08:00",
-   "pic": "",
+   "kw": "2027",
+   "traffic": "1000+",
+   "start": "2026-12-22T18:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZuk5XIWtx1x8yfr8g3qf7aqqmu1xaIokjJE7oHa6oe5bFoaIGc6n6ARF2Vw4",
    "news": [
     {
-     "t": "長輩健保費免繳了嗎？16縣市自動代繳、中央補助仍卡關，各地規定一次看",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrODN1djZRdlpVc1RUMzd2amZ1b0VVUHQ5UUl1SVY0ek1haFNsZGdrY0pYMjRxb00xQTdoSmFoNnQ2a19fZlk0UTBTSHlLbU5yeHhZQ3M4enU2Q0FLbklJTQ?oc=5",
-     "s": "經理人"
+     "t": "KOITO to Exhibit at CES 2027",
+     "u": "https://www.taiwannews.com.tw/en/news/6491491",
+     "s": "Taiwan News"
     },
     {
-     "t": "長輩不用繳健保費了！16縣市宣布「免申請直接全額代繳」， 全台各縣市補助加碼一文看",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BVGE5aTFaTUthLXQxZXgyVjNmVjFGOGxIXzdFakM0MGFCOURTODZTVEdndG55cGdNeFVzOGFvMUFCVFVoc2ZWVnRET1h2SllU?oc=5",
-     "s": "風傳媒"
+     "t": "KOITO to Exhibit at CES 2027",
+     "u": "https://www.morningstar.com/news/pr-newswire/20261221cn24819/koito-to-exhibit-at-ces-2027",
+     "s": "Morningstar"
     },
     {
-     "t": "雲林65歲以上長者明年起免繳健保費14.4萬人受惠 張麗善：盼政策延續",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xZlktSk1mM2Yta3BONTlvWDNOc28xbmRKMy1PVkNrd3VqbVllNXdGRW9rQl9ENGpJR2lRMkN3VEZHeS0xV3E3MHZOVzJuTV9oSFlKUldPQlRmaXFhendYcVRYLVFQWnlLOWpBMlR5RVVvZ9IBVkFVX3lxTFBaM0dfRU00SllOTC1QcThBXzhvbFdwWlJ3RnhRc2NHRlFfOXhKczVPeFc0OTltOWxKVU5PUGxSbnZxbWxIencxVjNZNF9BTU15aS1vUUF3?oc=5",
-     "s": "UDN"
+     "t": "Sports ministry unveils 2027 weekly exercise rewards program",
+     "u": "https://focustaiwan.tw/sports/202612220009",
+     "s": "Focus Taiwan"
     }
    ],
-   "cat": "",
-   "label": "長者",
-   "q": "長者",
-   "nt": "2026-12-21T13:52+08:00"
+   "cat": "stock",
+   "label": "大成鋼 2027",
+   "q": "2027"
   },
   {
    "kw": "智邦",
@@ -293,6 +318,33 @@
    "q": "美国"
   },
   {
+   "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
+   "traffic": "500+",
+   "start": "2026-12-22T17:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlyidmHTF-T6RayVg2YxG-YjqV213qREqP5hqq6yIN4Yq9fZwino7Mr_rbdLU",
+   "news": [
+    {
+     "t": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
+     "u": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84%E9%98%BF%E8%93%AE3-16%E5%84%84%E5%A8%81%E5%8A%9B%E5%BD%A9%E5%BE%97%E4%B8%BB%E7%8F%BE%E8%BA%AB-%E5%9C%A8%E5%9C%B0%E4%BA%BA%E7%99%BE%E5%85%83%E9%9B%BB%E8%85%A6%E9%81%B8%E8%99%9F%E5%B7%B2%E5%85%8C%E7%8D%8E-034509694.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "高雄阿蓮「3.16億威力彩」幸運兒完成兌獎 彩券行曝光身分 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/1Dz8XQ9",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "花100中3.16億！高雄威力彩幸運兒身分曝　阿蓮在地人早已領走",
+     "u": "https://www.ettoday.net/news/20261222/3292856.htm",
+     "s": "ETtoday新聞雲"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
+   "q": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎"
+  },
+  {
    "kw": "快艇 對 金塊",
    "traffic": "500+",
    "start": "2026-12-22T11:00+08:00",
@@ -366,30 +418,56 @@
    "q": "彩票"
   },
   {
-   "kw": "三星 galaxy z 系列",
-   "traffic": "500+",
-   "start": "2026-12-21T13:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStNi6J5ENRWxWcEoOJBtAj60zx9Fz-Nfu_0ik5B7dEpJKRaEmwlUIiUhzH5ME",
+   "kw": "陳水扁",
+   "traffic": "200+",
+   "start": "2026-12-22T18:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8TC87Yzhp6V6iepeJTMjwzyj5VPLFukd5u3G0LtrYZR2XhJZoF8l6Hv4L1iw",
    "news": [
     {
-     "t": "三星寬版摺疊Z Fold8再創新低價！256GB與512GB該選誰？12月價格走勢一次看",
-     "u": "https://www.sogi.com.tw/articles/samsung-galaxy-z-fold8-sale/6270352",
-     "s": "SOGI 手機王"
+     "t": "訪談錄新書發表游錫堃：台灣民主是大家共同打拚成果| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612220124.aspx",
+     "s": "中央社 CNA"
     },
     {
-     "t": "12GB版三星Galaxy Z Fold7福利機大砍27210元 256GB容量、2億畫素鏡頭、原廠活動展示機#折疊機(254930)",
-     "u": "https://www.cool3c.com/article/254930",
-     "s": "Cool3c"
+     "t": "陳水扁：「啊...扁錯了啦」的韓國瑜走了 我比較好講話",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5680305",
+     "s": "自由時報"
     },
     {
-     "t": "三星第二代三折機設計定調？ 傳螢幕放大、放棄Z字型續採雙側內折",
-     "u": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=778643",
-     "s": "DIGITIMES"
+     "t": "陳水扁爆料：蘇貞昌曾兩度要求撤換副閣揆蔡英文",
+     "u": "https://tw.news.yahoo.com/%E9%99%B3%E6%B0%B4%E6%89%81%E7%88%86%E6%96%99%EF%BC%9A%E8%98%87%E8%B2%9E%E6%98%8C%E6%9B%BE%E5%85%A9%E5%BA%A6%E8%A6%81%E6%B1%82%E6%92%A4%E6%8F%9B%E5%89%AF%E9%96%A3%E6%8F%86%E8%94%A1%E8%8B%B1%E6%96%87-060638618.html",
+     "s": "Yahoo新聞"
     }
    ],
    "cat": "",
-   "label": "三星 galaxy z 系列",
-   "q": "三星 galaxy z 系列"
+   "label": "陳水扁",
+   "q": "陳水扁"
+  },
+  {
+   "kw": "混血89",
+   "traffic": "200+",
+   "start": "2026-12-22T18:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBtN0h0oPutuCdKXnjWlx1obGk-La6wxhtWpc4FnI0Vrsni0QYCKVq3WmOz08",
+   "news": [
+    {
+     "t": "又爆棄保潛逃！網紅「混血89」踹人害昏迷 搬病母求交保「不會丟下她」竟出境",
+     "u": "https://tw.news.yahoo.com/%E5%8F%88%E7%88%86%E6%A3%84%E4%BF%9D%E6%BD%9B%E9%80%83-%E7%B6%B2%E7%B4%85-%E6%B7%B7%E8%A1%8089-%E8%B8%B9%E4%BA%BA%E5%AE%B3%E6%98%8F%E8%BF%B7-%E6%90%AC%E7%97%85%E6%AF%8D%E6%B1%82%E4%BA%A4%E4%BF%9D-041500838.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "又有人犯跑了！「混血89」踹人害昏迷曾保證：不會拋下媽媽⋯人早已出境",
+     "u": "https://www.setn.com/news/1959668",
+     "s": "三立新聞"
+    },
+    {
+     "t": "網紅踹昏人8萬交保！喊「照顧病母不逃亡」早潛逃出境",
+     "u": "https://news.ebc.net.tw/news/society/586934",
+     "s": "東森新聞"
+    }
+   ],
+   "cat": "",
+   "label": "混血89",
+   "q": "混血89"
   },
   {
    "kw": "今周刊",
@@ -705,86 +783,6 @@
    "label": "無罪",
    "q": "無罪",
    "nt": "2026-12-21T23:43+08:00"
-  },
-  {
-   "kw": "欣 興",
-   "traffic": "200+",
-   "start": "2026-12-21T13:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "欣興、景碩、南電…新一輪漲價潮要來了？ABF載板明年供需缺口恐近25％ 2大日本材料成瓶頸- 上市櫃",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZ3kyczB6ZENPbTl5eW1WMDFMaEc1czRaSlM5cUR5cFQxZkJvRm4yY01WOUZiTEUzWVBhV0U3WVExMy1nSzFwWnRPX1IxRmk2dXhqVUk5dDQ1dm45M1pEUW1xbjZpbW5heVE?oc=5",
-     "s": "旺得富理財網"
-    },
-    {
-     "t": "年底作帳行情將啟動！台光電、欣興、健鼎誰最有戲？ 分析師揭反彈關鍵價位",
-     "u": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPckVvUVBVLWk1VktQajRQcm9sV0NCNURVX1FSU3liODdxVFMtWTFDNlpub1g0MzU4X0s3cFhnMHFkNFRLM29hSm0zWXNHVy00VF9HT1k2MnQ2V081SHVITi1sWG03UVJtMkdQUjRSdkJ6MW1mLXBXSGxXMGZEU3h1bXZpRjhTdjh5c3FRYlktdzRtU3pTeUR6QkF0cml5QTFPcl85T0REeS16c0QzdGt4TEtlZWIzMDRsSk0tQnltOWQwU1E1bjVpQnJBVjVjcVJmOWplTC1FU1hpVWlLaFRCTDdQV0RqS3Raa2FDM0xOV01xRVh3dGNQWWlHaG5ONE9zaDQzbzFCZ1diYzVtejlZQnEyWDU1c3otQzBkY1hnSGh1djBXQUlhcjJMSHJJdG9ESXowRzJtMDdYWUN1SWYzVFZ0WWVLcGlyQVU1Z052WUxoSWc0VkJjNG4xWll3T1FPRU9hQ0ZEOTNjNFhFRFgtbUU1bnJ1cUxNN1h0bVNjMmVPaGIwaklGeFF3UFBzZ3FQZGE0MEVuR3hSYi1PZ2ZxNkVHZWNUNWs4ZTVrMzB4UUVwOEswSHI4YmRaQUZQWEExMlpnaFZUcFo?oc=5",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "3037 欣興- 這次反彈到多少，本人預測目標值864至900，拭目以待 - 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWnFmLUZkLVBqeGdjNGJ2V05Ua25CTE9xU0NKSlR5YVI3U3pfd21YdzJCWW82NzZnMWJpWHA2Sk5SV0dmRkhmOGVvM0pwM0RSam9KOUVEZ08?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "stock",
-   "label": "欣興",
-   "q": "欣興",
-   "nt": "2026-12-21T13:52+08:00"
-  },
-  {
-   "kw": "邱復生",
-   "traffic": "200+",
-   "start": "2026-12-21T12:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "自家億元宅6折遭拍走！　邱復生反讚買方：有眼光",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJemJLZmwybEdZVGEyb1JScUo0Zjd1N1czNzR4OXhKcTdIcjFIeDkxMGduY2FBMnFyWXFvb2tOazkycTRJUzhYU3ZmV0lRZkXSAU5BVV95cUxOYnlsLTVodFhqTm1qSnRnOXVueHJ2VXZIRVo1cDlMSWxVU0Q3bkVBUVgxSzVaaEZORkV2Rld3WVBiN0c0Tk9KQWFMZTB1Q1E?oc=5",
-     "s": "ETtoday房產雲"
-    },
-    {
-     "t": "邱復生大安區住處四拍9501萬拍出 連三拍流標、成交價約一拍底價6成",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXbUl0S0RwMmVaRFRnVVY2WEU3ZFIwbEdpc3o2b05pVGx4ck9GWE1aLXdzUGtEWmRRNm9nVG96bnBpZF9zLXF0Ng?oc=5",
-     "s": "PeoPo 公民新聞"
-    },
-    {
-     "t": "獨家／住家1.5億法拍！邱復生樂觀談人生：租屋就好！我還要開創自媒體",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5aXJIaDRYOGU4Qk8xQjlQczdLV0c3MlRPY01yYlVCcXdfVDJwY2xhaUUyRW02QUdlU3ZlbGZxeHp0ZXRiSVRZUdIBTEFVX3lxTE1ObzhrQXBXd2lacjY4WXNUU0hJR0cxcmlvSEZBeW5KOXR3QTNCVDZxR0x5WS1aZUZKOGEtTl9YaVMzaVNOQ3ZUSnFFaVE?oc=5",
-     "s": "三立新聞"
-    }
-   ],
-   "cat": "",
-   "label": "邱復生",
-   "q": "邱復生",
-   "nt": "2026-12-21T13:52+08:00"
-  },
-  {
-   "kw": "openai",
-   "traffic": "200+",
-   "start": "2026-12-21T12:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSko-sYyOjujQa-cr9A8nMJn6ynHNbQoejqaD3F4QYKAxLcLmWbOG8bVZwdN2w",
-   "news": [
-    {
-     "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-     "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-     "s": "CNBC"
-    },
-    {
-     "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding | CNN Business",
-     "u": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-     "s": "CNN"
-    },
-    {
-     "t": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-     "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-     "s": "Reuters"
-    }
-   ],
-   "cat": "",
-   "label": "openai",
-   "q": "openai"
   }
  ],
  "history": {
@@ -797,6 +795,11 @@
    {
     "kw": "美國",
     "label": "美國",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "金價",
+    "label": "金價",
     "traffic": "2000+"
    },
    {
@@ -820,6 +823,11 @@
     "traffic": "1000+"
    },
    {
+    "kw": "2027",
+    "label": "大成鋼 2027",
+    "traffic": "1000+"
+   },
+   {
     "kw": "光 通訊",
     "label": "光通訊",
     "traffic": "500+"
@@ -832,6 +840,11 @@
    {
     "kw": "快艇 對 金塊",
     "label": "快艇 vs 金塊",
+    "traffic": "500+"
+   },
+   {
+    "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
+    "label": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
     "traffic": "500+"
    },
    {
@@ -870,14 +883,9 @@
     "traffic": "200+"
    },
    {
-    "kw": "opus 5.6",
-    "label": "opus 5.6",
-    "traffic": "100+"
-   },
-   {
-    "kw": "指數股票型基金",
-    "label": "指數股票型基金",
-    "traffic": "100+"
+    "kw": "陳水扁",
+    "label": "陳水扁",
+    "traffic": "200+"
    }
   ],
   "2026-12-21": [
