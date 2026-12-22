@@ -3,6 +3,7 @@
 並把最新熱搜預先寫進 index.html（SEO 與首屏秒開）與 sitemap.xml。"""
 import html
 import json
+import random
 import re
 import time
 import urllib.parse
@@ -18,6 +19,8 @@ TW_TZ = timezone(timedelta(hours=8))
 POOL_HOURS = 24      # 熱搜池保留時間：RSS 一次只給約 10 筆，累積 24 小時內的關鍵字
 MAX_ITEMS = 30
 HISTORY_DAYS = 7
+DAILY_ROUNDS = 5     # 每日挑戰題數（index.html 的戰帖連結也用這個長度）
+DAILY_KEEP = 7       # 每日挑戰題目保留天數，讓幾天前的戰帖連結還能玩
 
 
 NEWS_RSS = "https://news.google.com/rss/search?q={q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
@@ -222,6 +225,55 @@ def update_history(history, items, stocks):
     return {"days": {d: days[d] for d in sorted(keep, reverse=True)}}
 
 
+def daily_pool(days, before):
+    """每日挑戰的候選關鍵字：由新到舊取 before 之前的熱搜，直到夠出題。"""
+    pool = []
+    for d in sorted((d for d in days if d < before), reverse=True):
+        for x in days[d]:
+            name = x.get("label") or x["kw"]
+            # 只留短的中文關鍵字：整句新聞標題太長，外語熱搜對多數人沒有猜的樂趣
+            if not traffic_num(x["traffic"]) or len(name) > 16 or not re.search(CJK, name):
+                continue
+            # 「交通部中央氣象署／氣象局」「曼聯／兵工廠 vs 曼聯」這種太像的只留一個
+            if any(name in p[0] or p[0] in name or name[:4] == p[0][:4] for p in pool):
+                continue
+            pool.append((name, x["traffic"]))
+        if len(pool) >= DAILY_ROUNDS * 2 + 2:
+            break
+    return pool
+
+
+def make_daily(days, date):
+    """用 date 前一天的熱搜出題：每題兩個搜尋量不同的關鍵字，由簡單（差距大）到難。"""
+    pool = daily_pool(days, date)
+    rng = random.Random(date)
+    for _ in range(500):
+        if len(pool) < DAILY_ROUNDS * 2:
+            break
+        chosen = rng.sample(pool, DAILY_ROUNDS * 2)
+        pairs = list(zip(chosen[::2], chosen[1::2]))
+        if all(traffic_num(a[1]) != traffic_num(b[1]) for a, b in pairs):
+            def gap(pair):
+                lo, hi = sorted(traffic_num(x[1]) for x in pair)
+                return hi / lo
+            pairs.sort(key=gap, reverse=True)
+            return [[a[0], a[1], b[0], b[1]] for a, b in pairs]
+    return None
+
+
+def update_daily(daily, days, now):
+    """今天的題目一旦出現就不再更動（大家才會玩到同一份）；明天的每次重出，過了午夜自然定案。"""
+    today, tomorrow = (f"{now + timedelta(days=n):%Y-%m-%d}" for n in (0, 1))
+    daily = dict(daily)
+    for date in (today, tomorrow):
+        if date == today and daily.get(date):
+            continue
+        qs = make_daily(days, date)
+        if qs:
+            daily[date] = qs
+    return {d: daily[d] for d in sorted(daily, reverse=True)[:DAILY_KEEP + 1]}
+
+
 def esc(s):
     return html.escape(s or "", quote=True)
 
@@ -278,7 +330,8 @@ def main():
     if not fresh:
         raise SystemExit("No items parsed; keep previous trends.json")
 
-    items = merge_pool(fresh, load_json("trends.json", {}), now)
+    prev = load_json("trends.json", {})
+    items = merge_pool(fresh, prev, now)
     stocks = load_stocks()
     for it in items:
         enrich(it, stocks)
@@ -291,6 +344,7 @@ def main():
         "updated_iso": now.isoformat(timespec="minutes"),
         "items": items,
         "history": history["days"],
+        "daily": update_daily(prev.get("daily", {}), history["days"], now),
     }
     with open("trends.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
