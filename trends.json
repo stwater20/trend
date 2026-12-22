@@ -1,59 +1,7 @@
 {
- "updated": "2026-12-22 19:45",
- "updated_iso": "2026-12-22T19:45+08:00",
+ "updated": "2026-12-23 03:25",
+ "updated_iso": "2026-12-23T03:25+08:00",
  "items": [
-  {
-   "kw": "交通部中央氣象局",
-   "traffic": "10000+",
-   "start": "2026-12-21T22:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuTp6cOn2ONn7lxUqPT5k-FufgKBoYAfLJl15j8VsKeh8GjtrHAIpSaE6EufY",
-   "news": [
-    {
-     "t": "縣市預報 - 彰化縣",
-     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10007&T=202612211700",
-     "s": "交通部中央氣象署"
-    },
-    {
-     "t": "縣市預報 - 新北市",
-     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=65&T=202612211100",
-     "s": "交通部中央氣象署"
-    },
-    {
-     "t": "嘉義縣- 縣市預報",
-     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10010&T=202612211100",
-     "s": "交通部中央氣象署"
-    }
-   ],
-   "cat": "",
-   "label": "交通部中央氣象局",
-   "q": "交通部中央氣象局"
-  },
-  {
-   "kw": "楊麒令",
-   "traffic": "5000+",
-   "start": "2026-12-21T23:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-xsZWJL7tEvGUpoSb_G4zgHGYuuGRUXkvmqi5_n9UtlYadng8HHY-Lf3iFJU",
-   "news": [
-    {
-     "t": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5679768",
-     "s": "自由財經"
-    },
-    {
-     "t": "廣達伺服器大將楊麒令明年1/4退休繼任人選待拍板| 產經",
-     "u": "https://www.cna.com.tw/news/afe/202612210297.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "廣達AI伺服器霸業不是偶然 總舵手楊麒令當年做了這個關鍵決定",
-     "u": "https://tw.news.yahoo.com/%E5%BB%A3%E9%81%94ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%9C%B8%E6%A5%AD%E4%B8%8D%E6%98%AF%E5%81%B6%E7%84%B6-%E7%B8%BD%E8%88%B5%E6%89%8B%E6%A5%8A%E9%BA%92%E4%BB%A4%E7%95%B6%E5%B9%B4%E5%81%9A%E4%BA%86%E9%80%99%E5%80%8B%E9%97%9C%E9%8D%B5%E6%B1%BA%E5%AE%9A-124700489.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "楊麒令",
-   "q": "楊麒令"
-  },
   {
    "kw": "金價",
    "traffic": "2000+",
@@ -133,30 +81,30 @@
    "q": "美國"
   },
   {
-   "kw": "星 宇 航空",
-   "traffic": "2000+",
-   "start": "2026-12-21T23:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNPefmYak1aLSlR4VwX_Gv6jWDmLf-g9w37rzdZcXxQ0XuaxOdQbunFGAhdMc",
+   "kw": "股市",
+   "traffic": "1000+",
+   "start": "2026-12-22T22:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRamm5nZtrsu49p7Xoch0v8cLDI9HMf0390sD4KONp4uOswGKMV81nvbP1EAC4",
    "news": [
     {
-     "t": "星宇航空元旦獻上頭等、商務艙全新饗宴 星級餐飲、頂級香檳雙重升級",
-     "u": "https://www.cna.com.tw/business/chinese/453590",
-     "s": "中央社 CNA"
+     "t": "外資今年賣超台韓逾千億美元 台股漲幅仍逾三成 | 經濟日報",
+     "u": "https://today.line.me/tw/v3/article/Kwvykg0",
+     "s": "LINE TODAY"
     },
     {
-     "t": "星宇航空全新菜單！攜米其林一星「好嶼」 商務、頭等艙元旦上菜 | 生活焦點 | 要聞",
-     "u": "https://www.nownews.com/news/6902508",
-     "s": "NOWnews今日新聞"
+     "t": "外資單週狂買台股、印度！台股反彈稱霸亞股 印度連9週吸金",
+     "u": "https://newtalk.tw/news/view/2026-12-21/1078121",
+     "s": "Newtalk新聞"
     },
     {
-     "t": "星宇航空元旦頭等、商務艙全新饗宴 星級餐飲、頂級香檳雙重升級",
-     "u": "https://news.wearn.com/c2171814.html",
+     "t": "「反 AI 交易」火熱上演 印度股市鹹魚翻生",
+     "u": "https://news.wearn.com/c2173056.html",
      "s": "聚財網"
     }
    ],
-   "cat": "stock",
-   "label": "星宇航空",
-   "q": "星宇航空"
+   "cat": "",
+   "label": "股市",
+   "q": "股市"
   },
   {
    "kw": "2027",
@@ -292,30 +240,30 @@
    "q": "台股"
   },
   {
-   "kw": "美国",
-   "traffic": "1000+",
-   "start": "2026-12-21T22:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSUCYfBUXCfoLB_TYLk0N_lw1mSGqZ1M094PuGYvJn-J-lm99Y0BKjnl-g_g0",
+   "kw": "etf 不配 息",
+   "traffic": "500+",
+   "start": "2026-12-22T21:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrcIqx6v-yTwfys5k11Z4xIn_sbiNM9gsRlmTXA-KcuUz0xffKhAVd7m9siIc",
    "news": [
     {
-     "t": "台股唯一下殺跳水股！「這大廠」1原因被列美出口管制名單…公司說法曝光 開盤亮跌停",
-     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%94%AF-%E4%B8%8B%E6%AE%BA%E8%B7%B3%E6%B0%B4%E8%82%A1-%E9%80%99%E5%A4%A7%E5%BB%A0-1%E5%8E%9F%E5%9B%A0%E8%A2%AB%E5%88%97%E7%BE%8E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%8D%E5%96%AE-%E5%85%AC%E5%8F%B8%E8%AA%AA%E6%B3%95%E6%9B%9D%E5%85%89-011700386.html",
-     "s": "Yahoo股市"
+     "t": "「買下全台股」ETF要來了！ 最快明年Q1掛牌 專家揭2大隱憂",
+     "u": "https://fnc.ebc.net.tw/fncnews/stock/224866",
+     "s": "東森電視"
     },
     {
-     "t": "遭美列入實體清單　台灣天虎國際物流聲明：與美超微事件無涉",
-     "u": "https://finance.ettoday.net/news/3292645",
-     "s": "ETtoday財經雲"
+     "t": "0050最強對手？台版VTI最快「這時」上市",
+     "u": "https://www.mirrormedia.mg/external/setn_1957197",
+     "s": "鏡週刊Mirror Media"
     },
     {
-     "t": "焦點股》智邦：美黑名單烏龍？急殺後拉回平盤",
-     "u": "https://stock.ltn.com.tw/article/rcv8q26qwcce",
-     "s": "自由時報"
+     "t": "「全台股ETF」明年登場！不配息、台積電占比逾4成 專家點名2類投資人超有感 | 張庭維 | 新聞",
+     "u": "https://www.storm.mg/article/11193469",
+     "s": "風傳媒"
     }
    ],
    "cat": "",
-   "label": "美国",
-   "q": "美国"
+   "label": "etf 不配息",
+   "q": "etf 不配息"
   },
   {
    "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
@@ -416,6 +364,165 @@
    "cat": "",
    "label": "彩票",
    "q": "彩票"
+  },
+  {
+   "kw": "x",
+   "traffic": "200+",
+   "start": "2026-12-23T03:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaakwIfD1bEiJIOsnJ3GURivPtJh1jRcSz7TN0fqHym8_mT-9Pa2thnTEo900",
+   "news": [
+    {
+     "t": "X Factor winner rushed to hospital after fall during Mamma Mia! show",
+     "u": "https://www.the-independent.com/arts-entertainment/tv/news/sam-bailey-x-factor-injury-mamma-mia-b3107174.html",
+     "s": "The Independent"
+    },
+    {
+     "t": "X Factor star Sam Bailey in hospital dash after suffering nasty on-stage injury",
+     "u": "https://www.thesun.co.uk/tvandshowbiz/41477318/x-factor-sam-bailey-hospital-nasty-on-stage-injury/",
+     "s": "The Sun"
+    },
+    {
+     "t": "X Factor winner rushed to hospital after falling down stairs during live show",
+     "u": "https://www.dailystar.co.uk/showbiz/x-factor-winner-rushed-hospital-38003325",
+     "s": "Daily Star"
+    }
+   ],
+   "cat": "",
+   "label": "x",
+   "q": "x"
+  },
+  {
+   "kw": "coach",
+   "traffic": "200+",
+   "start": "2026-12-23T00:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeCPZgLxUIWL-LukHZxXHebFSsQ_g_ilINwzb0Agv6co7RnTZETRvBKJZNm04",
+   "news": [
+    {
+     "t": "Jerry Jones on George Pickens' situation, Brian Schottenheimer's future, more",
+     "u": "https://www.dallascowboys.com/news/jerry-jones-on-george-pickens-situation-brian-schottenheimer-s-future-more",
+     "s": "Dallas Cowboys | Official Site of the Dallas Cowboys"
+    },
+    {
+     "t": "Cowboys' Jerry Jones sounds like someone who is ready to make a coaching change after playoff elimination",
+     "u": "https://www.foxnews.com/outkick-sports/cowboys-jerry-jones-sounds-like-someone-ready-make-coaching-change-after-playoff-elimination",
+     "s": "Fox News"
+    },
+    {
+     "t": "Jerry Jones: Knew we were taking risk with Brian Schottenheimer, didn't anticipate change after two years",
+     "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-knew-we-were-taking-risk-with-brian-schottenheimer-didnt-anticipate-change-after-two-years",
+     "s": "NBC Sports"
+    }
+   ],
+   "cat": "",
+   "label": "coach",
+   "q": "coach"
+  },
+  {
+   "kw": "秦慧珠",
+   "traffic": "200+",
+   "start": "2026-12-22T23:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvlnkk3U9ymrp9GgxyaW3IhnSmQwO1PRZygNWjJnD3INmUkPRozfkMxpzSOMw",
+   "news": [
+    {
+     "t": "開箱蔣萬安備詢台！秦慧珠揭台上螢幕功能 網：有答案還問A答B？",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5680606",
+     "s": "自由時報"
+    },
+    {
+     "t": "「市長就是看這塊螢幕上的答案」！秦慧珠卸任前開箱議場，揭開蔣萬安備詢台的小秘密",
+     "u": "https://www.fountmedia.io/article/457083",
+     "s": "放言Fount Media"
+    },
+    {
+     "t": "告別陪伴25年的台北市議會秦慧珠揭市長備詢台小秘密- 政治",
+     "u": "https://news.cts.com.tw/cts/politics/202612/202612223114629.html",
+     "s": "華視新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "秦慧珠",
+   "q": "秦慧珠"
+  },
+  {
+   "kw": "台北馬拉松完賽麵包當天到期引發張景森質疑與體育局回應的最新消息",
+   "traffic": "200+",
+   "start": "2026-12-22T22:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "台北馬拉松完賽禮發「即期麵包」？ 體育局：發放時還在期限內",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YdTNYS3c3Ull1V1RGd1hLN3MxdE81ODlDWGxGVmg1NUUxZ0hwQ0RsT2hFc281dUdSZDJ5blpxT0ZHbFVRbjVjeTljWVVNTEMxREVNNlR2cDFtTkk?oc=5",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "張景森吃「台北馬拉松」完賽禮麵包後腹瀉北市體育局：並非即期品| 醫藥健康",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqYU4xbl9nWVlYV3FFbW11alVwVzBpLW1hU2lLVUtiVkIxZ29LSmdLRUhOUUVQZ21tbHhNTlBlVkxJOXRPVW5YMmNXdklqaWxZNnNjdXZOWWJWcDgt?oc=5",
+     "s": "太報 TaiSounds"
+    },
+    {
+     "t": "台北馬拉松／張景森質疑完賽禮吳寶春麵包效期是賽事當天！體育局：發放時仍在期限內！",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TNHRqVDMwSDY5MXdudVdoLUVTWTRMUzlCX0RHaFM4LW84VzhINnRaU1RObE5rdGZZdjZQcE9rQlJmYVVuT2pOWHk4Ymo?oc=5",
+     "s": "JUKSY 街星"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "台北馬拉松完賽禮發「即期麵包」？ 體育局：發放時還在期限內",
+   "q": "台北馬拉松完賽禮發「即期麵包」？ 體育局：發放時還在期限內",
+   "nt": "2026-12-23T03:25+08:00"
+  },
+  {
+   "kw": "施柏宇",
+   "traffic": "200+",
+   "start": "2026-12-22T22:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPWUF8gXclSxqAzmQTuYpHRG-R65GL-3TaaVZnWpcQupbqMnjfpDmzEbjC3hA",
+   "news": [
+    {
+     "t": "全台擁30間圍棋教室！黑嘉嘉鬆口真實年終 超狂業績曝光",
+     "u": "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%93%8130%E9%96%93%E5%9C%8D%E6%A3%8B%E6%95%99%E5%AE%A4-%E9%BB%91%E5%98%89%E5%98%89%E9%AC%86%E5%8F%A3%E7%9C%9F%E5%AF%A6%E5%B9%B4%E7%B5%82-%E8%B6%85%E7%8B%82%E6%A5%AD%E7%B8%BE%E6%9B%9D%E5%85%89-093200750.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "李沐被爆與施柏宇有過短命戀 苦嘆「現在沒人追」駕照考3次才過",
+     "u": "https://stars.udn.com/star/story/10091/9955906",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "李沐汽車駕照考3次才過！「還沒上路先遇詐騙」狂滑車禍影片嚇縮",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5680839",
+     "s": "自由娛樂"
+    }
+   ],
+   "cat": "",
+   "label": "施柏宇",
+   "q": "施柏宇"
+  },
+  {
+   "kw": "台塑企業",
+   "traffic": "200+",
+   "start": "2026-12-22T22:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "台塑四寶2026年賺很大！年終坐「4望7」　擺脫連3年保底窘境",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TnNtV0xqWkxJdXZ5YmY2d0o5ZUpiVExPRDVsaExlRXlwZ0NmeWFEa3UxTklWUUxtdXQwcU14QWZNT3hDSVFYclQxVm9VTF9mR0HSAVBBVV95cUxONlFBRElfOENzSDVRaXRJUUtFUlQ5dFBXTlBUY2JIUnA3dEx1c1RMSi1Lalk2TjE3NTU4R2VCWlQ1MnVfVnFCSUN0dHBmaUJaNQ?oc=5",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "台塑年終獎金保底三個月 工會喊上調至四個月",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVlJMZ3VsWm5jeDhaNUp6Yld2UjRfQ0ZlM2hzeXhvTUpGQkJvZ0h2T0o0NFBzVjVMYmJPU3hhamktQlRhRm9mWTMybkdQZ21HVE13WGtCWTBrUdIBX0FVX3lxTE9JQXJsN3Q5anBKaGFnRG8zTHc1VmdUTDBjNDBxaC04NzFXZWROLXdFZExzSmlOcGNlenBNYU9sSy03Y2ZaUWJpU2NvTHpUNmJZM0VINThoZldhYjlGRElZ?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "女童用「爸爸在天國」安慰母親 台塑再捐250萬助失親兒",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSXI5c2c3NFVQTDdSNnJDem16eEd3V0tmVERqM1FNQVlxUkFVM200ZFlWZTAzamFXYWp1enBWVDlnbnVIcnk1V1IzRlFlMG8wVDNmYXdXQWhmT25YSzJGXzNPZ3PSAWpBVV95cUxQcEFpWHYyVW5yQkR1TzRkaGZKdGtSdTd3VXZPbzV4RFpYaEY5TEdSYjJaV1lnY1o5X21KOHR1dVVCQUtZZUlOenF6X3hkNlZNNEZXeklkbWMwZFVpd3VzdkNqeHZIaVk1OTFB?oc=5",
+     "s": "自由時報"
+    }
+   ],
+   "cat": "",
+   "label": "台塑企業",
+   "q": "台塑企業",
+   "nt": "2026-12-23T03:25+08:00"
   },
   {
    "kw": "陳水扁",
@@ -654,138 +761,51 @@
    "q": "เชลซี พบ แอสตันวิลลา"
   },
   {
-   "kw": "anthropic 股價",
-   "traffic": "200+",
-   "start": "2026-12-21T23:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEb4a_WNeCEhvej-Uf2h5Xxtp5ESdhQsSIPN54A4C1K21iyDspbMtQ0VpqcMY",
-   "news": [
-    {
-     "t": "AI重心跨向能源！Anthropic入列納指 專家揭4大核心供應鏈被帶飛",
-     "u": "https://news.cnyes.com/news/id/6700809",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "Anthropic納入那指100成分股 首日交易股價面臨考驗",
-     "u": "https://www.rti.org.tw/news?uid=3&pid=1058863",
-     "s": "Rti 中央廣播電臺"
-    },
-    {
-     "t": "被動買盤助攻 Anthropic市值飆破2兆美元 - 頭條新聞 - 新聞",
-     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1d1ffd11-9ef1-4d05-902b-46a8b1b590b9",
-     "s": "MoneyDJ"
-    }
-   ],
-   "cat": "",
-   "label": "anthropic 股價",
-   "q": "anthropic 股價"
-  },
-  {
-   "kw": "ant stock",
-   "traffic": "200+",
-   "start": "2026-12-21T23:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUrbYQsmUM4xkjzv7sDvcu2kvh9zBfVSQIQirRbP1vzDeHiYt8TznxQlbPOgQ",
-   "news": [
-    {
-     "t": "Market outlook for the week of 21st - 25th December",
-     "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/",
-     "s": "investingLive"
-    },
-    {
-     "t": "U.S. Inflation and Anthropic's Debut on the Nasdaq 100: What Investors Can Expect This Week",
-     "u": "https://en.oninvest.com/article/u-s-inflation-and-anthropic-s-debut-on-the-nasdaq-100-what-investors-can-expect-this-week",
-     "s": "Oninvest"
-    },
-    {
-     "t": "PCE Dec 23 and Q3 GDP, US Stocks in a Holiday Week",
-     "u": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
-     "s": "Gotrade"
-    }
-   ],
-   "cat": "",
-   "label": "ant stock",
-   "q": "ant stock"
-  },
-  {
-   "kw": "ant",
-   "traffic": "200+",
-   "start": "2026-12-21T23:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLTIAvUMp6aC-2kvycI4nvfHeThidh5j21_HnnCcFxBsjA_YuzpPfJMzH1Vos",
-   "news": [
-    {
-     "t": "Exclusive: Desert Ant Labs raises $23 million seed round to build powerful on-device AI",
-     "u": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
-     "s": "Fortune"
-    },
-    {
-     "t": "Desert Ant Labs raises €21 million to bring more AI work onto phones and laptops",
-     "u": "https://superpowerdaily.com/posts/desert-ant-labs-raises-21-million-to-bring-more-ai-work-onto-phones-and-laptops",
-     "s": "Superpower Daily"
-    },
-    {
-     "t": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
-     "u": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
-     "s": "EU-Startups"
-    }
-   ],
-   "cat": "",
-   "label": "ant",
-   "q": "ant"
-  },
-  {
-   "kw": "警察",
-   "traffic": "200+",
-   "start": "2026-12-21T22:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDpEyUBxZ_yGrG1qO-njDXhY24tOHU_b8YUPVDiOdEHDWafngBH6dOr0ju8gA",
-   "news": [
-    {
-     "t": "一句「吃飯了嗎？」暖哭警察！85歲阿嬤錯過末班車 拖傷腿走400公尺求助",
-     "u": "https://tw.news.yahoo.com/%E5%8F%A5-%E5%90%83%E9%A3%AF%E4%BA%86%E5%97%8E-%E6%9A%96%E5%93%AD%E8%AD%A6%E5%AF%9F-85%E6%AD%B2%E9%98%BF%E5%AC%A4%E9%8C%AF%E9%81%8E%E6%9C%AB%E7%8F%AD%E8%BB%8A-%E6%8B%96%E5%82%B7%E8%85%BF%E8%B5%B0400%E5%85%AC%E5%B0%BA%E6%B1%82%E5%8A%A9-064927629.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "85歲老婦腿傷看診錯過末班公車 走400公尺到梧棲分駐所求助",
-     "u": "https://n.yam.com/Article/20261221297903",
-     "s": "蕃新聞"
-    },
-    {
-     "t": "台中清水8旬老婦就醫錯過末班車！步行400公尺求助警 反問「吃飯了嗎」暖哭員警",
-     "u": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E6%B8%85%E6%B0%B48%E6%97%AC%E8%80%81%E5%A9%A6%E5%B0%B1%E9%86%AB%E9%8C%AF%E9%81%8E%E6%9C%AB%E7%8F%AD%E8%BB%8A-%E6%AD%A5%E8%A1%8C400%E5%85%AC%E5%B0%BA%E6%B1%82%E5%8A%A9%E8%AD%A6-%E5%8F%8D%E5%95%8F-3275150",
-     "s": "LIFE 生活網"
-    }
-   ],
-   "cat": "",
-   "label": "警察",
-   "q": "警察"
-  },
-  {
-   "kw": "無罪",
-   "traffic": "200+",
-   "start": "2026-12-21T22:00+08:00",
+   "kw": "配音遊戲",
+   "traffic": "100+",
+   "start": "2026-12-23T00:10+08:00",
    "pic": "",
    "news": [
     {
-     "t": "捲貪瀆案無罪確定求償162萬　警官嘆：法院還能補償我什麼？",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LWVduT1lqUnBNcTJacGI0UlVGV1JRVnpnX2JLT3h5RUZCWmlXdUQwRUZPaXMtUFZkekR5RzJ6UWpYSXV5Tl84WmtTOWVFMXBTZTdLRmE0czZiVHg4Q3fSAUtBVV95cUxNb3ZyeFE5WWJWdWc4U04xenlGcExMRTFhTHZzM2xYUVJINnNCVEVMOEJEVXFPa280Q3kxVWRWTzRIQXA4ZGZWLU94QUE?oc=5",
-     "s": "ETtoday新聞雲"
+     "t": "Steam配音遊戲《Dub Night Live》爆紅連T1也在玩 怎麼玩、哪裡買都整理好了",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczlYUTgyNktTOTM1Um1jelNVakFHOU0zLTYxUWY0VTlXOTBrLS1pVzlTZUpGSWFhZzN4czdaaG9Ga1EzRGxGVThER1JmWEJvWFpCZmlrRmRvRmF4YWdaRWdTYUZJT25MV3Q3OHVzSVRPLVdvLV9jbnVfbEhCdW5lZm5lenAwOFdGNkRneDNR?oc=5",
+     "s": "4Gamers"
     },
     {
-     "t": "被控收賄羈押324天　前北市警所長無罪確定請求補償162萬",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05c3hJd3FUNUh0VzUxOE56cnhqN2tXamlSa3MycWhkRUNfOHktMElicVdjc19Jamc0d3JwSVFIal9qQnVhZlNuMW9acjZtNV9YeWV0WmNqamRNT1JiQ1lBbFp5MEdlWl9C0gFuQVVfeXFMUHRUaWIzbFJVUjI2b1pYc2ZUMEdpLWZxZXVWVzFKZzJFYzhaQmFOb2VsbDdNVlZEZWQtZGl1Z21DdU9YdWVNNlZXdzU2NGpidmdNcHkzYmdyTkdRaldveDZpbndiTG84M2lpdGNHZHc?oc=5",
-     "s": "自由時報"
+     "t": "57 元就能跟朋友惡搞電影！Steam 壓倒性好評《Dub Night Live》最多 8 人爆笑配音，還能自己上傳迷因影片",
+     "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWW90RElydmRJa3c4SWhWRnZUenVsZC1BU1ppaFIzeHBTb1BFSV9rdU5LNnFDeE5yTXQ4TlBmTWR1VDJZcXJ4bDhHVFFza0lsYmQ4alVnRm9jSUtZXzdTWDRqWmZ3MjBHYVpNd1JUamVrYkRacFduOTFEWERta2FRRUdDZFpSZWd5ZGEyN2wxT2hwMnIxVktiVmVpYUlrdjByN3c3MnRocmJKcWhSbjhlWDE0NHBhSWpldnlvMzhoSXRncGJ1cmttS2oxQUZZem9zZ3JrWWVOaDZQNU9vZEdTMUd4LTUyV2R2NG1lTmdsdlBvZE40aUN2eEJVbWd6V3kyalN5Zk5QdVZxWTNMSkJGMTRkd250bXlnM2NqaFlONGw1R2M4Q2E40gGsAkFVX3lxTFBsdXNxTTl0Ql8tTUNjc3ZkUU9JX1U0M1Nzc3Q3cHVYc3VfMklSOV9Td1k3T0xIYTRFZ1dmTEFINTEtUzZkX3p5NWtvMWEyZGxLcFVVQ3dDWVNBLW92V1g2N1JQN1RjRUlSeHlXOXc4SFFqSmVocWdnQ04yanZDS1JoTC1GZF9jdGZvNXJ4cThVX1JHOXMtMHhHbnBxOWNIVlRUVEJxZVlvZGdvRWowRjB5TFZHX2RVUWg2LUliNXMtQTlRcm5KRTVyVHZ6bHE1VEFSNGxhanVqd1ZWbkFiNkY2aTJLSENJbGEtN0dFUnZuZDltaFUwMVdqVDN6dWprYmRlRUtEVmpSak56Ml9Ca0pMdElxQjJnQ1JKUXZHVC1nbC1BRmRHNFVsempQeA?oc=5",
+     "s": "COOL-STYLE 潮流生活網"
     },
     {
-     "t": "警界生涯毀了！前所長包庇酒店案判無罪 羈押快一年求償162萬",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WX3pzbEt1V2hNblQ0X1ZfdHhSWjVHTVJTVV9hVi1nWXJxNHEtVEl2eXoyMXl0cFg4d3hVc0ktLW1Yb1VPY1J0WWt3S0Y2RmM?oc=5",
-     "s": "TVBS新聞"
+     "t": "五個死歌開大！T1玩配音遊戲合唱IVE〈I AM〉網笑：絕對不會被版權炮",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WQzdNdGIxM0Y3b0dadlhhQmJKSzcwTklEVnVWd001aXcwbHNlbjNLYTlnZHpUcDJZN01rTzUxVG8wcGRfVHBlVFhkLXo5c2RmaW1pYVc3MDFvZ9IBX0FVX3lxTFB3bUdveXZjb2NOeThlQnF2cERvU0pHNEpicHplZ0pVXzFQV2dJbEwwWkJWdlp6WHBUVHYwOENVSmZ5U014VHQ4cFZvaERUN195d1FPQ1FJS0VWQkxWVGFR?oc=5",
+     "s": "udn遊戲角落"
     }
    ],
    "cat": "",
-   "label": "無罪",
-   "q": "無罪",
-   "nt": "2026-12-21T23:43+08:00"
+   "label": "配音遊戲",
+   "q": "配音遊戲",
+   "nt": "2026-12-23T03:25+08:00"
   }
  ],
  "history": {
+  "2026-12-23": [
+   {
+    "kw": "x",
+    "label": "x",
+    "traffic": "200+"
+   },
+   {
+    "kw": "coach",
+    "label": "coach",
+    "traffic": "200+"
+   },
+   {
+    "kw": "配音遊戲",
+    "label": "配音遊戲",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-22": [
    {
     "kw": "標普500指數",
@@ -828,6 +848,11 @@
     "traffic": "1000+"
    },
    {
+    "kw": "股市",
+    "label": "股市",
+    "traffic": "1000+"
+   },
+   {
     "kw": "光 通訊",
     "label": "光通訊",
     "traffic": "500+"
@@ -845,6 +870,11 @@
    {
     "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
     "label": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
+    "traffic": "500+"
+   },
+   {
+    "kw": "etf 不配 息",
+    "label": "etf 不配息",
     "traffic": "500+"
    },
    {
@@ -875,16 +905,6 @@
    {
     "kw": "諾曼·鮑威爾",
     "label": "諾曼·鮑威爾",
-    "traffic": "200+"
-   },
-   {
-    "kw": "股市爆料同學會",
-    "label": "股市爆料同學會",
-    "traffic": "200+"
-   },
-   {
-    "kw": "陳水扁",
-    "label": "陳水扁",
     "traffic": "200+"
    }
   ],
@@ -1397,141 +1417,39 @@
     "traffic": "200+",
     "label": "新光人壽"
    }
-  ],
-  "2026-12-16": [
-   {
-    "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
-    "traffic": "5000+",
-    "label": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期"
-   },
-   {
-    "kw": "寬宏",
-    "traffic": "2000+",
-    "label": "寬宏"
-   },
-   {
-    "kw": "新聞",
-    "traffic": "2000+",
-    "label": "新聞"
-   },
-   {
-    "kw": "寬宏售票",
-    "traffic": "1000+",
-    "label": "寬宏售票"
-   },
-   {
-    "kw": "圖博人",
-    "traffic": "1000+",
-    "label": "圖博人"
-   },
-   {
-    "kw": "告訴我12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎的最新消息。",
-    "traffic": "1000+",
-    "label": "12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎"
-   },
-   {
-    "kw": "車侑城",
-    "traffic": "1000+",
-    "label": "車侑城"
-   },
-   {
-    "kw": "英聯盃",
-    "traffic": "1000+",
-    "label": "英聯盃"
-   },
-   {
-    "kw": "巴黎聖日耳曼 對 馬摩洛迪落日",
-    "traffic": "500+",
-    "label": "巴黎聖日耳曼 vs 馬摩洛迪落日"
-   },
-   {
-    "kw": "美光財報",
-    "traffic": "500+",
-    "label": "美光財報"
-   },
-   {
-    "kw": "7-11",
-    "traffic": "200+",
-    "label": "7-11"
-   },
-   {
-    "kw": "曼城 對 巴拉福特",
-    "traffic": "200+",
-    "label": "曼城 vs 巴拉福特"
-   },
-   {
-    "kw": "交通",
-    "traffic": "200+",
-    "label": "交通"
-   },
-   {
-    "kw": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學的最新消息。",
-    "traffic": "200+",
-    "label": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學"
-   },
-   {
-    "kw": "tomorrowland",
-    "traffic": "200+",
-    "label": "tomorrowland"
-   },
-   {
-    "kw": "persija jakarta vs madura united",
-    "traffic": "200+",
-    "label": "persija jakarta vs madura united"
-   },
-   {
-    "kw": "今周刊",
-    "traffic": "200+",
-    "label": "今周刊"
-   },
-   {
-    "kw": "real zaragoza vs barcelona",
-    "traffic": "100+",
-    "label": "real zaragoza vs barcelona"
-   },
-   {
-    "kw": "皇家薩拉戈薩 對 巴塞隆納",
-    "traffic": "100+",
-    "label": "皇家薩拉戈薩 vs 巴塞隆納"
-   },
-   {
-    "kw": "ai",
-    "traffic": "100+",
-    "label": "ai"
-   }
   ]
  },
  "daily": {
   "2026-12-24": [
    [
-    "金價",
-    "2000+",
-    "股市爆料同學會",
-    "200+"
-   ],
-   [
-    "智邦",
-    "1000+",
-    "台光電",
-    "200+"
-   ],
-   [
-    "揮汗有禮抽獎",
-    "1000+",
-    "今周刊",
-    "200+"
-   ],
-   [
-    "大成鋼 2027",
-    "1000+",
-    "諾曼·鮑威爾",
-    "200+"
-   ],
-   [
     "台股",
     "1000+",
-    "快艇 vs 金塊",
+    "配音遊戲",
+    "100+"
+   ],
+   [
+    "台光電",
+    "200+",
+    "智邦",
+    "1000+"
+   ],
+   [
+    "美國",
+    "2000+",
+    "彩票",
     "500+"
+   ],
+   [
+    "etf 不配息",
+    "500+",
+    "金價",
+    "2000+"
+   ],
+   [
+    "股市",
+    "1000+",
+    "標普500指數",
+    "2000+"
    ]
   ],
   "2026-12-23": [
