@@ -82,6 +82,8 @@ def record(days, items, now):
             new["traffic"] = max(old, new, key=volume)["traffic"]
             new["start"] = min(old["start"], new["start"])
             new["news"] = old["news"] or new["news"]
+            if old["cat"] == "stock" and not new["cat"]:   # 這次股票名單沒抓到，別把「萬潤 6187」退回「6187」
+                new["label"], new["cat"] = old["label"], old["cat"]
             if new == old:
                 continue
             old.clear()
