@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 10:16",
- "updated_iso": "2026-12-23T10:16+08:00",
+ "updated": "2026-12-23 15:07",
+ "updated_iso": "2026-12-23T15:07+08:00",
  "items": [
   {
    "kw": "丹佛金塊",
@@ -129,90 +129,87 @@
      "s": "Focus Taiwan"
     }
    ],
-   "cat": "stock",
-   "label": "大成鋼 2027",
+   "cat": "",
+   "label": "2027",
    "q": "2027"
   },
   {
-   "kw": "智邦",
-   "traffic": "1000+",
-   "start": "2026-12-22T11:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6cqtnk7xB0WaFVPk9osJnl1ZLSSZ_9YCpoAdn4wGG6yDRXXP0WGmIAeW5Eqw",
+   "kw": "章家瑄",
+   "traffic": "500+",
+   "start": "2026-12-23T14:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI6sSLkJC3gHWbPzzUh-M5--DIcTas2-4hDf2HEqDgT-_KOl1HIHS9nyyXLvM",
    "news": [
     {
-     "t": "智邦遭美方列管仍未撤銷！今再吞跌停摔破1500元 每張已蒸發逾34萬元",
-     "u": "https://tw.stock.yahoo.com/news/%E6%99%BA%E9%82%A6%E9%81%AD%E7%BE%8E%E6%96%B9%E5%88%97%E7%AE%A1%E4%BB%8D%E6%9C%AA%E6%92%A4%E9%8A%B7%EF%BC%81%E4%BB%8A%E5%86%8D%E5%90%9E%E8%B7%8C%E5%81%9C%E6%91%94%E7%A0%B41500%E5%85%83-%E6%AF%8F%E5%BC%B5%E5%B7%B2%E8%92%B8%E7%99%BC%E9%80%BE34%E8%90%AC%E5%85%83-014459759.html",
+     "t": "「極道千金」章家瑄50歲製片老公猝逝！ 悲痛嘆：睡夢中已無呼吸",
+     "u": "https://tw.news.yahoo.com/%E6%A5%B5%E9%81%93%E5%8D%83%E9%87%91-%E7%AB%A0%E5%AE%B6%E7%91%8450%E6%AD%B2%E8%A3%BD%E7%89%87%E8%80%81%E5%85%AC%E7%8C%9D%E9%80%9D-%E6%82%B2%E7%97%9B%E5%98%86-%E7%9D%A1%E5%A4%A2%E4%B8%AD%E5%B7%B2%E7%84%A1%E5%91%BC%E5%90%B8-062232939.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "「極道千金」製片尪驚傳猝逝　享年50歲！死因震撼曝光",
+     "u": "https://star.setn.com/news/1960396",
+     "s": "娛樂星聞"
+    },
+    {
+     "t": "「極道千金」章家瑄老公施柏全猝死 年僅50歲",
+     "u": "https://news.tvbs.com.tw/entertainment/drama/4069434",
+     "s": "TVBS新聞"
+    }
+   ],
+   "cat": "",
+   "label": "章家瑄",
+   "q": "章家瑄"
+  },
+  {
+   "kw": "0056 配 息",
+   "traffic": "500+",
+   "start": "2026-12-23T14:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoukC-NRi_yPjK11V7oJN-RavCqTapsy7ho86EiiZ5ffaZ1Go1-VSzonP1CAQ",
+   "news": [
+    {
+     "t": "0056明年第一季配多少？專家預測「這數字」：已經很滿意了",
+     "u": "https://tw.stock.yahoo.com/news/0056%E6%98%8E%E5%B9%B4%E7%AC%AC-%E5%AD%A3%E9%85%8D%E5%A4%9A%E5%B0%91-%E5%B0%88%E5%AE%B6%E9%A0%90%E6%B8%AC-%E9%80%99%E6%95%B8%E5%AD%97-%E5%B7%B2%E7%B6%93%E5%BE%88%E6%BB%BF%E6%84%8F%E4%BA%86-050500442.html",
      "s": "Yahoo股市"
     },
     {
-     "t": "智邦連2天觸跌停！美晶片管制利空未解　中環砸3億抄底現套",
-     "u": "https://finance.ettoday.net/news/3293308",
+     "t": "元大高股息 - 價格 - ETF",
+     "u": "https://m.moneydj.com/etf/0056.TW/price",
+     "s": "MoneyDJ"
+    },
+    {
+     "t": "0056配息恐縮水，2027第一季剩1元？除息日、發放日一次看",
+     "u": "https://www.bnext.com.tw/article/93597/0056-dividend-q1-2027",
+     "s": "數位時代"
+    }
+   ],
+   "cat": "",
+   "label": "0056 配息",
+   "q": "0056 配息"
+  },
+  {
+   "kw": "基金",
+   "traffic": "500+",
+   "start": "2026-12-23T14:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVrVs2iUqNXRe_nSmtR6fdHXhH5z4McgP7uoXY2-mlPbwTS4WqDXdcowandNE",
+   "news": [
+    {
+     "t": "國安基金翻倍過關 陳冲重砲轟：不該擴編反該裁撤 主權基金是「石器時代產物」",
+     "u": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E7%BF%BB%E5%80%8D%E9%81%8E%E9%97%9C-%E9%99%B3%E5%86%B2%E9%87%8D%E7%A0%B2%E8%BD%9F%EF%BC%9A%E4%B8%8D%E8%A9%B2%E6%93%B4%E7%B7%A8%E5%8F%8D%E8%A9%B2%E8%A3%81%E6%92%A4-%E4%B8%BB%E6%AC%8A%E5%9F%BA%E9%87%91%E6%98%AF%E3%80%8C%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3%E7%94%A2%E7%89%A9%E3%80%8D-061006450.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "國安基金擬增至實質1兆元 朝野有共識剔除四大基金",
+     "u": "https://news.pts.org.tw/article/841236",
+     "s": "公視新聞"
+    },
+    {
+     "t": "立院初審通過！ 國安基金護盤銀彈擬增至1兆元",
+     "u": "https://finance.ettoday.net/news/3293534",
      "s": "ETtoday財經雲"
-    },
-    {
-     "t": "從美國商務部長的國會證詞，說明台灣應做好出口管制的迫切性",
-     "u": "https://finance.technews.tw/2026/12/22/us-commerce-secretary-testimony-taiwan-export-controls-urgency/",
-     "s": "TechNews 科技新報"
-    }
-   ],
-   "cat": "stock",
-   "label": "智邦",
-   "q": "智邦"
-  },
-  {
-   "kw": "告訴我nike終止與杜蘭特終身合約的原因,以及詹姆斯撤資協商的最新進展。",
-   "traffic": "1000+",
-   "start": "2026-12-22T10:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "Nike宣布與杜蘭特即刻解除終身合約 投資「FBL聯賽」違反規定 | NBA | 運動",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfcXhFMDY3ZDBEOGJHdlRRbEhCbGlKZF9vVUhSNGQxQ0prSTYtZFRyenYtRGJYcDl3Y19OUU0tVDUwZTliSTRVcnVhdzM?oc=5",
-     "s": "NOWnews今日新聞"
-    },
-    {
-     "t": "NBA／震撼彈！Nike正式切割KD杜蘭特因投資新興籃球聯賽遭解約| 運動",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10aHZxdEVmajJxd19NbUxrSnNha3dQRi1pUUZyRi1Oai1YWEtYNmw3b1dicG1mc1JBczRWZzQ1eEtyQzJlUkpZag?oc=5",
-     "s": "三立新聞"
-    },
-    {
-     "t": "投資敵對青少年聯賽！Nike宣布終止Kevin Durant終身合約",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVk9wblk2eUZoa0lJSy1LUGdJMl9mQXdyeTlybTV2MThZSDRwR2pfT3lkVjhBWEpJNko1N25OWjNWRnFEQXJWODVGaFYybE9vYTN4cVlSWW1kRkxEbjdxdQ?oc=5",
-     "s": "民視新聞網"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "Nike宣布與杜蘭特即刻解除終身合約 投資「FBL聯賽」違反規定 | NBA | 運動",
-   "q": "Nike宣布與杜蘭特即刻解除終身合約 投資「FBL聯賽」違反規定 | NBA | 運動",
-   "nt": "2026-12-22T11:58+08:00"
-  },
-  {
-   "kw": "揮汗有禮抽獎",
-   "traffic": "1000+",
-   "start": "2026-12-22T10:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "500元運動幣5萬份要抽了！「揮汗有禮」今11點開抽網見方式傻眼| 綜合 | 運動",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qZnp2Mk03ejkwUGs1cmFLWmZqTW9tZnRhWHpTNDNiNEdOM1dua2N5eWNEb290UHFwcUxPNjR5RGtoRG5WM0dhVTRJUS0wYXhL?oc=5",
-     "s": "udn"
-    },
-    {
-     "t": "揮汗有禮500元運動幣明11時開抽 5萬份抽身分證尾數 同步公布116年四季任務",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVFAwQjJ0RTNQRDV2SGNCbkYtSFVhSFpYdGwweWtVVWJjMXdzT0NkNUI1aEVUWU05bFVPQ2lPck1hamREVzJpOGhWZkt6SkE?oc=5",
-     "s": "天天上新聞"
-    },
-    {
-     "t": "5萬份500元運動幣明開抽！ 「麟洋配」合體 中獎通知與領取方式一次看",
-     "u": "https://news.google.com/rss/articles/CBMikgNBVV95cUxORy1wOTVWbllxeXBUMnZvcGJyUTNGMFNNTlBJVTRTZXphZ19QV1lFaUlVMTZmRnZ1UnFlQnp3NmxZLWg3OWtPWm5HaWQwUHducFV6NFFxU3hYY2V0SG14ZGc3Q2tYRWhQR3VzVTVZUTVnVXVWX0IxdWtKWXI1Q3E0S2NJbnE0ckxmbUhBRzlJTEQtRHJpck5tX0dYZFF2VUxGSUZGdHpuaTVJOENLUG9Ta2R2aWlyVkFXblctQlhDbFl6LWRXRV9ZOFhmTFp0d2VCYnc0TG1RNzBwQVhVcGdieXNGOWJjdkMySDR3SWdaTmF1RndiYkhHckxLT3A5aFpvSlRLMlBiWDFGZC13RTFwdkp4WENJYUxINGJlbFdIUjZiMjlnc1o5NUVOOTVrVXZBUEZicHg4OGtHTXNkeFl4Y2pSMWJDR01BVldDel84ZnpkV2ZsYndZRUNRWi0xWUQ1QV9EUHQxaVkwMEg5ZTdfaG1yR3NwVTJVanpRbzg4NnpwV0xEZmZWd3RjTEh1T0RYUlE?oc=5",
-     "s": "Yahoo股市"
-    }
-   ],
-   "cat": "",
-   "label": "揮汗有禮抽獎",
-   "q": "揮汗有禮抽獎",
-   "nt": "2026-12-22T11:58+08:00"
+   "label": "基金",
+   "q": "基金"
   },
   {
    "kw": "普發一萬",
@@ -372,30 +369,79 @@
    "q": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎"
   },
   {
-   "kw": "快艇 對 金塊",
-   "traffic": "500+",
-   "start": "2026-12-22T11:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj44Up3ujOisTByqKyoezBwQ4VwC0H9qgJT9En79egdjLJXmyIakPbh5JoJt8",
+   "kw": "6213",
+   "traffic": "200+",
+   "start": "2026-12-23T14:40+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "stock",
+   "label": "聯茂 6213",
+   "q": "6213",
+   "nt": "2026-12-23T15:07+08:00"
+  },
+  {
+   "kw": "3037",
+   "traffic": "200+",
+   "start": "2026-12-23T14:30+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "stock",
+   "label": "欣興 3037",
+   "q": "3037",
+   "nt": "2026-12-23T15:07+08:00"
+  },
+  {
+   "kw": "3026",
+   "traffic": "200+",
+   "start": "2026-12-23T14:20+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "stock",
+   "label": "禾伸堂 3026",
+   "q": "3026",
+   "nt": "2026-12-23T15:07+08:00"
+  },
+  {
+   "kw": "3443",
+   "traffic": "200+",
+   "start": "2026-12-23T14:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtlEMZm80xaejCGLFmGlMYrbnGPwecDBmp_BB4rorxropqDwri8avfWgoTb58",
    "news": [
     {
-     "t": "NBA／比打瘦瘦針還有用！八村壘自爆防守約柯奇竟狂瘦4.5公斤",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E6%AF%94%E6%89%93%E7%98%A6%E7%98%A6%E9%87%9D%E9%82%84%E6%9C%89%E7%94%A8-%E5%85%AB%E6%9D%91%E5%A3%98%E8%87%AA%E7%88%86%E9%98%B2%E5%AE%88%E7%B4%84%E6%9F%AF%E5%A5%87%E7%AB%9F%E7%8B%82%E7%98%A64-5%E5%85%AC%E6%96%A4-093822882.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "NBA》交易第一場就打金塊！ 快艇主帥講出對「AG」的期許",
-     "u": "https://sports.ltn.com.tw/news/breakingnews/5680043",
-     "s": "自由體育"
-    },
-    {
-     "t": "NBA／Aaron Gordon 接手快艇32號球衣，Blake Griffin 已知情！總裁親揭背後原因！",
-     "u": "https://www.juksy.com/article/159384",
-     "s": "JUKSY 街星"
+     "t": "3443 創意 - 依然判斷創意超跌- 股市爆料同學會",
+     "u": "https://www.cmoney.tw/forum/article/191574655",
+     "s": "CMoney"
     }
    ],
-   "cat": "sports",
-   "label": "快艇 vs 金塊",
-   "q": "快艇 vs 金塊"
+   "cat": "stock",
+   "label": "創意 3443",
+   "q": "3443"
+  },
+  {
+   "kw": "碰撞",
+   "traffic": "200+",
+   "start": "2026-12-23T14:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKMO2Pdqgj6lf2-4I0Wk9k6bQQOM462yvI__P-_3tq04U4NlMlnsoJmXN44Ys",
+   "news": [
+    {
+     "t": "男大生慘死！家屬淚吼現場員警「叫肇事者出來」：是他該下地獄",
+     "u": "https://www.ettoday.net/news/20261223/3293580.htm",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "三重警高速撞死21歲男大生！路口未減速確認狀況、恐吞「肇責與國賠」",
+     "u": "https://www.setn.com/news/1960222",
+     "s": "三立新聞"
+    },
+    {
+     "t": "警支援打架糾紛！鳴笛闖紅燈仍釀禍 21歲男大生打工後返家慘死路口",
+     "u": "https://news.tvbs.com.tw/local/4069365",
+     "s": "TVBS新聞"
+    }
+   ],
+   "cat": "",
+   "label": "碰撞",
+   "q": "碰撞"
   },
   {
    "kw": "clint eastwood",
@@ -687,111 +733,6 @@
    "label": "台北馬拉松完賽禮發「即期麵包」？ 體育局：發放時還在期限內",
    "q": "台北馬拉松完賽禮發「即期麵包」？ 體育局：發放時還在期限內",
    "nt": "2026-12-23T03:25+08:00"
-  },
-  {
-   "kw": "施柏宇",
-   "traffic": "200+",
-   "start": "2026-12-22T22:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPWUF8gXclSxqAzmQTuYpHRG-R65GL-3TaaVZnWpcQupbqMnjfpDmzEbjC3hA",
-   "news": [
-    {
-     "t": "全台擁30間圍棋教室！黑嘉嘉鬆口真實年終 超狂業績曝光",
-     "u": "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%93%8130%E9%96%93%E5%9C%8D%E6%A3%8B%E6%95%99%E5%AE%A4-%E9%BB%91%E5%98%89%E5%98%89%E9%AC%86%E5%8F%A3%E7%9C%9F%E5%AF%A6%E5%B9%B4%E7%B5%82-%E8%B6%85%E7%8B%82%E6%A5%AD%E7%B8%BE%E6%9B%9D%E5%85%89-093200750.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "李沐被爆與施柏宇有過短命戀 苦嘆「現在沒人追」駕照考3次才過",
-     "u": "https://stars.udn.com/star/story/10091/9955906",
-     "s": "噓！星聞"
-    },
-    {
-     "t": "李沐汽車駕照考3次才過！「還沒上路先遇詐騙」狂滑車禍影片嚇縮",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5680839",
-     "s": "自由娛樂"
-    }
-   ],
-   "cat": "",
-   "label": "施柏宇",
-   "q": "施柏宇"
-  },
-  {
-   "kw": "台塑企業",
-   "traffic": "200+",
-   "start": "2026-12-22T22:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "台塑四寶2026年賺很大！年終坐「4望7」　擺脫連3年保底窘境",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TnNtV0xqWkxJdXZ5YmY2d0o5ZUpiVExPRDVsaExlRXlwZ0NmeWFEa3UxTklWUUxtdXQwcU14QWZNT3hDSVFYclQxVm9VTF9mR0HSAVBBVV95cUxONlFBRElfOENzSDVRaXRJUUtFUlQ5dFBXTlBUY2JIUnA3dEx1c1RMSi1Lalk2TjE3NTU4R2VCWlQ1MnVfVnFCSUN0dHBmaUJaNQ?oc=5",
-     "s": "ETtoday財經雲"
-    },
-    {
-     "t": "台塑年終獎金保底三個月 工會喊上調至四個月",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVlJMZ3VsWm5jeDhaNUp6Yld2UjRfQ0ZlM2hzeXhvTUpGQkJvZ0h2T0o0NFBzVjVMYmJPU3hhamktQlRhRm9mWTMybkdQZ21HVE13WGtCWTBrUdIBX0FVX3lxTE9JQXJsN3Q5anBKaGFnRG8zTHc1VmdUTDBjNDBxaC04NzFXZWROLXdFZExzSmlOcGNlenBNYU9sSy03Y2ZaUWJpU2NvTHpUNmJZM0VINThoZldhYjlGRElZ?oc=5",
-     "s": "經濟日報"
-    },
-    {
-     "t": "女童用「爸爸在天國」安慰母親 台塑再捐250萬助失親兒",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSXI5c2c3NFVQTDdSNnJDem16eEd3V0tmVERqM1FNQVlxUkFVM200ZFlWZTAzamFXYWp1enBWVDlnbnVIcnk1V1IzRlFlMG8wVDNmYXdXQWhmT25YSzJGXzNPZ3PSAWpBVV95cUxQcEFpWHYyVW5yQkR1TzRkaGZKdGtSdTd3VXZPbzV4RFpYaEY5TEdSYjJaV1lnY1o5X21KOHR1dVVCQUtZZUlOenF6X3hkNlZNNEZXeklkbWMwZFVpd3VzdkNqeHZIaVk1OTFB?oc=5",
-     "s": "自由時報"
-    }
-   ],
-   "cat": "",
-   "label": "台塑企業",
-   "q": "台塑企業",
-   "nt": "2026-12-23T03:25+08:00"
-  },
-  {
-   "kw": "陳水扁",
-   "traffic": "200+",
-   "start": "2026-12-22T18:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8TC87Yzhp6V6iepeJTMjwzyj5VPLFukd5u3G0LtrYZR2XhJZoF8l6Hv4L1iw",
-   "news": [
-    {
-     "t": "訪談錄新書發表游錫堃：台灣民主是大家共同打拚成果| 政治",
-     "u": "https://www.cna.com.tw/news/aipl/202612220124.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "陳水扁：「啊...扁錯了啦」的韓國瑜走了 我比較好講話",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5680305",
-     "s": "自由時報"
-    },
-    {
-     "t": "陳水扁爆料：蘇貞昌曾兩度要求撤換副閣揆蔡英文",
-     "u": "https://tw.news.yahoo.com/%E9%99%B3%E6%B0%B4%E6%89%81%E7%88%86%E6%96%99%EF%BC%9A%E8%98%87%E8%B2%9E%E6%98%8C%E6%9B%BE%E5%85%A9%E5%BA%A6%E8%A6%81%E6%B1%82%E6%92%A4%E6%8F%9B%E5%89%AF%E9%96%A3%E6%8F%86%E8%94%A1%E8%8B%B1%E6%96%87-060638618.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "陳水扁",
-   "q": "陳水扁"
-  },
-  {
-   "kw": "混血89",
-   "traffic": "200+",
-   "start": "2026-12-22T18:10+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBtN0h0oPutuCdKXnjWlx1obGk-La6wxhtWpc4FnI0Vrsni0QYCKVq3WmOz08",
-   "news": [
-    {
-     "t": "又爆棄保潛逃！網紅「混血89」踹人害昏迷 搬病母求交保「不會丟下她」竟出境",
-     "u": "https://tw.news.yahoo.com/%E5%8F%88%E7%88%86%E6%A3%84%E4%BF%9D%E6%BD%9B%E9%80%83-%E7%B6%B2%E7%B4%85-%E6%B7%B7%E8%A1%8089-%E8%B8%B9%E4%BA%BA%E5%AE%B3%E6%98%8F%E8%BF%B7-%E6%90%AC%E7%97%85%E6%AF%8D%E6%B1%82%E4%BA%A4%E4%BF%9D-041500838.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "又有人犯跑了！「混血89」踹人害昏迷曾保證：不會拋下媽媽⋯人早已出境",
-     "u": "https://www.setn.com/news/1959668",
-     "s": "三立新聞"
-    },
-    {
-     "t": "網紅踹昏人8萬交保！喊「照顧病母不逃亡」早潛逃出境",
-     "u": "https://news.ebc.net.tw/news/society/586934",
-     "s": "東森新聞"
-    }
-   ],
-   "cat": "",
-   "label": "混血89",
-   "q": "混血89"
   }
  ],
  "history": {
@@ -824,6 +765,21 @@
    {
     "kw": "中華資安",
     "label": "中華資安",
+    "traffic": "500+"
+   },
+   {
+    "kw": "章家瑄",
+    "label": "章家瑄",
+    "traffic": "500+"
+   },
+   {
+    "kw": "0056 配 息",
+    "label": "0056 配息",
+    "traffic": "500+"
+   },
+   {
+    "kw": "基金",
+    "label": "基金",
     "traffic": "500+"
    },
    {
@@ -872,19 +828,14 @@
     "traffic": "200+"
    },
    {
-    "kw": "配音遊戲",
-    "label": "配音遊戲",
-    "traffic": "100+"
+    "kw": "6213",
+    "label": "聯茂 6213",
+    "traffic": "200+"
    },
    {
-    "kw": "風田",
-    "label": "風田",
-    "traffic": "100+"
-   },
-   {
-    "kw": "terafab",
-    "label": "terafab",
-    "traffic": "100+"
+    "kw": "3037",
+    "label": "欣興 3037",
+    "traffic": "200+"
    }
   ],
   "2026-12-22": [
@@ -1503,33 +1454,33 @@
  "daily": {
   "2026-12-24": [
    [
-    "中國鋼鐵",
-    "200+",
-    "丹佛金塊",
-    "2000+"
-   ],
-   [
-    "泰山火災",
-    "200+",
     "中華資安",
-    "500+"
-   ],
-   [
-    "垃圾",
     "500+",
     "啟碁",
     "200+"
    ],
    [
-    "股份",
-    "200+",
-    "風田",
-    "100+"
+    "章家瑄",
+    "500+",
+    "泰山火災",
+    "200+"
    ],
    [
-    "配音遊戲",
-    "100+",
-    "雷霆 vs 活塞",
+    "0056 配息",
+    "500+",
+    "中國鋼鐵",
+    "200+"
+   ],
+   [
+    "普發一萬",
+    "500+",
+    "聯茂 6213",
+    "200+"
+   ],
+   [
+    "海峽兩岸關係協會",
+    "500+",
+    "鄭浩均",
     "200+"
    ]
   ],
