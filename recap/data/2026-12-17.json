@@ -1,0 +1,783 @@
+{
+ "items": [
+  {
+   "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
+   "label": "賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰",
+   "traffic": "5000+",
+   "start": "2026-12-17T15:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "賴清德演說被2少校訕笑打斷 府：重視紀律",
+     "u": "https://tw.news.yahoo.com/%E8%B3%B4%E6%B8%85%E5%BE%B7%E6%BC%94%E8%AA%AA%E8%A2%AB2%E5%B0%91%E6%A0%A1%E8%A8%95%E7%AC%91%E6%89%93%E6%96%B7-%E5%BA%9C-%E9%87%8D%E8%A6%96%E7%B4%80%E5%BE%8B-065903939.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "賴總統國防大學演說…2學員台下訕笑遭點名訓斥府：高度重視軍紀| 軍事 | 要聞",
+     "u": "https://udn.com/news/story/10930/9946265",
+     "s": "UDN"
+    },
+    {
+     "t": "國防大學2學員嘻笑遭賴總統指正府：期勉國軍幹部以身作則| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612170185.aspx",
+     "s": "中央社 CNA"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
+   "label": "這週末入冬首波冷氣團的最新天氣預報與各地低溫",
+   "traffic": "2000+",
+   "start": "2026-12-17T02:00+08:00",
+   "cat": "",
+   "news": [],
+   "ask": 1
+  },
+  {
+   "kw": "茲卡病毒",
+   "label": "茲卡病毒",
+   "traffic": "2000+",
+   "start": "2026-12-17T14:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "史上首例！台中出現「本土茲卡病毒」 咬人狗坑步道列風險區",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B2%E4%B8%8A%E9%A6%96%E4%BE%8B-%E5%8F%B0%E4%B8%AD%E5%87%BA%E7%8F%BE-%E6%9C%AC%E5%9C%9F%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92-%E5%92%AC%E4%BA%BA%E7%8B%97%E5%9D%91%E6%AD%A5%E9%81%93%E5%88%97%E9%A2%A8%E9%9A%AA%E5%8D%80-062210712.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "國內出現首例本土茲卡病毒感染確定病例 三度就醫確認 住院治療中",
+     "u": "https://health.ltn.com.tw/article/breakingnews/5675688",
+     "s": "自由健康網"
+    },
+    {
+     "t": "台灣史上首例本土茲卡 疾管署：8成感染無症狀、孕婦染疫恐畸胎",
+     "u": "https://www.peoplenews.tw/articles/healthcare/73856",
+     "s": "民報"
+    }
+   ]
+  },
+  {
+   "kw": "盧特尼克",
+   "label": "盧特尼克",
+   "traffic": "2000+",
+   "start": "2026-12-17T22:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "數十億晶片走私輸中！盧特尼克挺輝達做對了",
+     "u": "https://tw.news.yahoo.com/%E6%95%B8%E5%8D%81%E5%84%84%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81%E8%BC%B8%E4%B8%AD-%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E6%8C%BA%E8%BC%9D%E9%81%94%E5%81%9A%E5%B0%8D%E4%BA%86-150556583.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "出席參議院作證盧特尼克：黃樂很快就會被起訴| 黃仁勳回歸輝達| 全球",
+     "u": "https://udn.com/news/story/125066/9947206",
+     "s": "UDN"
+    },
+    {
+     "t": "盧特尼克將在國會聽證會受拷問！兩黨議員準備「這些題目」教訓他 | 國際要聞 | 全球",
+     "u": "https://www.nownews.com/news/6901726",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "美光科技",
+   "label": "美光科技",
+   "traffic": "1000+",
+   "start": "2026-12-17T14:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "記憶體供應吃緊！蘋果砸85億美元與美光合作 「自研5G數據機」2028年啟動量產",
+     "u": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A-%E8%98%8B%E6%9E%9C%E7%A0%B885%E5%84%84%E7%BE%8E%E5%85%83%E8%88%87%E7%BE%8E%E5%85%89%E5%90%88%E4%BD%9C-%E8%87%AA%E7%A0%945g%E6%95%B8%E6%93%9A%E6%A9%9F-2028%E5%B9%B4%E5%95%9F%E5%8B%95%E9%87%8F%E7%94%A2-074000858.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美光、Apple擴大合作！簽2800億元協議推動「美國製造」記憶體",
+     "u": "https://www.gvm.com.tw/article/135420",
+     "s": "遠見雜誌"
+    },
+    {
+     "t": "地下室電梯終於往上！日月光投控大漲逾8% 半導體權值股全面反攻",
+     "u": "https://news.wearn.com/c2169552.html",
+     "s": "聚財網"
+    }
+   ]
+  },
+  {
+   "kw": "河合郁人",
+   "label": "河合郁人",
+   "traffic": "500+",
+   "start": "2026-12-17T00:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "深夜震撼彈！傑尼斯男星河合郁人爆「重大違規」 STARTO娛樂火速解約",
+     "u": "https://tw.news.yahoo.com/%E6%B7%B1%E5%A4%9C%E9%9C%87%E6%92%BC%E5%BD%88-%E5%82%91%E5%B0%BC%E6%96%AF%E7%94%B7%E6%98%9F%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA%E7%88%86-%E9%87%8D%E5%A4%A7%E9%81%95%E8%A6%8F-starto%E5%A8%9B%E6%A8%82%E7%81%AB%E9%80%9F%E8%A7%A3%E7%B4%84-161800975.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "「男偶像觸犯天條」STARTO娛樂證實解約！ 才更新聖誕影片就遭開除",
+     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4066384",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "河合郁人遭STARTO解約！涉重大違規公司不公布原因",
+     "u": "https://www.mirrormedia.mg/story/20261216-90ent-001639",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "蔡依林 演唱 會",
+   "label": "蔡依林演唱會",
+   "traffic": "500+",
+   "start": "2026-12-17T08:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "蔡依林大巨蛋搶票爆災情！遠大售票道歉了：補償方案、付款期限全說了",
+     "u": "https://stars.udn.com/star/story/10092/9944603",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "蔡依林24萬張票才秒殺！被爆付款異常 售票系統道歉了",
+     "u": "https://news.tvbs.com.tw/entertainment/music/4066360",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
+     "u": "https://n.yam.com/Article/20261214224140",
+     "s": "蕃新聞"
+    }
+   ]
+  },
+  {
+   "kw": "肯德基 紙 包 雞 買 一 送 一",
+   "label": "肯德基紙包雞買一送一",
+   "traffic": "500+",
+   "start": "2026-12-17T09:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "店員拜託別點！肯德基「紙包雞買1送1」要等90分鐘 網友氣炸：做不出來就不要賣",
+     "u": "https://tw.news.yahoo.com/%E5%BA%97%E5%93%A1%E6%8B%9C%E8%A8%97%E5%88%A5%E9%BB%9E-%E8%82%AF%E5%BE%B7%E5%9F%BA-%E7%B4%99%E5%8C%85%E9%9B%9E%E8%B2%B71%E9%80%811-%E8%A6%81%E7%AD%8990%E5%88%86%E9%90%98-%E7%B6%B2%E5%8F%8B%E6%B0%A3%E7%82%B8-113438680.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "肯德基突改規則！優惠碼50550紙包雞買一送一限線上：現場不開放 | 生活消費 | 生活",
+     "u": "https://www.nownews.com/news/6901374",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "肯德基年末限時優惠！蛋撻買6送6、紙包雞買1送1",
+     "u": "https://www.cardu.com.tw/epoint/detail.php?67154",
+     "s": "卡優新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "趙建銘",
+   "label": "趙建銘",
+   "traffic": "500+",
+   "start": "2026-12-17T15:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "許芊芊已婚還被趙建銘告白為何不離職？呂文婉揭原因- 娛樂",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CU0lORDV1VVEtU0o0WlpISmN1LXRnS2ZEc0FmMWFvcmVrVHF0LUNkMDB1U1l1eWU5djFVekd1b2dmZzU3S1lxaVR5YXFuZ1Q0S1VNc0Jlb3dvbVl6RHhHUlFMRVZ3T3NwYjktQjNn?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "趙建銘情書恐不只一封？許芊芊重返診所上班 呂文婉揭2種可能",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5YXM1aFNYWEJ5T3g3VmEyLV85bktNcFZOVy1zT01qUEN4SmtJam9YUXNIZGptZmVPX09OM0xPajV4ZEc0TW56ajRsUll3d3dqQXBpNGN4dHJZaTdD0gFiQVVfeXFMUGtLVE44NGRzMnRPajhsVXYtb0Y5VlBGT0lSeVBVQm40Z0s4WFFFa2FLMWRQNzhZRnktbTdmemd1T0o0TnhZMXhuV0FYTy16Sm5XUWhHbjg4ZVlMcUQ0cGJLb0E?oc=5",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "陳幸妤婚變風暴全紀錄！一星負評開戰趙建銘獲封「避險股神」 直率金句圈粉全台",
+     "u": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOR1dyR2dsVTZDU2FNcjJyOVREdGdSWGZiNWw5MEt3aEpxT0FRQmJZVUlWa0JwTGg5WXFYTUppTnNRUDJXVXVHS0xEb0lwTGh4UkExSjlvMkxkSXlhWTd1bUxLWElGRUx2MmdiSkxuOEh1UUhuUloxVjVodVUxZVpUVHpCdzlGWnRPWTRLYWtOZVdoTWFtb2JZTExNWnZyYUZaNzR4Mk1LbGJZYmhleWROZzBweUZjNmZ4cHlRU2Raa0RxWC1oYVV3LVlrb2FVc1VBb0gySm5QU0gxM0tjbTJkdS1XT0lEVjRIbk5OR3NPaGdTR3o0UC1LWGt6ajVWT3lMRWJnM3RPWHdHQVRtbk5pQ004VzNZTTd3N1dTU3JCcHZGY2RZOTBJS3h6NkRaVGdZU0JELU85ejFiV2VQMHdvVXI3NzNzY1pJb1d2RnB5V1FRTE54RkhBenZoMW1acjdpdFdlOUFfOC1TNVF5MEhKR1Z1MEx4SVNrb1V1SlVaRW9WampQTVNPNGNVMTQ0MTE4S1RmMExlS3dfUm5yQ2ZnSkRjYWRvR2hiRFI5MlhvY01vaEd0QlRyVUNuSHdScWE3MVRSTGZfOG0xcjBJd0h5alJkY0FnY0U?oc=5",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
+   "label": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
+   "traffic": "500+",
+   "start": "2026-12-17T22:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台積電未來3年藏「雙面劇本」！外媒看好股價上看這數字 最慘結局曝光",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LU29VTW5rMDFFRk53aHpPOVJOTERHOVFlRG5XMkE2NUVVQ1JleExXREd6THY3MEYxWjNZR1NObGRVU0V2bW1tSWtqVmdCRlVSYU1PUTRibGU5UG83ZG1v0gFkQVVfeXFMTUZ5aE9qYWtIMlU0S2dBOXllNzlGMFkteDRrTXp1cEI0SVhuUGNJTUg0cTVUbnc3T0ZoQWVfQ0pTTTJRZGtuU1g4MHRER3VCUHp5akJFY05NbC1MRlVlOGFzTFFheA?oc=5",
+     "s": "自由財經"
+    },
+    {
+     "t": "台積電3年後預估股價曝！外媒分析「3情境」恐迎最慘結局",
+     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcG5FcVUxd1R5R0xkRElaZG1sOEN3SFJxVUttVlpsOVpfM3VvdUl1dUZSVllsc19CMEtsU1o4U1V4TDZscmY5RVR5akx2cVhnd0dXc092cHd1VWFOdGZCeERYdmJPbFJUT1E1b0lQLUZpNDh3Nnd6bDFSRjJ6X0FiQ0pOOVh5QXQ1S01NVnRsb0dxWmlVNWJBYWZyUzh0TWIxTTZFZFY1c0N4amVLekpvYkhRZm5WYk5TbExqNFBLcTdWSEU4WjZLRlZHNW1JLVBUOU5ZaVJ1YWJaVXJCRjdOZXdON1QtUWxzLUd3UjlpUnBSMkxKWDNUaHVZVkhTVlRQbW1wRlFxUkRCbEhtRE1WLXpqMHJyQ25JTUx3cVRfbXJLeXVDZGR4Y0pMTFZxUTFKUVVuV3YtTFhNTklDOVdlUG13TVllRUpkRjZzWHlYTE5Ed2lPcjd4YnNFVHlGWW1XcUE?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台積電2029年股價多少？外媒估目標價450美元 但「這一情況」恐跌回300美元 | 蕭宥宸 | 新聞",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ub25oWkI5c08tZkFvd1lMaTdNYUxHcGlMVFhVWU5fTy1lNlA1bmNOMjkzc3Q3WU1zZDFhTGI3VFdrbGx5eTlzN2RpQjRIZw?oc=5",
+     "s": "風傳媒"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "土地銀行紓困貸款",
+   "label": "土地銀行紓困貸款",
+   "traffic": "500+",
+   "start": "2026-12-17T22:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "勞工10萬「救命錢」明早8點起開辦！　3管道、4項資格一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXajZaamFlZVhVbUtPUnkwV3U2Z3g0dWVoU1hxc0g0eG9VLU9zSlNlbXdmVldpRXJaa0RnTmhXeXFzTnNSeFpuTWszNDJIYVdiOVHSAVBBVV95cUxNOTI2LW9ZaG85NmQ4RTdreW5pSDJsV2VQMkxnX0F1VThoUVZ1MjVSYl9GZDdRelJGVDRFNzN1Z3VVUjBRc3V2OHptd01nallzaw?oc=5",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "勞工救命錢來了！紓困貸款明起開辦「每人最高10萬元」 申請資格一次看",
+     "u": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPOVYxYnRfemlIaVMyTC1mU2tCUHlRWlA1R2VNS1Y4TVM1S2FNR0hiMkRrb1AwT2VoQy1BSXBGeFI2VHVrWTVQbHYwSkZoQU1GVHRTMVNVN25CYnoxMnRsdnFvZVUwY0lRVk1yYU5qbEZtSTYzZXVBbHRYYVA4R1BNbi0zUVUxTTViTXpvT0JnR3hLOWJwSEJjeTNudzdsaGFBUF96QVhBLUZuNmVWVlVKTkhmUTB3YzhXeTdZMk9fb1lXUjkwcXIwdmFnSmpEd1FfbjVrRlVNUU12eENrNGFnbUtESmRnRERubklHdl81LVlSaHFpdGo4YUtnNXByWUhrMy1ZU05WMHZXbkxCdmdFV0YzZGUtX3FuZEhFeVpSMnZ4S2Y0eG9MYmVzLXpJcDN1eC1zNENBUkZTQVpDeEhGcjN2YjdYN0RVZmZvM3gteGYtQ1dYLVNMRW1DMURJcUR1X2UweHVSUVRaNzNNd0s4U2duNENycEhlQ0lEckZleUtrYjlkT3h6QkYxV21vWFJzQVZMbi0zN195ZHc2UDdz?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "勞工領錢了！勞保局1筆錢「每人最高10萬元」12/18起全台都能領， 紓困貸款條件一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TOW9rYVBEbHZlbUJrNzNHVFlvM1ZCVmt1MklqUDRIeVU1STRZcE1KQmZOckgwQVB2Wkgxek1Bc0VZUlFlUWxzblloZHlwd1pf?oc=5",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "x戰警",
+   "label": "x戰警",
+   "traffic": "200+",
+   "start": "2026-12-17T00:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "X戰警全新選角總整理！亞當崔佛耍梗爆雷反派身份笑翻全場",
+     "u": "https://www.juksy.com/article/158289",
+     "s": "JUKSY 街星"
+    },
+    {
+     "t": "《復仇者聯盟：末日崛起》片尾彩蛋解析！只有「IV版本」有紅浩克彩蛋、XXX睜眼回歸了",
+     "u": "https://www.vogue.com.tw/article/avengers-doomsday-post-credit-easter-eggs-analysis",
+     "s": "Vogue Taiwan"
+    },
+    {
+     "t": "《復仇者聯盟5》無雷影評！爛番茄開出51% 口碑翻車3爭議一次看 | 電影 | 娛樂",
+     "u": "https://www.nownews.com/news/6901202",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "籃網 對 獨行俠",
+   "label": "籃網 vs 獨行俠",
+   "traffic": "200+",
+   "start": "2026-12-17T08:30+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "LIVE DISCUSSION: Dallas Mavericks vs. Brooklyn Nets, 7:30 p.m. ET",
+     "u": "https://www.netsdaily.com/nets-discussion/117601/nets-mavericks-game-thread-december-16-2026",
+     "s": "NetsDaily"
+    },
+    {
+     "t": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
+     "u": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
+     "s": "CBS Sports"
+    },
+    {
+     "t": "NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies (December 16)",
+     "u": "https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16",
+     "s": "Action Network"
+    }
+   ]
+  },
+  {
+   "kw": "pacers vs warriors",
+   "label": "pacers vs warriors",
+   "traffic": "200+",
+   "start": "2026-12-17T08:50+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Stephen Curry officially ruled out vs. Pacers with right elbow issue",
+     "u": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-officially-ruled-out-vs-pacers-with-right-elbow-issue-213553866.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
+     "u": "https://www.oddschecker.com/us/insight/nba/cng205-20261216-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-indiana-pacers",
+     "s": "Oddschecker"
+    },
+    {
+     "t": "Steph Curry Injured, Latest on Warriors Star's Status and Earliest Date for Return",
+     "u": "https://bleacherreport.com/articles/25541779-steph-curry-injured-latest-warriors-stars-status-and-earliest-date-return",
+     "s": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "kw": "火箭 對 公鹿",
+   "label": "火箭 vs 公鹿",
+   "traffic": "200+",
+   "start": "2026-12-17T09:00+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "[流言板]官方公布骑士vs魔术裁判名单：主裁斯科特-福斯特",
+     "u": "https://m.hupu.com/bbs/644697380.html",
+     "s": "虎扑体育网"
+    },
+    {
+     "t": "ESPN预测明日胜率：4连败的骑士48.2% 连续大胜76人的魔术51.8%",
+     "u": "http://m.zhibo8.com/news/web/nba/2026-12-16/6b2232aadb5fbnative.htm",
+     "s": "直播吧手机版"
+    },
+    {
+     "t": "骑士伤病报告：汤姆林因后背受伤无法出场(2026年12月17日)",
+     "u": "https://www.qiumiwu.com/news/2063569511390",
+     "s": "球迷屋"
+    }
+   ]
+  },
+  {
+   "kw": "6285",
+   "label": "啟碁 6285",
+   "traffic": "200+",
+   "start": "2026-12-17T09:10+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "啟碁(6285) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5V0FBWS1PbUc3MHRnbXAyWGlZZVh5YTJaanc0YnprdFV1d192RUo1bjQ1OWkzWWJkUjZZVXNyTndnRlhyVnVyaU02MjdGS2NhcDhn?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "啟碁（6285）：衛星訂單撐底，企業網通添新動能",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DdUdkRTZYcnF3QzcwS25aQ21hVkZSalBoTnZCTmZSeHQ3aVJkOFBXak1tWTl4aXZZbUpqVFk2dzcwNVVXXzJjQUxWc1FXeVJKcnVLWmpMX3NHTDRsRkxyT3Z4OXdicERLeDA0bUZ1MA?oc=5",
+     "s": "理財周刊"
+    },
+    {
+     "t": "【即時新聞】啟碁(6285)爆量飆漲近10%，這「4檔網通概念股」買氣爆棚！",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOempkT0ZBMFNrZ1hIcE85Xzh5VDhBRmVvVUJRWjRlc3dWc29QcUttWm4tSHNJaGRlZkl2ekxvMkhPTEhTRzY0RFNFb21iMjhDVkVIOEgzeWZjQmRTcnFlRzJ1OVFHVE14SWRaRzBWTGFsaVN2Mzlmd3U4bmtHeEFsdEpIbmc2WGVfUnQ4THViUGU?oc=5",
+     "s": "CMoney投資網誌"
+    }
+   ]
+  },
+  {
+   "kw": "1519",
+   "label": "華城 1519",
+   "traffic": "200+",
+   "start": "2026-12-17T14:40+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "華城(1519) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tc2pkOS1Vem5SX3N4NGEzaVdkeGI5Tnk2TXNVRUtKUGlkekNoaHVieTZfUWMzQ1ZySnRBQi1mbG16aFNCQjliMXQ4SkUxdzI3cGZ3?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "【即時新聞】華城(1519)盤中強彈逾9%，最新營收創高法人買盤卡位！",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXMwRThReGJKN1ZpYkdvLTFualRFR1R3N1ZEQ25Qc2RMLTZFY09qNmo1dGEyXzlDOU1WM0hXVXk1NThUUWFrM0VFM0pjYVpoLTZkcS1lWGIxMF9NNGVUQ3JpbER2SEJwQkZxamJ0OGNKamx5bmE5ano2MmR2WGxPZ1BWVHowcjNObGRmQ3JYRlE?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "鉅亨速報 - Factset 最新調查：華城(1519-TW)目標價調降至780元，幅度約4.88%",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ibUpJNVFqOVdCWkFDRmVtT29kaEhFUV9xNU93SDQ0eHhHQUdyV2Zma1JFS3c5djRSV1ROZGtoWjFYdk5jMG5kYkdaR1VOMG15ZjNWWE1EZzhXeGdHUHctbUdtQnE?oc=5",
+     "s": "TradingView"
+    }
+   ]
+  },
+  {
+   "kw": "3653",
+   "label": "健策 3653",
+   "traffic": "200+",
+   "start": "2026-12-17T14:40+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "【12:43 即時新聞】健策(3653)亮燈漲停，高價股族群買盤聚焦",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWVtRFJnOWVUNmhOUGc1RmdsRG1KVWdJWHVmUklVV042WmhIRDBQaU1iVl9hVlM5X1BDZEtfWlRXWWhCUTBONlpzQlpIZWE1RXN0QzVkUjZ6LTU0eFJtVjhyMGFNdmhLWk9mQ0g1eEE1d0Nzc3ZFNGRxQmZrY0FoeC1YZVA2emVZNXU2SWxB?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "3653 健策 - 12/17 談主-今天稍微忙一點簡單說一下，儘管有判斷到一個... - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TaDhubktlN3NKUEtLRlE3TDB2emtuTkhTd3owTmpBclpnMUctamJMbWk5c1BVSDE4eXVsUHBrRjFhR2dpbWlIMHRwTy1ta0RoWFUtWjJCQVg?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "3653 健策 - 恭喜有這檔的同學 - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sa3BTMTlvM1pTcHlLRVFxUmNpbGdQZzZTaU1lSmdJZV9XRzdiSmVyYXV0TFB6ZUNQU19uYS1qQlB0R05WdHpEMjVKZ1VMb3l4cGNPQ1F4S1k?oc=5",
+     "s": "CMoney"
+    }
+   ]
+  },
+  {
+   "kw": "日經平均指數",
+   "label": "日經平均指數",
+   "traffic": "200+",
+   "start": "2026-12-17T15:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "亞股滿血復火！日經收漲1732點 韓股一度飆逾3％",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5675201",
+     "s": "自由財經"
+    },
+    {
+     "t": "市場對AI領域恢復樂觀態度　日股收漲",
+     "u": "https://money.udn.com/money/story/5599/9946364",
+     "s": "經濟日報"
+    },
+    {
+     "t": "《日股早盤》半導體飆 日經強彈1491點；稀土股漲",
+     "u": "https://www.ttv.com.tw/finance/view/122026171038F0310CB422454DC99A6A8D2B07968C82F6CD/587",
+     "s": "台視全球資訊網"
+    }
+   ]
+  },
+  {
+   "kw": "景 碩",
+   "label": "景碩",
+   "traffic": "200+",
+   "start": "2026-12-17T21:20+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "65萬載板三雄股東垂淚...景碩南電同步閃綠燈 欣興也跳水挫9% 分析師：別輕易接刀",
+     "u": "https://tw.stock.yahoo.com/news/65%E8%90%AC%E8%BC%89%E6%9D%BF%E4%B8%89%E9%9B%84%E8%82%A1%E6%9D%B1%E5%9E%82%E6%B7%9A%E6%99%AF%E7%A2%A9%E5%8D%97%E9%9B%BB%E5%90%8C%E6%AD%A5%E9%96%83%E7%B6%A0%E7%87%88-%E6%AC%A3%E8%88%88%E4%B9%9F%E8%B7%B3%E6%B0%B4%E6%8C%AB9-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%88%A5%E8%BC%95%E6%98%93%E6%8E%A5%E5%88%80-025906215.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "焦點股》景碩：先賣先贏？投信被迫停損狂砍",
+     "u": "https://stock.ltn.com.tw/article/uh2z0e0phr4p",
+     "s": "自由時報"
+    },
+    {
+     "t": "PCB股又崩了！台燿、聯茂等4檔跌停AI需求沒變為何一直跌？這波殺盤何時才止血| 下班經濟學| 財經",
+     "u": "https://www.storm.mg/article/11191408",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "赤峰街",
+   "label": "赤峰街",
+   "traffic": "200+",
+   "start": "2026-12-17T22:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "最新／北市鬧區驚傳「10歲男童和家人吵架後墜樓」 送醫搶救仍宣告不治",
+     "u": "https://tw.news.yahoo.com/%E6%9C%80%E6%96%B0-%E5%8C%97%E5%B8%82%E9%AC%A7%E5%8D%80%E9%A9%9A%E5%82%B3-10%E6%AD%B2%E7%94%B7%E7%AB%A5%E5%92%8C%E5%AE%B6%E4%BA%BA%E5%90%B5%E6%9E%B6%E5%BE%8C%E5%A2%9C%E6%A8%93-%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91%E4%BB%8D%E5%AE%A3%E5%91%8A%E4%B8%8D%E6%B2%BB-125626519.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "外出遭阻後從8樓陽台墜落 10歲男童送醫急救後傷重不治",
+     "u": "https://udn.com/news/story/7320/9947269",
+     "s": "UDN"
+    },
+    {
+     "t": "快訊／北市10歲童8樓墜落命危！父母急奔馬偕搶救",
+     "u": "https://news.ebc.net.tw/news/society/586163",
+     "s": "東森新聞"
+    }
+   ]
+  },
+  {
+   "kw": "日本熊本「大眾蟹酒場」拒收台灣等四地旅客的原因與最新爭議",
+   "label": "日本熊本「大眾蟹酒場」拒收台灣等四地旅客的原因與最新爭議",
+   "traffic": "200+",
+   "start": "2026-12-17T22:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "熊本餐廳「禁台灣人」用餐！　老闆親曝原因：牙線棒留在餐盤",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2cTZFWXYtemNwQmVySVd5RGNKQ3F0eC1qYm9wVDgtUEJNcVNTc2VvNG0zRnNnOHJQUEVPalltbC05b2NxN3c4VDJQM001aDRRSGpUQVg2MHlyS2lmd2fSAUtBVV95cUxOWlRMbmlkNjJSb3ljanF4SkFxNWdRQ19TcnJ2b1F4ZEx3VWYxZkUzWjRVRjF6QXlqaTBQb2pnQTRGY1dmdG1WblZ1TVk?oc=5",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "熊本餐廳「拒收台灣客」入店！　老闆怒揭原因 | 國際 | CTWANT",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSGk0NDBqVnQzRk01dS1zaXNGN0tjM3VvRV95NHR1a0VJZHVoclc3RVVWRnVVWWwwaGFPYnFTX2hDTUJmVTlqMUxQa254X3PSAVRBVV95cUxQV1VxT3hqTTFTWGVUdXhIOGwweGJBZEhjREp1OFE4MmtEVEl0bUxVRFlsRGV1MnBSZ3ZDUFFaMDJfTHkyTWx3R29CSndDUENtbURFRFQ?oc=5",
+     "s": "CTWANT"
+    },
+    {
+     "t": "熊本餐廳公告禁台灣人！　老闆怒批「2大雷點」：留用過牙線棒、討熱水",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOY2RDSTh4X0VsanRiQjdCLTdsQU1IMmEwZEZzUFc4MUk3a3FBSlhLOGRpWUdaalA1Vkg2RHhjNTdZRmhUaEp5VdIBTEFVX3lxTFByZ1NuaG00U00yRjEzTlhMeTktaDl3MHdEdlluc29fdkxGcVFQUHdMcGI2UEp0RTVOSDVoWnFiU1o5Y2c4Zm1lMThudV8?oc=5",
+     "s": "三立新聞"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "四巫日",
+   "label": "四巫日",
+   "traffic": "200+",
+   "start": "2026-12-17T23:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台指期結算台股 V 轉！終場強漲764點收36,866點 四巫日成後市焦點",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81LU9WcHpYVkdTTGJPSlVEeEZMZ3Q1dk5pQ2phSS11Um9mWmRYeC1UTnNDR3ZrVTlYVDVIdmJOLVU4ZnFYME8xN2kycXlHcFdhQy1JNEtEc1F2d9IBX0FVX3lxTFB1WjFCckY5XzZuUGU0TFpEWXNxU011UUUwbjViWWFySi1OZm1MMjRYNWFQT2d4RDFUbmdwMFdBdEZDcEZrWm03TzA3SVpTSjl2d1lSTmpheVdsQV9yMDZJ?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "鉅亨速報 - Factset 最新調查：諾信(NDSN-US)EPS預估上修至13.25元，預估目標價為365.00元",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRVFozUkpRUDZBcmVmdVRlMlI3SHR3Nm10VHI5MnNKUjFHTHZ4bXl2SnZGb04wUlprX2xKSEFaaEZOa0dWYTRVMEN2MFNVcVFWZUFLRGVwczc4U05WaDRqRWZ6akU?oc=5",
+     "s": "TradingView"
+    },
+    {
+     "t": "散戶不敢大買? 今日上市櫃融資增加61.57億元",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYV9tcFkxcjRZV0dVc3dOdDBsYk55MGNOemdfd05FY0ktX0tpVTJFOE12TFlmX3BSZ1JqdDVtNEJwaDRzSVhDc3hNS2pRQ3BFZHJPbmt0ZUpGRFR1Y0FN0gFkQVVfeXFMT3o4QzR0X1dPdUhJUnRhNUtxejhxV194X1BhY2xrUDVKOFhFbko0RGd0VnNod2JiN01SdkJUNmxLbjFkMm5XNk1hZ0t0MjFMTzFaREVRWXFtV1c4Nk5PTFpCYTFFMA?oc=5",
+     "s": "自由財經"
+    }
+   ]
+  },
+  {
+   "kw": "新光人壽",
+   "label": "新光人壽",
+   "traffic": "200+",
+   "start": "2026-12-17T23:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "落實普惠金融 新光人壽X南洋台灣姊妹會提升移民工識詐力",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95R0FMbW9MZkFjbkNncXNUekpOamw0YWpxVXI0Y3FNU0FXMTBxWWdvNWc1dkJqNVFITkY0SUZMdlY4RFhjR3VzVS1STFRoMElCbUtjc0hlVHU?oc=5",
+     "s": "Rti 中央廣播電臺"
+    },
+    {
+     "t": "金管會調查出爐！台壽54萬筆個資遭竊 新壽546人電子保單遭下載",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPeWZQVkRETUozV3JqdmNQU08wOFI3SFNrT3prQWUxUTJTQm9mSmpRc2V0MkFTSHRBMWlBRjAwbDJiV1dVakQzQ0UyZnMwWjdLcUZ6SE5zcGt3SkxjSk9J0gFkQVVfeXFMTWxkbHhfNllWdWFvbUVjTklUR195QkMtWWZSVXRZdjhsWE11eVdHc2JTZ1NRdFE0Y2FaMmRlUUdDTGE2NG5aVzJhWDZxbzlOa2R1bWVYVENkT3ljZGUxT1Vid19Weg?oc=5",
+     "s": "自由財經"
+    },
+    {
+     "t": "新光人壽11月獲利亮眼 股債震盪展現獲利韌性",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaVBUczlnY1luQVpIZzc5ZnRvZ2ZPbFlZSnZuQ3NkakMxT0xLWVFQcEhHTGYyQ1pOaFZTRF80SkhFWHdFeEU0LUxOajBfdDluZWw5UUpZZXJGVkJlT1hjV2NsSDBvNG5SM0gxS2tzOWVWUXowZkcwM0JOcllPQdIBX0FVX3lxTE5JdjI5WXBrcEJ2TllCeUJKN1lrVWFfVEpsUG1iNUwwTUpXMk5TVEY2OU51MEZCX0FuZ0NER0FzTWc0bjd5LVN4aGQ0QWdRRE5XWkdkNzRvNXFCeE50ZEZz?oc=5",
+     "s": "經濟日報"
+    }
+   ]
+  },
+  {
+   "kw": "央行",
+   "label": "央行",
+   "traffic": "100+",
+   "start": "2026-12-17T08:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "歐洲央行史上最年輕總裁！西班牙籍戴柯斯明年2月接棒拉加德 迎戰高通膨挑戰",
+     "u": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%B9%B4%E8%BC%95%E7%B8%BD%E8%A3%81-%E8%A5%BF%E7%8F%AD%E7%89%99%E7%B1%8D%E6%88%B4%E6%9F%AF%E6%96%AF%E6%98%8E%E5%B9%B42%E6%9C%88%E6%8E%A5%E6%A3%92%E6%8B%89%E5%8A%A0%E5%BE%B7-%E8%BF%8E%E6%88%B0%E9%AB%98%E9%80%9A%E8%86%A8%E6%8C%91%E6%88%B0-001003226.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "歐銀為新總裁人選背書德科斯明年2月接棒拉加德- 寵物新聞",
+     "u": "https://news.pchome.com.tw/pet/firenews/20261215/index-79726907101853341023.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "歐盟領袖峰會拍板 de Cos接掌歐洲央行總裁 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/JPLQK0X",
+     "s": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "kw": "水谷隼",
+   "label": "水谷隼",
+   "traffic": "100+",
+   "start": "2026-12-17T08:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "「8000万円一瞬でなくなった」水谷隼の発言が中国でも大反響＝「いっそ現役復帰すれば」",
+     "u": "https://topics.smt.docomo.ne.jp/article/recordchina/entertainment/recordchina-RC_1001245?page=2",
+     "s": "ｄメニューニュース"
+    },
+    {
+     "t": "画像・写真 | やす子、一緒に暮らす保護猫の“意外な安らぎスポット”にファンほっこり「やす子ちゃんの所が安心なんだね すごいな」 千葉に移住し11匹と生活 5枚目",
+     "u": "https://www.oricon.co.jp/news/2499174/photo/5/",
+     "s": "オリコンニュース"
+    },
+    {
+     "t": "オリコンニュース",
+     "u": "https://www.nack5.co.jp/oricon/2499247/",
+     "s": "FM NACK5 79.5MHz（エフエムナックファイブ）"
+    }
+   ]
+  },
+  {
+   "kw": "桃園璞園領航猿",
+   "label": "桃園璞園領航猿",
+   "traffic": "100+",
+   "start": "2026-12-17T08:40+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "經濟衰退",
+   "label": "經濟衰退",
+   "traffic": "100+",
+   "start": "2026-12-17T08:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "曾預警美國8次經濟衰退 債市這項王牌指標如今嚇不了華爾街",
+     "u": "https://tw.stock.yahoo.com/news/%E6%9B%BE%E9%A0%90%E8%AD%A6%E7%BE%8E%E5%9C%8B8%E6%AC%A1%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80-%E5%82%B5%E5%B8%82%E9%80%99%E9%A0%85%E7%8E%8B%E7%89%8C%E6%8C%87%E6%A8%99%E5%A6%82%E4%BB%8A%E5%9A%87%E4%B8%8D%E4%BA%86%E8%8F%AF%E7%88%BE%E8%A1%97-160622454.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "MoneyDJ新聞 2026-12-17 07:07:47 李彥瑾 發佈",
+     "u": "https://www.moneydj.com/r/news/rnews_%7BBAF40751-EF2E-4B0E-A76B-E5EF22B80466%7D_4_A.djhtm",
+     "s": "MoneyDJ"
+    },
+    {
+     "t": "熬過6年虧損美債否極泰來！5%殖利率贏回投資人| 全球財經| 全球",
+     "u": "https://udn.com/news/story/6811/9944805",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "2368",
+   "label": "金像電 2368",
+   "traffic": "100+",
+   "start": "2026-12-17T14:40+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "金像電11月營收月減5.5%",
+     "u": "https://finance.technews.tw/2026/12/08/gce-2368-202611-financial-report/",
+     "s": "TechNews 科技新報"
+    }
+   ]
+  },
+  {
+   "kw": "張雅琳",
+   "label": "張雅琳",
+   "traffic": "100+",
+   "start": "2026-12-17T15:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "太扯！銅鑼燒昨被沈伯洋吃過 老闆今準備100個10分鐘秒殺",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5674720",
+     "s": "自由時報"
+    },
+    {
+     "t": "不只炒冬粉！沈伯洋大方分享立法院私房美食油飯、炒麵、碗粿、四神湯樣樣推薦：每個星期二都是我開心的時光",
+     "u": "https://www.fountmedia.io/article/455179",
+     "s": "放言Fount Media"
+    },
+    {
+     "t": "沈伯洋邊開會邊吃銅鑼燒「直播放送」！網愛死：攝影師很懂",
+     "u": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E9%82%8A%E9%96%8B%E6%9C%83%E9%82%8A%E5%90%83%E9%8A%85%E9%91%BC%E7%87%92-%E7%9B%B4%E6%92%AD%E6%94%BE%E9%80%81-%E7%B6%B2%E6%84%9B%E6%AD%BB-%E6%94%9D%E5%BD%B1%E5%B8%AB%E5%BE%88%E6%87%82-073136552.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "中央銀行",
+   "label": "中央銀行",
+   "traffic": "100+",
+   "start": "2026-12-17T16:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "最新央行決議升息半碼！央行介紹！台灣央行總裁有誰？中央銀行功能有哪些？",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWxTYy1GcVlReGpSQjlUYXlITGdQWjFUajNCZkYwT3dpdnV0WllxcHJycFhLbUpta1lMQUg1U0l1a0JsNEtNOWZ0VkhuX3RKNDBsV0VRakxwcENxQmhHYWNPNU1WV0FlUm1fQUJYRVNtQ01aNWhmZ3dqQ3JzbVAydkhueDhvMkoxT0xBNnptWUt3MVI0TFBZNWZqSXl6ODFsRGlwd3B2QQ?oc=5",
+     "s": "StockFeel 股感"
+    },
+    {
+     "t": "結束連10凍！央行決議升息半碼 重貼現率寫18年新高",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xUHE1LTZ0a0I0R0tRaXA0Q3hLQVJNSjJJUGpMcDBidzZzdzJzeFpWOHk1OEFfb01MR2RkQnlCa0RsNEFWMDY2UThlelJKY3JLNVZZbUpITDFsa1p4Y3Zr0gFkQVVfeXFMTl84cjd2SU8xazB1RzhIenFCOEpfenVBVzFQZEJvX2U5VXctb3d4RERRS2xfcUVQdEVkcnBUQkRUdWxXaGpvRUpOSWFpY0VkczZ2V3dRcWVqY3o4Tjk2bmg3Q2J5Rg?oc=5",
+     "s": "自由財經"
+    },
+    {
+     "t": "利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RWXp6cU5ibGxPUkNBV2FCV2luTGVEaFEwNEl0STlVQWZ3bUR5bS0xYngtdFZJTHBtM2FzRnJ2WFgyRG14dGV1R1kwWE52cE1TMWfSAVBBVV95cUxOQU9FUjE3X3g3Wl9pY3pheEplXzhINUtlZDVvZW9GNFU0bDltbWJzc2VMcjdyT2Z0QU5GVmJFNjVFaGFLT09WMURUYjJGbnhBTw?oc=5",
+     "s": "ETtoday財經雲"
+    }
+   ]
+  },
+  {
+   "kw": "microsoft",
+   "label": "microsoft",
+   "traffic": "100+",
+   "start": "2026-12-17T22:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/microsoft-one-stock-retirees-never-203748317.html",
+     "s": "Yahoo Finance"
+    },
+    {
+     "t": "Microsoft Stock At $422: Can Your Money Wait Years?",
+     "u": "https://www.trefis.com/stock/msft/articles/635276/microsoft-stock-at-422-can-your-money-wait-years/2026-12-16",
+     "s": "Trefis"
+    },
+    {
+     "t": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm",
+     "u": "https://www.barchart.com/story/news/9287000/how-to-play-msft-stock-as-microsoft-faces-a-perfect-storm",
+     "s": "Barchart.com"
+    }
+   ]
+  },
+  {
+   "kw": "馬拉松博覽會",
+   "label": "馬拉松博覽會",
+   "traffic": "100+",
+   "start": "2026-12-17T22:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台北馬女性破四人數5年翻倍：數據帶你看誰在跑、跑多快",
+     "u": "https://www.thenewslens.com/article/271646",
+     "s": "TNL The News Lens 關鍵評論網"
+    },
+    {
+     "t": "臺北馬拉松博覽會登場 sNug打造獨立試衣間供跑者專業試穿",
+     "u": "https://tw.news.yahoo.com/%E8%87%BA%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E5%8D%9A%E8%A6%BD%E6%9C%83%E7%99%BB%E5%A0%B4-snug%E6%89%93%E9%80%A0%E7%8D%A8%E7%AB%8B%E8%A9%A6%E8%A1%A3%E9%96%93%E4%BE%9B%E8%B7%91%E8%80%85%E5%B0%88%E6%A5%AD%E8%A9%A6%E7%A9%BF-055513240.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "2026臺北馬交管懶人包》12/19、12/20封路 公車、捷運資訊一次看 | 綜合 | 運動",
+     "u": "https://www.nownews.com/news/6901601",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "friday影音",
+   "label": "friday影音",
+   "traffic": "100+",
+   "start": "2026-12-17T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "遠傳friDay影音2026年度收視排行榜出爐",
+     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZm9jaG5TTnc2R2FNbVJqd29FM2trZlRRSFF1OU00MkV0RHhGOUlNWDJ4a1FDRTJiRWNhUXRJdXJxZE5zLXo5RTkyTnZVaG91VTNQSm02WlIxOTNkS1hLdTdzdUNzby11Mmg1RGVIZnV4TDhDbkIwTE5OZXdUQ1NVWUUtY0h5N256a3FYREZ6dVdSMWJMZk1Mc2tkOUxPczBZQnNGTjlfdUVPZlVoZ0h0OXlvWlVveHl3LTI4VTh1dWFYcDE3Y20zWjl3VzBscmEwQW9ZZDdoaEdWZEVHa2NmTGZmM0FpeFloOVNmOXpjTDdEdlBtZi05RnFUdW4?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "遠傳friDay影音2026年度收視排行榜出爐獨家內容包辦總榜七席《殺手媽咪》奪冠",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wRDNYZU01aHNjeWkzb1FiYXpIYnB6SVhYVVBSRHJjcHhDeF9yOTlaV0tNNF9MSTFTVk02SFREYjlOV0ZLQ25oWWlrQ1FIVVJrdXc?oc=5",
+     "s": "Zeek玩家誌"
+    },
+    {
+     "t": "孔曉振《殺手媽咪》奪年度冠軍 friDay 影音韓劇韓綜稱霸",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnk1aWJzWWVBV1QtUzFxUk5ydHhSVGQyVms4eXhaNHo1Z3AtVW96UDZOdmNtU0JPZ2hoZlYwVE9ZTDNrZW9VX0daMS1mQk92ZkRmbkM0b0ZoY3Nia0FDR3ZseGFYTmpQLWVPU3RKa2h3a0M1UVo4TEVNUERJMjhfXzZIcUtQQ1RrLXE4MGNSdw?oc=5",
+     "s": "PChome Online 新聞"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-23T14:31+08:00"
+}

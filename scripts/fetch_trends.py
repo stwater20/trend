@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """抓取 Google Trends 台灣熱搜 RSS，輸出 trends.json / history.json，
-並把最新熱搜預先寫進 index.html（SEO 與首屏秒開）與 sitemap.xml。"""
+並把最新熱搜預先寫進 index.html（SEO 與首屏秒開）、每日回顧頁與 sitemap.xml。"""
 import html
 import json
 import random
@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
+import recap
 import share_card
 
 RSS_URL = "https://trends.google.com/trending/rss?geo=TW"
@@ -94,11 +95,13 @@ def enrich(it, stocks):
     kw = it["kw"]
     label = clean_kw(kw)
     code = label.replace(" ", "")
-    if re.fullmatch(r"\d{4,6}[A-Z]?", code) and code in stocks:
+    year = int(it.get("start", "0")[:4])
+    is_year = code in (str(year), str(year + 1))    # 「2027」多半是在搜年份，不是大成鋼
+    if re.fullmatch(r"\d{4,6}[A-Z]?", code) and code in stocks and not is_year:
         label = f"{stocks[code]} {code}"
         it["cat"] = "stock"
     else:
-        it["cat"] = categorize(label, stocks)
+        it["cat"] = "" if is_year else categorize(label, stocks)
     if is_prompt(kw) and it.get("news"):
         label = it["news"][0]["t"]          # 整句提問 → 改用新聞標題當顯示名稱
         it["ask"] = 1
@@ -281,6 +284,11 @@ def esc(s):
     return html.escape(s or "", quote=True)
 
 
+def for_recap(items):
+    """回顧頁保留原本的提問（新聞標題會列在底下，不必重複）。"""
+    return [dict(it, label=clean_kw(it["kw"])) if it.get("ask") else it for it in items]
+
+
 def prerender(data, now):
     """把熱搜寫進 index.html 的標記區塊，讓搜尋引擎與無 JS 環境也看得到內容。"""
     with open("index.html", encoding="utf-8") as f:
@@ -319,12 +327,15 @@ def prerender(data, now):
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(page)
 
+
+def write_sitemap(now, recap_urls):
+    urls = "".join(f"  <url><loc>{SITE_URL}{path}</loc><lastmod>{mod}</lastmod></url>\n" for path, mod in recap_urls)
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 f"  <url><loc>{SITE_URL}</loc><lastmod>{now.isoformat(timespec='seconds')}</lastmod>"
                 "<changefreq>hourly</changefreq><priority>1.0</priority></url>\n"
-                "</urlset>\n")
+                f"{urls}</urlset>\n")
 
 
 def main():
@@ -357,6 +368,9 @@ def main():
     with open("history.json", "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=1)
     prerender(data, now)
+    days = recap.load()
+    recap.record(days, for_recap(items), now)
+    write_sitemap(now, recap.build(days, f"{now:%Y-%m-%d}"))
     print("Wrote", len(items), "items")
 
 

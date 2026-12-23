@@ -30,6 +30,7 @@
 | 🖼️ 每日預覽圖 | 每天自動畫一張當日題目圖與分享頁（`d/日期/`），戰帖貼到 LINE、Threads 會顯示當天題目 |
 | 🎮 熱度二選一 | 猜哪個關鍵字比較多人搜，記錄連對紀錄；另有「手氣不錯」隨機抽一則 |
 | 🗓️ 7 天回顧 | 錯過的熱搜一鍵回看（`history.json`） |
+| 📚 每日回顧頁 | 每天過完自動產生一頁（`recap/日期/`），永久保留當天熱搜與新聞，並列進 `sitemap.xml` 讓搜尋引擎收錄 |
 | 🔎 分類、搜尋與排序 | 時事／股市／體育／新上榜分類，依熱度或時間排序、即時篩選 |
 | 🚀 SEO 預渲染 | 每次更新把熱搜寫進 `index.html` 標題、描述與結構化資料，並更新 `sitemap.xml` |
 | 🌗 深淺色模式 | 一鍵切換，自動記住偏好，預設跟隨系統設定 |
@@ -47,7 +48,7 @@ GitHub Actions（每小時）
 抓取 Google Trends RSS (geo=TW)
       │  scripts/fetch_trends.py 解析 XML
       ▼
-輸出 trends.json / history.json、預渲染 index.html → commit 回 repo → GitHub Pages 自動重新部署
+輸出 trends.json / history.json、預渲染 index.html、產生每日回顧頁 → commit 回 repo → GitHub Pages 自動重新部署
       │
       ▼
 使用者開啟頁面 → fetch 同源 trends.json → 渲染熱搜卡片
@@ -75,7 +76,7 @@ python3 -m http.server 8000
 1. Fork 這個 repo
 2. Settings → Pages → Source 選 `main` branch
 3. （選用）綁定自己的網域：Pages 設定填入 Custom domain，並到 DNS 加一筆 CNAME 指向 `<你的帳號>.github.io`
-4. 修改 `index.html`、`scripts/fetch_trends.py` 與 `scripts/share_card.py` 裡的網址與 GitHub repo
+4. 修改 `index.html`、`scripts/fetch_trends.py`、`scripts/share_card.py` 與 `scripts/recap.py` 裡的網址與 GitHub repo
 
 ## 貢獻
 

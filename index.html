@@ -491,6 +491,7 @@
   .hist span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hist small { color: var(--ink-3); font-size: .74rem; font-weight: 700; }
   .more { font-size: .8rem; color: var(--ink-2); margin-top: 10px; font-weight: 900; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .recap-link { display: flex; justify-content: center; margin-top: 12px; }
   .share-row { display: flex; flex-wrap: wrap; gap: 8px; }
   .share-row .act:nth-child(2) { background: #06c755; color: #fff; }
   .links { display: flex; flex-wrap: wrap; gap: 6px; font-size: .8rem; }
@@ -679,6 +680,7 @@
         <div class="days" id="days" role="group" aria-label="選擇日期"></div>
         <ol class="hist" id="hist"></ol>
         <button class="more" id="histMore" hidden>顯示全部</button>
+        <a class="act recap-link" id="recapLink" href="recap/">看所有日期的回顧</a>
       </section>
 
       <section class="box">
@@ -709,7 +711,7 @@
 
   <footer>
     <div>熱搜資料來自 <a href="https://trends.google.com.tw/trending?geo=TW" target="_blank" rel="noopener">Google 搜尋趨勢</a>，每小時更新、保留 24 小時內上榜的關鍵字；搜尋次數為 Google 提供的概略值，新聞由 Google 新聞比對。<br>
-    開源專案 · <a href="https://github.com/stwater20/trend" target="_blank" rel="noopener">GitHub</a> · MIT License · <a href="https://sectools.tw/tools?utm_source=trend&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">更多免費工具 · SecTools.tw</a></div>
+    <a href="recap/">每日熱搜回顧</a> · 開源專案 · <a href="https://github.com/stwater20/trend" target="_blank" rel="noopener">GitHub</a> · MIT License · <a href="https://sectools.tw/tools?utm_source=trend&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">更多免費工具 · SecTools.tw</a></div>
     <a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3M10 5V3M14 5V3"/></svg><span>小額贊助</span></a>
   </footer>
 </main>
@@ -1282,6 +1284,10 @@ function renderHistory() {
   const shown = HIST_ALL ? list : list.slice(0, 10);
   $("hist").innerHTML = shown.map(x => `<li><a target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(label(x))}"><span>${esc(label(x))}</span><small>${esc(fmtTraffic(x.traffic))}</small></a></li>`).join("");
   $("histMore").hidden = list.length <= 10;
+  // 完整回顧頁要等那天過完、排程跑過才會有
+  const ready = DAY < (DATA.updated || "").slice(0, 10);
+  $("recapLink").href = ready ? `recap/${DAY}/` : "recap/";
+  $("recapLink").textContent = ready ? `看 ${+DAY.slice(5, 7)}/${+DAY.slice(8)} 的新聞與完整回顧` : "看所有日期的回顧";
   $("histMore").textContent = HIST_ALL ? "收合" : `顯示全部 ${list.length} 則`;
 }
 $("days").addEventListener("click", (e) => {

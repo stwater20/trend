@@ -1,0 +1,735 @@
+{
+ "items": [
+  {
+   "kw": "交通部中央氣象署",
+   "label": "交通部中央氣象署",
+   "traffic": "100000+",
+   "start": "2026-12-21T06:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "一圖看懂一週天氣》新北等5縣市防10度低溫 週二回暖、週五冷氣團再襲",
+     "u": "https://tw.news.yahoo.com/%E5%9C%96%E7%9C%8B%E6%87%82-%E9%80%B1%E5%A4%A9%E6%B0%A3-%E6%96%B0%E5%8C%97%E7%AD%895%E7%B8%A3%E5%B8%82%E9%98%B210%E5%BA%A6%E4%BD%8E%E6%BA%AB-%E9%80%B1%E4%BA%8C%E5%9B%9E%E6%9A%96-%E9%80%B1%E4%BA%94%E5%86%B7%E6%B0%A3%E5%9C%98%E5%86%8D%E8%A5%B2-220500804.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "更強大冷空氣！　聖誕節又急凍",
+     "u": "https://www.ettoday.net/news/20261221/3292110.htm",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
+     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612200008/",
+     "s": "今周刊"
+    }
+   ]
+  },
+  {
+   "kw": "交通部中央氣象局",
+   "label": "交通部中央氣象局",
+   "traffic": "10000+",
+   "start": "2026-12-21T22:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "縣市預報 - 彰化縣",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10007&T=202612211700",
+     "s": "交通部中央氣象署"
+    },
+    {
+     "t": "縣市預報 - 新北市",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=65&T=202612211100",
+     "s": "交通部中央氣象署"
+    },
+    {
+     "t": "嘉義縣- 縣市預報",
+     "u": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10010&T=202612211100",
+     "s": "交通部中央氣象署"
+    }
+   ]
+  },
+  {
+   "kw": "楊麒令",
+   "label": "楊麒令",
+   "traffic": "5000+",
+   "start": "2026-12-21T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5679768",
+     "s": "自由財經"
+    },
+    {
+     "t": "廣達伺服器大將楊麒令明年1/4退休繼任人選待拍板| 產經",
+     "u": "https://www.cna.com.tw/news/afe/202612210297.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "廣達AI伺服器霸業不是偶然 總舵手楊麒令當年做了這個關鍵決定",
+     "u": "https://tw.news.yahoo.com/%E5%BB%A3%E9%81%94ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%9C%B8%E6%A5%AD%E4%B8%8D%E6%98%AF%E5%81%B6%E7%84%B6-%E7%B8%BD%E8%88%B5%E6%89%8B%E6%A5%8A%E9%BA%92%E4%BB%A4%E7%95%B6%E5%B9%B4%E5%81%9A%E4%BA%86%E9%80%99%E5%80%8B%E9%97%9C%E9%8D%B5%E6%B1%BA%E5%AE%9A-124700489.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "長者",
+   "label": "長者",
+   "traffic": "2000+",
+   "start": "2026-12-21T13:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "長輩健保費免繳了嗎？16縣市自動代繳、中央補助仍卡關，各地規定一次看",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrODN1djZRdlpVc1RUMzd2amZ1b0VVUHQ5UUl1SVY0ek1haFNsZGdrY0pYMjRxb00xQTdoSmFoNnQ2a19fZlk0UTBTSHlLbU5yeHhZQ3M4enU2Q0FLbklJTQ?oc=5",
+     "s": "經理人"
+    },
+    {
+     "t": "長輩不用繳健保費了！16縣市宣布「免申請直接全額代繳」， 全台各縣市補助加碼一文看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BVGE5aTFaTUthLXQxZXgyVjNmVjFGOGxIXzdFakM0MGFCOURTODZTVEdndG55cGdNeFVzOGFvMUFCVFVoc2ZWVnRET1h2SllU?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "雲林65歲以上長者明年起免繳健保費14.4萬人受惠 張麗善：盼政策延續",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xZlktSk1mM2Yta3BONTlvWDNOc28xbmRKMy1PVkNrd3VqbVllNXdGRW9rQl9ENGpJR2lRMkN3VEZHeS0xV3E3MHZOVzJuTV9oSFlKUldPQlRmaXFhendYcVRYLVFQWnlLOWpBMlR5RVVvZ9IBVkFVX3lxTFBaM0dfRU00SllOTC1QcThBXzhvbFdwWlJ3RnhRc2NHRlFfOXhKczVPeFc0OTltOWxKVU5PUGxSbnZxbWxIencxVjNZNF9BTU15aS1vUUF3?oc=5",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "星 宇 航空",
+   "label": "星宇航空",
+   "traffic": "2000+",
+   "start": "2026-12-21T23:30+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "星宇航空元旦獻上頭等、商務艙全新饗宴 星級餐飲、頂級香檳雙重升級",
+     "u": "https://www.cna.com.tw/business/chinese/453590",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "星宇航空全新菜單！攜米其林一星「好嶼」 商務、頭等艙元旦上菜 | 生活焦點 | 要聞",
+     "u": "https://www.nownews.com/news/6902508",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "星宇航空元旦頭等、商務艙全新饗宴 星級餐飲、頂級香檳雙重升級",
+     "u": "https://news.wearn.com/c2171814.html",
+     "s": "聚財網"
+    }
+   ]
+  },
+  {
+   "kw": "arsenal vs man utd",
+   "label": "arsenal vs man utd",
+   "traffic": "1000+",
+   "start": "2026-12-21T00:00+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+     "u": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+     "s": "BBC"
+    },
+    {
+     "t": "Arsenal 3-2 Manchester United: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+     "s": "The Guardian"
+    },
+    {
+     "t": "Team news: Konsa and Hincapie come into defence",
+     "u": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
+     "s": "Arsenal.com"
+    }
+   ]
+  },
+  {
+   "kw": "兵工廠 對 曼聯",
+   "label": "兵工廠 vs 曼聯",
+   "traffic": "1000+",
+   "start": "2026-12-21T00:00+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "英超》2比3負於工廠 曼聯淪為英超墊球隊",
+     "u": "https://tw.sports.yahoo.com/news/%E8%8B%B1%E8%B6%85-2%E6%AF%943%E8%B2%A0%E6%96%BC%E5%B7%A5%E5%BB%A0-%E6%9B%BC%E8%81%AF%E6%B7%AA%E7%82%BA%E8%8B%B1%E8%B6%85%E5%A2%8A%E7%90%83%E9%9A%8A-185705795.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "賽前分析",
+     "u": "https://football.on.cc/cnt/news/newa/20261220/fbnewa0101x0.html",
+     "s": "波經"
+    },
+    {
+     "t": "英超賽事分析》曼聯客場一勝難求 兵工廠坐擁主場有望大勝 | 麗台運動",
+     "u": "https://today.line.me/tw/v3/article/JPLz1pP",
+     "s": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "kw": "退休",
+   "label": "退休",
+   "traffic": "1000+",
+   "start": "2026-12-21T06:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "川普政府補貼1,000美元退休金 如何申領",
+     "u": "https://www.epochtimes.com/b5/26/12/20/n14910901.htm",
+     "s": "大紀元"
+    },
+    {
+     "t": "58歲公務提早退休卻越來越富 8年後帳戶驚見破億資產：多到不知怎麼花",
+     "u": "https://tw.news.yahoo.com/58%E6%AD%B2%E5%85%AC%E5%8B%99%E6%8F%90%E6%97%A9%E9%80%80%E4%BC%91%E5%8D%BB%E8%B6%8A%E4%BE%86%E8%B6%8A%E5%AF%8C-8%E5%B9%B4%E5%BE%8C%E5%B8%B3%E6%88%B6%E9%A9%9A%E8%A6%8B%E7%A0%B4%E5%84%84%E8%B3%87%E7%94%A2-%E5%A4%9A%E5%88%B0%E4%B8%8D%E7%9F%A5%E6%80%8E%E9%BA%BC%E8%8A%B1-020000566.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "58歲提早退休成富翁！日夫妻擁2000萬資產 曝另類晚年煩惱",
+     "u": "https://news.tvbs.com.tw/world/4067927",
+     "s": "TVBS新聞"
+    }
+   ]
+  },
+  {
+   "kw": "輝達",
+   "label": "輝達",
+   "traffic": "1000+",
+   "start": "2026-12-21T07:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "黃仁勳領導地位、中國市場成變數！外媒示警輝達5大危機 台灣供應恐面臨考驗",
+     "u": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQWVdKd2NXMjVfcG9CRkdBYUV4TnhHcm5uSXBVaFdRNXZHX0g3Nk0zd3JMbHdyaXlpNjRpYnNmMk42bG5NM2YyZm9NeGlwR2l6Uks3bHQxdnZhSUVlbGZhLWE3eHhGYzJqZDZwMkpZZ09DTFJLVWVjTllzeXBzbGNGSVZpNEI5NU5pZzFPRERGVVk5bFYzZmxSanhkSXVfXzJudnI3dHpwVFlVWlVvRDlOdE1IZFVEdEItb3FDRUZmQTRxVGtYN2hnTUhpWFlhOTRYTHpOVXlaZU5MZWsxNnU2U3ZScFZtNzBaVFZxcVBqMWpDRjYyYlJNbnVmUjBTWThWVTBQMlpVZWlBUEpHMGp3N1pNR0ZzMzVaaDZyejhHblpObEhWb3RJUzhRRkZlSkNIdUstNy1lT0ZNQ1JnX1VtczJTbXE1WmxKTjNTVlFXN3VtNmtuZ1N5dkdGdVFYdmZlLXQwYUhkejBJMkZiOEhkOC1VZlV0TWpyYjhKbzd5SW9UaWhzcFFLU09lTUZRR2dTLWV1UVo3SVg3bUpCMjdicWRoc05ST0xySExIT2tXU2ZxVkRCWVNjZ0ltN1BvRDR5cy1pTjkxUXgtRXNEM2pCeHRpOWg1OXZNMHgzUzVORDI?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "【即時新聞】輝達(NVDA)等巨頭齊轟！Anthropic大漲12%市值破2兆，封鎖AI預訓練爆爭議",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVM3d19sRXVWdTJmNmtPa2FhMGpWRmxlOVQ3QTBoNnBvTFVtMW1JQ3p0UVZ2bXA1cGRld3B0bVVkQkZLWmUwLXVaMWZCTlRnZ2xMcS0zaG85a09xUzk4MEhVdnk4VVhqQXdjYXRkX1JxT25pNTg2UW1HblNOVUlfaHJ0SWtxa2Q2Ym4tUEhUOGY?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05ZHl6Zjc4c3hpNDItY2pBTTRwLWlGUmF2czFDdjByVEotU0hTNU9JYVRRR1V3UDREOERvd0l5bFIwdWF0aDVtemVZTHNuOGM?oc=5",
+     "s": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "kw": "美国",
+   "label": "美国",
+   "traffic": "1000+",
+   "start": "2026-12-21T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台股唯一下殺跳水股！「這大廠」1原因被列美出口管制名單…公司說法曝光 開盤亮跌停",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%94%AF-%E4%B8%8B%E6%AE%BA%E8%B7%B3%E6%B0%B4%E8%82%A1-%E9%80%99%E5%A4%A7%E5%BB%A0-1%E5%8E%9F%E5%9B%A0%E8%A2%AB%E5%88%97%E7%BE%8E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%8D%E5%96%AE-%E5%85%AC%E5%8F%B8%E8%AA%AA%E6%B3%95%E6%9B%9D%E5%85%89-011700386.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "遭美列入實體清單　台灣天虎國際物流聲明：與美超微事件無涉",
+     "u": "https://finance.ettoday.net/news/3292645",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "焦點股》智邦：美黑名單烏龍？急殺後拉回平盤",
+     "u": "https://stock.ltn.com.tw/article/rcv8q26qwcce",
+     "s": "自由時報"
+    }
+   ]
+  },
+  {
+   "kw": "arsenal đấu với man utd",
+   "label": "arsenal đấu với man utd",
+   "traffic": "500+",
+   "start": "2026-12-21T00:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
+     "u": "https://yeuthethao.net.vn/arsenal-3-2-man-united-phao-thu-co-3-diem-d907051.html",
+     "s": "yeuthethao.net.vn"
+    },
+    {
+     "t": "Thống kê trái ngược giữa Mikel Arteta và Mauricio Pochettino",
+     "u": "https://bongda24h.vn/bong-da-anh/thong-ke-trai-nguoc-giua-mikel-arteta-va-mauricio-pochettino-172-467665.html",
+     "s": "Bongda24h"
+    },
+    {
+     "t": "Haaland 'bức xúc hộ' Arsenal sau trận gặp MU",
+     "u": "https://bongdaplus.vn/ngoai-hang-anh/haaland-buc-xuc-ho-arsenal-sau-tran-gap-mu-5323702612.html",
+     "s": "Tạp chí Bóng đá"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "英超",
+   "label": "英超",
+   "traffic": "500+",
+   "start": "2026-12-21T02:30+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "[流言板]英超最新降级赔率：伊镇曼城考文垂前三，曼联第七",
+     "u": "https://bbs.hupu.com/644806735.html",
+     "s": "虎扑"
+    },
+    {
+     "t": "断崖式下滑！曼联今年5月还是世界排名前六球队，现跌至全球第44",
+     "u": "https://m.sohu.com/a/1117392245_362070?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
+    },
+    {
+     "t": "[流言板]BBC：英冠高层已在设想曼联曼城都降级，会带来什么影响",
+     "u": "https://bbs.hupu.com/644742510.html",
+     "s": "虎扑"
+    }
+   ]
+  },
+  {
+   "kw": "銅 箔",
+   "label": "銅箔",
+   "traffic": "500+",
+   "start": "2026-12-21T06:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "董事會拍板砸130億！「PCB銅箔大廠」前11月營收暴增5成 赴馬來西亞建廠搶攻AI商機",
+     "u": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOQXJYQURiMkRLWDJaU2FZdVZnV3NHSm8yLTVlblBLd25Dc1JUeHhaVnEzR3BtcFZJbi1MTGNod1I3a1lzS00xSVZHWG5BdGhmR3BqRURlOTN3YWRNa0xCMklwVmxoS0tRNFk0YnRkeUFmSUFyTFlvOHR5S3pMdHUxdmhTWXZqQjc5WjJtRldFSzBXU2swazVfSXI2eDVjS1FGZV9vQUN2Nms2M2FOM2NnMTkxQjBTWWhaTC1YR2ZnSTRtaTg2VkFlV29JUHA0ZFRVcFZMS2t4VWxORFBxMHZUTVg2RkV3ZUVuWExCYVhieS1zM21DMDdoVTQyQXBPY1hxdWx4Mll4WGxVOENzaUZGdFJaem9GN3NQRHpWRlFxSjlxUGpNc3h0bWNHemlnaENCazlJMzE0UVJxWm1Ha1ExOHhTeWZLN1dtamJKVU8wQ3Rac0RBWDZ1RmpDYU11YmcxRVdqWV9teWk5Y2t2a0U5N0R1UmNSVWRybEZiZkxHc1dYUkJGTXJaV05FdGt2SFZydTVpRmVUd09aaEZJY1h5Y2x2a28zTVdrNjRjRmFsQWhnUGEtLUx6djVZeUJrbGJtVjh3X05jajNzdw?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "金居馬來西亞銅箔廠投資上限 130 億元 預計分三年投入",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CRTlxZnZObXlPNzF4eXFaN0R6YnhVMndaUm14ci1HNFo1UGRDQjZIcXJ3dVVmMjM4cTE0M3FoTXJTSnZyZDZvVUw5MTJTVFNVeWtuNy1yZmEtSFdCalE?oc=5",
+     "s": "鉅聞天下"
+    },
+    {
+     "t": "台光電前3季狂賺逾8個股本！玻璃纖維缺貨引爆漲價潮 法人點名「這檔」台股反彈恐承壓",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wbHVaU3duLXRXZnhJMmt5TFE1Vk9pQldEOElZQWF4dGN6bEhWRExVRTdkdFl2S2RqQjhyb2VtNTNNM0R5TDMzckN6QQ?oc=5",
+     "s": "FTNN 新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "暫停交易",
+   "label": "暫停交易",
+   "traffic": "500+",
+   "start": "2026-12-21T07:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "股民注意了！「這大廠」今起暫停交易 重大訊息待揭曉",
+     "u": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNYktiMzRHQ2FINlpPeHpOdURzZ2sweUNKWk04T1JaYWpIb0xKWjR2OTBSSEJtUzl2aGxSd0t1Z0o2QmNmdEpnc00weGFyLVgyYVVWRHJhVEhwOTRJX0FpLUQ5eFdlN2pmX3U2MTRqbTJHR2tkZnQydjFaVzB4NjNDaUdOeXdEN2lab0oxclI5aGJhRnZ5dmNGUlY3b3FNTUFEaHB0TGhoazlsQ2ltMk1Xb2w0cGdrczIzVjNPcEhQUkFURDBFUEx4Rk1Bb185UkE0S2RFZU5iZTJkODYwemRrd2I1MWFvNlNWbkJZWGR6dExTWFlVS1ZhTDFWcTdhOXBGdVhXWTRDS29qajZhRzBMUjdXbEV3cVNHR1M4alpfR1hKUUp0bTZteGgxa2t1dHNfSDBxNnkyQ3JDVG5wNHA2YTdSb0c3Yy1ac21EbVQzODQ2OFE?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "股民注意了！「這大廠」今起暫停交易 重大訊息待揭曉",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0walp1TUlEbnlxR3VNaER3YlFMWnNaaklYcnhHZllKRzZxMHVXdlN5a09yS2dTTVIyMUVJVktxVkVBUlRkUVplb0VQRQ?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "【盤前】台指夜盤飆842點 台股今拚續攻",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vOW9EYjNpakpYdjJ3SVBCaHB1TVhsMVJUNElFeU1PTXZNQjl2bmtYTDJjT2E1ZzVBWHZOVkxIalNqay1uT3NyOURKb3M3djdMc3QwQzVDNFRON1da?oc=5",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "三星 galaxy z 系列",
+   "label": "三星 galaxy z 系列",
+   "traffic": "500+",
+   "start": "2026-12-21T13:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "三星寬版摺疊Z Fold8再創新低價！256GB與512GB該選誰？12月價格走勢一次看",
+     "u": "https://www.sogi.com.tw/articles/samsung-galaxy-z-fold8-sale/6270352",
+     "s": "SOGI 手機王"
+    },
+    {
+     "t": "12GB版三星Galaxy Z Fold7福利機大砍27210元 256GB容量、2億畫素鏡頭、原廠活動展示機#折疊機(254930)",
+     "u": "https://www.cool3c.com/article/254930",
+     "s": "Cool3c"
+    },
+    {
+     "t": "三星第二代三折機設計定調？ 傳螢幕放大、放棄Z字型續採雙側內折",
+     "u": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=778643",
+     "s": "DIGITIMES"
+    }
+   ]
+  },
+  {
+   "kw": "อาร์เซนอล พบ แมนยู",
+   "label": "อาร์เซนอล พบ แมนยู",
+   "traffic": "200+",
+   "start": "2026-12-21T00:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "บรูโน แฟร์นานเดส มั่นใจ แมนยู ไม่ตกชั้นแม้เป็นทีมบ๊วยพรีเมียร์ลีกช่วงคริสต์มาส",
+     "u": "https://today.line.me/th/v3/article/60mrz89",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+     "u": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999",
+     "s": "Thairath.co.th"
+    },
+    {
+     "t": "ตำนานผีรวมพลเชียร์ทีมรัก! แต่จบไม่สวย บุกพ่ายปืนใหญ่ 2-3 “ริโอ” รับไม่ได้ เห็นผีจมบ๊วยของตาราง",
+     "u": "https://mgronline.com/sport/detail/9690000119556",
+     "s": "ผู้จัดการออนไลน์"
+    }
+   ]
+  },
+  {
+   "kw": "曼聯",
+   "label": "曼聯",
+   "traffic": "200+",
+   "start": "2026-12-21T01:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "[流言板]内维尔：波切蒂诺或已为曼联找到出路；阿森纳有些暮气沉沉",
+     "u": "https://bbs.hupu.com/644806562.html",
+     "s": "虎扑"
+    },
+    {
+     "t": "措利斯：打入英超首球感觉特别好，我心里清楚进球迟早会来",
+     "u": "https://m.qie.tv/news/app/share/20260396987701.html",
+     "s": "企鹅体育"
+    },
+    {
+     "t": "本·怀特：赛前就预料到比赛会很困难，我很享受现在的状态",
+     "u": "http://m.zhibo8.com/news/web/zuqiu/2026-12-21/6b2822de7a11cnative.htm",
+     "s": "直播吧手机版"
+    }
+   ]
+  },
+  {
+   "kw": "張麗善",
+   "label": "張麗善",
+   "traffic": "200+",
+   "start": "2026-12-21T02:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "再一次服務雲林人？傳張麗善卸任後北漂 新職是李四川副市長",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SE1mQV9HS3BJVkVnR09nV3NEeEhPWWJHLVN6UE1PNVZwS25JcmNveEJYS2ZRbGdVcWM2dlI2NjdBM25PVDJULTRpZzE2UEFNZXhn0gFYQVVfeXFMTWMtWkFnZGZDeUFEc0pFWDllQzBPbnlRaWZHY2d1ZVQ5cm5ZdzhraXdxWm1JTExiSFdLcHUxRFJSczc1X01lWHhua3BZS1R0QlZ6ZmhrdUNPdQ?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "傳將接任新北市第三位副市長 張麗善回應了",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNTmFQT01GS0J0SEJ0M2NyazZuc3dUd1pPaFE4dzFzN3kyUDFfWUFsZnZwemY1U21HWG00enYySFRQd2ZyTHROa0JWSVFPa3IwQ3FpenA0RzJISWVwdGVrV1NFSm13MzBRb1g2SXh3?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "【新北第三位副市長傳是她接任！ 張麗善回應了】\n張麗善回應了  （#起啵）",
+     "u": "https://news.google.com/rss/articles/CBMisANBVV95cUxPMFVlRGNBTWFyOEx3RE0yQ2p2YlpsTlBlQVo3SFZyWWJ5S3JTZUR6ZWhxVkt5cHdLRFFBTTJoTVFFQ291NlVFOVhwcG1vXzc1WXNIMFFNYkQzMy1zMVQ1amlPbWxaNTlsNGt5M1oyR1RualNseVhzSWVjY2sxaktHSmFpcjZaLTNrNnhmbWdPZ0xOcHc2ZWJsUnJ0UG9Ba0Rrc0diQ3JVRk1IMjZFQmtLTl9ERXE2WG1kZm16VklqNXBVVjV1UjMwNEdodWRvLWFfUFYzUnoydnYxYy12LWxqX09jX25kOE9ITTMxaEtrR3ZwSkFBYm1SZWZmYXVDQ3ZFdEczaUMyeHVMLUlCcXlvS2tKT2k4azNYVnREeFU3Z3RpRWIyYUdlZE5RNUgyZDRBVVZnRmhtM3pTMWgyOXJnaW1jUnhiLVM2Tm84RTF6ZFNFdmlHRGs4eVkxeFJKQ0lIUkk3aTVKSEFXTTJTWHh6U0ZQY0R6SEQtTUF4M0JkeWJtUTRTT1RIVGhfd0tKQ1lIek40WVZEak5JenVERjhnR1pvZmdMSENzVG4xNEIwdWk?oc=5",
+     "s": "Facebook"
+    }
+   ]
+  },
+  {
+   "kw": "anthropic",
+   "label": "anthropic",
+   "traffic": "200+",
+   "start": "2026-12-21T06:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Expanding our safeguards on AI research",
+     "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "s": "Anthropic"
+    },
+    {
+     "t": "Jensen is coming for you, Dario: Internet backs Nvidia CEO's open-source push amid Claude curbs",
+     "u": "https://www.indiatoday.in/technology/story/nvidia-anthropic-ai-row-jensen-huang-backs-open-weight-models-3065230-2026-12-20",
+     "s": "India Today"
+    },
+    {
+     "t": "The MIT + NO CLAUDE license bans Anthropic from using the code, 11,000 stars already",
+     "u": "https://pasqualepillitteri.it/en/news/44675/mit-no-claude-license-bans-anthropic-code",
+     "s": "Pasquale Pillitteri"
+    }
+   ]
+  },
+  {
+   "kw": "klasemen deportivo vs real madrid",
+   "label": "klasemen deportivo vs real madrid",
+   "traffic": "200+",
+   "start": "2026-12-21T07:00+08:00",
+   "cat": "sports",
+   "news": [],
+   "ask": 1
+  },
+  {
+   "kw": "熱火 對 國王",
+   "label": "熱火 vs 國王",
+   "traffic": "200+",
+   "start": "2026-12-21T07:20+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA》曾嗆「字母哥」加盟後熱火會很爛 格林承認看走眼、林書豪看好未來",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E6%9B%BE%E5%97%86-%E5%AD%97%E6%AF%8D%E5%93%A5-%E5%8A%A0%E7%9B%9F%E5%BE%8C%E7%86%B1%E7%81%AB%E6%9C%83%E5%BE%88%E7%88%9B-%E6%A0%BC%E6%9E%97%E6%89%BF%E8%AA%8D%E7%9C%8B%E8%B5%B0%E7%9C%BC-034200037.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "【馬刺 vs 鵜鶘】NBA 直播 LIVE 線上看，12/21 美國職籃線上轉播",
+     "u": "https://applealmond.com/posts/336449",
+     "s": "蘋果仁"
+    },
+    {
+     "t": "看NBA要裝第四台？緯來、愛爾達、官方串流費用比較 這樣看最省 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6902165",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "漏洞",
+   "label": "漏洞",
+   "traffic": "200+",
+   "start": "2026-12-21T12:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WY01lRThFSDB6Q2lGaHFEM05KdnBxay0xUE9RMVVZYldGRU5vTHR0cDIxZEt6OW9NTDZ2VjVFM25kRERlQlZMWTN5aXF6UQ?oc=5",
+     "s": "iThome"
+    },
+    {
+     "t": "Linux 核心漏洞 Dirty Wrap 攻擊程式公開，一般使用者可取得 root 權限",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXJiMkcwWEtRNFFZQVI0dXYwNjJHYlR0NXZrM1ZZY3M0aTgxN3h4LS0yM0xua2lpbHI1V3BHRlNKaXhPM2FzUDBmQmxFQ0xaTi0yY2JkZnkwWndYVVFhSGtFVkZiNE9XQWJmOFR5YUJTcUdNdjJLRXZhWFF6TXRic21n?oc=5",
+     "s": "資安人科技網"
+    },
+    {
+     "t": "Microsoft Edge 多個漏洞",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObk92RGZxUGRabGxVSi1MdEoyazdEcjV4Yl9zcUYybEpJdkVfT2tHYUl1WmIzUEN1YVlOUEZmWjN2Rk53MmNXUy1kclRYaEJYSzRaeUVqQmVtQlQzVmxqUVN1ZlA0djdXRHpISUVjcVJSU1RSMUExaFpyXzV4TnlUeHhvYVdPS0g0ZXNCaG9oSjMwTWZEbF8w?oc=5",
+     "s": "Hong Kong Computer Emergency Response Team Coordination Centre"
+    }
+   ]
+  },
+  {
+   "kw": "警大",
+   "label": "警大",
+   "traffic": "200+",
+   "start": "2026-12-21T12:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "胞弟殉職兇嫌卻逃死！凃怡婷搬蔡英文昔日金句 淚訴：下次投票多想想",
+     "u": "https://tw.news.yahoo.com/%E8%83%9E%E5%BC%9F%E6%AE%89%E8%81%B7%E5%85%87%E5%AB%8C%E5%8D%BB%E9%80%83%E6%AD%BB-%E5%87%83%E6%80%A1%E5%A9%B7%E6%90%AC%E8%94%A1%E8%8B%B1%E6%96%87%E6%98%94%E6%97%A5%E9%87%91%E5%8F%A5-%E6%B7%9A%E8%A8%B4-%E4%B8%8B%E6%AC%A1%E6%8A%95%E7%A5%A8%E5%A4%9A%E6%83%B3%E6%83%B3-044100018.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "殺警案兇手林信吾改判無期 台南高分檢提三審上訴",
+     "u": "https://news.pts.org.tw/article/840882",
+     "s": "公視新聞"
+    },
+    {
+     "t": "「酒癮」讓殺警犯逃死刑？ 莊瑞雄促檢討精神障礙鑑定制度",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5679127",
+     "s": "自由時報"
+    }
+   ]
+  },
+  {
+   "kw": "openai",
+   "label": "openai",
+   "traffic": "200+",
+   "start": "2026-12-21T12:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "s": "CNBC"
+    },
+    {
+     "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding | CNN Business",
+     "u": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+     "s": "CNN"
+    },
+    {
+     "t": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+     "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "s": "Reuters"
+    }
+   ]
+  },
+  {
+   "kw": "邱復生",
+   "label": "邱復生",
+   "traffic": "200+",
+   "start": "2026-12-21T12:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "自家億元宅6折遭拍走！　邱復生反讚買方：有眼光",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJemJLZmwybEdZVGEyb1JScUo0Zjd1N1czNzR4OXhKcTdIcjFIeDkxMGduY2FBMnFyWXFvb2tOazkycTRJUzhYU3ZmV0lRZkXSAU5BVV95cUxOYnlsLTVodFhqTm1qSnRnOXVueHJ2VXZIRVo1cDlMSWxVU0Q3bkVBUVgxSzVaaEZORkV2Rld3WVBiN0c0Tk9KQWFMZTB1Q1E?oc=5",
+     "s": "ETtoday房產雲"
+    },
+    {
+     "t": "邱復生大安區住處四拍9501萬拍出 連三拍流標、成交價約一拍底價6成",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXbUl0S0RwMmVaRFRnVVY2WEU3ZFIwbEdpc3o2b05pVGx4ck9GWE1aLXdzUGtEWmRRNm9nVG96bnBpZF9zLXF0Ng?oc=5",
+     "s": "PeoPo 公民新聞"
+    },
+    {
+     "t": "獨家／住家1.5億法拍！邱復生樂觀談人生：租屋就好！我還要開創自媒體",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5aXJIaDRYOGU4Qk8xQjlQczdLV0c3MlRPY01yYlVCcXdfVDJwY2xhaUUyRW02QUdlU3ZlbGZxeHp0ZXRiSVRZUdIBTEFVX3lxTE1ObzhrQXBXd2lacjY4WXNUU0hJR0cxcmlvSEZBeW5KOXR3QTNCVDZxR0x5WS1aZUZKOGEtTl9YaVMzaVNOQ3ZUSnFFaVE?oc=5",
+     "s": "三立新聞"
+    }
+   ]
+  },
+  {
+   "kw": "欣 興",
+   "label": "欣興",
+   "traffic": "200+",
+   "start": "2026-12-21T13:10+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "欣興、景碩、南電…新一輪漲價潮要來了？ABF載板明年供需缺口恐近25％ 2大日本材料成瓶頸- 上市櫃",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZ3kyczB6ZENPbTl5eW1WMDFMaEc1czRaSlM5cUR5cFQxZkJvRm4yY01WOUZiTEUzWVBhV0U3WVExMy1nSzFwWnRPX1IxRmk2dXhqVUk5dDQ1dm45M1pEUW1xbjZpbW5heVE?oc=5",
+     "s": "旺得富理財網"
+    },
+    {
+     "t": "年底作帳行情將啟動！台光電、欣興、健鼎誰最有戲？ 分析師揭反彈關鍵價位",
+     "u": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPckVvUVBVLWk1VktQajRQcm9sV0NCNURVX1FSU3liODdxVFMtWTFDNlpub1g0MzU4X0s3cFhnMHFkNFRLM29hSm0zWXNHVy00VF9HT1k2MnQ2V081SHVITi1sWG03UVJtMkdQUjRSdkJ6MW1mLXBXSGxXMGZEU3h1bXZpRjhTdjh5c3FRYlktdzRtU3pTeUR6QkF0cml5QTFPcl85T0REeS16c0QzdGt4TEtlZWIzMDRsSk0tQnltOWQwU1E1bjVpQnJBVjVjcVJmOWplTC1FU1hpVWlLaFRCTDdQV0RqS3Raa2FDM0xOV01xRVh3dGNQWWlHaG5ONE9zaDQzbzFCZ1diYzVtejlZQnEyWDU1c3otQzBkY1hnSGh1djBXQUlhcjJMSHJJdG9ESXowRzJtMDdYWUN1SWYzVFZ0WWVLcGlyQVU1Z052WUxoSWc0VkJjNG4xWll3T1FPRU9hQ0ZEOTNjNFhFRFgtbUU1bnJ1cUxNN1h0bVNjMmVPaGIwaklGeFF3UFBzZ3FQZGE0MEVuR3hSYi1PZ2ZxNkVHZWNUNWs4ZTVrMzB4UUVwOEswSHI4YmRaQUZQWEExMlpnaFZUcFo?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "3037 欣興- 這次反彈到多少，本人預測目標值864至900，拭目以待 - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWnFmLUZkLVBqeGdjNGJ2V05Ua25CTE9xU0NKSlR5YVI3U3pfd21YdzJCWW82NzZnMWJpWHA2Sk5SV0dmRkhmOGVvM0pwM0RSam9KOUVEZ08?oc=5",
+     "s": "CMoney"
+    }
+   ]
+  },
+  {
+   "kw": "無罪",
+   "label": "無罪",
+   "traffic": "200+",
+   "start": "2026-12-21T22:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "捲貪瀆案無罪確定求償162萬　警官嘆：法院還能補償我什麼？",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LWVduT1lqUnBNcTJacGI0UlVGV1JRVnpnX2JLT3h5RUZCWmlXdUQwRUZPaXMtUFZkekR5RzJ6UWpYSXV5Tl84WmtTOWVFMXBTZTdLRmE0czZiVHg4Q3fSAUtBVV95cUxNb3ZyeFE5WWJWdWc4U04xenlGcExMRTFhTHZzM2xYUVJINnNCVEVMOEJEVXFPa280Q3kxVWRWTzRIQXA4ZGZWLU94QUE?oc=5",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "被控收賄羈押324天　前北市警所長無罪確定請求補償162萬",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05c3hJd3FUNUh0VzUxOE56cnhqN2tXamlSa3MycWhkRUNfOHktMElicVdjc19Jamc0d3JwSVFIal9qQnVhZlNuMW9acjZtNV9YeWV0WmNqamRNT1JiQ1lBbFp5MEdlWl9C0gFuQVVfeXFMUHRUaWIzbFJVUjI2b1pYc2ZUMEdpLWZxZXVWVzFKZzJFYzhaQmFOb2VsbDdNVlZEZWQtZGl1Z21DdU9YdWVNNlZXdzU2NGpidmdNcHkzYmdyTkdRaldveDZpbndiTG84M2lpdGNHZHc?oc=5",
+     "s": "自由時報"
+    },
+    {
+     "t": "警界生涯毀了！前所長包庇酒店案判無罪 羈押快一年求償162萬",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WX3pzbEt1V2hNblQ0X1ZfdHhSWjVHTVJTVV9hVi1nWXJxNHEtVEl2eXoyMXl0cFg4d3hVc0ktLW1Yb1VPY1J0WWt3S0Y2RmM?oc=5",
+     "s": "TVBS新聞"
+    }
+   ]
+  },
+  {
+   "kw": "警察",
+   "label": "警察",
+   "traffic": "200+",
+   "start": "2026-12-21T22:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "一句「吃飯了嗎？」暖哭警察！85歲阿嬤錯過末班車 拖傷腿走400公尺求助",
+     "u": "https://tw.news.yahoo.com/%E5%8F%A5-%E5%90%83%E9%A3%AF%E4%BA%86%E5%97%8E-%E6%9A%96%E5%93%AD%E8%AD%A6%E5%AF%9F-85%E6%AD%B2%E9%98%BF%E5%AC%A4%E9%8C%AF%E9%81%8E%E6%9C%AB%E7%8F%AD%E8%BB%8A-%E6%8B%96%E5%82%B7%E8%85%BF%E8%B5%B0400%E5%85%AC%E5%B0%BA%E6%B1%82%E5%8A%A9-064927629.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "85歲老婦腿傷看診錯過末班公車 走400公尺到梧棲分駐所求助",
+     "u": "https://n.yam.com/Article/20261221297903",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "台中清水8旬老婦就醫錯過末班車！步行400公尺求助警 反問「吃飯了嗎」暖哭員警",
+     "u": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E6%B8%85%E6%B0%B48%E6%97%AC%E8%80%81%E5%A9%A6%E5%B0%B1%E9%86%AB%E9%8C%AF%E9%81%8E%E6%9C%AB%E7%8F%AD%E8%BB%8A-%E6%AD%A5%E8%A1%8C400%E5%85%AC%E5%B0%BA%E6%B1%82%E5%8A%A9%E8%AD%A6-%E5%8F%8D%E5%95%8F-3275150",
+     "s": "LIFE 生活網"
+    }
+   ]
+  },
+  {
+   "kw": "ant",
+   "label": "ant",
+   "traffic": "200+",
+   "start": "2026-12-21T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Exclusive: Desert Ant Labs raises $23 million seed round to build powerful on-device AI",
+     "u": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+     "s": "Fortune"
+    },
+    {
+     "t": "Desert Ant Labs raises €21 million to bring more AI work onto phones and laptops",
+     "u": "https://superpowerdaily.com/posts/desert-ant-labs-raises-21-million-to-bring-more-ai-work-onto-phones-and-laptops",
+     "s": "Superpower Daily"
+    },
+    {
+     "t": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+     "u": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+     "s": "EU-Startups"
+    }
+   ]
+  },
+  {
+   "kw": "ant stock",
+   "label": "ant stock",
+   "traffic": "200+",
+   "start": "2026-12-21T23:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Market outlook for the week of 21st - 25th December",
+     "u": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/",
+     "s": "investingLive"
+    },
+    {
+     "t": "U.S. Inflation and Anthropic's Debut on the Nasdaq 100: What Investors Can Expect This Week",
+     "u": "https://en.oninvest.com/article/u-s-inflation-and-anthropic-s-debut-on-the-nasdaq-100-what-investors-can-expect-this-week",
+     "s": "Oninvest"
+    },
+    {
+     "t": "PCE Dec 23 and Q3 GDP, US Stocks in a Holiday Week",
+     "u": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
+     "s": "Gotrade"
+    }
+   ]
+  },
+  {
+   "kw": "anthropic 股價",
+   "label": "anthropic 股價",
+   "traffic": "200+",
+   "start": "2026-12-21T23:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "AI重心跨向能源！Anthropic入列納指 專家揭4大核心供應鏈被帶飛",
+     "u": "https://news.cnyes.com/news/id/6700809",
+     "s": "鉅亨網"
+    },
+    {
+     "t": "Anthropic納入那指100成分股 首日交易股價面臨考驗",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1058863",
+     "s": "Rti 中央廣播電臺"
+    },
+    {
+     "t": "被動買盤助攻 Anthropic市值飆破2兆美元 - 頭條新聞 - 新聞",
+     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1d1ffd11-9ef1-4d05-902b-46a8b1b590b9",
+     "s": "MoneyDJ"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-23T14:31+08:00"
+}

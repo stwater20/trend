@@ -1,0 +1,699 @@
+{
+ "items": [
+  {
+   "kw": "美國",
+   "label": "美國",
+   "traffic": "2000+",
+   "start": "2026-12-22T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "美國擬收緊對中晶片管制 輝達為何還能漲？",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%93%AC%E6%94%B6%E7%B7%8A%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E8%BC%9D%E9%81%94%E7%82%BA%E4%BD%95%E9%82%84%E8%83%BD%E6%BC%B2-183002694.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美最嚴晶片法案 切斷中國獲AI算力",
+     "u": "https://ec.ltn.com.tw/article/paper/1783156",
+     "s": "自由財經"
+    },
+    {
+     "t": "川普內閣鬥爭實境秀 一文看商務部長和財政部長宿怨從何來？",
+     "u": "https://www.upmedia.mg/tw/international/headlines/277487",
+     "s": "上報Up Media"
+    }
+   ]
+  },
+  {
+   "kw": "標普500指數",
+   "label": "標普500指數",
+   "traffic": "2000+",
+   "start": "2026-12-22T06:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅",
+     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%B1-%E7%9B%A4%E4%B8%AD%E8%B5%B0%E6%8F%9A-%E6%A8%99%E6%99%AE500%E8%88%87%E9%82%A3%E6%96%AF%E9%81%94%E5%85%8B%E6%8C%91%E6%88%B0%E9%80%A3%E5%9B%9B%E7%B4%85-223641530.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美股收盤／標普連四漲創去年4月來最大四日漲幅 10年期殖利率突破5%",
+     "u": "https://udn.com/news/story/6811/9954464",
+     "s": "UDN"
+    },
+    {
+     "t": "《美股》Anthropic、資安與PQC概念股飆那指揚- 新聞",
+     "u": "https://m.moneydj.com/news/hot/c5e7ca1c-d6d8-46de-a4ac-7c66563befa4",
+     "s": "MoneyDJ"
+    }
+   ]
+  },
+  {
+   "kw": "金價",
+   "label": "金價",
+   "traffic": "2000+",
+   "start": "2026-12-22T19:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "金價大跳水！跌破3600美元 今年恐創13年最慘紀錄",
+     "u": "https://tw.news.yahoo.com/%E9%87%91%E5%83%B9%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E8%B7%8C%E7%A0%B43600%E7%BE%8E%E5%85%83-%E4%BB%8A%E5%B9%B4%E6%81%90%E5%89%B513%E5%B9%B4%E6%9C%80%E6%85%98%E7%B4%80%E9%8C%84-102700412.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "聯準會緊縮政策預計明年初見頂 逢低布局黃金 - 頭條新聞 - 新聞",
+     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d6a1a63d-5a52-414d-a849-67f7171ccf56",
+     "s": "MoneyDJ理財網"
+    },
+    {
+     "t": "《貴金屬》技術性賣壓 COMEX黃金下跌1.1% | MoneyDJ理財網",
+     "u": "https://today.line.me/tw/v3/article/DRqyNVp",
+     "s": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "kw": "台 股",
+   "label": "台股",
+   "traffic": "1000+",
+   "start": "2026-12-22T06:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "權值F4齊衝台股年底作帳行情發燒- 日報",
+     "u": "https://www.ctee.com.tw/news/20261222700040-439901",
+     "s": "工商時報"
+    },
+    {
+     "t": "盤勢分析》大漲站上月線 後續仍需放量",
+     "u": "https://ec.ltn.com.tw/article/paper/1783244",
+     "s": "自由財經"
+    },
+    {
+     "t": "AI股發力 台指期夜盤一度重登40K大關",
+     "u": "https://udn.com/news/story/7255/9954010",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "告訴我nike終止與杜蘭特終身合約的原因,以及詹姆斯撤資協商的最新進展。",
+   "label": "nike終止與杜蘭特終身合約的原因,以及詹姆斯撤資協商的最新進展",
+   "traffic": "1000+",
+   "start": "2026-12-22T10:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Nike宣布與杜蘭特即刻解除終身合約 投資「FBL聯賽」違反規定 | NBA | 運動",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfcXhFMDY3ZDBEOGJHdlRRbEhCbGlKZF9vVUhSNGQxQ0prSTYtZFRyenYtRGJYcDl3Y19OUU0tVDUwZTliSTRVcnVhdzM?oc=5",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "NBA／震撼彈！Nike正式切割KD杜蘭特因投資新興籃球聯賽遭解約| 運動",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10aHZxdEVmajJxd19NbUxrSnNha3dQRi1pUUZyRi1Oai1YWEtYNmw3b1dicG1mc1JBczRWZzQ1eEtyQzJlUkpZag?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "投資敵對青少年聯賽！Nike宣布終止Kevin Durant終身合約",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVk9wblk2eUZoa0lJSy1LUGdJMl9mQXdyeTlybTV2MThZSDRwR2pfT3lkVjhBWEpJNko1N25OWjNWRnFEQXJWODVGaFYybE9vYTN4cVlSWW1kRkxEbjdxdQ?oc=5",
+     "s": "民視新聞網"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "揮汗有禮抽獎",
+   "label": "揮汗有禮抽獎",
+   "traffic": "1000+",
+   "start": "2026-12-22T10:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "500元運動幣5萬份要抽了！「揮汗有禮」今11點開抽網見方式傻眼| 綜合 | 運動",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qZnp2Mk03ejkwUGs1cmFLWmZqTW9tZnRhWHpTNDNiNEdOM1dua2N5eWNEb290UHFwcUxPNjR5RGtoRG5WM0dhVTRJUS0wYXhL?oc=5",
+     "s": "udn"
+    },
+    {
+     "t": "揮汗有禮500元運動幣明11時開抽 5萬份抽身分證尾數 同步公布116年四季任務",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVFAwQjJ0RTNQRDV2SGNCbkYtSFVhSFpYdGwweWtVVWJjMXdzT0NkNUI1aEVUWU05bFVPQ2lPck1hamREVzJpOGhWZkt6SkE?oc=5",
+     "s": "天天上新聞"
+    },
+    {
+     "t": "5萬份500元運動幣明開抽！ 「麟洋配」合體 中獎通知與領取方式一次看",
+     "u": "https://news.google.com/rss/articles/CBMikgNBVV95cUxORy1wOTVWbllxeXBUMnZvcGJyUTNGMFNNTlBJVTRTZXphZ19QV1lFaUlVMTZmRnZ1UnFlQnp3NmxZLWg3OWtPWm5HaWQwUHducFV6NFFxU3hYY2V0SG14ZGc3Q2tYRWhQR3VzVTVZUTVnVXVWX0IxdWtKWXI1Q3E0S2NJbnE0ckxmbUhBRzlJTEQtRHJpck5tX0dYZFF2VUxGSUZGdHpuaTVJOENLUG9Ta2R2aWlyVkFXblctQlhDbFl6LWRXRV9ZOFhmTFp0d2VCYnc0TG1RNzBwQVhVcGdieXNGOWJjdkMySDR3SWdaTmF1RndiYkhHckxLT3A5aFpvSlRLMlBiWDFGZC13RTFwdkp4WENJYUxINGJlbFdIUjZiMjlnc1o5NUVOOTVrVXZBUEZicHg4OGtHTXNkeFl4Y2pSMWJDR01BVldDel84ZnpkV2ZsYndZRUNRWi0xWUQ1QV9EUHQxaVkwMEg5ZTdfaG1yR3NwVTJVanpRbzg4NnpwV0xEZmZWd3RjTEh1T0RYUlE?oc=5",
+     "s": "Yahoo股市"
+    }
+   ]
+  },
+  {
+   "kw": "智邦",
+   "label": "智邦",
+   "traffic": "1000+",
+   "start": "2026-12-22T11:20+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "網通一哥智邦遭美國列「出口管制」？重訊澄清仍吞半根跌停每張蒸發11萬元分析師：情緒性錯殺",
+     "u": "https://tw.stock.yahoo.com/news/%E7%B6%B2%E9%80%9A%E4%B8%80%E5%93%A5%E6%99%BA%E9%82%A6%E9%81%AD%E7%BE%8E%E5%9C%8B%E5%88%97%E3%80%8C%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E3%80%8D%EF%BC%9F%E9%87%8D%E8%A8%8A%E6%BE%84%E6%B8%85%E4%BB%8D%E5%90%9E%E5%8D%8A%E6%A0%B9%E8%B7%8C%E5%81%9C%E6%AF%8F%E5%BC%B5%E8%92%B8%E7%99%BC11%E8%90%AC%E5%85%83-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E6%83%85%E7%B7%92%E6%80%A7%E9%8C%AF%E6%AE%BA-020435173.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "從美國商務部長的國會證詞，說明台灣應做好出口管制的迫切性",
+     "u": "https://finance.technews.tw/2026/12/22/us-commerce-secretary-testimony-taiwan-export-controls-urgency/",
+     "s": "TechNews 科技新報"
+    },
+    {
+     "t": "美商務部黑名單再更新！台灣12個實體入列德晉、優必達都上榜- 國際",
+     "u": "https://www.ctee.com.tw/news/20261221701210-430701",
+     "s": "工商時報"
+    }
+   ]
+  },
+  {
+   "kw": "2027",
+   "label": "2027",
+   "traffic": "1000+",
+   "start": "2026-12-22T18:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "KOITO to Exhibit at CES 2027",
+     "u": "https://www.taiwannews.com.tw/en/news/6491491",
+     "s": "Taiwan News"
+    },
+    {
+     "t": "KOITO to Exhibit at CES 2027",
+     "u": "https://www.morningstar.com/news/pr-newswire/20261221cn24819/koito-to-exhibit-at-ces-2027",
+     "s": "Morningstar"
+    },
+    {
+     "t": "Sports ministry unveils 2027 weekly exercise rewards program",
+     "u": "https://focustaiwan.tw/sports/202612220009",
+     "s": "Focus Taiwan"
+    }
+   ]
+  },
+  {
+   "kw": "股市",
+   "label": "股市",
+   "traffic": "1000+",
+   "start": "2026-12-22T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "外資今年賣超台韓逾千億美元 台股漲幅仍逾三成 | 經濟日報",
+     "u": "https://today.line.me/tw/v3/article/Kwvykg0",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "外資單週狂買台股、印度！台股反彈稱霸亞股 印度連9週吸金",
+     "u": "https://newtalk.tw/news/view/2026-12-21/1078121",
+     "s": "Newtalk新聞"
+    },
+    {
+     "t": "「反 AI 交易」火熱上演 印度股市鹹魚翻生",
+     "u": "https://news.wearn.com/c2173056.html",
+     "s": "聚財網"
+    }
+   ]
+  },
+  {
+   "kw": "彩票",
+   "label": "彩票",
+   "traffic": "500+",
+   "start": "2026-12-22T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "退休男子误以为奖金被冒领，吓到喘不过气，中了3万美元却进了急诊！（美中报导）",
+     "u": "http://www.uschinews.com/static/content/WHT/2026-12-21/1584676195407106048.html",
+     "s": "美中報導"
+    },
+    {
+     "t": "財政部：11月份全國共銷售彩票578億元 同比增長9.9% 作者 智通財經",
+     "u": "https://hk.investing.com/news/stock-market-news/article-1813544",
+     "s": "Investing.com 香港 - 股市報價& 財經新聞"
+    }
+   ]
+  },
+  {
+   "kw": "光 通訊",
+   "label": "光通訊",
+   "traffic": "500+",
+   "start": "2026-12-22T06:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "矽光子漲不停！「這檔」連3漲23.5%同波若威、聯鈞漲停 光聖飆破9%、眾達及IET也噴8%",
+     "u": "https://tw.stock.yahoo.com/news/%E7%9F%BD%E5%85%89%E5%AD%90%E6%BC%B2%E4%B8%8D%E5%81%9C-%E9%80%99%E6%AA%94-%E9%80%A33%E6%BC%B223-5-%E5%90%8C%E6%B3%A2%E8%8B%A5%E5%A8%81-022500963.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "華星光 兩檔閃亮",
+     "u": "https://money.udn.com/money/story/5739/9953973",
+     "s": "經濟日報"
+    },
+    {
+     "t": "AI光通訊盤中火力全開！華星光、波若威、聯鈞3檔亮燈",
+     "u": "https://news.wearn.com/c2171841.html",
+     "s": "聚財網"
+    }
+   ]
+  },
+  {
+   "kw": "快艇 對 金塊",
+   "label": "快艇 vs 金塊",
+   "traffic": "500+",
+   "start": "2026-12-22T11:00+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA／比打瘦瘦針還有用！八村壘自爆防守約柯奇竟狂瘦4.5公斤",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E6%AF%94%E6%89%93%E7%98%A6%E7%98%A6%E9%87%9D%E9%82%84%E6%9C%89%E7%94%A8-%E5%85%AB%E6%9D%91%E5%A3%98%E8%87%AA%E7%88%86%E9%98%B2%E5%AE%88%E7%B4%84%E6%9F%AF%E5%A5%87%E7%AB%9F%E7%8B%82%E7%98%A64-5%E5%85%AC%E6%96%A4-093822882.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA》交易第一場就打金塊！ 快艇主帥講出對「AG」的期許",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5680043",
+     "s": "自由體育"
+    },
+    {
+     "t": "NBA／Aaron Gordon 接手快艇32號球衣，Blake Griffin 已知情！總裁親揭背後原因！",
+     "u": "https://www.juksy.com/article/159384",
+     "s": "JUKSY 街星"
+    }
+   ]
+  },
+  {
+   "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
+   "label": "高雄阿蓮3.16億威力彩得主的最新領獎與背景",
+   "traffic": "500+",
+   "start": "2026-12-22T17:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
+     "u": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84%E9%98%BF%E8%93%AE3-16%E5%84%84%E5%A8%81%E5%8A%9B%E5%BD%A9%E5%BE%97%E4%B8%BB%E7%8F%BE%E8%BA%AB-%E5%9C%A8%E5%9C%B0%E4%BA%BA%E7%99%BE%E5%85%83%E9%9B%BB%E8%85%A6%E9%81%B8%E8%99%9F%E5%B7%B2%E5%85%8C%E7%8D%8E-034509694.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "高雄阿蓮「3.16億威力彩」幸運兒完成兌獎 彩券行曝光身分 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/1Dz8XQ9",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "花100中3.16億！高雄威力彩幸運兒身分曝　阿蓮在地人早已領走",
+     "u": "https://www.ettoday.net/news/20261222/3292856.htm",
+     "s": "ETtoday新聞雲"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "etf 不配 息",
+   "label": "etf 不配息",
+   "traffic": "500+",
+   "start": "2026-12-22T21:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "「買下全台股」ETF要來了！ 最快明年Q1掛牌 專家揭2大隱憂",
+     "u": "https://fnc.ebc.net.tw/fncnews/stock/224866",
+     "s": "東森電視"
+    },
+    {
+     "t": "0050最強對手？台版VTI最快「這時」上市",
+     "u": "https://www.mirrormedia.mg/external/setn_1957197",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "「全台股ETF」明年登場！不配息、台積電占比逾4成 專家點名2類投資人超有感 | 張庭維 | 新聞",
+     "u": "https://www.storm.mg/article/11193469",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "chelsea vs aston villa",
+   "label": "chelsea vs aston villa",
+   "traffic": "200+",
+   "start": "2026-12-22T05:40+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
+     "u": "https://weaintgotnohistory.sbnation.com/premier-league/175025/chelsea-fans-preferred-lineup-against-aston-villa-lets-try-it-without-a-striker",
+     "s": "We Ain't Got No History"
+    },
+    {
+     "t": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
+     "u": "https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Chelsea and Aston Villa meet at Stamford Bridge + Salah returns to Trabzonspor",
+     "u": "https://enterpriseam.com/egypt/2026/12/21/chelsea-and-aston-villa-meet-at-stamford-bridge-salah-returns-to-trabzonspor/",
+     "s": "EnterpriseAM"
+    }
+   ]
+  },
+  {
+   "kw": "เชลซี พบ แอสตันวิลลา",
+   "label": "เชลซี พบ แอสตันวิลลา",
+   "traffic": "200+",
+   "start": "2026-12-22T05:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "เชลซีโดนวีเออาร์ริบประตู 2 หน ก่อนแพ้คาบ้านต่อแอสตัน วิลลา ในเกม พรีเมียร์ลีก | Khaosod",
+     "u": "https://today.line.me/th/v3/article/x26nN3n",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "การคาดการณ์ผลการแข่งขันระหว่างเชลซีกับแอสตันวิลล่า: เกมที่เต็มไปด้วยประตูมากมาย",
+     "u": "https://www.vietnam.vn/th/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
+     "s": "Vietnam.vn"
+    },
+    {
+     "t": "ผลฟุตบอลพรีเมียร์ลีก : อาลิซอน เหมาเบิ้ล แอสตัน วิลล่า 10 คน บุกเชือด เชลซี คาเดอะ บริดจ์ 2-0",
+     "u": "https://www.sportingnews.com/th/football/news/live-watch-chelsea-vs-aston-villa-premier-league-2026-27/02e4bcfbf1861e89da6cf40d",
+     "s": "Sporting News"
+    }
+   ]
+  },
+  {
+   "kw": "溫度",
+   "label": "溫度",
+   "traffic": "200+",
+   "start": "2026-12-22T06:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "桃園大溪與復興亮「橙燈」低溫特報 市府落實防寒整備與宣導",
+     "u": "https://tw.news.yahoo.com/%E6%A1%83%E5%9C%92%E5%A4%A7%E6%BA%AA%E8%88%87%E5%BE%A9%E8%88%88%E4%BA%AE-%E6%A9%99%E7%87%88-%E4%BD%8E%E6%BA%AB%E7%89%B9%E5%A0%B1-%E5%B8%82%E5%BA%9C%E8%90%BD%E5%AF%A6%E9%98%B2%E5%AF%92%E6%95%B4%E5%82%99%E8%88%87%E5%AE%A3%E5%B0%8E-094521457.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "桃園大溪、復興低溫特報！市府啟動 跨局處防寒整備應變機制",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5679791",
+     "s": "自由時報"
+    },
+    {
+     "t": "大溪復興低溫橙色特報 桃園市府啟動跨局處防寒應變",
+     "u": "https://n.yam.com/Article/20261221832390",
+     "s": "蕃新聞"
+    }
+   ]
+  },
+  {
+   "kw": "股市爆料同學會",
+   "label": "股市爆料同學會",
+   "traffic": "200+",
+   "start": "2026-12-22T11:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "6271 同欣電- 謝大哥- 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zdkozMmQ2VW9sbHJwaWMxTjktX0tIeEFaamZBdUxWWHJQTXZRZ1NIbkxqTDhMRTZ5a19neUluWUFqQVV0eTd0Z3JwQkpfTW5Bdkl2R2FRVXU?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "00422A 主動摩根歐洲鑫收 - 走勢與討論 - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92MVd4dnd3MFE2X2JRQ1o0UHphQU1tbkFvbGJETEwxRnlXSGtrSjFqYTRfT29PWk5tUlFlNVNGUlVFVzBRYU9faTJGdGtJQXlXWkE?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "4916 事欣科- 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcFVUeFpJNkpxdnQxcERHT0xKelNPV05fTGhyb1VjOEtNUmlJbDRtX2F4ZWtCNmRSX2VpOGVXUVJYQXBCTGJLR3RvN2JXYkFMSy1yZGVteVY?oc=5",
+     "s": "CMoney"
+    }
+   ]
+  },
+  {
+   "kw": "諾曼·鮑威爾",
+   "label": "諾曼·鮑威爾",
+   "traffic": "200+",
+   "start": "2026-12-22T11:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "What we learned from the Spurs’ home loss to the Bulls",
+     "u": "https://www.poundingtherock.com/spurs-analysis/112297/what-we-learned-from-the-spurs-home-loss-to-the-bulls",
+     "s": "Pounding The Rock"
+    },
+    {
+     "t": "Norman Powell's late-game heroics propels Bulls over Spurs 111-107",
+     "u": "https://bulls.com/news/norman-powells-late-game-heroics-propels-bulls-over-spurs-111-107",
+     "s": "NBA.com"
+    },
+    {
+     "t": "Victor Wembanyama ‘underestimated’ the Bulls. They were ready to make him pay - The Athletic",
+     "u": "https://www.nytimes.com/athletic/7874562/2026/12/19/chicago-bulls-spurs-nba-score/",
+     "s": "The New York Times"
+    }
+   ]
+  },
+  {
+   "kw": "台光電",
+   "label": "台光電",
+   "traffic": "200+",
+   "start": "2026-12-22T11:30+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "台光電(2383) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUFNxZXdPTTREVGdGVGtGQjBhaHA4d2tNX08xN2VoX1ItYktSSGcwazM4UEdtcmg5TVFDQXZYZkZkSEtBaEJMS0RpcnZwbHVNWnBR?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "【即時新聞】台光電受惠高階材料調漲約10%與產能挹注！全年營收看增128.9%",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHhpbWZKUWd4SlN0NjB2Y19TbUZDdElxWTl3NGFaZWR3UzFWWVBSd1Q4NlVuNmpCN1JFOVJDVGxibWxDNXQ4am5UdlVpd1RuaGFYZmVkY0htVnh0aEM3NnJkRkdmWWVveTAyaUtQYURVNTNiaGhPYWZXcDFRcHEtTlJWd2pkdEJNcHl1UXB0Nkk?oc=5",
+     "s": "CMoney投資網誌"
+    },
+    {
+     "t": "台光電、欣興營運雙旺 權證布局宜鎖定長天期",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZVpiSjlrZlpzNFlCZlN4Ums3REFlQ3RWc0UxLTBaY2xnTVl6THNQM2lQQThvVVR3ZlZlNjYzY1VxOHc2QUJPQ2ZQRlVKZEdNSWc5Ni1PZFdOZ9IBX0FVX3lxTE1ERHZFeTIyTmRON01uZlNENi1FR3JJZVc0MmwwbWtQUTBPU3dIcmlxSGtQZHFXdTJYclRrN1F0X2F2aGNteVdIdjFDTGRLb0pxQ01tWXlYRU85Vm9TWTBV?oc=5",
+     "s": "經濟日報"
+    }
+   ]
+  },
+  {
+   "kw": "今周刊",
+   "label": "今周刊",
+   "traffic": "200+",
+   "start": "2026-12-22T11:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台積電重返2100元能追？PCB女王卻揭「3大利空」：先評估15％回檔壓力 1700元悲觀劇本曝光",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E8%BF%942100%E5%85%83%E8%83%BD%E8%BF%BD-pcb%E5%A5%B3%E7%8E%8B%E5%8D%BB%E6%8F%AD-3%E5%A4%A7%E5%88%A9%E7%A9%BA-%E5%85%88%E8%A9%95%E4%BC%B015-%E5%9B%9E%E6%AA%94%E5%A3%93%E5%8A%9B-030530183.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "台積電、聯發科、台光電…月存3千元買這6檔龍頭股！PCB女王揭2027年存股攻略：為何金融股先別碰？",
+     "u": "https://www.businesstoday.com.tw/article/category/183008/post/202612210038/",
+     "s": "今周刊"
+    },
+    {
+     "t": "2317 鴻海 - 晚安，大家🥸 墨叔重新整理了AI供應鏈24家公司的股價自... - 股市爆料同學會",
+     "u": "https://www.cmoney.tw/forum/article/191981913",
+     "s": "CMoney"
+    }
+   ]
+  },
+  {
+   "kw": "混血89",
+   "label": "混血89",
+   "traffic": "200+",
+   "start": "2026-12-22T18:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "又爆棄保潛逃！網紅「混血89」踹人害昏迷 搬病母求交保「不會丟下她」竟出境",
+     "u": "https://tw.news.yahoo.com/%E5%8F%88%E7%88%86%E6%A3%84%E4%BF%9D%E6%BD%9B%E9%80%83-%E7%B6%B2%E7%B4%85-%E6%B7%B7%E8%A1%8089-%E8%B8%B9%E4%BA%BA%E5%AE%B3%E6%98%8F%E8%BF%B7-%E6%90%AC%E7%97%85%E6%AF%8D%E6%B1%82%E4%BA%A4%E4%BF%9D-041500838.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "又有人犯跑了！「混血89」踹人害昏迷曾保證：不會拋下媽媽⋯人早已出境",
+     "u": "https://www.setn.com/news/1959668",
+     "s": "三立新聞"
+    },
+    {
+     "t": "網紅踹昏人8萬交保！喊「照顧病母不逃亡」早潛逃出境",
+     "u": "https://news.ebc.net.tw/news/society/586934",
+     "s": "東森新聞"
+    }
+   ]
+  },
+  {
+   "kw": "陳水扁",
+   "label": "陳水扁",
+   "traffic": "200+",
+   "start": "2026-12-22T18:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "訪談錄新書發表游錫堃：台灣民主是大家共同打拚成果| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612220124.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "陳水扁：「啊...扁錯了啦」的韓國瑜走了 我比較好講話",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5680305",
+     "s": "自由時報"
+    },
+    {
+     "t": "陳水扁爆料：蘇貞昌曾兩度要求撤換副閣揆蔡英文",
+     "u": "https://tw.news.yahoo.com/%E9%99%B3%E6%B0%B4%E6%89%81%E7%88%86%E6%96%99%EF%BC%9A%E8%98%87%E8%B2%9E%E6%98%8C%E6%9B%BE%E5%85%A9%E5%BA%A6%E8%A6%81%E6%B1%82%E6%92%A4%E6%8F%9B%E5%89%AF%E9%96%A3%E6%8F%86%E8%94%A1%E8%8B%B1%E6%96%87-060638618.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "台北馬拉松完賽麵包當天到期引發張景森質疑與體育局回應的最新消息",
+   "label": "台北馬拉松完賽麵包當天到期引發張景森質疑與體育局回應",
+   "traffic": "200+",
+   "start": "2026-12-22T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台北馬拉松完賽禮發「即期麵包」？ 體育局：發放時還在期限內",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YdTNYS3c3Ull1V1RGd1hLN3MxdE81ODlDWGxGVmg1NUUxZ0hwQ0RsT2hFc281dUdSZDJ5blpxT0ZHbFVRbjVjeTljWVVNTEMxREVNNlR2cDFtTkk?oc=5",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "張景森吃「台北馬拉松」完賽禮麵包後腹瀉北市體育局：並非即期品| 醫藥健康",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqYU4xbl9nWVlYV3FFbW11alVwVzBpLW1hU2lLVUtiVkIxZ29LSmdLRUhOUUVQZ21tbHhNTlBlVkxJOXRPVW5YMmNXdklqaWxZNnNjdXZOWWJWcDgt?oc=5",
+     "s": "太報 TaiSounds"
+    },
+    {
+     "t": "台北馬拉松／張景森質疑完賽禮吳寶春麵包效期是賽事當天！體育局：發放時仍在期限內！",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TNHRqVDMwSDY5MXdudVdoLUVTWTRMUzlCX0RHaFM4LW84VzhINnRaU1RObE5rdGZZdjZQcE9rQlJmYVVuT2pOWHk4Ymo?oc=5",
+     "s": "JUKSY 街星"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "台塑企業",
+   "label": "台塑企業",
+   "traffic": "200+",
+   "start": "2026-12-22T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台塑四寶2026年賺很大！年終坐「4望7」　擺脫連3年保底窘境",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TnNtV0xqWkxJdXZ5YmY2d0o5ZUpiVExPRDVsaExlRXlwZ0NmeWFEa3UxTklWUUxtdXQwcU14QWZNT3hDSVFYclQxVm9VTF9mR0HSAVBBVV95cUxONlFBRElfOENzSDVRaXRJUUtFUlQ5dFBXTlBUY2JIUnA3dEx1c1RMSi1Lalk2TjE3NTU4R2VCWlQ1MnVfVnFCSUN0dHBmaUJaNQ?oc=5",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "台塑年終獎金保底三個月 工會喊上調至四個月",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVlJMZ3VsWm5jeDhaNUp6Yld2UjRfQ0ZlM2hzeXhvTUpGQkJvZ0h2T0o0NFBzVjVMYmJPU3hhamktQlRhRm9mWTMybkdQZ21HVE13WGtCWTBrUdIBX0FVX3lxTE9JQXJsN3Q5anBKaGFnRG8zTHc1VmdUTDBjNDBxaC04NzFXZWROLXdFZExzSmlOcGNlenBNYU9sSy03Y2ZaUWJpU2NvTHpUNmJZM0VINThoZldhYjlGRElZ?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "女童用「爸爸在天國」安慰母親 台塑再捐250萬助失親兒",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSXI5c2c3NFVQTDdSNnJDem16eEd3V0tmVERqM1FNQVlxUkFVM200ZFlWZTAzamFXYWp1enBWVDlnbnVIcnk1V1IzRlFlMG8wVDNmYXdXQWhmT25YSzJGXzNPZ3PSAWpBVV95cUxQcEFpWHYyVW5yQkR1TzRkaGZKdGtSdTd3VXZPbzV4RFpYaEY5TEdSYjJaV1lnY1o5X21KOHR1dVVCQUtZZUlOenF6X3hkNlZNNEZXeklkbWMwZFVpd3VzdkNqeHZIaVk1OTFB?oc=5",
+     "s": "自由時報"
+    }
+   ]
+  },
+  {
+   "kw": "施柏宇",
+   "label": "施柏宇",
+   "traffic": "200+",
+   "start": "2026-12-22T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "全台擁30間圍棋教室！黑嘉嘉鬆口真實年終 超狂業績曝光",
+     "u": "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%93%8130%E9%96%93%E5%9C%8D%E6%A3%8B%E6%95%99%E5%AE%A4-%E9%BB%91%E5%98%89%E5%98%89%E9%AC%86%E5%8F%A3%E7%9C%9F%E5%AF%A6%E5%B9%B4%E7%B5%82-%E8%B6%85%E7%8B%82%E6%A5%AD%E7%B8%BE%E6%9B%9D%E5%85%89-093200750.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "李沐被爆與施柏宇有過短命戀 苦嘆「現在沒人追」駕照考3次才過",
+     "u": "https://stars.udn.com/star/story/10091/9955906",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "李沐汽車駕照考3次才過！「還沒上路先遇詐騙」狂滑車禍影片嚇縮",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5680839",
+     "s": "自由娛樂"
+    }
+   ]
+  },
+  {
+   "kw": "秦慧珠",
+   "label": "秦慧珠",
+   "traffic": "200+",
+   "start": "2026-12-22T23:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "開箱蔣萬安備詢台！秦慧珠揭台上螢幕功能 網：有答案還問A答B？",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5680606",
+     "s": "自由時報"
+    },
+    {
+     "t": "「市長就是看這塊螢幕上的答案」！秦慧珠卸任前開箱議場，揭開蔣萬安備詢台的小秘密",
+     "u": "https://www.fountmedia.io/article/457083",
+     "s": "放言Fount Media"
+    },
+    {
+     "t": "告別陪伴25年的台北市議會秦慧珠揭市長備詢台小秘密- 政治",
+     "u": "https://news.cts.com.tw/cts/politics/202612/202612223114629.html",
+     "s": "華視新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "指數股票型基金",
+   "label": "指數股票型基金",
+   "traffic": "100+",
+   "start": "2026-12-22T05:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "ETF最後一碼藏秘密！專家拆解「8大類英文字母」 這3種買錯恐賠慘",
+     "u": "https://inews.setn.com/news/1959493",
+     "s": "三立新聞"
+    },
+    {
+     "t": "ETF最後一碼藏秘密！專家拆解「8大類英文字母」　這3種買錯恐賠慘",
+     "u": "https://www.setn.com/news/1959493",
+     "s": "三立新聞"
+    },
+    {
+     "t": "ETF最後一碼藏秘密！專家揭8大類英文字母",
+     "u": "https://www.mirrormedia.mg/external/setn_1959493",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "opus 5.6",
+   "label": "opus 5.6",
+   "traffic": "100+",
+   "start": "2026-12-22T06:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Expanding our safeguards on AI research",
+     "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "s": "Anthropic"
+    },
+    {
+     "t": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+     "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "s": "Interconnects AI"
+    },
+    {
+     "t": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "u": "https://tech.yahoo.com/ai/claude/articles/anthropic-releases-sonnet-opus-models-193000805.html",
+     "s": "Yahoo Tech"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-23T14:31+08:00"
+}

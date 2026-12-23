@@ -1,0 +1,530 @@
+{
+ "items": [
+  {
+   "kw": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期的最新市況",
+   "label": "美股道瓊因輝達重挫跌逾500點與通膨數據超預期",
+   "traffic": "5000+",
+   "start": "2026-12-16T05:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％",
+     "u": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80-%E9%87%91%E8%9E%8D%E8%82%A1%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80-%E7%BE%8E%E8%82%A1%E9%80%B1-%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%8C%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C%E9%80%BE2-221531979.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "美股早盤反彈翻黑收跌逾1% AI基建融資疑慮引爆賣壓",
+     "u": "https://n.yam.com/Article/20261215215873",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "資安風暴及Fed升息引發市場疑慮! 美股費半跌逾3％、台積電ADR跌2.35％",
+     "u": "https://newtalk.tw/news/view/2026-12-15/1076971",
+     "s": "Newtalk新聞"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "寬宏",
+   "label": "寬宏",
+   "traffic": "2000+",
+   "start": "2026-12-16T16:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "泰民首度個人攻小巨蛋！票價800至6980元12/18開賣！",
+     "u": "https://www.juksy.com/article/158386",
+     "s": "JUKSY 街星"
+    },
+    {
+     "t": "泰民2/9大年初四小巨蛋開唱！《LiMiNaL》世界巡演12/18開賣，8檔票價、加購福利一次看",
+     "u": "https://www.bella.tw/articles/music/61644/taemin-world-tour-taipei-2027-vip-benefits",
+     "s": "Bella.tw儂儂"
+    },
+    {
+     "t": "睽違2年半單獨開唱！泰民明年二月首攻小巨蛋 登Coachella寫歷史",
+     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4063941",
+     "s": "TVBS新聞"
+    }
+   ]
+  },
+  {
+   "kw": "新聞",
+   "label": "新聞",
+   "traffic": "2000+",
+   "start": "2026-12-16T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "アニマルタウンの＜政権選択選挙＞で政治の仕組みを疑似体験…ボードゲームで「選挙を身近に」",
+     "u": "https://www.yomiuri.co.jp/local/kansai/news/20261215-GYO1T00194/",
+     "s": "読売新聞"
+    },
+    {
+     "t": "ゲーム通じ政策議論 県選管×香川大、学生に出前授業 主権者教育の一環 将来の教壇に生かす",
+     "u": "https://www.47news.jp/15389670.html",
+     "s": "47NEWS"
+    },
+    {
+     "t": "プーチンが米中と並んで｢大国のふり｣をした代償…習近平を頼るうちに､ロシアが失ったもの（プレジデントオンライン）",
+     "u": "https://news.yahoo.co.jp/articles/5fe9f4059fd9675c492955172a025266648a545c",
+     "s": "Yahoo!ニュース"
+    }
+   ]
+  },
+  {
+   "kw": "英聯盃",
+   "label": "英聯盃",
+   "traffic": "1000+",
+   "start": "2026-12-16T04:20+08:00",
+   "cat": "sports",
+   "news": []
+  },
+  {
+   "kw": "寬宏售票",
+   "label": "寬宏售票",
+   "traffic": "1000+",
+   "start": "2026-12-16T17:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "JOLIN 蔡依林再次展現「愉悅之母」超人氣及制霸號召力",
+     "u": "https://www.hitoradio.com/newweb/84295hitonews",
+     "s": "Hitoradio.com"
+    },
+    {
+     "t": "台新銀行冠名贊助「頑童MJ116 《OGS》演唱會」卡友1/15優先購票",
+     "u": "https://money.udn.com/money/story/5613/9941152?from=edn_previous_story",
+     "s": "經濟日報"
+    },
+    {
+     "t": "BIGBANG高雄加場最新進展 一般售票不到1分鐘售罄",
+     "u": "https://n.yam.com/Article/20261214224140",
+     "s": "蕃新聞"
+    }
+   ]
+  },
+  {
+   "kw": "車侑城",
+   "label": "車侑城",
+   "traffic": "1000+",
+   "start": "2026-12-16T21:20+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "告訴我12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎的最新消息。",
+   "label": "12月15日今彩539開出3注頭獎以及屏東內埔福德旺彩券行連兩月開出頭獎",
+   "traffic": "1000+",
+   "start": "2026-12-16T21:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "今彩539八百萬頭獎開出1注 獎落「這縣市」",
+     "u": "https://news.ttv.com.tw/news/11512160003200W/amp",
+     "s": "台視新聞網"
+    },
+    {
+     "t": "威力彩頭獎保證2億！3生肖偏財運強 有望一夜致富",
+     "u": "https://tw.news.yahoo.com/%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%A0%AD%E7%8D%8E%E4%BF%9D%E8%AD%892%E5%84%84-3%E7%94%9F%E8%82%96%E5%81%8F%E8%B2%A1%E9%81%8B%E5%BC%B7-%E6%9C%89%E6%9C%9B-%E5%A4%9C%E8%87%B4%E5%AF%8C-080207275.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "超旺！屏東內埔圓環旁彩券行 連兩月開出539頭獎",
+     "u": "https://stock.ltn.com.tw/article/jqay1c9fafkf",
+     "s": "自由時報"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "圖博人",
+   "label": "圖博人",
+   "traffic": "1000+",
+   "start": "2026-12-16T23:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台網紅拍藏服寫真遭轟「文化挪用」！捐款道歉止不住血 網酸：最不痛不癢的反省",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%B6%B2%E7%B4%85%E6%8B%8D%E8%97%8F%E6%9C%8D%E5%AF%AB%E7%9C%9F%E9%81%AD%E8%BD%9F-%E6%96%87%E5%8C%96%E6%8C%AA%E7%94%A8-%E6%8D%90%E6%AC%BE%E9%81%93%E6%AD%89%E6%AD%A2%E4%B8%8D%E4%BD%8F%E8%A1%80-%E7%B6%B2%E9%85%B8-%E6%9C%80%E4%B8%8D%E7%97%9B%E4%B8%8D%E7%99%A2%E7%9A%84%E5%8F%8D%E7%9C%81-075200262.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "網紅穿藏服拍寫真被炎上！疑涉「文化挪用」 網怒批：人血饅頭",
+     "u": "https://news.tvbs.com.tw/entertainment/4066183",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "網紅Ivan、豬豬穿藏服拍照炎上！宣布捐款為何不刪照片？事件始末、 本人回應一次看",
+     "u": "https://www.storm.mg/lifestyle/11191347",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "美光財報",
+   "label": "美光財報",
+   "traffic": "500+",
+   "start": "2026-12-16T05:30+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "巴黎聖日耳曼 對 馬摩洛迪落日",
+   "label": "巴黎聖日耳曼 vs 馬摩洛迪落日",
+   "traffic": "500+",
+   "start": "2026-12-16T23:40+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "賽前分析",
+     "u": "https://football.on.cc/cnt/news/newa/20261216/fbnewa0101x0.html",
+     "s": "波經"
+    },
+    {
+     "t": "巴黎聖日耳曼2比0退南非勁旅 衛冕洲際盃抱走冠軍獎金 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/x26162q",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "聖日門無人能「迪」",
+     "u": "https://news.7m.com.cn/news/20261215/749957.shtml",
+     "s": "7M足球新闻"
+    }
+   ]
+  },
+  {
+   "kw": "曼城 對 巴拉福特",
+   "label": "曼城 vs 巴拉福特",
+   "traffic": "200+",
+   "start": "2026-12-16T04:10+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary & updates",
+     "u": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
+     "s": "BBC"
+    },
+    {
+     "t": "Man City vs Bradford LIVE! Carabao Cup match updates, news, score and how to stream and watch",
+     "u": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch",
+     "s": "Sky Sports"
+    },
+    {
+     "t": "‘I’m Thinking’—Enzo Maresca Breaks Silence on Start of Man City’s Appeal Against Guilty Verdict",
+     "u": "https://www.si.com/soccer/enzo-maresca-breaks-silence-start-man-city-appeal-guilty-verdict",
+     "s": "Sports Illustrated"
+    }
+   ]
+  },
+  {
+   "kw": "7-11",
+   "label": "7-11",
+   "traffic": "200+",
+   "start": "2026-12-16T05:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "星巴克12／16起金星「大杯以上買一送一」 非會員推「第二杯半價」",
+     "u": "https://fashion.ettoday.net/news/3289366",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "限時優惠！超商咖啡第2杯10元 大杯卡布奇諾買1送1",
+     "u": "https://tw.news.yahoo.com/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF10%E5%85%83-%E5%A4%A7%E6%9D%AF%E5%8D%A1%E5%B8%83%E5%A5%87%E8%AB%BE%E8%B2%B71%E9%80%811-000213813.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "萊爾富特大杯美式 第二杯只要10元",
+     "u": "https://www.cardu.com.tw/epoint/detail.php?67194",
+     "s": "卡優新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "persija jakarta vs madura united",
+   "label": "persija jakarta vs madura united",
+   "traffic": "200+",
+   "start": "2026-12-16T16:40+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Persija Host Madura United in Super League Top-Five Clash",
+     "u": "https://m.dongqiudi.com/en/news/438188",
+     "s": "懂球帝"
+    },
+    {
+     "t": "Persija vs Madura United Odds: 1X2 (1.27 / 5.08 / 7.99), Asian Handicap & Over/Under | Indonesia Liga 1",
+     "u": "https://m.dongqiudi.com/en/odds/54557652",
+     "s": "懂球帝"
+    },
+    {
+     "t": "Persija Jakarta vs Madura United: Ze Gomes Aims to Repeat Victory Over the Kemayoran Tigers, Can He Succeed at JIS?",
+     "u": "https://aktualita.co/en/sports/ze-gomes",
+     "s": "Aktualita.co"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "今周刊",
+   "label": "今周刊",
+   "traffic": "200+",
+   "start": "2026-12-16T16:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "72萬股民注意！ 00406A配息出爐 12/31為最後買進日",
+     "u": "https://tw.stock.yahoo.com/news/72%E8%90%AC%E8%82%A1%E6%B0%91%E6%B3%A8%E6%84%8F-00406a%E9%85%8D%E6%81%AF%E5%87%BA%E7%88%90-12-31%E7%82%BA%E6%9C%80%E5%BE%8C%E8%B2%B7%E9%80%B2%E6%97%A5-094300273.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "買981A不如撿406A？年化殖利率飆28％！不到60萬元領16.6萬息達人1表精算內行加碼「這6檔」也有Covered Call：它年化衝破18％ - 基金",
+     "u": "https://wantrich.chinatimes.com/news/20261216900054-420401",
+     "s": "旺得富理財網"
+    },
+    {
+     "t": "主動中信台灣收益1/4除息　維持上月相同擬配發0.138元",
+     "u": "https://money.udn.com/money/story/5618/9942270",
+     "s": "經濟日報"
+    }
+   ]
+  },
+  {
+   "kw": "tomorrowland",
+   "label": "tomorrowland",
+   "traffic": "200+",
+   "start": "2026-12-16T16:50+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學的最新消息。",
+   "label": "五月天瑪莎一家明年將定居英國,妻子vicky帶龍鳳胎赴英就學",
+   "traffic": "200+",
+   "start": "2026-12-16T17:00+08:00",
+   "cat": "",
+   "news": [],
+   "ask": 1
+  },
+  {
+   "kw": "交通",
+   "label": "交通",
+   "traffic": "200+",
+   "start": "2026-12-16T17:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "明年1月國道、快速公路拖救費最高漲2成 5大交通新制1次看",
+     "u": "https://udn.com/news/story/7266/9943303",
+     "s": "UDN"
+    },
+    {
+     "t": "2027交通5大新制一次看！國道拖救最高漲2成 台鐵青少年票最低5折",
+     "u": "https://www.peoplenews.tw/articles/lifestyle/73682",
+     "s": "民報"
+    },
+    {
+     "t": "台鐵全新優惠措施上路！交通部公布明年1月實施新政策氣象署波浪分析預報升級、國道拖救費喊漲",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E5%85%A8%E6%96%B0%E5%84%AA%E6%83%A0%E6%8E%AA%E6%96%BD%E4%B8%8A%E8%B7%AF-%E4%BA%A4%E9%80%9A%E9%83%A8%E5%85%AC%E5%B8%83%E6%98%8E%E5%B9%B41%E6%9C%88%E5%AF%A6%E6%96%BD%E6%96%B0%E6%94%BF%E7%AD%96-%E6%B0%A3%E8%B1%A1%E7%BD%B2%E6%B3%A2%E6%B5%AA%E5%88%86%E6%9E%90%E9%A0%90%E5%A0%B1%E5%8D%87%E7%B4%9A-%E5%9C%8B%E9%81%93%E6%8B%96%E6%95%91%E8%B2%BB%E5%96%8A%E6%BC%B2-044200383.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "威秀",
+   "label": "威秀",
+   "traffic": "100+",
+   "start": "2026-12-16T03:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "超過50款全新周邊 動漫迷年末收藏再更新 北中南威秀《宅一番》快閃店12/22推出",
+     "u": "https://news.pchome.com.tw/society/news586/20261215/index-79733305190525290002.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "《藥師少女的獨語》上映前必收周邊！快閃店12/22攻佔北中南威秀",
+     "u": "https://www.nownews.com/news/6900958",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "動漫人氣IP周邊 瞄準粉絲荷包",
+     "u": "https://www.chinatimes.com/realtimenews/20261216000707-263302",
+     "s": "中時新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "曼城",
+   "label": "曼城",
+   "traffic": "100+",
+   "start": "2026-12-16T04:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "布拉德福德城时隔25年再战英超队，卡拉宝杯八强对阵曼城|四分之一决赛|英甲|联赛|征战_新浪体育_新浪新闻",
+     "u": "https://cj.sina.cn/articles/view/3509468472/d12e3d3804001v15k?froms=ggmp",
+     "s": "新浪财经"
+    },
+    {
+     "t": "[流言板]布拉德福德主帅：不管曼城上谁都是很强的，我们只能全力拼",
+     "u": "https://bbs.hupu.com/644664789.html",
+     "s": "虎扑"
+    },
+    {
+     "t": "观战台：曼城利物浦力争联赛杯四强 大巴黎冲洲际杯冠军",
+     "u": "https://m.sohu.com/a/1114867243_461392/?pvid=000115_3w_a",
+     "s": "Sohu"
+    }
+   ]
+  },
+  {
+   "kw": "ai",
+   "label": "ai",
+   "traffic": "100+",
+   "start": "2026-12-16T04:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+     "u": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+     "s": "Reuters"
+    },
+    {
+     "t": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+     "u": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+     "s": "CNBC"
+    },
+    {
+     "t": "Chipmaking giant Nvidia turns away from Chinese customers",
+     "u": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
+     "s": "Semafor"
+    }
+   ]
+  },
+  {
+   "kw": "皇家薩拉戈薩 對 巴塞隆納",
+   "label": "皇家薩拉戈薩 vs 巴塞隆納",
+   "traffic": "100+",
+   "start": "2026-12-16T04:50+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "【西盃】副選一樣勁 巴塞開「薩」戒撐大盤",
+     "u": "https://football.on.cc/%E8%B6%B3%E7%90%83%E5%BF%AB%E8%A8%8A/bkn-20261215180023004-1215_00882_001/%E3%80%90%E8%A5%BF%E7%9B%83%E3%80%91%E5%89%AF%E9%81%B8%E4%B8%80%E6%A8%A3%E5%8B%81-%E5%B7%B4%E5%A1%9E%E9%96%8B%E3%80%8C%E8%96%A9%E3%80%8D%E6%88%92%E6%92%90%E5%A4%A7%E7%9B%A4",
+     "s": "波經"
+    },
+    {
+     "t": "巴塞隆拿vs薩拉戈薩對賽往績與統計資料_巴塞隆拿薩拉戈薩交戰記錄_對賽往績比分",
+     "u": "https://m.dongqiudi.com/hk/zhanbao/jiaofeng/50001756-50001769",
+     "s": "懂球帝"
+    },
+    {
+     "t": "棄高薪零人工倒貼救母會！前紅魔中場率西丙兵撼巴塞| 鳩噏球評家",
+     "u": "https://football.fanpiece.com/9uptalker/%E6%A3%84%E9%AB%98%E8%96%AA%E9%9B%B6%E4%BA%BA%E5%B7%A5%E5%80%92%E8%B2%BC%E6%95%91%E6%AF%8D%E6%9C%83-%E5%89%8D%E7%B4%85%E9%AD%94%E4%B8%AD%E5%A0%B4%E7%8E%87%E8%A5%BF%E4%B8%99%E5%85%B5%E6%92%BC%E5%B7%B4%E5%A1%9E-c1522036.html",
+     "s": "FanPiece"
+    }
+   ]
+  },
+  {
+   "kw": "real zaragoza vs barcelona",
+   "label": "real zaragoza vs barcelona",
+   "traffic": "100+",
+   "start": "2026-12-16T05:20+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria Para La Copa Del Rey",
+     "u": "https://www.lared1061.com/posts/sin-lamine-yamal-ni-pedri-barcelona-anuncia-su-convocatoria-para-la-copa-del-rey",
+     "s": "La Red 106.1 FM"
+    },
+    {
+     "t": "Tras el mensaje de advertencia: lo que Flick no contó de la eliminación ante el Zaragoza con Messi y Ronaldinho",
+     "u": "https://es-us.noticias.yahoo.com/deportes/mensaje-advertencia-flick-cont%C3%B3-eliminaci%C3%B3n-191719887.html",
+     "s": "Yahoo"
+    },
+    {
+     "t": "BARÇA LIVE | Zaragoza - Barça",
+     "u": "https://www.fcbarcelona.es/es/noticias/4624395/barca-live-zaragoza-barca",
+     "s": "FC Barcelona"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "shopline",
+   "label": "shopline",
+   "traffic": "100+",
+   "start": "2026-12-16T16:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "SHOPLINE商線科技外資變陸資！檢揭6層公司清洗 背後竟是小米雷軍創辦",
+     "u": "https://udn.com/news/story/7321/9943030",
+     "s": "UDN"
+    },
+    {
+     "t": "中資違法在台營運 商線公司實際負責人遭訴",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1057799",
+     "s": "Rti 中央廣播電臺"
+    },
+    {
+     "t": "小米雷軍出資層層洗白 北檢揭商線中資面紗起訴2高層3公司",
+     "u": "https://tw.news.yahoo.com/%E5%B0%8F%E7%B1%B3%E9%9B%B7%E8%BB%8D%E5%87%BA%E8%B3%87%E5%B1%A4%E5%B1%A4%E6%B4%97%E7%99%BD-%E5%8C%97%E6%AA%A2%E6%8F%AD%E5%95%86%E7%B7%9A%E4%B8%AD%E8%B3%87%E9%9D%A2%E7%B4%97%E8%B5%B7%E8%A8%B42%E9%AB%98%E5%B1%A43%E5%85%AC%E5%8F%B8-035036812.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "复仇者联盟4:终局之战",
+   "label": "复仇者联盟4:终局之战",
+   "traffic": "100+",
+   "start": "2026-12-16T16:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "《复仇者联盟5》的结局是什么？",
+     "u": "https://ent.sina.cn/2026-12-16/detail-inkeieyq6953653.d.html?vt=4",
+     "s": "手机新浪网"
+    },
+    {
+     "t": "【有奖活动】复联5上映首日口碑崩盘？这部影片你打几分？",
+     "u": "https://m.hupu.com/bbs/644688598.html",
+     "s": "虎扑体育网"
+    },
+    {
+     "t": "《复仇者联盟：末日》激起足够的好奇心和怀旧情怀，但留下重大疑问未解",
+     "u": "https://www.straitstimes.com/zh-hans/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered",
+     "s": "The Straits Times"
+    }
+   ]
+  },
+  {
+   "kw": "麥當勞新品",
+   "label": "麥當勞新品",
+   "traffic": "100+",
+   "start": "2026-12-16T17:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "麥當勞「明太子鮭魚堡」睽違２年！台農地瓜球只要50元，加碼搶超Q大薯玩具",
+     "u": "https://supertaste.tvbs.com.tw/food/362938",
+     "s": "食尚玩家"
+    },
+    {
+     "t": "麥當勞寵物周邊一次看！嚼嚼薯、炫風球4款咬咬玩具 APP換購萌寵頭套項圈",
+     "u": "https://tw.news.yahoo.com/%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%AF%B5%E7%89%A9%E5%91%A8%E9%82%8A-%E6%AC%A1%E7%9C%8B-%E5%9A%BC%E5%9A%BC%E8%96%AF-%E7%82%AB%E9%A2%A8%E7%90%834%E6%AC%BE%E5%92%AC%E5%92%AC%E7%8E%A9%E5%85%B7-app%E6%8F%9B%E8%B3%BC%E8%90%8C%E5%AF%B5%E9%A0%AD%E5%A5%97%E9%A0%85%E5%9C%88-020200794.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "麥當勞買一送一！中薯、薯餅、可樂雪碧…10張優惠券限時領，加碼明太子鮭魚系列、地瓜球12/16回歸",
+     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+     "s": "今周刊"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-23T14:31+08:00"
+}

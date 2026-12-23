@@ -1,0 +1,581 @@
+{
+ "items": [
+  {
+   "kw": "明天的天氣",
+   "label": "明天的天氣",
+   "traffic": "50000+",
+   "start": "2026-11-20T20:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "21日各地大致多雲到晴 22日清晨局部低溫探10度",
+     "u": "https://udn.com/news/story/7266/9891848",
+     "s": "UDN"
+    },
+    {
+     "t": "天氣預報／冷氣團影響 新北石碇低溫13.6度",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1052615",
+     "s": "Rti 中央廣播電臺"
+    },
+    {
+     "t": "20261120 公視AI手語天氣報導 ｜大陸冷氣團影響 全臺各地天氣偏冷",
+     "u": "https://news.pts.org.tw/video/23271",
+     "s": "公視新聞"
+    }
+   ]
+  },
+  {
+   "kw": "台 股",
+   "label": "台股",
+   "traffic": "10000+",
+   "start": "2026-11-20T20:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台股為何跌那麼慘？ 傳奇散戶曝「2連鎖效應」：恐再惡化",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%82%BA%E4%BD%95%E8%B7%8C%E9%82%A3%E9%BA%BC%E6%85%98-%E5%82%B3%E5%A5%87%E6%95%A3%E6%88%B6%E6%9B%9D-2%E9%80%A3%E9%8E%96%E6%95%88%E6%87%89-%E6%81%90%E5%86%8D%E6%83%A1%E5%8C%96-080800461.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "台股今重挫6.23％居主要亞股之首　金管會：採行適當穩定措施",
+     "u": "https://finance.ettoday.net/news/3275708",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "國安基金與限空令2.0全部失靈！ 26檔千金股跌停",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5647580",
+     "s": "自由財經"
+    }
+   ]
+  },
+  {
+   "kw": "黃金價格",
+   "label": "黃金價格",
+   "traffic": "5000+",
+   "start": "2026-11-20T10:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "國際金價跌破3,800美元 創14個月新低",
+     "u": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E9%87%91%E5%83%B9%E8%B7%8C%E7%A0%B43-800%E7%BE%8E%E5%85%83-%E5%89%B514%E5%80%8B%E6%9C%88%E6%96%B0%E4%BD%8E-024738389.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "MoneyDJ新聞 2026-11-20 07:44:59 郭妍希 發佈",
+     "u": "https://www.moneydj.com/r/news/rnews_%7BF4309144-0B39-40C8-BA4F-B91BCD4E7F51%7D_6_A.djhtm",
+     "s": "MoneyDJ"
+    },
+    {
+     "t": "黃金10個月暴跌32%！退休族慘賠 巴菲特早警告「這風險」",
+     "u": "https://tech.tvbs.com.tw/money/4052905",
+     "s": "TVBS"
+    }
+   ]
+  },
+  {
+   "kw": "融資斷頭",
+   "label": "融資斷頭",
+   "traffic": "5000+",
+   "start": "2026-11-20T11:10+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "銀行 盜 轉",
+   "label": "銀行盜轉",
+   "traffic": "2000+",
+   "start": "2026-11-20T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "帳戶錢不翼而飛！4銀行爆網銀異常轉帳 金管會排除系統資安漏洞",
+     "u": "https://tw.news.yahoo.com/%E5%B8%B3%E6%88%B6%E9%8C%A2%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B-4%E9%8A%80%E8%A1%8C%E7%88%86%E7%B6%B2%E9%8A%80%E7%95%B0%E5%B8%B8%E8%BD%89%E5%B8%B3-%E9%87%91%E7%AE%A1%E6%9C%83%E6%8E%92%E9%99%A4%E7%B3%BB%E7%B5%B1%E8%B3%87%E5%AE%89%E6%BC%8F%E6%B4%9E-131500476.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "網銀頻傳存款消失事件！　專家籲金管會啟動AI資安專案金檢",
+     "u": "https://finance.ettoday.net/news/3275144",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "網銀盜轉潮錢要得回嗎？金管會證實：4家銀行通報、56萬元被轉走- 金融",
+     "u": "https://www.ctee.com.tw/news/20261119702110-430301",
+     "s": "工商時報"
+    }
+   ]
+  },
+  {
+   "kw": "虎航",
+   "label": "虎航",
+   "traffic": "2000+",
+   "start": "2026-11-20T10:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "高雄鄉親有福了！春節出國玩 虎航推東京羽田包機每天一班",
+     "u": "https://tw.stock.yahoo.com/news/%E9%AB%98%E9%9B%84%E9%84%89%E8%A6%AA%E6%9C%89%E7%A6%8F%E4%BA%86%EF%BC%81%E6%98%A5%E7%AF%80%E5%87%BA%E5%9C%8B%E7%8E%A9-%E8%99%8E%E8%88%AA%E6%8E%A8%E6%9D%B1%E4%BA%AC%E7%BE%BD%E7%94%B0%E5%8C%85%E6%A9%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E7%8F%AD-021513827.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "「高雄－東京羽田」包機明年2月開航　跟團6天33900元起",
+     "u": "https://travel.ettoday.net/article/3274132.htm",
+     "s": "ETtoday旅遊雲"
+    },
+    {
+     "t": "南台灣旅客過年遊日本不用跑桃園！虎航明年春節包機「高雄直飛羽田」",
+     "u": "https://newtalk.tw/news/view/2026-11-18/1071808",
+     "s": "Newtalk新聞"
+    }
+   ]
+  },
+  {
+   "kw": "老農津貼",
+   "label": "老農津貼",
+   "traffic": "1000+",
+   "start": "2026-11-20T05:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "藍委批政院不副署 周萬來引釋字520號：立院有參與政策選項",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1052436",
+     "s": "Rti 中央廣播電臺"
+    },
+    {
+     "t": "老農津貼副署與否政院：將於期限內做出合法合憲決定| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202611190133.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "老農津貼副署將到期　周萬來：涉追加預算與釋字264號",
+     "u": "https://money.udn.com/money/story/7307/9888836",
+     "s": "經濟日報"
+    }
+   ]
+  },
+  {
+   "kw": "weather tomorrow",
+   "label": "weather tomorrow",
+   "traffic": "1000+",
+   "start": "2026-11-20T20:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "FORECAST: 70s Won’t Last Past The Weekend",
+     "u": "https://www.wdrbwave.com/2026/11/19/forecast-70s-wont-last-past-weekend/",
+     "s": "WDRB"
+    },
+    {
+     "t": "Unseasonably mild weather hangs on for the upcoming weekend",
+     "u": "https://www.lex18.com/weather/daily-forecast/unseasonably-mild-weather-hangs-on-for-the-upcoming-weekend",
+     "s": "LEX 18 News"
+    },
+    {
+     "t": "Continued dry and milder Thursday",
+     "u": "https://www.wlky.com/article/continued-dry-and-milder-thursday/74475354",
+     "s": "WLKY"
+    }
+   ]
+  },
+  {
+   "kw": "0050配息",
+   "label": "0050配息",
+   "traffic": "500+",
+   "start": "2026-11-20T10:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台股又崩跌逾千點拖累 「平價版0050」！00850除息首日苦陷貼息 8萬人揪心",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B4%A9%E8%B7%8C%E9%80%BE%E5%8D%83%E9%BB%9E%E6%8B%96%E7%B4%AF-%E3%80%8C%E5%B9%B3%E5%83%B9%E7%89%880050%E3%80%8D%EF%BC%8100850%E9%99%A4%E6%81%AF%E9%A6%96%E6%97%A5%E8%8B%A6%E9%99%B7%E8%B2%BC%E6%81%AF-8%E8%90%AC%E4%BA%BA%E6%8F%AA%E5%BF%83-012645079.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "8萬股民續挺！「小0050」豪配1元創季配來新高「今最後買進日」 10檔ETF年化配息率全曝光",
+     "u": "https://www.ftnn.com.tw/news/597089",
+     "s": "FTNN 新聞網"
+    },
+    {
+     "t": "0050三年報酬是高股息2倍！前0056投資人揭差距：領了配息卻少賺一大截| 存股族愛ETF | 股市",
+     "u": "https://udn.com/news/story/123006/9885756",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "散戶",
+   "label": "散戶",
+   "traffic": "200+",
+   "start": "2026-11-20T05:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "散戶還不死心！18日上市融資僅減6.95億元",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5645582",
+     "s": "自由財經"
+    },
+    {
+     "t": "賣AI現股換正2融資拚五倍？當心！正2斷頭又把AI賣在阿呆谷",
+     "u": "https://tw.stock.yahoo.com/news/%E8%B3%A3ai%E7%8F%BE%E8%82%A1%E6%8F%9B%E6%AD%A32%E8%9E%8D%E8%B3%87%E6%8B%9A%E4%BA%94%E5%80%8D-%E7%95%B6%E5%BF%83-%E6%AD%A32%E6%96%B7%E9%A0%AD%E5%8F%88%E6%8A%8Aai%E8%B3%A3%E5%9C%A8%E9%98%BF%E5%91%86%E8%B0%B7-094322311.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "融資顯示籌碼不安- 股市爆料同學會",
+     "u": "https://www.cmoney.tw/forum/article/189160439",
+     "s": "CMoney"
+    }
+   ]
+  },
+  {
+   "kw": "美股收盤",
+   "label": "美股收盤",
+   "traffic": "200+",
+   "start": "2026-11-20T05:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "輝達財報亮眼救不了全村！美股道瓊下跌561點台積電ADR漲0.38%、台指期夜盤重返4萬點又吐回",
+     "u": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E4%BA%AE%E7%9C%BC%E6%95%91%E4%B8%8D%E4%BA%86%E5%85%A8%E6%9D%91-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E4%B8%8B%E8%B7%8C561%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-38-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E9%87%8D%E8%BF%944%E8%90%AC%E9%BB%9E%E5%8F%88%E5%90%90%E5%9B%9E-231500131.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "輝達股價為什麼救不起來？董事長一句話反成利空| 黃仁勳辭輝達| 全球",
+     "u": "https://udn.com/news/story/125066/9888049",
+     "s": "UDN"
+    },
+    {
+     "t": "有人趁機抄底、有人考慮賣股，散戶該如何應對失去黃仁勳之後的輝達？ | 金牛幫幫忙 | 財經",
+     "u": "https://www.storm.mg/article/5575915",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "衛星",
+   "label": "衛星",
+   "traffic": "200+",
+   "start": "2026-11-20T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Finland's Iceye bids €2 billion for Italian rocket maker Avio",
+     "u": "https://www.reuters.com/business/aerospace-defense/finnish-iceye-oy-launches-bid-italian-rocket-maker-avio-2026-11-17/",
+     "s": "Reuters"
+    },
+    {
+     "t": "Yet another satellite company is jockeying for a rocket—but this one makes sense",
+     "u": "https://arstechnica.com/space/2026/11/yet-another-satellite-company-is-jockeying-for-a-rocket-but-this-one-makes-sense/",
+     "s": "Ars Technica"
+    },
+    {
+     "t": "Finnish Satellite Startup Iceye Launches $2.3 Billion Bid for Rocket Maker Avio",
+     "u": "https://www.wsj.com/business/deals/finnish-satellite-startup-iceye-launches-2-3-billion-bid-for-rocket-maker-avio-9546b85c",
+     "s": "WSJ"
+    }
+   ]
+  },
+  {
+   "kw": "正2",
+   "label": "正2",
+   "traffic": "200+",
+   "start": "2026-11-20T10:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "00631L規模突破三千億",
+     "u": "https://www.peoplenews.tw/articles/investment-financialmgmt/67328",
+     "s": "民報"
+    },
+    {
+     "t": "正二教最近還好？台股重挫遭嘲諷 持有者反問：0050不是也在跌",
+     "u": "https://udn.com/news/story/123006/9885678",
+     "s": "UDN"
+    },
+    {
+     "t": "長抱正2 ETF真能賺2倍？100萬資金2種配置法 股災後報酬差很大！",
+     "u": "https://money.cmoney.tw/article/30568",
+     "s": "Money 錢"
+    }
+   ]
+  },
+  {
+   "kw": "英雄聯盟",
+   "label": "英雄聯盟",
+   "traffic": "200+",
+   "start": "2026-11-20T10:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "《英雄聯盟》T1 戰隊宣布上路選手 Doran 離隊 感謝其攜手共同締造史無前例世界大賽三連霸成就",
+     "u": "https://gnn.gamer.com.tw/detail.php?sn=315306",
+     "s": "GNN 新聞網"
+    },
+    {
+     "t": "2027《英雄聯盟》LCK轉會期懶人包：10支戰隊最新陣容、選手去向、FA名單一次看",
+     "u": "https://tw.news.yahoo.com/2027%E3%80%8A%E8%8B%B1%E9%9B%84%E8%81%AF%E7%9B%9F%E3%80%8Blck%E8%BD%89%E6%9C%83%E6%9C%9F%E6%87%B6%E4%BA%BA%E5%8C%85%EF%BC%9A10%E6%94%AF%E6%88%B0%E9%9A%8A%E6%9C%80%E6%96%B0%E9%99%A3%E5%AE%B9%E3%80%81%E9%81%B8%E6%89%8B%E5%8E%BB%E5%90%91%E3%80%81fa%E5%90%8D%E5%96%AE%E4%B8%80%E6%AC%A1%E7%9C%8B-015609140.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "LOL／期待看到你更多比賽！ 安比薩設計師 為離隊的Doran獻上祝福",
+     "u": "https://game.udn.com/game/story/122089/9889538",
+     "s": "udn遊戲角落"
+    }
+   ]
+  },
+  {
+   "kw": "利率",
+   "label": "利率",
+   "traffic": "200+",
+   "start": "2026-11-20T11:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "中國金融：11月LPR連18月持穩，今年完成經濟增長目標難度不大政策保持定力",
+     "u": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L3T471038:0/",
+     "s": "TradingView"
+    },
+    {
+     "t": "大陸金融：中國11月LPR利率按兵不動，1年期與5年期分別維持3%及3.50%",
+     "u": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2448049002&PU=0070",
+     "s": "富聯網"
+    },
+    {
+     "t": "中國LPR連18個月不變，政策利率「換錨」後降息視窗何時開啟受關注",
+     "u": "https://finance.biggo.com.tw/news/4a9c76a9-afc8-4fdf-ab2b-2cdebebffd13",
+     "s": "BigGo 財經"
+    }
+   ]
+  },
+  {
+   "kw": "台中市長候選人",
+   "label": "台中市長候選人",
+   "traffic": "200+",
+   "start": "2026-11-20T19:50+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "cl",
+   "label": "cl",
+   "traffic": "200+",
+   "start": "2026-11-20T20:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Cierran planta envasadora de agua en Calama: Hallan bidones en contacto con tierra y suciedad en su elaboración",
+     "u": "https://www.elnortero.cl/noticia/sociedad/cierran-planta-envasadora-de-agua-en-calama-hallan-bidones-en-contacto-con-tierra-y",
+     "s": "www.elnortero.cl"
+    },
+    {
+     "t": "Constitución Básquetbol tiene nuevo desafío en Liga de Desarrollo",
+     "u": "https://gigantedeportivo.cl/constitucion-basquetbol-tiene-nuevo-desafio-en-liga-de-desarrollo/",
+     "s": "Gigantedeportivo.cl"
+    },
+    {
+     "t": "Liceo de Temuco capacita a docentes en mediación y resolución de conflictos escolares",
+     "u": "https://alertanoticiastemuco.cl/convivencia-escolar-temuco-capacitacion-docentes/",
+     "s": "Alerta Noticias Temuco.cl"
+    }
+   ]
+  },
+  {
+   "kw": "徐欣瑩",
+   "label": "徐欣瑩",
+   "traffic": "200+",
+   "start": "2026-11-20T20:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "選前驚爆檢調拆電腦、帶走競辦人員？徐欣瑩急赴竹縣警局抗議司法介選",
+     "u": "https://udn.com/news/story/7315/9892113",
+     "s": "UDN"
+    },
+    {
+     "t": "快訊／徐欣瑩下午掃街喊卡！吳子嘉爆料「競辦同仁被帶走」喊話絕食抗議",
+     "u": "https://www.setn.com/news/1942450",
+     "s": "三立新聞網SETN.com"
+    },
+    {
+     "t": "競辦人員被帶走 徐欣瑩赴警局抗議司法粗暴介選",
+     "u": "https://hk.crntt.com/doc/7_0_160291954_1_1120203716.html",
+     "s": "中國評論新聞"
+    }
+   ]
+  },
+  {
+   "kw": "军公教",
+   "label": "军公教",
+   "traffic": "200+",
+   "start": "2026-11-20T20:50+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "熊本縣",
+   "label": "熊本縣",
+   "traffic": "100+",
+   "start": "2026-11-20T05:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "熊本凌晨規模5.7強震 日氣象廳：慎防後續再震",
+     "u": "https://news.pts.org.tw/article/836541",
+     "s": "公視新聞"
+    },
+    {
+     "t": "日本熊本深夜規模5.7地震！震度5弱無海嘯 官邸急設小組",
+     "u": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E7%86%8A%E6%9C%AC%E6%B7%B1%E5%A4%9C%E8%A6%8F%E6%A8%A15-7%E5%9C%B0%E9%9C%87-%E9%9C%87%E5%BA%A65%E5%BC%B1%E7%84%A1%E6%B5%B7%E5%98%AF-%E5%AE%98%E9%82%B8%E6%80%A5%E8%A8%AD%E5%B0%8F%E7%B5%84-230500187.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "餘震密集！日本熊本凌晨強震 颱風論壇：整個九州都有感",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5645854",
+     "s": "自由時報"
+    }
+   ]
+  },
+  {
+   "kw": "銀行",
+   "label": "銀行",
+   "traffic": "100+",
+   "start": "2026-11-20T05:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "War-Driven Cost Squeeze Alarms Companies, Bank of America Says",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-19/war-driven-cost-squeeze-alarms-companies-bank-of-america-says",
+     "s": "Bloomberg.com"
+    },
+    {
+     "t": "The Iran war raised household costs in 2026. Here’s how much – and why",
+     "u": "https://www.chase.com/personal/investments/learning-and-insights/article/iran-war-2026-household-costs-gas-diesel-inflation-rates",
+     "s": "Chase Bank"
+    },
+    {
+     "t": "Exclusive | Cost Pressures Already in Pipeline to Fuel Higher Inflation",
+     "u": "https://www.wsj.com/economy/global/cost-pressures-already-in-pipeline-to-fuel-higher-inflation-d2062d65",
+     "s": "WSJ"
+    }
+   ]
+  },
+  {
+   "kw": "遊戲",
+   "label": "遊戲",
+   "traffic": "100+",
+   "start": "2026-11-20T05:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Grand Theft Auto Used to Satirize American Life. Now We’ve Caught Up With It.",
+     "u": "https://www.nytimes.com/2026/11/19/magazine/grand-theft-auto-six.html",
+     "s": "The New York Times"
+    },
+    {
+     "t": "Athletes are just as hyped for 'Grand Theft Auto VI' as everyone else",
+     "u": "https://www.espn.com/nba/story/_/id/50531977/gta-vi-grand-theft-auto-athletes",
+     "s": "ESPN"
+    },
+    {
+     "t": "Grand Theft Auto VI : The Ars Technica review",
+     "u": "https://arstechnica.com/gaming/2026/11/grand-theft-auto-vi-the-ars-technica-review/",
+     "s": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "kw": "資訊安全",
+   "label": "資訊安全",
+   "traffic": "100+",
+   "start": "2026-11-20T06:00+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "grizzlies vs warriors",
+   "label": "grizzlies vs warriors",
+   "traffic": "100+",
+   "start": "2026-11-20T10:10+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA: Golden State Warriors at Memphis Grizzlies",
+     "u": "https://www.reutersconnect.com/item/nba-golden-state-warriors-at-memphis-grizzlies/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzAzODEyNzk",
+     "s": "Reuters Connect"
+    },
+    {
+     "t": "Gui Santos News: Back in starting lineup Thursday",
+     "u": "https://www.rotowire.com/basketball/headlines/gui-santos-news-back-in-starting-lineup-thursday-540080",
+     "s": "RotoWire"
+    },
+    {
+     "t": "De’Anthony Melton, Gui Santos start for Warriors",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-19/deanthony-melton-gui-santos-start-for-warriors",
+     "s": "NBC Sports"
+    }
+   ]
+  },
+  {
+   "kw": "hbl",
+   "label": "hbl",
+   "traffic": "100+",
+   "start": "2026-11-20T10:40+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "spurs vs clippers",
+   "label": "spurs vs clippers",
+   "traffic": "100+",
+   "start": "2026-11-20T11:20+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA: Los Angeles Clippers at San Antonio Spurs",
+     "u": "https://www.reutersconnect.com/item/nba-los-angeles-clippers-at-san-antonio-spurs/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzAzODMxNzk",
+     "s": "Reuters Connect"
+    },
+    {
+     "t": "How to Watch Clippers vs. Spurs for Free: TV Channels, Live Stream Options",
+     "u": "https://sports.yahoo.com/articles/watch-clippers-vs-spurs-free-000000389.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "TST Best Bets: November 19, 2026",
+     "u": "https://www.thesportingtribune.com/2026/11/19/tst-best-bets-november-19",
+     "s": "The Sporting Tribune"
+    }
+   ]
+  },
+  {
+   "kw": "美國職業棒球大聯盟",
+   "label": "美國職業棒球大聯盟",
+   "traffic": "100+",
+   "start": "2026-11-20T20:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "MLB／道奇「投手再生工廠」新任務？簽下24歲前百大新秀漢斯",
+     "u": "https://tw.sports.yahoo.com/news/mlb-%E9%81%93%E5%A5%87%E6%8A%95%E6%89%8B%E5%86%8D%E7%94%9F%E5%B7%A5%E5%BB%A0%E6%96%B0%E4%BB%BB%E5%8B%99-%E7%B0%BD%E4%B8%8B24%E6%AD%B2%E5%89%8D%E7%99%BE%E5%A4%A7%E6%96%B0%E7%A7%80%E6%BC%A2%E6%96%AF-021335394.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "MLB》道奇投手再生工廠出手！網羅24歲昔日大物右投 美媒直呼罕見",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5647071",
+     "s": "自由體育"
+    },
+    {
+     "t": "道奇簽速球均速147KM右投！美媒揭值得押寶紅雀大物的理由：0風險",
+     "u": "https://www.nownews.com/news/6893923",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "00830",
+   "label": "國泰費城半導體 00830",
+   "traffic": "100+",
+   "start": "2026-11-20T20:20+08:00",
+   "cat": "stock",
+   "news": []
+  }
+ ],
+ "updated": "2026-12-23T14:31+08:00"
+}
