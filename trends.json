@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 08:32",
- "updated_iso": "2026-12-23T08:32+08:00",
+ "updated": "2026-12-23 10:16",
+ "updated_iso": "2026-12-23T10:16+08:00",
  "items": [
   {
    "kw": "丹佛金塊",
@@ -137,22 +137,22 @@
    "kw": "智邦",
    "traffic": "1000+",
    "start": "2026-12-22T11:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0bbLMFVZHqflbGNMoxxiJCxQ3lfWfOIF-sX9AfG54rXM6XTp_TaoupT4i-M",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6cqtnk7xB0WaFVPk9osJnl1ZLSSZ_9YCpoAdn4wGG6yDRXXP0WGmIAeW5Eqw",
    "news": [
     {
-     "t": "網通一哥智邦遭美國列「出口管制」？重訊澄清仍吞半根跌停每張蒸發11萬元分析師：情緒性錯殺",
-     "u": "https://tw.stock.yahoo.com/news/%E7%B6%B2%E9%80%9A%E4%B8%80%E5%93%A5%E6%99%BA%E9%82%A6%E9%81%AD%E7%BE%8E%E5%9C%8B%E5%88%97%E3%80%8C%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E3%80%8D%EF%BC%9F%E9%87%8D%E8%A8%8A%E6%BE%84%E6%B8%85%E4%BB%8D%E5%90%9E%E5%8D%8A%E6%A0%B9%E8%B7%8C%E5%81%9C%E6%AF%8F%E5%BC%B5%E8%92%B8%E7%99%BC11%E8%90%AC%E5%85%83-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E6%83%85%E7%B7%92%E6%80%A7%E9%8C%AF%E6%AE%BA-020435173.html",
+     "t": "智邦遭美方列管仍未撤銷！今再吞跌停摔破1500元 每張已蒸發逾34萬元",
+     "u": "https://tw.stock.yahoo.com/news/%E6%99%BA%E9%82%A6%E9%81%AD%E7%BE%8E%E6%96%B9%E5%88%97%E7%AE%A1%E4%BB%8D%E6%9C%AA%E6%92%A4%E9%8A%B7%EF%BC%81%E4%BB%8A%E5%86%8D%E5%90%9E%E8%B7%8C%E5%81%9C%E6%91%94%E7%A0%B41500%E5%85%83-%E6%AF%8F%E5%BC%B5%E5%B7%B2%E8%92%B8%E7%99%BC%E9%80%BE34%E8%90%AC%E5%85%83-014459759.html",
      "s": "Yahoo股市"
+    },
+    {
+     "t": "智邦連2天觸跌停！美晶片管制利空未解　中環砸3億抄底現套",
+     "u": "https://finance.ettoday.net/news/3293308",
+     "s": "ETtoday財經雲"
     },
     {
      "t": "從美國商務部長的國會證詞，說明台灣應做好出口管制的迫切性",
      "u": "https://finance.technews.tw/2026/12/22/us-commerce-secretary-testimony-taiwan-export-controls-urgency/",
      "s": "TechNews 科技新報"
-    },
-    {
-     "t": "美商務部黑名單再更新！台灣12個實體入列德晉、優必達都上榜- 國際",
-     "u": "https://www.ctee.com.tw/news/20261221701210-430701",
-     "s": "工商時報"
     }
    ],
    "cat": "stock",
@@ -213,6 +213,84 @@
    "label": "揮汗有禮抽獎",
    "q": "揮汗有禮抽獎",
    "nt": "2026-12-22T11:58+08:00"
+  },
+  {
+   "kw": "普發一萬",
+   "traffic": "500+",
+   "start": "2026-12-23T10:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3nRZi88PltYuw6S_zQJ626LM7nG0P3DzLQWKJiCkz9VKLFxujfZU77laiGgM",
+   "news": [
+    {
+     "t": "確定了！普發現金1萬這天起開放登記 春節前入帳",
+     "u": "https://tw.news.yahoo.com/%E7%A2%BA%E5%AE%9A%E4%BA%86-%E6%99%AE%E7%99%BC%E7%8F%BE%E9%87%911%E8%90%AC%E9%80%99%E5%A4%A9%E8%B5%B7%E9%96%8B%E6%94%BE%E7%99%BB%E8%A8%98-%E6%98%A5%E7%AF%80%E5%89%8D%E5%85%A5%E5%B8%B3-012441860.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "普發1萬來了！　行政院：1/20全民上網預登記、1/26開始領取",
+     "u": "https://www.ettoday.net/news/20261223/3293303.htm",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "普發現金1萬元最慢1／26入帳！領取資格、5大方式、期限一次看- 要聞",
+     "u": "https://www.ctee.com.tw/news/20261221700721-430104",
+     "s": "工商時報"
+    }
+   ],
+   "cat": "",
+   "label": "普發一萬",
+   "q": "普發一萬"
+  },
+  {
+   "kw": "海峽兩岸關係協會",
+   "traffic": "500+",
+   "start": "2026-12-23T09:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIGQdbfh951I8fDm0JWUvaaBtO7LJV_bC1jhIeTO_63j1sNSk97FhEHyhIlqA",
+   "news": [
+    {
+     "t": "海協會副會長孫亞夫：「統一後」取締台獨政黨",
+     "u": "https://udn.com/news/story/7331/9956490",
+     "s": "udn"
+    },
+    {
+     "t": "社評／立足和平談統一無須畏懼- 國際",
+     "u": "https://wantrich.chinatimes.com/news/20261223900021-420201",
+     "s": "旺得富理財網"
+    },
+    {
+     "t": "孫亞夫拋統一後台灣政治安排！禁台獨政黨、國安立法 140億美元軍售考驗中美關係",
+     "u": "https://n.yam.com/Article/20261223509460",
+     "s": "蕃新聞"
+    }
+   ],
+   "cat": "",
+   "label": "海峽兩岸關係協會",
+   "q": "海峽兩岸關係協會"
+  },
+  {
+   "kw": "中華資安",
+   "traffic": "500+",
+   "start": "2026-12-23T09:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG9CSK378swTn545RmRqH2xoGaiBZHBsg7PIQjm-oa1dsJ6y1GkUDbmBpYv_E",
+   "news": [
+    {
+     "t": "小金雞中華資安飆2倍破600元大關！中華電信簡志誠：台灣資安能力能量還要提升",
+     "u": "https://tw.stock.yahoo.com/news/%E5%B0%8F%E9%87%91%E9%9B%9E%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E9%A3%862%E5%80%8D%E7%A0%B4600%E5%85%83%E5%A4%A7%E9%97%9C%EF%BC%81%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E7%B0%A1%E5%BF%97%E8%AA%A0%EF%BC%9A%E5%8F%B0%E7%81%A3%E8%B3%87%E5%AE%89%E8%83%BD%E5%8A%9B%E8%83%BD%E9%87%8F%E9%82%84%E8%A6%81%E6%8F%90%E5%8D%87-042145887.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "就市論勢／資安與企業軟體 話題熱",
+     "u": "https://money.udn.com/money/story/5607/9956240?from=edn_next_story",
+     "s": "經濟日報"
+    },
+    {
+     "t": "〈焦點股〉中華資安衝破600元大關寫歷史新高紀錄- 財經新聞",
+     "u": "https://www.wantgoo.com/news/1269410",
+     "s": "玩股網"
+    }
+   ],
+   "cat": "stock",
+   "label": "中華資安",
+   "q": "中華資安"
   },
   {
    "kw": "垃圾",
@@ -318,6 +396,85 @@
    "cat": "sports",
    "label": "快艇 vs 金塊",
    "q": "快艇 vs 金塊"
+  },
+  {
+   "kw": "clint eastwood",
+   "traffic": "200+",
+   "start": "2026-12-23T10:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_yo6pIKHb06rR8wKWt17g0sR2sQWF1w3dI57fgOrVsGKAH7OwPJmkXRAFC80",
+   "news": [
+    {
+     "t": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+     "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+     "s": "The New York Times"
+    },
+    {
+     "t": "Actor and director Clint Eastwood has died",
+     "u": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-news/actor-and-director-clint-eastwood-has-died/",
+     "s": "Mansfield Radio"
+    },
+    {
+     "t": "Clint Eastwood's Lifelong Love Affair With Music, From 'Cowboy Favorites' to \"Misty\" and 'Eastwood After Hours'",
+     "u": "https://www.thatericalper.com/2026/12/22/clint-eastwoods-lifelong-love-affair-with-music-from-cowboy-favorites-to-misty-and-eastwood-after-hours/",
+     "s": "That Eric Alper"
+    }
+   ],
+   "cat": "",
+   "label": "clint eastwood",
+   "q": "clint eastwood"
+  },
+  {
+   "kw": "啟碁",
+   "traffic": "200+",
+   "start": "2026-12-23T09:50+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "今日漲停股｜網通資安、工業電腦與機器人齊攻，啟碁、研華、中磊領軍亮燈1221｜豐雲學堂2026 年 12 月",
+     "u": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQampQRlBFQkJnS1dZNlhlendRV21pX0ZsSzl2dlNOUVdCQmlDRzhXU0NiZ3N0XzVTaEJYS1lQQ1NsYnJub3g3N1RVWDZudUhvWTlOYXlyY3VlaVl6d2duSWV5N0tESUUzZzVWN0RaUzNDdzRXdXRwYWdMd2MteGl1VVp6UlY5NUdodFYyS3dnS1RHZ2ZhUVFRS0J3bUZ3aVZtR1pSWmllMmFxS1JsRURMc1pjTHhkOGE1QmhPTHBDU3ljcmFjZnJXaXZha0lPLXVPaDhqT1ZrMk1zaWNVNjBmbUpLR1Q0TFpKRDR1TzFtYWdjSkpuTkktYWNhTEpuLU9FZEdXaThZWElCM21fUEVhelpMa2YySEhNU2J2UldIYTRDbUUtaDlHbi1FSDV1VGRMNUdrN0JkdkhZeXhWQ3hWTmlkUW1wMk52NVFWekF1dEMxa09mOXFSR1lIdWl5ZjBxNHJqcV82RU5taVgxZWw2ME53N0hJN1c1Y09hTi1rR21VaGlaUFV4ZWdhdUZXaG5XSWFLSkxHMUc1cmhEODQtdTJlcVBwelpJOEFYbF9fU2VfWXFsUlVqSEhTeG1NN0cwczVyNWU5Z3hZbjRWb2tWR3pPNFEyRGJleFRmTTZQR1hRamZCZ1o0enhIOA?oc=5",
+     "s": "永豐金證券"
+    },
+    {
+     "t": "《通網股》注意股：啟碁 近5日漲32.15%",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU09ONW54N0J5cjEtT2xETHhLVHRCeHN1RmtPZS11cGI4OTEzVHhsLWpXQ0NNNEotYzR6enRlYXdoVWlPMFZMSUhyRTBMOEk2VEN6NER6ZFdDaUNpTWlKVzNxU214TXFyRkJ6X3FhQnlxdjVlQ0EzS1hDLUJpNWtNVC05dE1iUlp4?oc=5",
+     "s": "富聯網"
+    },
+    {
+     "t": "【即時新聞】啟碁(6285)近日飆逾35%列注意股，法人狂買萬張還能追？",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclViMXB6T0NtbnZfd3JETTljZnhtUnBEVi1RaEtjdlgtS0w1WWg5UDdrSUhIR2U3a1I4WHVEa3NKTy1LeUlVS3R4OGs5VVBqM0xiaENWbVU3dW9VYlR2cmtNRjdXc1E0dWx3eHBWUWdySm56dVRxcV84d2FKaW5XYkV3djJhMGdMcHhPYlp5YTk?oc=5",
+     "s": "CMoney投資網誌"
+    }
+   ],
+   "cat": "stock",
+   "label": "啟碁",
+   "q": "啟碁",
+   "nt": "2026-12-23T10:16+08:00"
+  },
+  {
+   "kw": "中國鋼鐵",
+   "traffic": "200+",
+   "start": "2026-12-23T09:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ0d1Fk5mRXcd7y0Xvf78GDHaDTrHnQAPJR4jXRqcuD2tMfIFGN0tGdnjYwjY",
+   "news": [
+    {
+     "t": "中鋼股價跌回24年前！129萬人仍苦撐 散戶最慘狀況曝光",
+     "u": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E9%8B%BC%E8%82%A1%E5%83%B9%E8%B7%8C%E5%9B%9E24%E5%B9%B4%E5%89%8D-129%E8%90%AC%E4%BA%BA%E4%BB%8D%E8%8B%A6%E6%92%90-%E6%95%A3%E6%88%B6%E6%9C%80%E6%85%98%E7%8B%80%E6%B3%81%E6%9B%9D%E5%85%89-220531918.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "128萬股東兩眼一綠！這檔創24年新低 專家：有人停損轉AI慘碰大震盪",
+     "u": "https://inews.setn.com/news/1958777",
+     "s": "三立新聞"
+    },
+    {
+     "t": "128萬股東心碎！「這檔」創24年新低 專家嘆：停損轉追AI又遇大震盪 | 蔣季容 | 新聞",
+     "u": "https://www.storm.mg/article/11192701",
+     "s": "風傳媒"
+    }
+   ],
+   "cat": "",
+   "label": "中國鋼鐵",
+   "q": "中國鋼鐵"
   },
   {
    "kw": "雷霆 對 活塞",
@@ -635,165 +792,6 @@
    "cat": "",
    "label": "混血89",
    "q": "混血89"
-  },
-  {
-   "kw": "今周刊",
-   "traffic": "200+",
-   "start": "2026-12-22T11:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMiLUHGGp66YyM7w1XJHigaw1oabpmMYcZXDhgQz70TdbAZnL-wIgcj0yLgr0",
-   "news": [
-    {
-     "t": "台積電重返2100元能追？PCB女王卻揭「3大利空」：先評估15％回檔壓力 1700元悲觀劇本曝光",
-     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E8%BF%942100%E5%85%83%E8%83%BD%E8%BF%BD-pcb%E5%A5%B3%E7%8E%8B%E5%8D%BB%E6%8F%AD-3%E5%A4%A7%E5%88%A9%E7%A9%BA-%E5%85%88%E8%A9%95%E4%BC%B015-%E5%9B%9E%E6%AA%94%E5%A3%93%E5%8A%9B-030530183.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "台積電、聯發科、台光電…月存3千元買這6檔龍頭股！PCB女王揭2027年存股攻略：為何金融股先別碰？",
-     "u": "https://www.businesstoday.com.tw/article/category/183008/post/202612210038/",
-     "s": "今周刊"
-    },
-    {
-     "t": "2317 鴻海 - 晚安，大家🥸 墨叔重新整理了AI供應鏈24家公司的股價自... - 股市爆料同學會",
-     "u": "https://www.cmoney.tw/forum/article/191981913",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "",
-   "label": "今周刊",
-   "q": "今周刊"
-  },
-  {
-   "kw": "台光電",
-   "traffic": "200+",
-   "start": "2026-12-22T11:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "台光電(2383) 個股概覽 | 個股 - 股市",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUFNxZXdPTTREVGdGVGtGQjBhaHA4d2tNX08xN2VoX1ItYktSSGcwazM4UEdtcmg5TVFDQXZYZkZkSEtBaEJMS0RpcnZwbHVNWnBR?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "【即時新聞】台光電受惠高階材料調漲約10%與產能挹注！全年營收看增128.9%",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHhpbWZKUWd4SlN0NjB2Y19TbUZDdElxWTl3NGFaZWR3UzFWWVBSd1Q4NlVuNmpCN1JFOVJDVGxibWxDNXQ4am5UdlVpd1RuaGFYZmVkY0htVnh0aEM3NnJkRkdmWWVveTAyaUtQYURVNTNiaGhPYWZXcDFRcHEtTlJWd2pkdEJNcHl1UXB0Nkk?oc=5",
-     "s": "CMoney投資網誌"
-    },
-    {
-     "t": "台光電、欣興營運雙旺 權證布局宜鎖定長天期",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZVpiSjlrZlpzNFlCZlN4Ums3REFlQ3RWc0UxLTBaY2xnTVl6THNQM2lQQThvVVR3ZlZlNjYzY1VxOHc2QUJPQ2ZQRlVKZEdNSWc5Ni1PZFdOZ9IBX0FVX3lxTE1ERHZFeTIyTmRON01uZlNENi1FR3JJZVc0MmwwbWtQUTBPU3dIcmlxSGtQZHFXdTJYclRrN1F0X2F2aGNteVdIdjFDTGRLb0pxQ01tWXlYRU85Vm9TWTBV?oc=5",
-     "s": "經濟日報"
-    }
-   ],
-   "cat": "stock",
-   "label": "台光電",
-   "q": "台光電",
-   "nt": "2026-12-22T11:58+08:00"
-  },
-  {
-   "kw": "諾曼·鮑威爾",
-   "traffic": "200+",
-   "start": "2026-12-22T11:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCypWIe4KiSm4Z8E1fmYpqFfr-DbCLSx3823g4HKcFRwNDwcxpwjKF1jstR8A",
-   "news": [
-    {
-     "t": "What we learned from the Spurs’ home loss to the Bulls",
-     "u": "https://www.poundingtherock.com/spurs-analysis/112297/what-we-learned-from-the-spurs-home-loss-to-the-bulls",
-     "s": "Pounding The Rock"
-    },
-    {
-     "t": "Norman Powell's late-game heroics propels Bulls over Spurs 111-107",
-     "u": "https://bulls.com/news/norman-powells-late-game-heroics-propels-bulls-over-spurs-111-107",
-     "s": "NBA.com"
-    },
-    {
-     "t": "Victor Wembanyama ‘underestimated’ the Bulls. They were ready to make him pay - The Athletic",
-     "u": "https://www.nytimes.com/athletic/7874562/2026/12/19/chicago-bulls-spurs-nba-score/",
-     "s": "The New York Times"
-    }
-   ],
-   "cat": "",
-   "label": "諾曼·鮑威爾",
-   "q": "諾曼·鮑威爾"
-  },
-  {
-   "kw": "股市爆料同學會",
-   "traffic": "200+",
-   "start": "2026-12-22T11:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "6271 同欣電- 謝大哥- 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zdkozMmQ2VW9sbHJwaWMxTjktX0tIeEFaamZBdUxWWHJQTXZRZ1NIbkxqTDhMRTZ5a19neUluWUFqQVV0eTd0Z3JwQkpfTW5Bdkl2R2FRVXU?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "00422A 主動摩根歐洲鑫收 - 走勢與討論 - 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92MVd4dnd3MFE2X2JRQ1o0UHphQU1tbkFvbGJETEwxRnlXSGtrSjFqYTRfT29PWk5tUlFlNVNGUlVFVzBRYU9faTJGdGtJQXlXWkE?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "4916 事欣科- 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcFVUeFpJNkpxdnQxcERHT0xKelNPV05fTGhyb1VjOEtNUmlJbDRtX2F4ZWtCNmRSX2VpOGVXUVJYQXBCTGJLR3RvN2JXYkFMSy1yZGVteVY?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "",
-   "label": "股市爆料同學會",
-   "q": "股市爆料同學會",
-   "nt": "2026-12-22T11:58+08:00"
-  },
-  {
-   "kw": "風田",
-   "traffic": "100+",
-   "start": "2026-12-23T08:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "【風田愛妻正面照首度曝光！ 「五官激似長澤雅美」網狂讚：好美】\n（#大表哥）",
-     "u": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOSFNQRVQ3Zk5SeFF4QVNwdGlBSTA3UXhIclBlRGlRNXN2c1NRVTBhNWtKRTNoUmM1T3RSamxBTktrSFlMZEpfakJiNTExUW1KeWVWZ25lNXZ0WFotckhGMGRveHZLWkhJaEsxS3Ayd2ljeGtubDA3U2dIR3cwVWlacFRBM2NaRjVaZXM3eThpRmRYdlRkTWNYdU83Z2h4WWNZX1JMWENvUlZwbVFWTldWdnREQmdOSVAyQThCbXZsNmdrRFZpTENFSkFmcW1kdjFHT0tCbG1WWG43Ni0ybEs1SVN2U1pCQ0hiRXZCSjJCS2M0MTdIaTE1WWFMdHc5b3E5ZU56dC0zNFRPUFVkOHR6dDlYSlplaXBDMVFJc29SWTlWSWhSS0M4NjFOdDFXdUxfNjRkQkNXb3JvVFB4VmVqVlRidzRFUE9hLWR2QU1mcm5WaW53YWdUWWFKWWl1ZVFKdm1vOE9veEhEblltbkxabDVKQ3hDZU5VSFRsVWZEQ3JtVkpDd08zSUc0X1Zla1RyRU56RE0tbTNaUXMtS3lJOWNrWW9pNkxiUHVyaVpGWQ?oc=5",
-     "s": "Facebook"
-    },
-    {
-     "t": "風田老婆不遮了！真面目「神似長澤雅美」　萬人讚爆：超漂亮 | 娛樂 | CTWANT",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcXlwNXhrZnh5VUxhTUhlemtLS2k3QXZiZTFScm5HamlqcFV4WkE4NWhhWDZVcC13SzAzZDdhZEZKWkNWeGpfOVhCYnR4aDjSAVRBVV95cUxPcHBJY05KRzVvN0VCOW1CSGhfbU0xaWR5LVF4SklnNFlIYUpFTWVCTk5CYWlINzJnQXZhdVlrMTJFa3VLTUhYQWxMS3NwVWljVFRKNUU?oc=5",
-     "s": "CTWANT"
-    },
-    {
-     "t": "風田日籍嬌妻不藏了！「超正臉蛋首曝光」　夫妻生活吸上萬粉朝聖",
-     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CYXJDeEppeHBucXdCWG1Fa0M0Zlc4RjJicWk2S0hMQkcwZXdoMkpHSDNtV2hQMUw3NlQzWmZOMGNfZFRsS3h5dHRB0gFfQVVfeXFMTU5tUHQ0dmRJTXlWVUxjczA0dnhBQ01rUFBHT29DNHNMNlRhWVpMMHNDS0xyaUJhM053QjFLanZkelpWNldic0VtUU5UaDFpOThpTXlxaXptNjF1NWk2STA?oc=5",
-     "s": "娛樂星聞"
-    }
-   ],
-   "cat": "",
-   "label": "風田",
-   "q": "風田",
-   "nt": "2026-12-23T08:32+08:00"
-  },
-  {
-   "kw": "terafab",
-   "traffic": "100+",
-   "start": "2026-12-23T07:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjks9gRRkDtw149j9YM4mMmNQLg6ZSVlCMjYjwjkuooOZKqn3qAvjQwlOhNz8",
-   "news": [
-    {
-     "t": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
-     "u": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
-     "s": "Tom's Hardware"
-    },
-    {
-     "t": "Tesla gets $40M grant from Texas to build semiconductor facility at Gigafactory",
-     "u": "https://www.fox7austin.com/news/tesla-gets-40m-texas-grant-build-semiconductor-facility",
-     "s": "FOX 7 Austin"
-    },
-    {
-     "t": "News | Tesla’s AI ambitions fuel $8 billion expansion of Austin headquarters",
-     "u": "https://www.costar.com/article/1254425177/teslas-ai-ambitions-fuel-8-billion-expansion-of-austin-headquarters",
-     "s": "CoStar"
-    }
-   ],
-   "cat": "",
-   "label": "terafab",
-   "q": "terafab"
   }
  ],
  "history": {
@@ -811,6 +809,21 @@
    {
     "kw": "垃圾",
     "label": "垃圾",
+    "traffic": "500+"
+   },
+   {
+    "kw": "普發一萬",
+    "label": "普發一萬",
+    "traffic": "500+"
+   },
+   {
+    "kw": "海峽兩岸關係協會",
+    "label": "海峽兩岸關係協會",
+    "traffic": "500+"
+   },
+   {
+    "kw": "中華資安",
+    "label": "中華資安",
     "traffic": "500+"
    },
    {
@@ -841,6 +854,21 @@
    {
     "kw": "泰山火災",
     "label": "泰山火災",
+    "traffic": "200+"
+   },
+   {
+    "kw": "clint eastwood",
+    "label": "clint eastwood",
+    "traffic": "200+"
+   },
+   {
+    "kw": "啟碁",
+    "label": "啟碁",
+    "traffic": "200+"
+   },
+   {
+    "kw": "中國鋼鐵",
+    "label": "中國鋼鐵",
     "traffic": "200+"
    },
    {
@@ -1475,34 +1503,34 @@
  "daily": {
   "2026-12-24": [
    [
-    "風田",
-    "100+",
-    "美國",
+    "中國鋼鐵",
+    "200+",
+    "丹佛金塊",
     "2000+"
    ],
    [
-    "股市",
-    "1000+",
     "泰山火災",
-    "200+"
+    "200+",
+    "中華資安",
+    "500+"
    ],
    [
     "垃圾",
     "500+",
-    "標普500指數",
-    "2000+"
-   ],
-   [
-    "光通訊",
-    "500+",
-    "雷霆 vs 活塞",
+    "啟碁",
     "200+"
    ],
    [
-    "台光電",
+    "股份",
     "200+",
-    "etf 不配息",
-    "500+"
+    "風田",
+    "100+"
+   ],
+   [
+    "配音遊戲",
+    "100+",
+    "雷霆 vs 活塞",
+    "200+"
    ]
   ],
   "2026-12-23": [
