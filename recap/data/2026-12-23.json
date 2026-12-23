@@ -50,6 +50,30 @@
    ]
   },
   {
+   "kw": "0056 配 息",
+   "label": "0056 配息",
+   "traffic": "1000+",
+   "start": "2026-12-23T14:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "0056明年第一季配多少？專家預測「這數字」：已經很滿意了",
+     "u": "https://tw.stock.yahoo.com/news/0056%E6%98%8E%E5%B9%B4%E7%AC%AC-%E5%AD%A3%E9%85%8D%E5%A4%9A%E5%B0%91-%E5%B0%88%E5%AE%B6%E9%A0%90%E6%B8%AC-%E9%80%99%E6%95%B8%E5%AD%97-%E5%B7%B2%E7%B6%93%E5%BE%88%E6%BB%BF%E6%84%8F%E4%BA%86-050500442.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "元大高股息 - 價格 - ETF",
+     "u": "https://m.moneydj.com/etf/0056.TW/price",
+     "s": "MoneyDJ"
+    },
+    {
+     "t": "0056配息恐縮水，2027第一季剩1元？除息日、發放日一次看",
+     "u": "https://www.bnext.com.tw/article/93597/0056-dividend-q1-2027",
+     "s": "數位時代"
+    }
+   ]
+  },
+  {
    "kw": "垃圾",
    "label": "垃圾",
    "traffic": "500+",
@@ -170,26 +194,26 @@
    ]
   },
   {
-   "kw": "0056 配 息",
-   "label": "0056 配息",
+   "kw": "南 電",
+   "label": "南電",
    "traffic": "500+",
-   "start": "2026-12-23T14:30+08:00",
-   "cat": "",
+   "start": "2026-12-23T14:40+08:00",
+   "cat": "stock",
    "news": [
     {
-     "t": "0056明年第一季配多少？專家預測「這數字」：已經很滿意了",
-     "u": "https://tw.stock.yahoo.com/news/0056%E6%98%8E%E5%B9%B4%E7%AC%AC-%E5%AD%A3%E9%85%8D%E5%A4%9A%E5%B0%91-%E5%B0%88%E5%AE%B6%E9%A0%90%E6%B8%AC-%E9%80%99%E6%95%B8%E5%AD%97-%E5%B7%B2%E7%B6%93%E5%BE%88%E6%BB%BF%E6%84%8F%E4%BA%86-050500442.html",
+     "t": "「載板三雄」全面走弱！景碩大跌8%、南電摜跌停 大摩點名PCB「這檔」營運3隱憂、盤中挫逾9%",
+     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNblRuVWhfRm9qWEdlUjFfMG1DYjFmTVBHOHBNRE8yVVhZcFQ4cjB6UjBvbEViUUREWFFnSHBzOE1oN29xOWFWckVVSFNfWXI0MFlMUUJQbHlyTHpIX2djWFoybUJtdWlSR2daOUo5TkM2Wko4NmhnR0ZCQTFlWl9pdnpLbjNEaWxCMjM1Q1ZpUlAwUkV2eGFIMkZPVmc0MlJYZFRSUFZmRTJPeDJDdXd3ZXc5RlJ0WlJpcVM4OXBJN203d2pZZEpXSTlsUGI0SUt6OG42cDdBcW9xMk5uNXpnRWpuMk1HaU9yVWhVWDZCdGtBa2ExZEh1V1BTYWpja0tqaTdTLTJJS1RlY1lyOEhZWUtKbkc1UFkwUFNoZ0lsaUdKdU9ra2NmMmctd1BkbVBwYW9rb2ZjeEtoS3N3dHF5Q25mOFBwVkJXRWJwQ0xYZkZCdXJwRFZUWU8xTlIzWmdQQlE?oc=5",
      "s": "Yahoo股市"
     },
     {
-     "t": "元大高股息 - 價格 - ETF",
-     "u": "https://m.moneydj.com/etf/0056.TW/price",
-     "s": "MoneyDJ"
+     "t": "AI供應鏈變天？美銀砍台光電、景碩、南電目標價但仍喊買揭2027年ABF、CCL三大警訊- 證券",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SHFHZmYtSUZDSl9NNTU0M0FPX1VVWEJ2SjQ2UTY5Q3hQa1p6ODNNeS1GRXp4ZlZaRE9yZzY1YWx5ZjllQ1AzRzYtak1KV2FXdHB3bFlONFFVQzdkWjhF?oc=5",
+     "s": "工商時報"
     },
     {
-     "t": "0056配息恐縮水，2027第一季剩1元？除息日、發放日一次看",
-     "u": "https://www.bnext.com.tw/article/93597/0056-dividend-q1-2027",
-     "s": "數位時代"
+     "t": "焦點股／美銀調降目標價南電、景碩同摔跌停！欣興跌破庫藏股均價| 產經",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZDNOVzFQVTVBV2hENVI5YzJVYm5xUWRhdFNwcmxnQk9YdmlLVHRSUGRqN2xsOUFTUHRsY1Y4QmJrVkI2dzBYdlAtNHU5ekNqWWJOc0xFN2MtUnZXVnVJTA?oc=5",
+     "s": "非凡新聞台"
     }
    ]
   },
@@ -496,6 +520,30 @@
    "news": []
   },
   {
+   "kw": "中國製造",
+   "label": "中國製造",
+   "traffic": "200+",
+   "start": "2026-12-23T15:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "川普稱「晶片是在中國製造的」 大陸國台辦回應了",
+     "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxObzdGQWFDVXNKcS1yd092dGxBYmJEeHJUdDNaejFSLTFrVDBRc0ZJaHg3b3N1S1h4bGdDYmM0ckJPVjVxd2o0R2FlQTFzMGI3RjFXOTVFN2JBZjYyWUlwd1BfbmtNSFlUbEE3eGZ1MkNvN2hLcG9CRmtuMFdqeWRzVjY1SVFKdEdya1QzMEdWWmZoTl9KUDBXSnB1TnZwNEUydk9iamNXSnVTRHFJUkhPZjhueGpPSFppdGNNc0pqb25fTGhvdDFqWG1tS01ZSzRBSTVVWDFJS1ZldkZJVDJkZlJGT2dSaVBhZTlZa1l0Xzc2UUlGWldzOTZiaEFoaGY0T0tPeHloTFZrVmF6VXpjUThFdEdkZ3lzME5BTmY3aG5qQWNtY1JqSDdCMjNtckxDNW56Uk5Vbkx5dXNnckVZMUdac0Nmdw?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "川普稱台灣晶片是中國製造 國台辦這樣回應",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwbWRnN1NTallpa05zQjlMR09MMVdrNUtNQkJvUE9sd09kbEJUek02Vk9pa0xqSWQ3ZmRmbUVHM1QwczZ1elpfNmhlS1htRHc?oc=5",
+     "s": "鉅亨網"
+    },
+    {
+     "t": "川普稱台灣晶片「中國製造」 國台辦嗆民進黨：自取其辱",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wVVNMRG1fdW1KaFVydXZsRGRHMXJMVEEzU0ZZaGJVLUpjNlJwY1pXZFcyaGczdW1hRnp3YVplXzZZb3VQYUw0U0NqU0tJSDlIdzNDQlZDdDNfZU0?oc=5",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
    "kw": "配音遊戲",
    "label": "配音遊戲",
    "traffic": "100+",
@@ -568,5 +616,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T15:07+08:00"
+ "updated": "2026-12-23T15:21+08:00"
 }
