@@ -1,7 +1,60 @@
 {
- "updated": "2026-12-23 03:25",
- "updated_iso": "2026-12-23T03:25+08:00",
+ "updated": "2026-12-23 08:32",
+ "updated_iso": "2026-12-23T08:32+08:00",
  "items": [
+  {
+   "kw": "丹佛金塊",
+   "traffic": "2000+",
+   "start": "2026-12-23T08:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTvlibk4pZZVatM1--j9jMbJyvFbQsEbZlQnHLvbkGOkbwHD8dndY92Mwrxg",
+   "news": [
+    {
+     "t": "NBA／我要宰了金塊！葛登被交易心寒：我們是人不是商品",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E6%88%91%E8%A6%81%E5%AE%B0%E4%BA%86%E9%87%91%E5%A1%8A-%E8%91%9B%E7%99%BB%E8%A2%AB%E4%BA%A4%E6%98%93%E5%BF%83%E5%AF%92-%E6%88%91%E5%80%91%E6%98%AF%E4%BA%BA%E4%B8%8D%E6%98%AF%E5%95%86%E5%93%81-093603172.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA》Intuit Dome啟用最慘一役！八村壘半場砍23分領軍 金塊38分差血洗快艇賞8連敗",
+     "u": "https://sport.vl.com.tw/newspage01.aspx?sno=89039",
+     "s": "緯來體育台"
+    },
+    {
+     "t": "高登揚言殺爆金塊！約基奇聽狠話很難過：他是生涯前5大最佳隊友 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6902936",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "",
+   "label": "丹佛金塊",
+   "q": "丹佛金塊"
+  },
+  {
+   "kw": "美國限制對中國出口先進ai晶片如何影響美股與半導體股最新走勢?",
+   "traffic": "2000+",
+   "start": "2026-12-23T07:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxcYH1kAC_sOc-GgN_tV3STXp9ocTpsTF6_Y9b34oSE5aK0YMDPDXQbRgqSD8",
+   "news": [
+    {
+     "t": "史上最嚴晶片法案有望擋下？外媒揭川普「還有這招」",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%9A%B4%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88%E6%9C%89%E6%9C%9B%E6%93%8B%E4%B8%8B-%E5%A4%96%E5%AA%92%E6%8F%AD%E5%B7%9D%E6%99%AE-%E9%82%84%E6%9C%89%E9%80%99%E6%8B%9B-235800304.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
+     "u": "https://udn.com/news/story/6813/9956799",
+     "s": "UDN"
+    },
+    {
+     "t": "AI晶片出口管制法案卡關！川普簽署意願曝光 僅回「1句話」",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5680980",
+     "s": "自由財經"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "史上最嚴晶片法案有望擋下？外媒揭川普「還有這招」",
+   "q": "史上最嚴晶片法案有望擋下？外媒揭川普「還有這招」"
+  },
   {
    "kw": "金價",
    "traffic": "2000+",
@@ -27,58 +80,6 @@
    "cat": "",
    "label": "金價",
    "q": "金價"
-  },
-  {
-   "kw": "標普500指數",
-   "traffic": "2000+",
-   "start": "2026-12-22T06:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEpitws-OhFD-QszKxNsqRksYh4kmCvrozlZfwks8-9FP5nv21KFWN-oU7DmA",
-   "news": [
-    {
-     "t": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅",
-     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%B1-%E7%9B%A4%E4%B8%AD%E8%B5%B0%E6%8F%9A-%E6%A8%99%E6%99%AE500%E8%88%87%E9%82%A3%E6%96%AF%E9%81%94%E5%85%8B%E6%8C%91%E6%88%B0%E9%80%A3%E5%9B%9B%E7%B4%85-223641530.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "美股收盤／標普連四漲創去年4月來最大四日漲幅 10年期殖利率突破5%",
-     "u": "https://udn.com/news/story/6811/9954464",
-     "s": "UDN"
-    },
-    {
-     "t": "《美股》Anthropic、資安與PQC概念股飆那指揚- 新聞",
-     "u": "https://m.moneydj.com/news/hot/c5e7ca1c-d6d8-46de-a4ac-7c66563befa4",
-     "s": "MoneyDJ"
-    }
-   ],
-   "cat": "",
-   "label": "標普500指數",
-   "q": "標普500指數"
-  },
-  {
-   "kw": "美國",
-   "traffic": "2000+",
-   "start": "2026-12-22T05:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbvQaB_1oDViefllLiPb_CPn27dXFTGLvgWRXKFu8G8CAevd4ylyNyGifm3QU",
-   "news": [
-    {
-     "t": "美國擬收緊對中晶片管制 輝達為何還能漲？",
-     "u": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%93%AC%E6%94%B6%E7%B7%8A%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E8%BC%9D%E9%81%94%E7%82%BA%E4%BD%95%E9%82%84%E8%83%BD%E6%BC%B2-183002694.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "美最嚴晶片法案 切斷中國獲AI算力",
-     "u": "https://ec.ltn.com.tw/article/paper/1783156",
-     "s": "自由財經"
-    },
-    {
-     "t": "川普內閣鬥爭實境秀 一文看商務部長和財政部長宿怨從何來？",
-     "u": "https://www.upmedia.mg/tw/international/headlines/277487",
-     "s": "上報Up Media"
-    }
-   ],
-   "cat": "",
-   "label": "美國",
-   "q": "美國"
   },
   {
    "kw": "股市",
@@ -214,30 +215,30 @@
    "nt": "2026-12-22T11:58+08:00"
   },
   {
-   "kw": "台 股",
-   "traffic": "1000+",
-   "start": "2026-12-22T06:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWjsLDA3FOMzGufEKYeWMWcRmHx3otsp-AncPnKNGAHpahqfvcoPuq4ed3sD8",
+   "kw": "垃圾",
+   "traffic": "500+",
+   "start": "2026-12-23T07:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST_k3baKXUgFTaQIzTCHvQkd_7nRAlIBVrqfTiy568U4wmu8y8jF7AZjTwTpo",
    "news": [
     {
-     "t": "權值F4齊衝台股年底作帳行情發燒- 日報",
-     "u": "https://www.ctee.com.tw/news/20261222700040-439901",
-     "s": "工商時報"
+     "t": "中部山林遭濫倒廢棄物 林保署花超過130萬元清運｜#公視新聞網 #Shorts ｜ 公視新聞 PNN",
+     "u": "https://news.pts.org.tw/video/24124",
+     "s": "公視新聞"
     },
     {
-     "t": "盤勢分析》大漲站上月線 後續仍需放量",
-     "u": "https://ec.ltn.com.tw/article/paper/1783244",
-     "s": "自由財經"
+     "t": "南投山林遭倒垃圾 裝監視器查緝",
+     "u": "https://news.ltn.com.tw/news/life/paper/1783356",
+     "s": "自由時報"
     },
     {
-     "t": "AI股發力 台指期夜盤一度重登40K大關",
-     "u": "https://udn.com/news/story/7255/9954010",
-     "s": "UDN"
+     "t": "中部淺山森林遭濫倒垃圾 林保署於棄置熱點裝監視器蒐證",
+     "u": "https://tw.news.yahoo.com/%E4%B8%AD%E9%83%A8%E6%B7%BA%E5%B1%B1%E6%A3%AE%E6%9E%97%E9%81%AD%E6%BF%AB%E5%80%92%E5%9E%83%E5%9C%BE-%E6%9E%97%E4%BF%9D%E7%BD%B2%E6%96%BC%E6%A3%84%E7%BD%AE%E7%86%B1%E9%BB%9E%E8%A3%9D%E7%9B%A3%E8%A6%96%E5%99%A8%E8%92%90%E8%AD%89-130407523.html",
+     "s": "Yahoo新聞"
     }
    ],
    "cat": "",
-   "label": "台股",
-   "q": "台股"
+   "label": "垃圾",
+   "q": "垃圾"
   },
   {
    "kw": "etf 不配 息",
@@ -319,51 +320,110 @@
    "q": "快艇 vs 金塊"
   },
   {
-   "kw": "光 通訊",
-   "traffic": "500+",
-   "start": "2026-12-22T06:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK4TZh4ExABVdI_mM1joc6Wgra2Gr1otsUGzkKYMQ7nMO_iIpKGSMJSH7lwQY",
+   "kw": "雷霆 對 活塞",
+   "traffic": "200+",
+   "start": "2026-12-23T08:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOUsySFYxurv8r385uPnPhj22oMJCsDZKlh4hXBqO0c6v_kCPLacOXv_ToQck",
    "news": [
     {
-     "t": "矽光子漲不停！「這檔」連3漲23.5%同波若威、聯鈞漲停 光聖飆破9%、眾達及IET也噴8%",
-     "u": "https://tw.stock.yahoo.com/news/%E7%9F%BD%E5%85%89%E5%AD%90%E6%BC%B2%E4%B8%8D%E5%81%9C-%E9%80%99%E6%AA%94-%E9%80%A33%E6%BC%B223-5-%E5%90%8C%E6%B3%A2%E8%8B%A5%E5%A8%81-022500963.html",
-     "s": "Yahoo股市"
+     "t": "NBA》活塞射手Joe明首返雷霆主場戰老東家 盼助球隊終止4年多魔咒",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E6%B4%BB%E5%A1%9E%E5%B0%84%E6%89%8Bjoe%E6%98%8E%E9%A6%96%E8%BF%94%E9%9B%B7%E9%9C%86%E4%B8%BB%E5%A0%B4%E6%88%B0%E8%80%81%E6%9D%B1%E5%AE%B6-%E7%9B%BC%E5%8A%A9%E7%90%83%E9%9A%8A%E7%B5%82%E6%AD%A24%E5%B9%B4%E5%A4%9A%E9%AD%94%E5%92%92-082209577.html",
+     "s": "Yahoo運動"
     },
     {
-     "t": "華星光 兩檔閃亮",
-     "u": "https://money.udn.com/money/story/5739/9953973",
-     "s": "經濟日報"
+     "t": "NBA運彩分析 》雷霆主場迎戰活塞 雙方主力缺陣考驗板凳深度",
+     "u": "https://tsna.com/article/207386",
+     "s": "TSNA體育新聞團隊"
     },
     {
-     "t": "AI光通訊盤中火力全開！華星光、波若威、聯鈞3檔亮燈",
-     "u": "https://news.wearn.com/c2171841.html",
-     "s": "聚財網"
+     "t": "NBA活塞客場挑戰雷霆 射手Isaiah Joe重返舊主盼止敗 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/DRqyzZg",
+     "s": "LINE TODAY"
     }
    ],
-   "cat": "",
-   "label": "光通訊",
-   "q": "光通訊"
+   "cat": "sports",
+   "label": "雷霆 vs 活塞",
+   "q": "雷霆 vs 活塞"
   },
   {
-   "kw": "彩票",
-   "traffic": "500+",
-   "start": "2026-12-22T05:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHry4dLHhPswZCwEp7ZheRPylekx9OcZ8aWUg5JJdssCQGgwXlR5d9j-V9IIQ",
+   "kw": "鄭浩均",
+   "traffic": "200+",
+   "start": "2026-12-23T07:50+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "退休男子误以为奖金被冒领，吓到喘不过气，中了3万美元却进了急诊！（美中报导）",
-     "u": "http://www.uschinews.com/static/content/WHT/2026-12-21/1584676195407106048.html",
-     "s": "美中報導"
+     "t": "社內戀愛1／PS女孩瑄秘戀兄弟鄭浩均　甜蜜逛街「牽手摟腰」黏緊緊 | 娛樂 | CTWANT",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jamJESTVOYVR3ekhkTHY2Z21BZlBjZTRheVZTWHhhemVnRWN4dmNhRmI0YnJVTDR0bE9xU1o1WlpFMEJsVG5tNTBrLVh4RkXSAVRBVV95cUxNSTVZbE9CR1BZazhzMVlJOGJqTnNMUUNnNC0xdHNNeDVUUlJVNFB5U3lJeC0zMFVnZTg5T3Z5RHg4WGhzMUk0bUh3WWxGRWhaSlJ2cm8?oc=5",
+     "s": "CTWANT"
     },
     {
-     "t": "財政部：11月份全國共銷售彩票578億元 同比增長9.9% 作者 智通財經",
-     "u": "https://hk.investing.com/news/stock-market-news/article-1813544",
-     "s": "Investing.com 香港 - 股市報價& 財經新聞"
+     "t": "中信兄弟鄭浩均戀愛了！牽手小9歲PS女孩瑄 疑似同居互動超甜蜜 | 綜藝 | 娛樂",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xYWRfRl85TE5KXzFCcTM3bnVPZF93Y1pNRXJHZi1mNlNqd2lMTGF5Q1RYUDFzYzFnbWRLRFBIblZGVnZOclZrTTdiM0s?oc=5",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "PS女孩瑄秘戀中信投手鄭浩均 甜蜜逛街「牽手摟腰」黏緊緊",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeGJJU0VxVlNNMWxBdlVIaGlncWQzWVRuamkxdE5xQlFuMVRZSXhfMkhTRnlsTDNVUWpOcENKVFNNLXgwVE5CblVmbGUwSWJlWl91R0hncnBvMTdtc1NVdUZxVFNhZWtfSHF3NkRsMTBCRlZYZWdQVVBhTTNITFpPWlp5YWpHcDZM?oc=5",
+     "s": "PChome Online 新聞"
     }
    ],
    "cat": "",
-   "label": "彩票",
-   "q": "彩票"
+   "label": "鄭浩均",
+   "q": "鄭浩均",
+   "nt": "2026-12-23T08:32+08:00"
+  },
+  {
+   "kw": "股份",
+   "traffic": "200+",
+   "start": "2026-12-23T07:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8UainFjsUGVNME7t_uWcTkLj4KVT4O9amEhguFfU99GZh0FJwGim7rwh1DSI",
+   "news": [
+    {
+     "t": "滨化股份（601678）1344万股限售股将于12月23日解禁，占总股本0.56%",
+     "u": "https://m.sohu.com/a/1118539780_115377?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
+    },
+    {
+     "t": "中力股份：融资净买入35.29万元，融资余额2.39亿元",
+     "u": "https://emwap.eastmoney.com/a/202612233961717386.html",
+     "s": "东方财富"
+    },
+    {
+     "t": "華聯控股：終止收購Argentum Lithium S.A.100%股份",
+     "u": "https://tw.tradingview.com/news/gelonghui:63d1b9e6dacdf:0/",
+     "s": "TradingView"
+    }
+   ],
+   "cat": "",
+   "label": "股份",
+   "q": "股份"
+  },
+  {
+   "kw": "泰山火災",
+   "traffic": "200+",
+   "start": "2026-12-23T07:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "泰山長榮家具行1800坪火海！駭人烈焰緊貼加油站 4區關門窗防空污",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3dGNvUWdoLWRfMlZ5eU14emkyQV9Wbk9iWUdHSm5LRU9NREpyUzBvZ3h3bHlIVlZiam10Nmg0b0NfMVNNMjVHUmU2TGtFcm8?oc=5",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "新北泰山家具行大火狂燒4廠房 6千平方公尺廠區陷火海恐怖畫面曝光- 社會",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3bW5IbWRSVFhOYi1qRFRCNW9IUHFySEtnQmJhalB4cE9pNkl1Rmg5UjNwaUFaTzhYemZWN2ZWNUl1NEJOVWxLRmhXM3RvRWE1eElTTlBGQ05HbW1YV0dlU2RJUlF0Y0Fva0RrS0R3?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "新北泰山鐵皮家具行凌晨惡火！火勢狂燒波及4戶　7地區居民快關窗 | 社會 | CTWANT",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WU2VHSkhGMk5QMm5ZVndtREY1LXYzRU5hcHl2SkJBUzRJUk4yZlpuRmpCMXYtQ1FrOG5oQkdybWlRZHo0U2kwMUpYSlhac3PSAVRBVV95cUxOcTVZRWxzZmdJYjRaSWhmcFBHT0tndURfZFRVZWM5MlVMUUJ5OU9MY0hCcnpSbDRVd1JwSTluejhjeE11RktXX2xfNkpMZEpWWFdEamg?oc=5",
+     "s": "CTWANT"
+    }
+   ],
+   "cat": "",
+   "label": "泰山火災",
+   "q": "泰山火災",
+   "nt": "2026-12-23T08:32+08:00"
   },
   {
    "kw": "x",
@@ -683,113 +743,76 @@
    "nt": "2026-12-22T11:58+08:00"
   },
   {
-   "kw": "溫度",
-   "traffic": "200+",
-   "start": "2026-12-22T06:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROdqIHYI_uCQ16VT5bCu36Kb1J2MjdVYDVUT_TM_EN13dt_0pIydnFrZQ_me0",
-   "news": [
-    {
-     "t": "桃園大溪與復興亮「橙燈」低溫特報 市府落實防寒整備與宣導",
-     "u": "https://tw.news.yahoo.com/%E6%A1%83%E5%9C%92%E5%A4%A7%E6%BA%AA%E8%88%87%E5%BE%A9%E8%88%88%E4%BA%AE-%E6%A9%99%E7%87%88-%E4%BD%8E%E6%BA%AB%E7%89%B9%E5%A0%B1-%E5%B8%82%E5%BA%9C%E8%90%BD%E5%AF%A6%E9%98%B2%E5%AF%92%E6%95%B4%E5%82%99%E8%88%87%E5%AE%A3%E5%B0%8E-094521457.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "桃園大溪、復興低溫特報！市府啟動 跨局處防寒整備應變機制",
-     "u": "https://news.ltn.com.tw/news/life/breakingnews/5679791",
-     "s": "自由時報"
-    },
-    {
-     "t": "大溪復興低溫橙色特報 桃園市府啟動跨局處防寒應變",
-     "u": "https://n.yam.com/Article/20261221832390",
-     "s": "蕃新聞"
-    }
-   ],
-   "cat": "",
-   "label": "溫度",
-   "q": "溫度"
-  },
-  {
-   "kw": "chelsea vs aston villa",
-   "traffic": "200+",
-   "start": "2026-12-22T05:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrzx2x_idnm4RZl5OGpBLYCCTfmSu94H02Ra7pxfECIzyMWsd5oJacTRaVdN0",
-   "news": [
-    {
-     "t": "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
-     "u": "https://weaintgotnohistory.sbnation.com/premier-league/175025/chelsea-fans-preferred-lineup-against-aston-villa-lets-try-it-without-a-striker",
-     "s": "We Ain't Got No History"
-    },
-    {
-     "t": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
-     "u": "https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html",
-     "s": "Yahoo Sports"
-    },
-    {
-     "t": "Chelsea and Aston Villa meet at Stamford Bridge + Salah returns to Trabzonspor",
-     "u": "https://enterpriseam.com/egypt/2026/12/21/chelsea-and-aston-villa-meet-at-stamford-bridge-salah-returns-to-trabzonspor/",
-     "s": "EnterpriseAM"
-    }
-   ],
-   "cat": "sports",
-   "label": "chelsea vs aston villa",
-   "q": "chelsea vs aston villa"
-  },
-  {
-   "kw": "เชลซี พบ แอสตันวิลลา",
-   "traffic": "200+",
-   "start": "2026-12-22T05:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrUi1KnsG5iVrKCLBche9KHj7-Q4o6gEcDtzFQ7qx1BoQdhpbYWVaq7g4fvas",
-   "news": [
-    {
-     "t": "เชลซีโดนวีเออาร์ริบประตู 2 หน ก่อนแพ้คาบ้านต่อแอสตัน วิลลา ในเกม พรีเมียร์ลีก | Khaosod",
-     "u": "https://today.line.me/th/v3/article/x26nN3n",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "การคาดการณ์ผลการแข่งขันระหว่างเชลซีกับแอสตันวิลล่า: เกมที่เต็มไปด้วยประตูมากมาย",
-     "u": "https://www.vietnam.vn/th/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
-     "s": "Vietnam.vn"
-    },
-    {
-     "t": "ผลฟุตบอลพรีเมียร์ลีก : อาลิซอน เหมาเบิ้ล แอสตัน วิลล่า 10 คน บุกเชือด เชลซี คาเดอะ บริดจ์ 2-0",
-     "u": "https://www.sportingnews.com/th/football/news/live-watch-chelsea-vs-aston-villa-premier-league-2026-27/02e4bcfbf1861e89da6cf40d",
-     "s": "Sporting News"
-    }
-   ],
-   "cat": "",
-   "label": "เชลซี พบ แอสตันวิลลา",
-   "q": "เชลซี พบ แอสตันวิลลา"
-  },
-  {
-   "kw": "配音遊戲",
+   "kw": "風田",
    "traffic": "100+",
-   "start": "2026-12-23T00:10+08:00",
+   "start": "2026-12-23T08:20+08:00",
    "pic": "",
    "news": [
     {
-     "t": "Steam配音遊戲《Dub Night Live》爆紅連T1也在玩 怎麼玩、哪裡買都整理好了",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczlYUTgyNktTOTM1Um1jelNVakFHOU0zLTYxUWY0VTlXOTBrLS1pVzlTZUpGSWFhZzN4czdaaG9Ga1EzRGxGVThER1JmWEJvWFpCZmlrRmRvRmF4YWdaRWdTYUZJT25MV3Q3OHVzSVRPLVdvLV9jbnVfbEhCdW5lZm5lenAwOFdGNkRneDNR?oc=5",
-     "s": "4Gamers"
+     "t": "【風田愛妻正面照首度曝光！ 「五官激似長澤雅美」網狂讚：好美】\n（#大表哥）",
+     "u": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOSFNQRVQ3Zk5SeFF4QVNwdGlBSTA3UXhIclBlRGlRNXN2c1NRVTBhNWtKRTNoUmM1T3RSamxBTktrSFlMZEpfakJiNTExUW1KeWVWZ25lNXZ0WFotckhGMGRveHZLWkhJaEsxS3Ayd2ljeGtubDA3U2dIR3cwVWlacFRBM2NaRjVaZXM3eThpRmRYdlRkTWNYdU83Z2h4WWNZX1JMWENvUlZwbVFWTldWdnREQmdOSVAyQThCbXZsNmdrRFZpTENFSkFmcW1kdjFHT0tCbG1WWG43Ni0ybEs1SVN2U1pCQ0hiRXZCSjJCS2M0MTdIaTE1WWFMdHc5b3E5ZU56dC0zNFRPUFVkOHR6dDlYSlplaXBDMVFJc29SWTlWSWhSS0M4NjFOdDFXdUxfNjRkQkNXb3JvVFB4VmVqVlRidzRFUE9hLWR2QU1mcm5WaW53YWdUWWFKWWl1ZVFKdm1vOE9veEhEblltbkxabDVKQ3hDZU5VSFRsVWZEQ3JtVkpDd08zSUc0X1Zla1RyRU56RE0tbTNaUXMtS3lJOWNrWW9pNkxiUHVyaVpGWQ?oc=5",
+     "s": "Facebook"
     },
     {
-     "t": "57 元就能跟朋友惡搞電影！Steam 壓倒性好評《Dub Night Live》最多 8 人爆笑配音，還能自己上傳迷因影片",
-     "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWW90RElydmRJa3c4SWhWRnZUenVsZC1BU1ppaFIzeHBTb1BFSV9rdU5LNnFDeE5yTXQ4TlBmTWR1VDJZcXJ4bDhHVFFza0lsYmQ4alVnRm9jSUtZXzdTWDRqWmZ3MjBHYVpNd1JUamVrYkRacFduOTFEWERta2FRRUdDZFpSZWd5ZGEyN2wxT2hwMnIxVktiVmVpYUlrdjByN3c3MnRocmJKcWhSbjhlWDE0NHBhSWpldnlvMzhoSXRncGJ1cmttS2oxQUZZem9zZ3JrWWVOaDZQNU9vZEdTMUd4LTUyV2R2NG1lTmdsdlBvZE40aUN2eEJVbWd6V3kyalN5Zk5QdVZxWTNMSkJGMTRkd250bXlnM2NqaFlONGw1R2M4Q2E40gGsAkFVX3lxTFBsdXNxTTl0Ql8tTUNjc3ZkUU9JX1U0M1Nzc3Q3cHVYc3VfMklSOV9Td1k3T0xIYTRFZ1dmTEFINTEtUzZkX3p5NWtvMWEyZGxLcFVVQ3dDWVNBLW92V1g2N1JQN1RjRUlSeHlXOXc4SFFqSmVocWdnQ04yanZDS1JoTC1GZF9jdGZvNXJ4cThVX1JHOXMtMHhHbnBxOWNIVlRUVEJxZVlvZGdvRWowRjB5TFZHX2RVUWg2LUliNXMtQTlRcm5KRTVyVHZ6bHE1VEFSNGxhanVqd1ZWbkFiNkY2aTJLSENJbGEtN0dFUnZuZDltaFUwMVdqVDN6dWprYmRlRUtEVmpSak56Ml9Ca0pMdElxQjJnQ1JKUXZHVC1nbC1BRmRHNFVsempQeA?oc=5",
-     "s": "COOL-STYLE 潮流生活網"
+     "t": "風田老婆不遮了！真面目「神似長澤雅美」　萬人讚爆：超漂亮 | 娛樂 | CTWANT",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcXlwNXhrZnh5VUxhTUhlemtLS2k3QXZiZTFScm5HamlqcFV4WkE4NWhhWDZVcC13SzAzZDdhZEZKWkNWeGpfOVhCYnR4aDjSAVRBVV95cUxPcHBJY05KRzVvN0VCOW1CSGhfbU0xaWR5LVF4SklnNFlIYUpFTWVCTk5CYWlINzJnQXZhdVlrMTJFa3VLTUhYQWxMS3NwVWljVFRKNUU?oc=5",
+     "s": "CTWANT"
     },
     {
-     "t": "五個死歌開大！T1玩配音遊戲合唱IVE〈I AM〉網笑：絕對不會被版權炮",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WQzdNdGIxM0Y3b0dadlhhQmJKSzcwTklEVnVWd001aXcwbHNlbjNLYTlnZHpUcDJZN01rTzUxVG8wcGRfVHBlVFhkLXo5c2RmaW1pYVc3MDFvZ9IBX0FVX3lxTFB3bUdveXZjb2NOeThlQnF2cERvU0pHNEpicHplZ0pVXzFQV2dJbEwwWkJWdlp6WHBUVHYwOENVSmZ5U014VHQ4cFZvaERUN195d1FPQ1FJS0VWQkxWVGFR?oc=5",
-     "s": "udn遊戲角落"
+     "t": "風田日籍嬌妻不藏了！「超正臉蛋首曝光」　夫妻生活吸上萬粉朝聖",
+     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CYXJDeEppeHBucXdCWG1Fa0M0Zlc4RjJicWk2S0hMQkcwZXdoMkpHSDNtV2hQMUw3NlQzWmZOMGNfZFRsS3h5dHRB0gFfQVVfeXFMTU5tUHQ0dmRJTXlWVUxjczA0dnhBQ01rUFBHT29DNHNMNlRhWVpMMHNDS0xyaUJhM053QjFLanZkelpWNldic0VtUU5UaDFpOThpTXlxaXptNjF1NWk2STA?oc=5",
+     "s": "娛樂星聞"
     }
    ],
    "cat": "",
-   "label": "配音遊戲",
-   "q": "配音遊戲",
-   "nt": "2026-12-23T03:25+08:00"
+   "label": "風田",
+   "q": "風田",
+   "nt": "2026-12-23T08:32+08:00"
+  },
+  {
+   "kw": "terafab",
+   "traffic": "100+",
+   "start": "2026-12-23T07:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjks9gRRkDtw149j9YM4mMmNQLg6ZSVlCMjYjwjkuooOZKqn3qAvjQwlOhNz8",
+   "news": [
+    {
+     "t": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
+     "u": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+     "s": "Tom's Hardware"
+    },
+    {
+     "t": "Tesla gets $40M grant from Texas to build semiconductor facility at Gigafactory",
+     "u": "https://www.fox7austin.com/news/tesla-gets-40m-texas-grant-build-semiconductor-facility",
+     "s": "FOX 7 Austin"
+    },
+    {
+     "t": "News | Tesla’s AI ambitions fuel $8 billion expansion of Austin headquarters",
+     "u": "https://www.costar.com/article/1254425177/teslas-ai-ambitions-fuel-8-billion-expansion-of-austin-headquarters",
+     "s": "CoStar"
+    }
+   ],
+   "cat": "",
+   "label": "terafab",
+   "q": "terafab"
   }
  ],
  "history": {
   "2026-12-23": [
+   {
+    "kw": "丹佛金塊",
+    "label": "丹佛金塊",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "美國限制對中國出口先進ai晶片如何影響美股與半導體股最新走勢?",
+    "label": "史上最嚴晶片法案有望擋下？外媒揭川普「還有這招」",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "垃圾",
+    "label": "垃圾",
+    "traffic": "500+"
+   },
    {
     "kw": "x",
     "label": "x",
@@ -801,8 +824,38 @@
     "traffic": "200+"
    },
    {
+    "kw": "雷霆 對 活塞",
+    "label": "雷霆 vs 活塞",
+    "traffic": "200+"
+   },
+   {
+    "kw": "鄭浩均",
+    "label": "鄭浩均",
+    "traffic": "200+"
+   },
+   {
+    "kw": "股份",
+    "label": "股份",
+    "traffic": "200+"
+   },
+   {
+    "kw": "泰山火災",
+    "label": "泰山火災",
+    "traffic": "200+"
+   },
+   {
     "kw": "配音遊戲",
     "label": "配音遊戲",
+    "traffic": "100+"
+   },
+   {
+    "kw": "風田",
+    "label": "風田",
+    "traffic": "100+"
+   },
+   {
+    "kw": "terafab",
+    "label": "terafab",
     "traffic": "100+"
    }
   ],
@@ -1422,34 +1475,34 @@
  "daily": {
   "2026-12-24": [
    [
-    "台股",
-    "1000+",
-    "配音遊戲",
-    "100+"
-   ],
-   [
-    "台光電",
-    "200+",
-    "智邦",
-    "1000+"
-   ],
-   [
+    "風田",
+    "100+",
     "美國",
-    "2000+",
-    "彩票",
-    "500+"
-   ],
-   [
-    "etf 不配息",
-    "500+",
-    "金價",
     "2000+"
    ],
    [
     "股市",
     "1000+",
+    "泰山火災",
+    "200+"
+   ],
+   [
+    "垃圾",
+    "500+",
     "標普500指數",
     "2000+"
+   ],
+   [
+    "光通訊",
+    "500+",
+    "雷霆 vs 活塞",
+    "200+"
+   ],
+   [
+    "台光電",
+    "200+",
+    "etf 不配息",
+    "500+"
    ]
   ],
   "2026-12-23": [
