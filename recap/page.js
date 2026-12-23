@@ -25,3 +25,28 @@ shareBtn?.addEventListener("click", async () => {
     prompt("複製這個連結", url);
   }
 });
+
+// 農曆：瀏覽器內建曆法換算，算不出來就留白
+const lunarEl = document.getElementById("lunar");
+if (lunarEl) {
+  try {
+    const CN = "一二三四五六七八九十";
+    const fmt = new Intl.DateTimeFormat("zh-TW-u-ca-chinese", { month: "long", day: "numeric", timeZone: "Asia/Taipei" });
+    const p = Object.fromEntries(fmt.formatToParts(new Date(lunarEl.dataset.date + "T12:00:00+08:00")).map(x => [x.type, x.value]));
+    const d = parseInt(p.day, 10), m = p.month.replace("冬月", "十一月").replace(/[臘腊]月/, "十二月");
+    const day = d <= 10 ? "初" + CN[d - 1] : d < 20 ? "十" + CN[d - 11] : d === 20 ? "二十" : d === 30 ? "三十" : "廿" + CN[d - 21];
+    if (d) lunarEl.textContent = "農曆" + m + day;
+  } catch (e) {}
+}
+
+// 撕下這頁：動畫跑完再換頁
+const hang = document.getElementById("hang");
+document.getElementById("tear")?.addEventListener("click", (e) => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  e.preventDefault();
+  const url = e.currentTarget.href;
+  scrollTo({ top: 0, behavior: "smooth" });
+  hang.classList.add("tearing");
+  setTimeout(() => { location.href = url; }, 600);
+});
+addEventListener("pageshow", () => hang?.classList.remove("tearing"));

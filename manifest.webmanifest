@@ -3,10 +3,10 @@
  "short_name": "台灣熱搜",
  "start_url": "./",
  "display": "standalone",
- "background_color": "#0c0d12",
- "theme_color": "#ff4d2e",
+ "background_color": "#c4161c",
+ "theme_color": "#c4161c",
  "lang": "zh-Hant",
  "icons": [
-  { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  { "src": "icon.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
  ]
 }

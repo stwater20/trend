@@ -19,10 +19,10 @@ ROOT = "recap"
 DATA_DIR = os.path.join(ROOT, "data")
 WEEK = "一二三四五六日"
 CATS = {"stock": "股市", "sports": "體育"}
-FONT = "https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;700;900&amp;display=swap"
-MARK = ('<span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5c.6 3.2 4.8 5.3 4.8 10.4a4.8 4.8 0 0 1-9.6 0c0-2.3 1.2-3.7 2.3-4.8'
-        '.3 1.6 1 2.6 2 3 .1-3.5-.6-5.8.5-8.6z" fill="#fff" stroke="#23253a" stroke-width="1.6" stroke-linejoin="round"/>'
-        '<path d="M12 13.2c1.4 1.3 2.2 2.3 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.3.8-2.3 2.2-3.6z" fill="#ffc83d"/></svg></span>')
+FONT = "https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Noto+Sans+TC:wght@500;700&amp;family=Noto+Serif+TC:wght@900&amp;display=swap"
+MARK = ('<svg viewBox="0 0 34 38" aria-hidden="true"><path d="M3 5h28v31H3z" fill="#fffefa"/><path d="M1 1h32v8H1z" fill="#ffd35c"/>'
+        '<path d="M12.3 19.2a4.8 4.8 0 1 1 7.2 4.1c-1.8 1-2.5 1.9-2.5 3.6" fill="none" stroke="#163c96" stroke-width="3.6"/><path d="M15 29.4h4v3.8h-4z" fill="#163c96"/></svg>')
+CN = "一二三四五六七八九十"
 
 
 def esc(s):
@@ -44,6 +44,15 @@ def md(day):
 
 def weekday(day):
     return WEEK[Date.fromisoformat(day).weekday()]
+
+
+def ink(day):
+    """日曆油墨：週日紅、週六綠、平日藍。"""
+    return {5: "sat", 6: "sun"}.get(Date.fromisoformat(day).weekday(), "wk")
+
+
+def month_name(m):
+    return ("十" + CN[m - 11] if m > 10 else CN[m - 1]) + "月"
 
 
 def write(path, text):
@@ -113,24 +122,25 @@ def asset(name):
         return f"/{ROOT}/{name}?v={hashlib.sha1(f.read()).hexdigest()[:8]}"
 
 
-def layout(path, title, desc, ld, body):
+def layout(path, title, desc, ld, body, color="wk"):
     url = f"{SITE_URL}{path}"
     ld = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!doctype html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" data-ink="{color}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
-<link rel="icon" href="/icon.png">
+<link rel="icon" href="/icon.png?v=2">
+<meta name="theme-color" content="#c4161c">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="台灣即時熱搜">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITE_URL}og.png?v=2">
+<meta property="og:image" content="{SITE_URL}og.png?v=3">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -162,14 +172,14 @@ def crumbs(*pairs):
 
 
 def pager(prev, nxt):
-    link = lambda d, rel, text: f'<a href="/{ROOT}/{d}/" rel="{rel}">{text}</a>' if d else "<span></span>"
-    return (f'<nav class="pager" aria-label="前後一天">{link(prev, "prev", f"← {md(prev)}" if prev else "")}'
-            f'<a href="/{ROOT}/">所有日期</a>{link(nxt, "next", f"{md(nxt)} →" if nxt else "")}</nav>')
+    links = ([f'<a id="tear" href="/{ROOT}/{prev}/" rel="prev">撕下這頁，看 {md(prev)}</a>'] if prev else [])
+    links += [f'<a href="/{ROOT}/{nxt}/" rel="next">看後一天 {md(nxt)}</a>'] if nxt else ['<a href="/">看今天的熱搜</a>']
+    return f'<nav class="pager" aria-label="前後一天">{"".join(links)}</nav>'
 
 
 def entry(x, seen, big):
     q = urllib.parse.quote(x["label"])
-    tags = f'<span class="tag {x["cat"]}">{CATS[x["cat"]]}</span>' if x.get("cat") in CATS else ""
+    tags = f'<span class="tag">{CATS[x["cat"]]}</span>' if x.get("cat") in CATS else ""
     tags += '<span class="tag">整句提問</span>' if x.get("ask") else ""
     news = list({n["t"]: n for n in x["news"] if re.match(r"https?://", n["u"])}.values())[:3 if big else 1]
     lis = "".join(f'<li><a href="{esc(n["u"])}" target="_blank" rel="noopener">{esc(n["t"])}</a> <small>{esc(n["s"])}</small></li>'
@@ -209,20 +219,28 @@ def day_page(day, items, seen, prev, nxt):
         {"@type": "ItemList", "name": f"{y} 年 {m} 月 {d} 日台灣熱搜", "numberOfItems": len(items), "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": x["label"]} for i, x in enumerate(items)]},
         crumbs(("台灣即時熱搜", ""), ("每日回顧", f"{ROOT}/"), (f"{m}/{d}", path))]}
-    body = f"""<div class="intro">
-<p class="date">{y} 年 {m} 月 {d} 日 週{weekday(day)}</p>
-<h1>{md(day)} 台灣<em>在搜什麼？</em></h1>
+    under = f'<div class="under sheet" data-ink="{ink(prev)}" aria-hidden="true"><b>{int(prev[8:])}</b></div>' if prev else ""
+    body = f"""<div class="hang" id="hang">
+{under}
+<article class="page sheet">
+<div class="top">
+<div class="date">
+<div class="ym"><span>{y}</span><b>{month_name(m)}</b><span>民國 {y - 1911} 年</span></div>
+<div class="num">{d}</div>
+<div class="wk">星期{weekday(day)}</div>
+<div class="lunar" id="lunar" data-date="{day}"></div>
+</div>
+<div class="say">
+<h1>{md(day)} 台灣在搜什麼？</h1>
 <p>{esc(lead)}</p>
-{pager(prev, nxt)}
+<div class="btns"><a class="btn primary" href="/#game">玩今天的每日挑戰</a><button class="btn" id="share">分享這一天</button><a class="btn" href="/{ROOT}/">看月曆</a></div>
+</div>
 </div>
 {"".join(tiers)}
-<div class="after">
-<p>猜得到大家今天在搜什麼嗎？</p>
-<a class="btn primary" href="/#game">玩每日挑戰</a>
-<button class="btn" id="share">分享這一天</button>
-</div>
-{pager(prev, nxt)}"""
-    return layout(path, title, f"{y} 年 {m} 月 {d} 日台灣 Google 熱搜回顧。{lead}附當天相關新聞。", ld, body)
+{pager(prev, nxt)}
+</article>
+</div>"""
+    return layout(path, title, f"{y} 年 {m} 月 {d} 日台灣 Google 熱搜回顧。{lead}附當天相關新聞。", ld, body, ink(day))
 
 
 def index_page(pages):
@@ -235,15 +253,16 @@ def index_page(pages):
         for i, day in enumerate(sorted(months[month])):
             names = headline_names(pages[day]["items"], 3)
             col = f' style="--col:{Date.fromisoformat(day).weekday() + 1}"'
-            cells.append(f'<li{col}><a href="/{ROOT}/{day}/"><b>{int(day[8:])}</b><i>週{weekday(day)}</i>'
+            cells.append(f'<li{col} data-ink="{ink(day)}"><a href="/{ROOT}/{day}/"><b>{int(day[8:])}</b><i>{weekday(day)}</i>'
                          f'<span>{"".join(f"<span>{esc(n)}</span>" for n in names)}</span></a></li>')
-        head = "".join(f"<span>{w}</span>" for w in WEEK)
-        out.append(f'<section class="month"><h2>{month[:4]} 年 {int(month[5:])} 月</h2>'
-                   f'<div class="wk" aria-hidden="true">{head}</div><ol>{"".join(cells)}</ol></section>')
+        head = "".join(f'<span data-ink="{c}">{w}</span>' for w, c in zip(WEEK, ["wk"] * 5 + ["sat", "sun"]))
+        y, m = int(month[:4]), int(month[5:])
+        out.append(f'<div class="hang"><section class="month page sheet"><h2>{month_name(m)}<span>{y} 年 {m} 月</span></h2>'
+                   f'<div class="wk7" aria-hidden="true">{head}</div><ol>{"".join(cells)}</ol></section></div>')
     path = f"{ROOT}/"
     first = min(pages)
     desc = f"台灣每天的 Google 熱搜都留在這裡，從 {first[:4]} 年 {int(first[5:7])} 月 {int(first[8:])} 日開始。點日期看當天大家在搜什麼、相關新聞是哪幾則。"
-    body = (f'<div class="intro"><h1>那天台灣<em>在搜什麼？</em></h1><p>{desc}</p></div>' + "".join(out))
+    body = (f'<div class="lead"><h1>那天台灣在搜什麼？</h1><p>{desc}</p></div>' + "".join(out))
     ld = {"@context": "https://schema.org", "@graph": [crumbs(("台灣即時熱搜", ""), ("每日回顧", path))]}
     return layout(path, "台灣熱搜回顧：每天大家在搜什麼", desc, ld, body)
 

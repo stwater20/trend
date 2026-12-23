@@ -4,7 +4,7 @@ LINE、Facebook 會依「網址」快取預覽圖，而且不看 # 後面的內�
 所以每天要有自己的網址，貼出去的圖才會跟著換。
 圖片用 Chrome 對一段 HTML 截圖（GitHub Actions 的 ubuntu 映像檔已內建 Chrome），不需安裝套件。
 
-手動重畫首頁用的 og.png：python3 scripts/share_card.py
+手動重畫首頁用的 og.png 與 icon.png：python3 scripts/share_card.py
 """
 import base64
 import html
@@ -15,30 +15,35 @@ import subprocess
 import tempfile
 import urllib.parse
 import urllib.request
+from datetime import date as Date
 
 SITE_URL = "https://trend.sectools.tw/"
 CARD_DIR = "d"
 CHROMES = ["google-chrome", "google-chrome-stable", "chromium", "chromium-browser",
            "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
 
+INKS = {5: "#0a6b3c", 6: "#c4161c"}    # 日曆油墨：週六綠、週日紅，平日藍
+BLUE = "#163c96"
+
 STYLE = """
 * { margin: 0; box-sizing: border-box; }
-body { width: 1200px; height: 630px; overflow: hidden; font-family: Card; font-weight: 900; color: #23253a; padding: 44px 60px;
-  background: radial-gradient(#f0dcc6 2.4px, transparent 2.6px) 0 0 / 40px 40px #fff7ee; display: flex; flex-direction: column; }
-header, footer { display: flex; align-items: center; gap: 20px; font-size: 34px; white-space: nowrap; }
-.mark { width: 72px; height: 72px; border-radius: 20px; border: 5px solid #23253a; box-shadow: 5px 5px 0 #23253a; background: #ff5a36; display: grid; place-items: center; transform: rotate(-6deg); }
-.mark svg { width: 46px; }
-.tag { margin-left: auto; background: #ffc83d; border: 5px solid #23253a; border-radius: 16px; box-shadow: 5px 5px 0 #23253a; padding: 6px 24px; transform: rotate(2deg); }
-h1 { font-size: 68px; line-height: 1.2; text-align: center; margin: auto 0; white-space: nowrap; }
-h1.home { font-size: 124px; } h1 em { font-style: normal; color: #ff5a36; }
-.vs { display: grid; grid-template-columns: 1fr 104px 1fr; gap: 24px; align-items: center; margin-bottom: auto; }
-.opt { height: 216px; border: 6px solid #23253a; border-radius: 34px; box-shadow: 9px 9px 0 #23253a; color: #fff; display: grid; place-items: center; text-align: center; padding: 12px 22px; line-height: 1.2; overflow: hidden; word-break: break-word; }
-.vs i { font-style: normal; font-size: 40px; width: 104px; height: 104px; display: grid; place-items: center; background: #ffc83d; border: 5px solid #23253a; border-radius: 26px; box-shadow: 5px 5px 0 #23253a; transform: rotate(-8deg); }
-footer { justify-content: space-between; font-size: 32px; } footer span:last-child { color: #ff5a36; }
+body { width: 1200px; height: 630px; overflow: hidden; font: 900 34px/1.3 Card; color: #1c1c22; background: #c4161c; padding: 34px 44px 0; }
+.bar { height: 34px; margin: 0 -12px -14px; position: relative; z-index: 2; border-radius: 4px;
+  background: repeating-linear-gradient(90deg, #ffd35c 0 20px, transparent 20px 34px) 0 16px / 100% 3px no-repeat, #9c0d13; box-shadow: 0 3px 5px rgba(40, 0, 0, .4); }
+.page { height: 548px; background: #fffefa; display: grid; grid-template-columns: 372px 1fr; box-shadow: 0 5px 0 #ddd8cb, 0 7px 0 #9c0d13, 0 12px 0 #f3f1ea, 0 14px 0 #9c0d13; }
+.date { margin: 42px 0 34px; padding: 0 30px; border-right: 4px solid var(--ink); color: var(--ink); text-align: center; white-space: nowrap; }
+.date .m { font-size: 42px; border-bottom: 4px solid var(--ink); padding-bottom: 4px; }
+.date .n { font: 400 262px/1 Slab, Card; letter-spacing: -.02em; margin: 14px -30px 0; }
+.date .w { font-size: 54px; letter-spacing: .25em; margin-right: -.25em; }
+.say { padding: 42px 44px 34px; display: flex; flex-direction: column; min-width: 0; }
+.say h1 { font-size: 56px; line-height: 1.25; }
+.say h1.home { font-size: 104px; line-height: 1.25; color: var(--ink); }
+.say footer { margin-top: auto; display: flex; justify-content: space-between; font-size: 28px; white-space: nowrap; }
+.say footer span:last-child { color: #c4161c; }
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 30px; position: relative; }
+.opt { height: 262px; color: #fff; display: grid; place-items: center; text-align: center; padding: 26px 40px 12px; line-height: 1.25; overflow: hidden; overflow-wrap: anywhere; box-shadow: inset 0 16px 0 rgba(0, 0, 0, .28), 0 6px 0 #ddd8cb; }
+.vs i { position: absolute; left: 50%; top: 50%; translate: -50% -42%; width: 82px; height: 82px; border-radius: 50%; display: grid; place-items: center; font: 400 26px/1 Slab, Card; background: #ffd35c; color: #7c0a0f; }
 """
-MARK = ('<span class="mark"><svg viewBox="0 0 24 24"><path d="M12 2.5c.6 3.2 4.8 5.3 4.8 10.4a4.8 4.8 0 0 1-9.6 0c0-2.3 1.2-3.7 2.3-4.8'
-        '.3 1.6 1 2.6 2 3 .1-3.5-.6-5.8.5-8.6z" fill="#fff" stroke="#23253a" stroke-width="1.6" stroke-linejoin="round"/>'
-        '<path d="M12 13.2c1.4 1.3 2.2 2.3 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.3.8-2.3 2.2-3.6z" fill="#ffc83d"/></svg></span>')
 
 
 def esc(s):
@@ -53,17 +58,18 @@ def fetch(url):
 def font_css(text):
     """只下載圖上用到的字並內嵌；抓不到就丟例外，寧可沒圖也不要出現一堆方框。"""
     chars = "".join(sorted(set(text)))
-    css = fetch("https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@900&text="
-                + urllib.parse.quote(chars)).decode()
     out = []
-    for url in re.findall(r"url\((https://fonts\.gstatic\.com/[^)]+)\)", css):
-        out.append(f'@font-face{{font-family:Card;font-weight:900;src:url(data:font/ttf;base64,{base64.b64encode(fetch(url)).decode()})}}')
+    for name, family in (("Card", "Noto+Serif+TC:wght@900"), ("Slab", "Alfa+Slab+One")):
+        css = fetch(f"https://fonts.googleapis.com/css2?family={family}&text={urllib.parse.quote(chars)}").decode()
+        for url in re.findall(r"url\((https://fonts\.gstatic\.com/[^)]+)\)", css):
+            data = base64.b64encode(fetch(url)).decode()
+            out.append(f"@font-face{{font-family:{name};src:url(data:font/ttf;base64,{data})}}")
     if not out:
         raise RuntimeError("no font in Google Fonts response")
     return "".join(out)
 
 
-def screenshot(body, dest):
+def screenshot(body, dest, size=(1200, 630)):
     chrome = next((p for p in map(shutil.which, CHROMES) if p), None)
     if not chrome:
         raise RuntimeError("Chrome not found")
@@ -75,7 +81,7 @@ def screenshot(body, dest):
         with open(src, "w", encoding="utf-8") as f:
             f.write(page)
         subprocess.run([chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run",
-                        "--force-device-scale-factor=1", "--window-size=1200,630", f"--user-data-dir={tmp}/profile",
+                        "--force-device-scale-factor=1", f"--window-size={size[0]},{size[1]}", f"--user-data-dir={tmp}/profile",
                         f"--screenshot={png}", "file://" + src],
                        check=True, timeout=60, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         shutil.copyfile(png, dest)
@@ -89,23 +95,35 @@ def pick_question(qs):
 
 
 def font_px(name):
-    """依字寬決定字級，盡量兩行內放完（卡片內寬約 400px；英數字算半寬）。"""
+    """依字寬決定字級，盡量兩行內放完（卡片內寬約 270px；英數字算半寬）。"""
     width = sum(1 if ord(c) > 0x2E80 else .6 for c in name)
-    return 88 if width <= 4.4 else 64 if width <= 12 else 50
+    return 66 if width <= 4 else 52 if width <= 10 else 40
+
+
+def page(num, month, week, ink, body):
+    """一張撕日曆：左邊日期、右邊內容。"""
+    return (f'<div class="bar"></div><div class="page" style="--ink:{ink}"><div class="date"><div class="m">{month}</div>'
+            f'<div class="n">{num}</div><div class="w">{week}</div></div><div class="say">{body}</div></div>')
 
 
 def daily_card(date, qs, dest):
     a, _, b, _ = pick_question(qs)
+    day = Date.fromisoformat(date)
     opt = lambda s, bg: f'<div class="opt" style="background:{bg};font-size:{font_px(s)}px"><span>{esc(s)}</span></div>'
-    screenshot(f'<header>{MARK}台灣即時熱搜<span class="tag">{label(date)} 每日挑戰</span></header>'
-               f'<h1>哪個比較多人搜？</h1><div class="vs">{opt(a, "#ff6fa5")}<i>VS</i>{opt(b, "#4b8bff")}</div>'
-               f'<footer><span>{len(qs)} 題，大家題目都一樣</span><span>trend.sectools.tw</span></footer>', dest)
+    screenshot(page(day.day, f"{day.month} 月", "星期" + "一二三四五六日"[day.weekday()], INKS.get(day.weekday(), BLUE),
+                    f'<h1>哪個比較多人搜？</h1><div class="vs">{opt(a, "#c4161c")}{opt(b, BLUE)}<i>VS</i></div>'
+                    f'<footer><span>每日挑戰 {len(qs)} 題</span><span>trend.sectools.tw</span></footer>'), dest)
 
 
 def home_card(dest="og.png"):
-    screenshot(f'<header>{MARK}台灣即時熱搜<span class="tag">每小時更新</span></header>'
-               '<h1 class="home">今天台灣<br><em>在搜什麼？</em></h1>'
-               '<footer><span>看熱搜、抽扭蛋、玩每日挑戰</span><span>trend.sectools.tw</span></footer>', dest)
+    screenshot(page("?", "台灣熱搜", "每天看", BLUE, '<h1 class="home">今天台灣<br>在搜什麼？</h1>'
+                    '<footer><span>熱搜、扭蛋、每日挑戰</span><span>trend.sectools.tw</span></footer>'), dest)
+
+
+def icon(dest="icon.png"):
+    screenshot('<style>body{width:512px;height:512px;padding:96px 106px}.pg{height:330px;background:#fffefa;color:#163c96;text-align:center;'
+               'font:400 270px/300px Slab;padding-top:34px;box-shadow:0 8px 0 #ddd8cb,0 11px 0 #9c0d13,0 18px 0 #f3f1ea}'
+               '.tp{height:56px;margin:0 -16px -22px;background:#ffd35c;position:relative}</style><div class="tp"></div><div class="pg">?</div>', dest, (512, 512))
 
 
 def label(date):
@@ -170,3 +188,4 @@ def build(daily, dates):
 
 if __name__ == "__main__":
     home_card()
+    icon()
