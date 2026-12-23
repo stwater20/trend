@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 16:49",
- "updated_iso": "2026-12-23T16:49+08:00",
+ "updated": "2026-12-23 23:51",
+ "updated_iso": "2026-12-23T23:51+08:00",
  "items": [
   {
    "kw": "金融危機",
@@ -83,30 +83,15 @@
    "q": "史上最嚴晶片法案有望擋下？外媒揭川普「還有這招」"
   },
   {
-   "kw": "金價",
-   "traffic": "2000+",
-   "start": "2026-12-22T19:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOJawY3hJTXoGpnQn4UPpj6TCp7WjRFb__ouT2JiEKZmMiwqTf4a41wRHS6zo",
-   "news": [
-    {
-     "t": "金價大跳水！跌破3600美元 今年恐創13年最慘紀錄",
-     "u": "https://tw.news.yahoo.com/%E9%87%91%E5%83%B9%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E8%B7%8C%E7%A0%B43600%E7%BE%8E%E5%85%83-%E4%BB%8A%E5%B9%B4%E6%81%90%E5%89%B513%E5%B9%B4%E6%9C%80%E6%85%98%E7%B4%80%E9%8C%84-102700412.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "聯準會緊縮政策預計明年初見頂 逢低布局黃金 - 頭條新聞 - 新聞",
-     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d6a1a63d-5a52-414d-a849-67f7171ccf56",
-     "s": "MoneyDJ理財網"
-    },
-    {
-     "t": "《貴金屬》技術性賣壓 COMEX黃金下跌1.1% | MoneyDJ理財網",
-     "u": "https://today.line.me/tw/v3/article/DRqyNVp",
-     "s": "LINE TODAY"
-    }
-   ],
+   "kw": "報酬 率",
+   "traffic": "1000+",
+   "start": "2026-12-23T22:50+08:00",
+   "pic": "",
+   "news": [],
    "cat": "",
-   "label": "金價",
-   "q": "金價"
+   "label": "報酬率",
+   "q": "報酬率",
+   "nt": "2026-12-23T23:51+08:00"
   },
   {
    "kw": "請告訴我朱海君在nono入獄後首度露面出席除夕特別節目記者會的最新消息與現場狀況。",
@@ -215,56 +200,30 @@
    "q": "0056 配息"
   },
   {
-   "kw": "股市",
-   "traffic": "1000+",
-   "start": "2026-12-22T22:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRamm5nZtrsu49p7Xoch0v8cLDI9HMf0390sD4KONp4uOswGKMV81nvbP1EAC4",
+   "kw": "金宣虎",
+   "traffic": "500+",
+   "start": "2026-12-23T22:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVNg3lpiKTQi3L50KfbFYUb05cEKUWA9Y0kQLJt2RT7lS57_v42eCHEJcLFH0",
    "news": [
     {
-     "t": "外資今年賣超台韓逾千億美元 台股漲幅仍逾三成 | 經濟日報",
-     "u": "https://today.line.me/tw/v3/article/Kwvykg0",
-     "s": "LINE TODAY"
+     "t": "金宣虎、高允貞遭抓包貼文藏戀愛蛛絲馬跡 粉絲：坐等元旦情侶",
+     "u": "https://tw.news.yahoo.com/%E9%87%91%E5%AE%A3%E8%99%8E-%E9%AB%98%E5%85%81%E8%B2%9E%E9%81%AD%E6%8A%93%E5%8C%85%E8%B2%BC%E6%96%87%E8%97%8F%E6%88%80%E6%84%9B%E8%9B%9B%E7%B5%B2%E9%A6%AC%E8%B7%A1-%E7%B2%89%E7%B5%B2-%E5%9D%90%E7%AD%89%E5%85%83%E6%97%A6%E6%83%85%E4%BE%B6-115600500.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "外資單週狂買台股、印度！台股反彈稱霸亞股 印度連9週吸金",
-     "u": "https://newtalk.tw/news/view/2026-12-21/1078121",
-     "s": "Newtalk新聞"
+     "t": "金宣虎、高允貞爆戀愛ing？ 同款愛心符號露端倪",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5682031",
+     "s": "自由娛樂"
     },
     {
-     "t": "「反 AI 交易」火熱上演 印度股市鹹魚翻生",
-     "u": "https://news.wearn.com/c2173056.html",
-     "s": "聚財網"
+     "t": "金宣虎、高允貞IG貼文疑藏戀愛證據！粉絲嗨翻：坐等元旦情侶 | 日韓 | 娛樂",
+     "u": "https://www.nownews.com/news/6903178",
+     "s": "NOWnews今日新聞"
     }
    ],
    "cat": "",
-   "label": "股市",
-   "q": "股市"
-  },
-  {
-   "kw": "2027",
-   "traffic": "1000+",
-   "start": "2026-12-22T18:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZuk5XIWtx1x8yfr8g3qf7aqqmu1xaIokjJE7oHa6oe5bFoaIGc6n6ARF2Vw4",
-   "news": [
-    {
-     "t": "KOITO to Exhibit at CES 2027",
-     "u": "https://www.taiwannews.com.tw/en/news/6491491",
-     "s": "Taiwan News"
-    },
-    {
-     "t": "KOITO to Exhibit at CES 2027",
-     "u": "https://www.morningstar.com/news/pr-newswire/20261221cn24819/koito-to-exhibit-at-ces-2027",
-     "s": "Morningstar"
-    },
-    {
-     "t": "Sports ministry unveils 2027 weekly exercise rewards program",
-     "u": "https://focustaiwan.tw/sports/202612220009",
-     "s": "Focus Taiwan"
-    }
-   ],
-   "cat": "",
-   "label": "2027",
-   "q": "2027"
+   "label": "金宣虎",
+   "q": "金宣虎"
   },
   {
    "kw": "韓國綜合股價指數",
@@ -450,57 +409,90 @@
    "q": "垃圾"
   },
   {
-   "kw": "etf 不配 息",
-   "traffic": "500+",
-   "start": "2026-12-22T21:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrcIqx6v-yTwfys5k11Z4xIn_sbiNM9gsRlmTXA-KcuUz0xffKhAVd7m9siIc",
-   "news": [
-    {
-     "t": "「買下全台股」ETF要來了！ 最快明年Q1掛牌 專家揭2大隱憂",
-     "u": "https://fnc.ebc.net.tw/fncnews/stock/224866",
-     "s": "東森電視"
-    },
-    {
-     "t": "0050最強對手？台版VTI最快「這時」上市",
-     "u": "https://www.mirrormedia.mg/external/setn_1957197",
-     "s": "鏡週刊Mirror Media"
-    },
-    {
-     "t": "「全台股ETF」明年登場！不配息、台積電占比逾4成 專家點名2類投資人超有感 | 張庭維 | 新聞",
-     "u": "https://www.storm.mg/article/11193469",
-     "s": "風傳媒"
-    }
-   ],
+   "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
+   "traffic": "200+",
+   "start": "2026-12-23T23:30+08:00",
+   "pic": "",
+   "news": [],
    "cat": "",
-   "label": "etf 不配息",
-   "q": "etf 不配息"
+   "ask": 1,
+   "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
+   "q": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
+   "nt": "2026-12-23T23:51+08:00"
   },
   {
-   "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
-   "traffic": "500+",
-   "start": "2026-12-22T17:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlyidmHTF-T6RayVg2YxG-YjqV213qREqP5hqq6yIN4Yq9fZwino7Mr_rbdLU",
+   "kw": "庫藏股",
+   "traffic": "200+",
+   "start": "2026-12-23T22:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQenzQy8Qt81pUXLX_hBkshq_fsgNesdZGpHwf5FwPWEjL2o2OeBYwexdcwZ2M",
    "news": [
     {
-     "t": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
-     "u": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84%E9%98%BF%E8%93%AE3-16%E5%84%84%E5%A8%81%E5%8A%9B%E5%BD%A9%E5%BE%97%E4%B8%BB%E7%8F%BE%E8%BA%AB-%E5%9C%A8%E5%9C%B0%E4%BA%BA%E7%99%BE%E5%85%83%E9%9B%BB%E8%85%A6%E9%81%B8%E8%99%9F%E5%B7%B2%E5%85%8C%E7%8D%8E-034509694.html",
-     "s": "Yahoo新聞"
+     "t": "AI電源大廠光寶科祭庫藏股 148元至255元買回1萬張轉讓員工 | 蕭宥宸 | 新聞",
+     "u": "https://www.storm.mg/article/11193919",
+     "s": "風傳媒"
     },
     {
-     "t": "高雄阿蓮「3.16億威力彩」幸運兒完成兌獎 彩券行曝光身分 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/1Dz8XQ9",
+     "t": "光寶科擬斥最高25.5億元買回1萬張庫藏股轉讓員工| 優分析",
+     "u": "https://today.line.me/tw/v3/article/wJXQLZY",
      "s": "LINE TODAY"
     },
     {
-     "t": "花100中3.16億！高雄威力彩幸運兒身分曝　阿蓮在地人早已領走",
-     "u": "https://www.ettoday.net/news/20261222/3292856.htm",
-     "s": "ETtoday新聞雲"
+     "t": "股價回檔近4成！光寶科宣布「買回1萬張庫藏股」 全數轉讓員工",
+     "u": "https://news.tvbs.com.tw/money/4069623",
+     "s": "TVBS新聞"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
-   "q": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎"
+   "label": "庫藏股",
+   "q": "庫藏股"
+  },
+  {
+   "kw": "ai 動物指令",
+   "traffic": "200+",
+   "start": "2026-12-23T22:50+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "label": "ai 動物指令",
+   "q": "ai 動物指令",
+   "nt": "2026-12-23T23:51+08:00"
+  },
+  {
+   "kw": "杜忻恬",
+   "traffic": "200+",
+   "start": "2026-12-23T22:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMcOAxPuxo0fmWW5L7CfEmq40DXPfDb4EDReapJQ350v_LZrqprUEjrTWhI2k",
+   "news": [
+    {
+     "t": "「森恬CP」明年有好消息？康康爆見過雙方家長 大讚父母開明",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5681670",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "杜忻恬、李子森見雙方父母喜事近了？康康被問紅包金額1句話神回",
+     "u": "https://www.chinatimes.com/realtimenews/20261223003271-260404",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "「森恬CP」杜忻恬不藏了！李子森早已見家長 康康敲碗喝喜酒",
+     "u": "https://news.tvbs.com.tw/entertainment/variety/4069668",
+     "s": "TVBS新聞"
+    }
+   ],
+   "cat": "",
+   "label": "杜忻恬",
+   "q": "杜忻恬"
+  },
+  {
+   "kw": "陳冠宇",
+   "traffic": "200+",
+   "start": "2026-12-23T22:10+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "label": "陳冠宇",
+   "q": "陳冠宇",
+   "nt": "2026-12-23T23:51+08:00"
   },
   {
    "kw": "概念股",
@@ -560,7 +552,7 @@
    "start": "2026-12-23T14:40+08:00",
    "pic": "",
    "news": [],
-   "nt": "2026-12-23T15:07+08:00",
+   "nt": "2026-12-23T23:51+08:00",
    "cat": "stock",
    "label": "聯茂 6213",
    "q": "6213"
@@ -571,7 +563,7 @@
    "start": "2026-12-23T14:30+08:00",
    "pic": "",
    "news": [],
-   "nt": "2026-12-23T15:07+08:00",
+   "nt": "2026-12-23T23:51+08:00",
    "cat": "stock",
    "label": "欣興 3037",
    "q": "3037"
@@ -582,7 +574,7 @@
    "start": "2026-12-23T14:20+08:00",
    "pic": "",
    "news": [],
-   "nt": "2026-12-23T15:07+08:00",
+   "nt": "2026-12-23T23:51+08:00",
    "cat": "stock",
    "label": "禾伸堂 3026",
    "q": "3026"
@@ -681,58 +673,6 @@
    "label": "啟碁",
    "q": "啟碁",
    "nt": "2026-12-23T10:16+08:00"
-  },
-  {
-   "kw": "中國鋼鐵",
-   "traffic": "200+",
-   "start": "2026-12-23T09:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ0d1Fk5mRXcd7y0Xvf78GDHaDTrHnQAPJR4jXRqcuD2tMfIFGN0tGdnjYwjY",
-   "news": [
-    {
-     "t": "中鋼股價跌回24年前！129萬人仍苦撐 散戶最慘狀況曝光",
-     "u": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E9%8B%BC%E8%82%A1%E5%83%B9%E8%B7%8C%E5%9B%9E24%E5%B9%B4%E5%89%8D-129%E8%90%AC%E4%BA%BA%E4%BB%8D%E8%8B%A6%E6%92%90-%E6%95%A3%E6%88%B6%E6%9C%80%E6%85%98%E7%8B%80%E6%B3%81%E6%9B%9D%E5%85%89-220531918.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "128萬股東兩眼一綠！這檔創24年新低 專家：有人停損轉AI慘碰大震盪",
-     "u": "https://inews.setn.com/news/1958777",
-     "s": "三立新聞"
-    },
-    {
-     "t": "128萬股東心碎！「這檔」創24年新低 專家嘆：停損轉追AI又遇大震盪 | 蔣季容 | 新聞",
-     "u": "https://www.storm.mg/article/11192701",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "中國鋼鐵",
-   "q": "中國鋼鐵"
-  },
-  {
-   "kw": "雷霆 對 活塞",
-   "traffic": "200+",
-   "start": "2026-12-23T08:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOUsySFYxurv8r385uPnPhj22oMJCsDZKlh4hXBqO0c6v_kCPLacOXv_ToQck",
-   "news": [
-    {
-     "t": "NBA》活塞射手Joe明首返雷霆主場戰老東家 盼助球隊終止4年多魔咒",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E6%B4%BB%E5%A1%9E%E5%B0%84%E6%89%8Bjoe%E6%98%8E%E9%A6%96%E8%BF%94%E9%9B%B7%E9%9C%86%E4%B8%BB%E5%A0%B4%E6%88%B0%E8%80%81%E6%9D%B1%E5%AE%B6-%E7%9B%BC%E5%8A%A9%E7%90%83%E9%9A%8A%E7%B5%82%E6%AD%A24%E5%B9%B4%E5%A4%9A%E9%AD%94%E5%92%92-082209577.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "NBA運彩分析 》雷霆主場迎戰活塞 雙方主力缺陣考驗板凳深度",
-     "u": "https://tsna.com/article/207386",
-     "s": "TSNA體育新聞團隊"
-    },
-    {
-     "t": "NBA活塞客場挑戰雷霆 射手Isaiah Joe重返舊主盼止敗 | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/DRqyzZg",
-     "s": "LINE TODAY"
-    }
-   ],
-   "cat": "sports",
-   "label": "雷霆 vs 活塞",
-   "q": "雷霆 vs 活塞"
   }
  ],
  "history": {
@@ -773,6 +713,11 @@
     "traffic": "1000+"
    },
    {
+    "kw": "報酬 率",
+    "label": "報酬率",
+    "traffic": "1000+"
+   },
+   {
     "kw": "垃圾",
     "label": "垃圾",
     "traffic": "500+"
@@ -808,6 +753,11 @@
     "traffic": "500+"
    },
    {
+    "kw": "金宣虎",
+    "label": "金宣虎",
+    "traffic": "500+"
+   },
+   {
     "kw": "x",
     "label": "x",
     "traffic": "200+"
@@ -825,16 +775,6 @@
    {
     "kw": "鄭浩均",
     "label": "鄭浩均",
-    "traffic": "200+"
-   },
-   {
-    "kw": "股份",
-    "label": "股份",
-    "traffic": "200+"
-   },
-   {
-    "kw": "泰山火災",
-    "label": "泰山火災",
     "traffic": "200+"
    }
   ],
@@ -1454,33 +1394,33 @@
  "daily": {
   "2026-12-24": [
    [
-    "泰山火災",
+    "鄭浩均",
     "200+",
-    "0056 配息",
+    "報酬率",
     "1000+"
    ],
    [
-    "中華資安",
-    "500+",
     "金融危機",
-    "2000+"
-   ],
-   [
-    "股份",
-    "200+",
-    "韓國綜合股價指數",
+    "2000+",
+    "海峽兩岸關係協會",
     "500+"
    ],
    [
+    "雷霆 vs 活塞",
+    "200+",
     "中國製造",
-    "500+",
-    "章家瑄",
-    "1000+"
+    "500+"
    ],
    [
     "南電",
     "1000+",
-    "垃圾",
+    "普發一萬",
+    "500+"
+   ],
+   [
+    "章家瑄",
+    "1000+",
+    "韓國綜合股價指數",
     "500+"
    ]
   ],
@@ -1518,6 +1458,7 @@
   ]
  },
  "cards": [
+  "2026-12-24",
   "2026-12-23"
  ]
 }
