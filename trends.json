@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-23 23:51",
- "updated_iso": "2026-12-23T23:51+08:00",
+ "updated": "2026-12-24 05:22",
+ "updated_iso": "2026-12-24T05:22+08:00",
  "items": [
+  {
+   "kw": "川普",
+   "traffic": "2000+",
+   "start": "2026-12-24T05:10+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "川普再說重話！限制晶片出口「恐引發大規模貿易戰」只保留Blackwell 其他都可賣給中國",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVnF0T3dyRkd4U095Xzd1MHhnNWtEem1jcTRnbnF4NGJvSlM1U0Y1cThyYmtVaWt1QUJlR1pKSG1WT1E0RXFXS3RocnhTdnN6VFlVWEw1TkNxUmxEUFBJ0gFkQVVfeXFMT0dmMDFMTWJkZkFBMy12UmZnaVlRNE1SZFV4NlFzQ19IN2VkbjlzejE1VkE0MjhEVzB4VnB1SXdzaHV0VUVMay1RemVEVHJ2OHI5XzZVVUVzN1FTS3YzYlZpa3RQUQ?oc=5",
+     "s": "自由財經"
+    },
+    {
+     "t": "川普：晶片管制法案將引發大規模貿易戰",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5raUxuWEJWbUFmUjBpa1R1U2tIbEpLcjc3dmVHUGY1NFpEN3FmbC1sOXVLeHhYclhXRXdaSEtBSXZXQ0FfUVpYc0kzRTY1NGdvZF9jYUE2S2Uwd9IBX0FVX3lxTE1aTHJxWk1mbW8ycjFKSk1MeHlodEs0UlRBcFI4cWRLaTRUaER1YUo4TkNrRjROemliM3pvaDZmVjBqYlVfMGJ2MjQ0cjVVSlRjLWl6eEdMald3ZmtyTzV3?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "川普凌晨兩點狂傳簡訊：晶片市場正在崩跌",
+     "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZ2VoeWNxRXcxSW5uUGlKcGRiUWJmOTI4eU9XM0twTElSX3BMMGh4dWxtYUkwajJpV053QURnZFgwYVpJQ2RPbXdKLUtlR2dpRnB3SnBaYXBRdG5yS214cVJZelZjUGVWaWZOS3ZrcktISkMwT1JuSW1EU3kzVTBRZ0Y2dWFFX09veEIxTkxnS1pzcEZGMEpqMGFadldmazhiYWZLb05VYkF3TTNrclFnTUtMUmpNMHBod1l6OVlrWWZjZHB5R3labGhGY2QtMjZiMXdOeEFNVmNmcDZIYkxZaVpSU05IVE1LR3JfY1FCSFNoa05OcGpsZ1VwTDh2eEs1MEZmOV9Hb0xtZ1NsU0FJcFNhYzJLbE5XaVg3Zk1ocTFmNG12R3lrLTVSOEE?oc=5",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "cat": "",
+   "label": "川普",
+   "q": "川普",
+   "nt": "2026-12-24T05:22+08:00"
+  },
   {
    "kw": "金融危機",
    "traffic": "2000+",
@@ -92,6 +119,33 @@
    "label": "報酬率",
    "q": "報酬率",
    "nt": "2026-12-23T23:51+08:00"
+  },
+  {
+   "kw": "klasemen persib bandung vs bhayangkara fc",
+   "traffic": "1000+",
+   "start": "2026-12-23T22:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSgug6nk9X2Rs55zbvVjwlywQFW6UrrdrQ0k1cUj_cQrPNnU8Gk44QvQZfdEM",
+   "news": [
+    {
+     "t": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
+     "u": "https://news.republika.co.id/berita/tqik7f5030000/adam-alis-tetap-optimistis-persib-bandung-pertahankan-gelar-juara-liga-1",
+     "s": "republika.co.id"
+    },
+    {
+     "t": "Biarkan Paruh Musim Dikuasai Mereka Dulu, Mari Bung Rebut Kembali di Akhir Musim!",
+     "u": "https://jabar.tribunnews.com/superball/1193453/biarkan-paruh-musim-dikuasai-mereka-dulu-mari-bung-rebut-kembali-di-akhir-musim",
+     "s": "Tribunjabar.id"
+    },
+    {
+     "t": "Persib Vs Bhayangkara FC Nihil Gol di Babak Pertama",
+     "u": "https://www.detik.com/jabar/sepakbola/d-8811411/persib-vs-bhayangkara-fc-nihil-gol-di-babak-pertama",
+     "s": "detikcom"
+    }
+   ],
+   "cat": "sports",
+   "ask": 1,
+   "label": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
+   "q": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1"
   },
   {
    "kw": "請告訴我朱海君在nono入獄後首度露面出席除夕特別節目記者會的最新消息與現場狀況。",
@@ -198,6 +252,94 @@
    "cat": "",
    "label": "0056 配息",
    "q": "0056 配息"
+  },
+  {
+   "kw": "韓國",
+   "traffic": "500+",
+   "start": "2026-12-24T02:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "韓國大學生為何串連示威？抗議大法院長彈劾案、憂國會濫用權力| 國際",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBocjUzZU9GOUZJMFUxb3dDblVMTnNxR2lERWhJOFMxbS11N3BSanVnaUhYbEZqNXFZa2lRbzBGRnpsTnVVMTdvN01Sa1NwU25JZlEwTE9idzNMWm80VmY4?oc=5",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "韓國大法院長遭彈劾惹公憤 32校大學生5000人夜襲國會抗議",
+     "u": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPVWpyU1lnQ2Nnc1ozX2RuakRjQXVRNS13cHM3OHJzUTByTkJfRlQ1WHExMWdSVTdVdUlSZkNqeDIwa0pLTTlWaEQzTWQ2ZmN4WVpBMkpZem1ZY1djOFV6TXRjWHdiYnE4ZGRyRzVIUHJONUhBNkFqYlNfNjAtb01BVEZjNG1jR2xlTXNUQUIzUmpsbW1XNU5IOXdrNTdFeF80RHZoTlNpS2U1M2hkVE5lRm50b2xKb3ZnMmQxSFVheVNEZnJXOU1ObUVhZ0JRWktTa0Zkc3lSNW85Y2NjQlEwb1AtMlJCc3F5aC16dGVYb2NFUk1VNnI1X21fZTg4bHRkY2VPbzhJRTBYRllFRTlINmxFa25SaXZoUTJlY2xXdHhnRVlWZWpTVUFqVzBmMEhuamJVODB5eVd3WXZ4US0tcHNNVnJ5ZjQtUTR4N0VJMW1BT3VpZGdGdUYtRGJCSXYyRDNuR3dQNkRHVG83MTlzNlZyYnJtRF9HQjVSMzh4b1VVMDNwb0hsaGVvQkpnZHh2Unlr?oc=5",
+     "s": "香港01"
+    },
+    {
+     "t": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wRk5waVpmb0hSUFQ5bmRRNVNBTnU1N01fVTVtb2hyNXFNakpCY2JqNDBTM3ctd1daSFJSZzdZaWNhNGg2Y2ZxdUpzcGx2Zw?oc=5",
+     "s": "iThome"
+    }
+   ],
+   "cat": "",
+   "label": "韓國",
+   "q": "韓國",
+   "nt": "2026-12-24T05:22+08:00"
+  },
+  {
+   "kw": "al nassr",
+   "traffic": "500+",
+   "start": "2026-12-24T00:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jh9_zmhJfDJk4U-_0867DmovcZaAQYjWMat4cdE9YEeJKRvkR3jOFWznCZo",
+   "news": [
+    {
+     "t": "Licensable picture: Logo of fashion house Dior in Paris",
+     "u": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUWTk0Tg",
+     "s": "Reuters Connect"
+    },
+    {
+     "t": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
+     "u": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xRzE2NUk",
+     "s": "Reuters Connect"
+    },
+    {
+     "t": "Licensable picture: The Cold Moon, which is December's full moon and this year's closest supermoon, rises near the Makkah Royal Clock Tower in the holy city of Mecca",
+     "u": "https://www.reutersconnect.com/item/the-cold-moon-which-is-decembers-full-moon-and-this-years-closest-supermoon-rises-near-the-makkah-royal-clock-tower-in-the-holy-city-of-mecca/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlVEUEE1WVdDVg",
+     "s": "Reuters Connect"
+    }
+   ],
+   "cat": "",
+   "label": "al nassr",
+   "q": "al nassr"
+  },
+  {
+   "kw": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
+   "traffic": "500+",
+   "start": "2026-12-24T00:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
+     "u": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOTzh1ck15MXNjRm1GU2UxbmZ4eW9kR2ZaeWkwdWxKejRoMlB4NnZMbF8zYW9LcWhQQnQwQWdONWsySUZKdUh6Q200LU80SHl0bTFkcmdyVTBQX0NVcEZZd2lJSG8wakxPV0dERGNyd2dvOWFxTEdSam5JU1lxZm5mRTJSX1ZRSHMtYzBuYnVqSllBN3lfRVJtNnQ3Vmw1T0J3UFJ3bV91VS1jcGNKNzV2ZDVfbWZlMXBwMU1IQzhrRGtpeU43Y2RTcV93aW5YWF9uOHl0cXBRdUdzNmxpRUd5dkFDMTNDdXF4V3VNcjE2OWxlcjRQLXg3dmpZb0hROWw1OWVobzQyM3hCSWVObEtlUl9xdENQRTZZaWJLY0R2NVRWWWNWNF9EbWhEN3UteHZjREhPMU52Y0c2NkQyX055bkhLRHBRcFJFQjBJd0o1YzFBanlxUlQycy0xRGx5RFZPTjRmWWlCUkFVMm9XRXc0eTI2TWhnR1gtWUU3QksxNUdjMlV2MlNfTU5iSnJsWC1zWlg2UEhZdXc3Zw?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "本土男星爆「積蓄全賠光」！改當「餐廳洗碗工」　求生近況曝光",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpSlY3YmM4WHNLeE15NEJ3MmtmdTFqNGxRTXZvaU1ZeUtlSFBnY1JKSHV6d2I2WkZwMmZBSVBxV0JQcmd6ZXJ1T9IBTEFVX3lxTE54X0FGU2pZQm1WZ0JNZ09ZQ0xocHkydzk4c21qcm9vaFVtaVRkS3ZDRl9BWEUwbE94aGE4TDltR0lYa1gtelYzVFp3RzM?oc=5",
+     "s": "三立新聞"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
+   "q": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
+   "nt": "2026-12-24T05:22+08:00"
+  },
+  {
+   "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
+   "traffic": "500+",
+   "start": "2026-12-23T23:30+08:00",
+   "pic": "",
+   "news": [],
+   "nt": "2026-12-23T23:51+08:00",
+   "cat": "",
+   "ask": 1,
+   "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
+   "q": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節"
   },
   {
    "kw": "金宣虎",
@@ -409,16 +551,57 @@
    "q": "垃圾"
   },
   {
-   "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
+   "kw": "退休",
    "traffic": "200+",
-   "start": "2026-12-23T23:30+08:00",
-   "pic": "",
-   "news": [],
+   "start": "2026-12-24T04:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaUK55RL0w5fD_AGQpjNCLxf6Z7agNuV0gk13dL_lJgeshk07vnR-0LbevAnE",
+   "news": [
+    {
+     "t": "麥肯錫：臺灣退休族該準備的是「現金流量表」",
+     "u": "https://www.ctee.com.tw/news/20261222701283-430102",
+     "s": "工商時報"
+    },
+    {
+     "t": "中國信託銀行洞察高齡需求 以創新服務守護跨世代家庭",
+     "u": "https://market.ltn.com.tw/article/19163",
+     "s": "自由時報"
+    },
+    {
+     "t": "84歲妹照顧91歲失能姊，有房產為何仍陷長照困境？吳挺絹律師：趁還能做決定，先做好5項長照規劃",
+     "u": "https://www.fiftyplus.com.tw/articles/37592",
+     "s": "50+全國最大熟齡媒體"
+    }
+   ],
    "cat": "",
-   "ask": 1,
-   "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
-   "q": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
-   "nt": "2026-12-23T23:51+08:00"
+   "label": "退休",
+   "q": "退休"
+  },
+  {
+   "kw": "個人資訊",
+   "traffic": "200+",
+   "start": "2026-12-23T23:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mRlBHSDR5WnRib2pHOGRIWkc0UllzRXF5c280Z0g3N29HTFlWSG82Qm9MU0Q3V0dReUdlQnczRVk4T0RPUHRSSTkxVDJiZw?oc=5",
+     "s": "iThome"
+    },
+    {
+     "t": "COVER使用的Notion AI外包商遭駭 784筆個資外洩波及交易對象與客戶",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkpqXzRHNml1N3BrZk5nWXNSc21saXVKOXlOT0FTakUxNURrT3BqTTBmSDhnUkFtYUd0M2kwYkVScXppVlp1NWIwVUVZeTVDbGw1Sk9QYWo4elNfV183WW5YQkVfTEJlYTN1LWtpbkxaeVRPQXlsZXFPZDBMdFYydUwyMUpfRUJ2dzVoSXhrRklXalc3SzlscEllbw?oc=5",
+     "s": "4Gamers"
+    },
+    {
+     "t": "じゃんぱら經委託業者遭非法存取，78萬筆個資外洩 含銀行帳戶資訊與身分證件號碼",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XVnhyNF9lTHRfVnVWSHc1b1p5emd5aUMtd2Nxam1ZUUZ3cE9XcDRRTTI1ek5LemdVTnFQRl9sMUl2aXZ3aEc1N0VkNERDWHZha0M5U2JfdGVTS2c5ZzZqSENad1Jmc05Lazg2TEJhUGE0akNFUUs1Ny1n?oc=5",
+     "s": "BigGo 財經"
+    }
+   ],
+   "cat": "",
+   "label": "個人資訊",
+   "q": "個人資訊",
+   "nt": "2026-12-24T05:22+08:00"
   },
   {
    "kw": "庫藏股",
@@ -456,6 +639,32 @@
    "label": "ai 動物指令",
    "q": "ai 動物指令",
    "nt": "2026-12-23T23:51+08:00"
+  },
+  {
+   "kw": "研華股份有限公司",
+   "traffic": "200+",
+   "start": "2026-12-23T22:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQks1_2Ie_fkMlBwiaw0QNkd5D_Punjb58by9w_ZQZwzgzVMzLUAthgKARQ5Fw",
+   "news": [
+    {
+     "t": "上周狂飆近2成還沒完？「工業電腦大廠」今攻853元漲停 明年營收有望高雙位數成長",
+     "u": "https://tw.stock.yahoo.com/news/%E4%B8%8A%E5%91%A8%E7%8B%82%E9%A3%86%E8%BF%912%E6%88%90%E9%82%84%E6%B2%92%E5%AE%8C-%E5%B7%A5%E6%A5%AD%E9%9B%BB%E8%85%A6%E5%A4%A7%E5%BB%A0-%E4%BB%8A%E6%94%BB853%E5%85%83%E6%BC%B2%E5%81%9C-%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E6%9C%89%E6%9C%9B%E9%AB%98%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-091600292.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "研華營收近翻倍！工業電腦為何成AI新焦點？16檔工業電腦概念股一表看",
+     "u": "https://www.bnext.com.tw/article/93587/industrial-pc-concept-stocks-taiwan-2026",
+     "s": "數位時代"
+    },
+    {
+     "t": "專案逐步進入量產交付 營運迎結構性獲利成長",
+     "u": "https://www.taiwanhot.net/news/1157958/%E5%B0%88%E6%A1%88%E9%80%90%E6%AD%A5%E9%80%B2%E5%85%A5%E9%87%8F%E7%94%A2%E4%BA%A4%E4%BB%98+%E7%87%9F%E9%81%8B%E8%BF%8E%E7%B5%90%E6%A7%8B%E6%80%A7%E7%8D%B2%E5%88%A9%E6%88%90%E9%95%B7",
+     "s": "台灣好新聞"
+    }
+   ],
+   "cat": "",
+   "label": "研華股份有限公司",
+   "q": "研華股份有限公司"
   },
   {
    "kw": "杜忻恬",
@@ -519,163 +728,36 @@
    "cat": "",
    "label": "概念股",
    "q": "概念股"
-  },
-  {
-   "kw": "北科附工",
-   "traffic": "200+",
-   "start": "2026-12-23T15:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTNq3-m2qLNjrs4eAbmBjF8LOGBn6Hm8gJ8YOF5-UI-z63oGdmHDIgfSD06rA",
-   "news": [
-    {
-     "t": "桃園某高中職驚傳濺血！學生遭剪刀刺傷釀氣胸 校方啟動輔導",
-     "u": "https://udn.com/news/story/7315/9958035",
-     "s": "UDN"
-    },
-    {
-     "t": "北科附工驚爆血濺校園！學生後頸遭剪刀狂刺3至5刀 學生控「校方想壓消息」",
-     "u": "https://tw.news.yahoo.com/%E5%8C%97%E7%A7%91%E9%99%84%E5%B7%A5%E9%A9%9A%E7%88%86%E8%A1%80%E6%BF%BA%E6%A0%A1%E5%9C%92-%E5%AD%B8%E7%94%9F%E5%BE%8C%E9%A0%B8%E9%81%AD%E5%89%AA%E5%88%80%E7%8B%82%E5%88%BA3%E8%87%B35%E5%88%80-%E5%AD%B8%E7%94%9F%E6%8E%A7-%E6%A0%A1%E6%96%B9%E6%83%B3%E5%A3%93%E6%B6%88%E6%81%AF-053200024.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "桃園高中職驚傳校園暴力！ 高一生遭同學持剪刀刺頸返家隔天氣胸急插管",
-     "u": "https://www.storm.mg/lifestyle/11193828",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "北科附工",
-   "q": "北科附工"
-  },
-  {
-   "kw": "6213",
-   "traffic": "200+",
-   "start": "2026-12-23T14:40+08:00",
-   "pic": "",
-   "news": [],
-   "nt": "2026-12-23T23:51+08:00",
-   "cat": "stock",
-   "label": "聯茂 6213",
-   "q": "6213"
-  },
-  {
-   "kw": "3037",
-   "traffic": "200+",
-   "start": "2026-12-23T14:30+08:00",
-   "pic": "",
-   "news": [],
-   "nt": "2026-12-23T23:51+08:00",
-   "cat": "stock",
-   "label": "欣興 3037",
-   "q": "3037"
-  },
-  {
-   "kw": "3026",
-   "traffic": "200+",
-   "start": "2026-12-23T14:20+08:00",
-   "pic": "",
-   "news": [],
-   "nt": "2026-12-23T23:51+08:00",
-   "cat": "stock",
-   "label": "禾伸堂 3026",
-   "q": "3026"
-  },
-  {
-   "kw": "3443",
-   "traffic": "200+",
-   "start": "2026-12-23T14:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtlEMZm80xaejCGLFmGlMYrbnGPwecDBmp_BB4rorxropqDwri8avfWgoTb58",
-   "news": [
-    {
-     "t": "3443 創意 - 依然判斷創意超跌- 股市爆料同學會",
-     "u": "https://www.cmoney.tw/forum/article/191574655",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "stock",
-   "label": "創意 3443",
-   "q": "3443"
-  },
-  {
-   "kw": "碰撞",
-   "traffic": "200+",
-   "start": "2026-12-23T14:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKMO2Pdqgj6lf2-4I0Wk9k6bQQOM462yvI__P-_3tq04U4NlMlnsoJmXN44Ys",
-   "news": [
-    {
-     "t": "男大生慘死！家屬淚吼現場員警「叫肇事者出來」：是他該下地獄",
-     "u": "https://www.ettoday.net/news/20261223/3293580.htm",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "三重警高速撞死21歲男大生！路口未減速確認狀況、恐吞「肇責與國賠」",
-     "u": "https://www.setn.com/news/1960222",
-     "s": "三立新聞"
-    },
-    {
-     "t": "警支援打架糾紛！鳴笛闖紅燈仍釀禍 21歲男大生打工後返家慘死路口",
-     "u": "https://news.tvbs.com.tw/local/4069365",
-     "s": "TVBS新聞"
-    }
-   ],
-   "cat": "",
-   "label": "碰撞",
-   "q": "碰撞"
-  },
-  {
-   "kw": "clint eastwood",
-   "traffic": "200+",
-   "start": "2026-12-23T10:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_yo6pIKHb06rR8wKWt17g0sR2sQWF1w3dI57fgOrVsGKAH7OwPJmkXRAFC80",
-   "news": [
-    {
-     "t": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
-     "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-     "s": "The New York Times"
-    },
-    {
-     "t": "Actor and director Clint Eastwood has died",
-     "u": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-news/actor-and-director-clint-eastwood-has-died/",
-     "s": "Mansfield Radio"
-    },
-    {
-     "t": "Clint Eastwood's Lifelong Love Affair With Music, From 'Cowboy Favorites' to \"Misty\" and 'Eastwood After Hours'",
-     "u": "https://www.thatericalper.com/2026/12/22/clint-eastwoods-lifelong-love-affair-with-music-from-cowboy-favorites-to-misty-and-eastwood-after-hours/",
-     "s": "That Eric Alper"
-    }
-   ],
-   "cat": "",
-   "label": "clint eastwood",
-   "q": "clint eastwood"
-  },
-  {
-   "kw": "啟碁",
-   "traffic": "200+",
-   "start": "2026-12-23T09:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "今日漲停股｜網通資安、工業電腦與機器人齊攻，啟碁、研華、中磊領軍亮燈1221｜豐雲學堂2026 年 12 月",
-     "u": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQampQRlBFQkJnS1dZNlhlendRV21pX0ZsSzl2dlNOUVdCQmlDRzhXU0NiZ3N0XzVTaEJYS1lQQ1NsYnJub3g3N1RVWDZudUhvWTlOYXlyY3VlaVl6d2duSWV5N0tESUUzZzVWN0RaUzNDdzRXdXRwYWdMd2MteGl1VVp6UlY5NUdodFYyS3dnS1RHZ2ZhUVFRS0J3bUZ3aVZtR1pSWmllMmFxS1JsRURMc1pjTHhkOGE1QmhPTHBDU3ljcmFjZnJXaXZha0lPLXVPaDhqT1ZrMk1zaWNVNjBmbUpLR1Q0TFpKRDR1TzFtYWdjSkpuTkktYWNhTEpuLU9FZEdXaThZWElCM21fUEVhelpMa2YySEhNU2J2UldIYTRDbUUtaDlHbi1FSDV1VGRMNUdrN0JkdkhZeXhWQ3hWTmlkUW1wMk52NVFWekF1dEMxa09mOXFSR1lIdWl5ZjBxNHJqcV82RU5taVgxZWw2ME53N0hJN1c1Y09hTi1rR21VaGlaUFV4ZWdhdUZXaG5XSWFLSkxHMUc1cmhEODQtdTJlcVBwelpJOEFYbF9fU2VfWXFsUlVqSEhTeG1NN0cwczVyNWU5Z3hZbjRWb2tWR3pPNFEyRGJleFRmTTZQR1hRamZCZ1o0enhIOA?oc=5",
-     "s": "永豐金證券"
-    },
-    {
-     "t": "《通網股》注意股：啟碁 近5日漲32.15%",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU09ONW54N0J5cjEtT2xETHhLVHRCeHN1RmtPZS11cGI4OTEzVHhsLWpXQ0NNNEotYzR6enRlYXdoVWlPMFZMSUhyRTBMOEk2VEN6NER6ZFdDaUNpTWlKVzNxU214TXFyRkJ6X3FhQnlxdjVlQ0EzS1hDLUJpNWtNVC05dE1iUlp4?oc=5",
-     "s": "富聯網"
-    },
-    {
-     "t": "【即時新聞】啟碁(6285)近日飆逾35%列注意股，法人狂買萬張還能追？",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclViMXB6T0NtbnZfd3JETTljZnhtUnBEVi1RaEtjdlgtS0w1WWg5UDdrSUhIR2U3a1I4WHVEa3NKTy1LeUlVS3R4OGs5VVBqM0xiaENWbVU3dW9VYlR2cmtNRjdXc1E0dWx3eHBWUWdySm56dVRxcV84d2FKaW5XYkV3djJhMGdMcHhPYlp5YTk?oc=5",
-     "s": "CMoney投資網誌"
-    }
-   ],
-   "cat": "stock",
-   "label": "啟碁",
-   "q": "啟碁",
-   "nt": "2026-12-23T10:16+08:00"
   }
  ],
  "history": {
+  "2026-12-24": [
+   {
+    "kw": "川普",
+    "label": "川普",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "韓國",
+    "label": "韓國",
+    "traffic": "500+"
+   },
+   {
+    "kw": "al nassr",
+    "label": "al nassr",
+    "traffic": "500+"
+   },
+   {
+    "kw": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
+    "label": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
+    "traffic": "500+"
+   },
+   {
+    "kw": "退休",
+    "label": "退休",
+    "traffic": "200+"
+   }
+  ],
   "2026-12-23": [
    {
     "kw": "丹佛金塊",
@@ -715,6 +797,11 @@
    {
     "kw": "報酬 率",
     "label": "報酬率",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "klasemen persib bandung vs bhayangkara fc",
+    "label": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
     "traffic": "1000+"
    },
    {
@@ -758,6 +845,11 @@
     "traffic": "500+"
    },
    {
+    "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
+    "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
+    "traffic": "500+"
+   },
+   {
     "kw": "x",
     "label": "x",
     "traffic": "200+"
@@ -765,16 +857,6 @@
    {
     "kw": "coach",
     "label": "coach",
-    "traffic": "200+"
-   },
-   {
-    "kw": "雷霆 對 活塞",
-    "label": "雷霆 vs 活塞",
-    "traffic": "200+"
-   },
-   {
-    "kw": "鄭浩均",
-    "label": "鄭浩均",
     "traffic": "200+"
    }
   ],
@@ -1287,111 +1369,41 @@
     "label": "曾盈富",
     "traffic": "500+"
    }
-  ],
-  "2026-12-17": [
-   {
-    "kw": "請告訴我賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰的最新消息。",
-    "traffic": "5000+",
-    "label": "賴清德在國防大學演說時遭學員笑聲打斷,以及他點名校長唐華重視軍紀但要求不處罰"
-   },
-   {
-    "kw": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
-    "traffic": "2000+",
-    "label": "這週末入冬首波冷氣團的最新天氣預報與各地低溫"
-   },
-   {
-    "kw": "茲卡病毒",
-    "traffic": "2000+",
-    "label": "茲卡病毒"
-   },
-   {
-    "kw": "盧特尼克",
-    "traffic": "2000+",
-    "label": "盧特尼克"
-   },
-   {
-    "kw": "美光科技",
-    "traffic": "1000+",
-    "label": "美光科技"
-   },
-   {
-    "kw": "河合郁人",
-    "traffic": "500+",
-    "label": "河合郁人"
-   },
-   {
-    "kw": "肯德基 紙 包 雞 買 一 送 一",
-    "traffic": "500+",
-    "label": "肯德基紙包雞買一送一"
-   },
-   {
-    "kw": "蔡依林 演唱 會",
-    "traffic": "500+",
-    "label": "蔡依林演唱會"
-   },
-   {
-    "kw": "趙建銘",
-    "traffic": "500+",
-    "label": "趙建銘"
-   },
-   {
-    "kw": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因",
-    "traffic": "500+",
-    "label": "外媒分析台積電2029年股價上看450美元但恐跌至300美元的原因"
-   },
-   {
-    "kw": "土地銀行紓困貸款",
-    "label": "土地銀行紓困貸款",
-    "traffic": "500+"
-   },
-   {
-    "kw": "x戰警",
-    "traffic": "200+",
-    "label": "x戰警"
-   },
-   {
-    "kw": "6285",
-    "traffic": "200+",
-    "label": "啟碁 6285"
-   },
-   {
-    "kw": "火箭 對 公鹿",
-    "traffic": "200+",
-    "label": "火箭 vs 公鹿"
-   },
-   {
-    "kw": "pacers vs warriors",
-    "traffic": "200+",
-    "label": "pacers vs warriors"
-   },
-   {
-    "kw": "籃網 對 獨行俠",
-    "traffic": "200+",
-    "label": "籃網 vs 獨行俠"
-   },
-   {
-    "kw": "日經平均指數",
-    "traffic": "200+",
-    "label": "日經平均指數"
-   },
-   {
-    "kw": "1519",
-    "traffic": "200+",
-    "label": "華城 1519"
-   },
-   {
-    "kw": "3653",
-    "traffic": "200+",
-    "label": "健策 3653"
-   },
-   {
-    "kw": "新光人壽",
-    "traffic": "200+",
-    "label": "新光人壽"
-   }
   ]
  },
  "daily": {
+  "2026-12-25": [
+   [
+    "金融危機",
+    "2000+",
+    "退休",
+    "200+"
+   ],
+   [
+    "中華資安",
+    "500+",
+    "丹佛金塊",
+    "2000+"
+   ],
+   [
+    "韓國",
+    "500+",
+    "南電",
+    "1000+"
+   ],
+   [
+    "章家瑄",
+    "1000+",
+    "基金",
+    "500+"
+   ],
+   [
+    "0056 配息",
+    "1000+",
+    "中國製造",
+    "500+"
+   ]
+  ],
   "2026-12-24": [
    [
     "鄭浩均",

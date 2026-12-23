@@ -171,6 +171,31 @@
    "ask": 1
   },
   {
+   "kw": "klasemen persib bandung vs bhayangkara fc",
+   "label": "klasemen persib bandung vs bhayangkara fc",
+   "traffic": "1000+",
+   "start": "2026-12-23T22:50+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
+     "u": "https://news.republika.co.id/berita/tqik7f5030000/adam-alis-tetap-optimistis-persib-bandung-pertahankan-gelar-juara-liga-1",
+     "s": "republika.co.id"
+    },
+    {
+     "t": "Biarkan Paruh Musim Dikuasai Mereka Dulu, Mari Bung Rebut Kembali di Akhir Musim!",
+     "u": "https://jabar.tribunnews.com/superball/1193453/biarkan-paruh-musim-dikuasai-mereka-dulu-mari-bung-rebut-kembali-di-akhir-musim",
+     "s": "Tribunjabar.id"
+    },
+    {
+     "t": "Persib Vs Bhayangkara FC Nihil Gol di Babak Pertama",
+     "u": "https://www.detik.com/jabar/sepakbola/d-8811411/persib-vs-bhayangkara-fc-nihil-gol-di-babak-pertama",
+     "s": "detikcom"
+    }
+   ],
+   "ask": 1
+  },
+  {
    "kw": "報酬 率",
    "label": "報酬率",
    "traffic": "1000+",
@@ -369,6 +394,15 @@
      "s": "NOWnews今日新聞"
     }
    ]
+  },
+  {
+   "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
+   "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
+   "traffic": "500+",
+   "start": "2026-12-23T23:30+08:00",
+   "cat": "",
+   "news": [],
+   "ask": 1
   },
   {
    "kw": "coach",
@@ -761,13 +795,52 @@
    ]
   },
   {
-   "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
-   "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
+   "kw": "研華股份有限公司",
+   "label": "研華股份有限公司",
    "traffic": "200+",
-   "start": "2026-12-23T23:30+08:00",
+   "start": "2026-12-23T22:50+08:00",
    "cat": "",
-   "news": [],
-   "ask": 1
+   "news": [
+    {
+     "t": "上周狂飆近2成還沒完？「工業電腦大廠」今攻853元漲停 明年營收有望高雙位數成長",
+     "u": "https://tw.stock.yahoo.com/news/%E4%B8%8A%E5%91%A8%E7%8B%82%E9%A3%86%E8%BF%912%E6%88%90%E9%82%84%E6%B2%92%E5%AE%8C-%E5%B7%A5%E6%A5%AD%E9%9B%BB%E8%85%A6%E5%A4%A7%E5%BB%A0-%E4%BB%8A%E6%94%BB853%E5%85%83%E6%BC%B2%E5%81%9C-%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E6%9C%89%E6%9C%9B%E9%AB%98%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-091600292.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "研華營收近翻倍！工業電腦為何成AI新焦點？16檔工業電腦概念股一表看",
+     "u": "https://www.bnext.com.tw/article/93587/industrial-pc-concept-stocks-taiwan-2026",
+     "s": "數位時代"
+    },
+    {
+     "t": "專案逐步進入量產交付 營運迎結構性獲利成長",
+     "u": "https://www.taiwanhot.net/news/1157958/%E5%B0%88%E6%A1%88%E9%80%90%E6%AD%A5%E9%80%B2%E5%85%A5%E9%87%8F%E7%94%A2%E4%BA%A4%E4%BB%98+%E7%87%9F%E9%81%8B%E8%BF%8E%E7%B5%90%E6%A7%8B%E6%80%A7%E7%8D%B2%E5%88%A9%E6%88%90%E9%95%B7",
+     "s": "台灣好新聞"
+    }
+   ]
+  },
+  {
+   "kw": "個人資訊",
+   "label": "個人資訊",
+   "traffic": "200+",
+   "start": "2026-12-23T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mRlBHSDR5WnRib2pHOGRIWkc0UllzRXF5c280Z0g3N29HTFlWSG82Qm9MU0Q3V0dReUdlQnczRVk4T0RPUHRSSTkxVDJiZw?oc=5",
+     "s": "iThome"
+    },
+    {
+     "t": "COVER使用的Notion AI外包商遭駭 784筆個資外洩波及交易對象與客戶",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkpqXzRHNml1N3BrZk5nWXNSc21saXVKOXlOT0FTakUxNURrT3BqTTBmSDhnUkFtYUd0M2kwYkVScXppVlp1NWIwVUVZeTVDbGw1Sk9QYWo4elNfV183WW5YQkVfTEJlYTN1LWtpbkxaeVRPQXlsZXFPZDBMdFYydUwyMUpfRUJ2dzVoSXhrRklXalc3SzlscEllbw?oc=5",
+     "s": "4Gamers"
+    },
+    {
+     "t": "じゃんぱら經委託業者遭非法存取，78萬筆個資外洩 含銀行帳戶資訊與身分證件號碼",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XVnhyNF9lTHRfVnVWSHc1b1p5emd5aUMtd2Nxam1ZUUZ3cE9XcDRRTTI1ek5LemdVTnFQRl9sMUl2aXZ3aEc1N0VkNERDWHZha0M5U2JfdGVTS2c5ZzZqSENad1Jmc05Lazg2TEJhUGE0akNFUUs1Ny1n?oc=5",
+     "s": "BigGo 財經"
+    }
+   ]
   },
   {
    "kw": "配音遊戲",
@@ -842,5 +915,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T23:51+08:00"
+ "updated": "2026-12-24T05:22+08:00"
 }
