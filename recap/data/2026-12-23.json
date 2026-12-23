@@ -50,6 +50,30 @@
    ]
   },
   {
+   "kw": "金融危機",
+   "label": "金融危機",
+   "traffic": "2000+",
+   "start": "2026-12-23T16:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "金融海嘯恐再現？台股走勢「神似2008年」 專家曝真正危機：想都不敢想",
+     "u": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQMG1EVnNjZFpxQmRtM3pIY0xSTlFEeURyTnYwYkpLZHZ3ekVlOTRsVGItalQzMzVadEsxMFVIUUk4RVFLWDJWZVZkRDNkdzJtRGJrcHYxS0VrX0hwR2x1LVBvYTE4enFvMENJTTAyWk1NNUxCRnowSm51Q1dwQTJFbllUbEliTkFmMktReUxwMmpSd0ZGekJDZXdSSjlVRGNEMF9TNTRSS2FYV3FrQ3VUemhXbGFicHpWQ1N0VjdjWkFuZFFueHRGMVEzNjVvb3BFNDA1M1NwNFhuZjQ1Rl90US1ZUjQ5RzZFMVJBR2JkbFhZWWNSZ0VyRFBhQ2R6NDJ4enRZbm9CX21KYjJCWE9zaFFscEhsQ1ZSWGhwQ2o1MklWc2xybXBNTkx2bU9kVkp1V0YySTEzcHZVTV9RVGFTcFRvc0FQY2tJZHlsdmlkay1oX1BSOEZQQWczVklMcXJBZVBPbUpWRkZmai1XSk1mT29zTGN3VExMN2pWWHk4Q1U3dE5zaGNGd09kN0RKbWhfQVRROWhn?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台股走勢「神似2008年金融海嘯」 專家憂真正危機：似乎不遠了- 生活",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WWVFHOG5JR3dzYnd0Nm4wcnc1WFE1czBOekpaV1hxQVNKVldveG1CbzYzenRvRHVER0NnXy16WnRRV2dNMUZ6VkU0czRLZFZVS1JpRTdLUW1TX0tRYXpTSnRxZ3VzV0lDX0ZteUF3?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "台股恐重演2008年金融海嘯？他比對K線揭3大相似處喊明年首季還有逃命波| 股市要聞| 股市",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTUlJIUGVxZThCN0U2Rm1ySl9VZ3E3Y0RIT0xqLXRQeVB1RlFBaDlyRHE1cVVTUVpmZ1pxU2U4bzNfc2I0Ukw0c05zLVI3ZEl2?oc=5",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
    "kw": "0056 配 息",
    "label": "0056 配息",
    "traffic": "1000+",
@@ -72,6 +96,79 @@
      "s": "數位時代"
     }
    ]
+  },
+  {
+   "kw": "南 電",
+   "label": "南電",
+   "traffic": "1000+",
+   "start": "2026-12-23T14:40+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "「載板三雄」全面走弱！景碩大跌8%、南電摜跌停 大摩點名PCB「這檔」營運3隱憂、盤中挫逾9%",
+     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNblRuVWhfRm9qWEdlUjFfMG1DYjFmTVBHOHBNRE8yVVhZcFQ4cjB6UjBvbEViUUREWFFnSHBzOE1oN29xOWFWckVVSFNfWXI0MFlMUUJQbHlyTHpIX2djWFoybUJtdWlSR2daOUo5TkM2Wko4NmhnR0ZCQTFlWl9pdnpLbjNEaWxCMjM1Q1ZpUlAwUkV2eGFIMkZPVmc0MlJYZFRSUFZmRTJPeDJDdXd3ZXc5RlJ0WlJpcVM4OXBJN203d2pZZEpXSTlsUGI0SUt6OG42cDdBcW9xMk5uNXpnRWpuMk1HaU9yVWhVWDZCdGtBa2ExZEh1V1BTYWpja0tqaTdTLTJJS1RlY1lyOEhZWUtKbkc1UFkwUFNoZ0lsaUdKdU9ra2NmMmctd1BkbVBwYW9rb2ZjeEtoS3N3dHF5Q25mOFBwVkJXRWJwQ0xYZkZCdXJwRFZUWU8xTlIzWmdQQlE?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "AI供應鏈變天？美銀砍台光電、景碩、南電目標價但仍喊買揭2027年ABF、CCL三大警訊- 證券",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SHFHZmYtSUZDSl9NNTU0M0FPX1VVWEJ2SjQ2UTY5Q3hQa1p6ODNNeS1GRXp4ZlZaRE9yZzY1YWx5ZjllQ1AzRzYtak1KV2FXdHB3bFlONFFVQzdkWjhF?oc=5",
+     "s": "工商時報"
+    },
+    {
+     "t": "焦點股／美銀調降目標價南電、景碩同摔跌停！欣興跌破庫藏股均價| 產經",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZDNOVzFQVTVBV2hENVI5YzJVYm5xUWRhdFNwcmxnQk9YdmlLVHRSUGRqN2xsOUFTUHRsY1Y4QmJrVkI2dzBYdlAtNHU5ekNqWWJOc0xFN2MtUnZXVnVJTA?oc=5",
+     "s": "非凡新聞台"
+    }
+   ]
+  },
+  {
+   "kw": "章家瑄",
+   "label": "章家瑄",
+   "traffic": "1000+",
+   "start": "2026-12-23T14:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "「極道千金」章家瑄50歲製片老公猝逝！ 悲痛嘆：睡夢中已無呼吸",
+     "u": "https://tw.news.yahoo.com/%E6%A5%B5%E9%81%93%E5%8D%83%E9%87%91-%E7%AB%A0%E5%AE%B6%E7%91%8450%E6%AD%B2%E8%A3%BD%E7%89%87%E8%80%81%E5%85%AC%E7%8C%9D%E9%80%9D-%E6%82%B2%E7%97%9B%E5%98%86-%E7%9D%A1%E5%A4%A2%E4%B8%AD%E5%B7%B2%E7%84%A1%E5%91%BC%E5%90%B8-062232939.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "「極道千金」製片尪驚傳猝逝　享年50歲！死因震撼曝光",
+     "u": "https://star.setn.com/news/1960396",
+     "s": "娛樂星聞"
+    },
+    {
+     "t": "「極道千金」章家瑄老公施柏全猝死 年僅50歲",
+     "u": "https://news.tvbs.com.tw/entertainment/drama/4069434",
+     "s": "TVBS新聞"
+    }
+   ]
+  },
+  {
+   "kw": "請告訴我朱海君在nono入獄後首度露面出席除夕特別節目記者會的最新消息與現場狀況。",
+   "label": "朱海君在nono入獄後首度露面出席除夕特別節目記者會的最新消息與現場狀況",
+   "traffic": "1000+",
+   "start": "2026-12-23T16:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "朱海君久違露面憔悴臉頰凹陷！NONO入獄後首現身 康康曝私下互動：不去觸碰她的傷痛",
+     "u": "https://tw.news.yahoo.com/%E6%9C%B1%E6%B5%B7%E5%90%9B%E4%B9%85%E9%81%95%E9%9C%B2%E9%9D%A2%E6%86%94%E6%82%B4%E8%87%89%E9%A0%B0%E5%87%B9%E9%99%B7-nono%E5%85%A5%E7%8D%84%E5%BE%8C%E9%A6%96%E7%8F%BE%E8%BA%AB-%E5%BA%B7%E5%BA%B7%E6%9B%9D%E7%A7%81%E4%B8%8B%E4%BA%92%E5%8B%95-%E4%B8%8D%E5%8E%BB%E8%A7%B8%E7%A2%B0%E5%A5%B9%E7%9A%84%E5%82%B7%E7%97%9B-071700570.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "NONO入獄服刑首度公開露面！朱海君雙頰凹陷快閃進貨梯避媒體",
+     "u": "https://stars.udn.com/star/story/10091/9958004",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "朱海君消瘦錄露面錄影！康康1句話送暖　私下真實近況曝光",
+     "u": "https://star.setn.com/news/1960411?utm_campaign=viewallnews",
+     "s": "娛樂星聞"
+    }
+   ],
+   "ask": 1
   },
   {
    "kw": "垃圾",
@@ -194,50 +291,50 @@
    ]
   },
   {
-   "kw": "南 電",
-   "label": "南電",
+   "kw": "中國製造",
+   "label": "中國製造",
    "traffic": "500+",
-   "start": "2026-12-23T14:40+08:00",
-   "cat": "stock",
+   "start": "2026-12-23T15:10+08:00",
+   "cat": "",
    "news": [
     {
-     "t": "「載板三雄」全面走弱！景碩大跌8%、南電摜跌停 大摩點名PCB「這檔」營運3隱憂、盤中挫逾9%",
-     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNblRuVWhfRm9qWEdlUjFfMG1DYjFmTVBHOHBNRE8yVVhZcFQ4cjB6UjBvbEViUUREWFFnSHBzOE1oN29xOWFWckVVSFNfWXI0MFlMUUJQbHlyTHpIX2djWFoybUJtdWlSR2daOUo5TkM2Wko4NmhnR0ZCQTFlWl9pdnpLbjNEaWxCMjM1Q1ZpUlAwUkV2eGFIMkZPVmc0MlJYZFRSUFZmRTJPeDJDdXd3ZXc5RlJ0WlJpcVM4OXBJN203d2pZZEpXSTlsUGI0SUt6OG42cDdBcW9xMk5uNXpnRWpuMk1HaU9yVWhVWDZCdGtBa2ExZEh1V1BTYWpja0tqaTdTLTJJS1RlY1lyOEhZWUtKbkc1UFkwUFNoZ0lsaUdKdU9ra2NmMmctd1BkbVBwYW9rb2ZjeEtoS3N3dHF5Q25mOFBwVkJXRWJwQ0xYZkZCdXJwRFZUWU8xTlIzWmdQQlE?oc=5",
-     "s": "Yahoo股市"
+     "t": "川普稱「晶片是在中國製造的」 大陸國台辦回應了",
+     "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxObzdGQWFDVXNKcS1yd092dGxBYmJEeHJUdDNaejFSLTFrVDBRc0ZJaHg3b3N1S1h4bGdDYmM0ckJPVjVxd2o0R2FlQTFzMGI3RjFXOTVFN2JBZjYyWUlwd1BfbmtNSFlUbEE3eGZ1MkNvN2hLcG9CRmtuMFdqeWRzVjY1SVFKdEdya1QzMEdWWmZoTl9KUDBXSnB1TnZwNEUydk9iamNXSnVTRHFJUkhPZjhueGpPSFppdGNNc0pqb25fTGhvdDFqWG1tS01ZSzRBSTVVWDFJS1ZldkZJVDJkZlJGT2dSaVBhZTlZa1l0Xzc2UUlGWldzOTZiaEFoaGY0T0tPeHloTFZrVmF6VXpjUThFdEdkZ3lzME5BTmY3aG5qQWNtY1JqSDdCMjNtckxDNW56Uk5Vbkx5dXNnckVZMUdac0Nmdw?oc=5",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "AI供應鏈變天？美銀砍台光電、景碩、南電目標價但仍喊買揭2027年ABF、CCL三大警訊- 證券",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SHFHZmYtSUZDSl9NNTU0M0FPX1VVWEJ2SjQ2UTY5Q3hQa1p6ODNNeS1GRXp4ZlZaRE9yZzY1YWx5ZjllQ1AzRzYtak1KV2FXdHB3bFlONFFVQzdkWjhF?oc=5",
-     "s": "工商時報"
+     "t": "川普稱台灣晶片是中國製造 國台辦這樣回應",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwbWRnN1NTallpa05zQjlMR09MMVdrNUtNQkJvUE9sd09kbEJUek02Vk9pa0xqSWQ3ZmRmbUVHM1QwczZ1elpfNmhlS1htRHc?oc=5",
+     "s": "鉅亨網"
     },
     {
-     "t": "焦點股／美銀調降目標價南電、景碩同摔跌停！欣興跌破庫藏股均價| 產經",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZDNOVzFQVTVBV2hENVI5YzJVYm5xUWRhdFNwcmxnQk9YdmlLVHRSUGRqN2xsOUFTUHRsY1Y4QmJrVkI2dzBYdlAtNHU5ekNqWWJOc0xFN2MtUnZXVnVJTA?oc=5",
-     "s": "非凡新聞台"
+     "t": "川普稱台灣晶片「中國製造」 國台辦嗆民進黨：自取其辱",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wVVNMRG1fdW1KaFVydXZsRGRHMXJMVEEzU0ZZaGJVLUpjNlJwY1pXZFcyaGczdW1hRnp3YVplXzZZb3VQYUw0U0NqU0tJSDlIdzNDQlZDdDNfZU0?oc=5",
+     "s": "鏡週刊Mirror Media"
     }
    ]
   },
   {
-   "kw": "章家瑄",
-   "label": "章家瑄",
+   "kw": "韓國綜合股價指數",
+   "label": "韓國綜合股價指數",
    "traffic": "500+",
-   "start": "2026-12-23T14:40+08:00",
+   "start": "2026-12-23T15:50+08:00",
    "cat": "",
    "news": [
     {
-     "t": "「極道千金」章家瑄50歲製片老公猝逝！ 悲痛嘆：睡夢中已無呼吸",
-     "u": "https://tw.news.yahoo.com/%E6%A5%B5%E9%81%93%E5%8D%83%E9%87%91-%E7%AB%A0%E5%AE%B6%E7%91%8450%E6%AD%B2%E8%A3%BD%E7%89%87%E8%80%81%E5%85%AC%E7%8C%9D%E9%80%9D-%E6%82%B2%E7%97%9B%E5%98%86-%E7%9D%A1%E5%A4%A2%E4%B8%AD%E5%B7%B2%E7%84%A1%E5%91%BC%E5%90%B8-062232939.html",
-     "s": "Yahoo新聞"
+     "t": "韓股盤中／KOSPI漲幅收斂至0.4% 外資買超748億韓元| 優分析",
+     "u": "https://today.line.me/tw/v3/article/vXJ2Qxj",
+     "s": "LINE TODAY"
     },
     {
-     "t": "「極道千金」製片尪驚傳猝逝　享年50歲！死因震撼曝光",
-     "u": "https://star.setn.com/news/1960396",
-     "s": "娛樂星聞"
+     "t": "美晶片出口管制拖累科技股韓股終場挫逾2%、日經微幅收低| 全球財經| 全球",
+     "u": "https://udn.com/news/story/6811/9955691",
+     "s": "udn"
     },
     {
-     "t": "「極道千金」章家瑄老公施柏全猝死 年僅50歲",
-     "u": "https://news.tvbs.com.tw/entertainment/drama/4069434",
-     "s": "TVBS新聞"
+     "t": "MARA 24小時下跌10.4%",
+     "u": "https://news.cnyes.com/news/id/6701438",
+     "s": "鉅亨網"
     }
    ]
   },
@@ -520,26 +617,50 @@
    "news": []
   },
   {
-   "kw": "中國製造",
-   "label": "中國製造",
+   "kw": "北科附工",
+   "label": "北科附工",
    "traffic": "200+",
-   "start": "2026-12-23T15:10+08:00",
+   "start": "2026-12-23T15:00+08:00",
    "cat": "",
    "news": [
     {
-     "t": "川普稱「晶片是在中國製造的」 大陸國台辦回應了",
-     "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxObzdGQWFDVXNKcS1yd092dGxBYmJEeHJUdDNaejFSLTFrVDBRc0ZJaHg3b3N1S1h4bGdDYmM0ckJPVjVxd2o0R2FlQTFzMGI3RjFXOTVFN2JBZjYyWUlwd1BfbmtNSFlUbEE3eGZ1MkNvN2hLcG9CRmtuMFdqeWRzVjY1SVFKdEdya1QzMEdWWmZoTl9KUDBXSnB1TnZwNEUydk9iamNXSnVTRHFJUkhPZjhueGpPSFppdGNNc0pqb25fTGhvdDFqWG1tS01ZSzRBSTVVWDFJS1ZldkZJVDJkZlJGT2dSaVBhZTlZa1l0Xzc2UUlGWldzOTZiaEFoaGY0T0tPeHloTFZrVmF6VXpjUThFdEdkZ3lzME5BTmY3aG5qQWNtY1JqSDdCMjNtckxDNW56Uk5Vbkx5dXNnckVZMUdac0Nmdw?oc=5",
-     "s": "Yahoo新聞"
+     "t": "桃園某高中職驚傳濺血！學生遭剪刀刺傷釀氣胸 校方啟動輔導",
+     "u": "https://udn.com/news/story/7315/9958035",
+     "s": "UDN"
     },
     {
-     "t": "川普稱台灣晶片是中國製造 國台辦這樣回應",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwbWRnN1NTallpa05zQjlMR09MMVdrNUtNQkJvUE9sd09kbEJUek02Vk9pa0xqSWQ3ZmRmbUVHM1QwczZ1elpfNmhlS1htRHc?oc=5",
-     "s": "鉅亨網"
+     "t": "桃園高中職驚傳校園暴力！ 高一生遭同學持剪刀刺頸返家隔天氣胸急插管",
+     "u": "https://www.storm.mg/lifestyle/11193828",
+     "s": "風傳媒"
     },
     {
-     "t": "川普稱台灣晶片「中國製造」 國台辦嗆民進黨：自取其辱",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wVVNMRG1fdW1KaFVydXZsRGRHMXJMVEEzU0ZZaGJVLUpjNlJwY1pXZFcyaGczdW1hRnp3YVplXzZZb3VQYUw0U0NqU0tJSDlIdzNDQlZDdDNfZU0?oc=5",
-     "s": "鏡週刊Mirror Media"
+     "t": "桃園某農工學生吵架！ 議員曝「持剪刀」刺肩頸 家長提告",
+     "u": "https://news.ebc.net.tw/news/society/587146",
+     "s": "東森新聞"
+    }
+   ]
+  },
+  {
+   "kw": "概念股",
+   "label": "概念股",
+   "traffic": "200+",
+   "start": "2026-12-23T16:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "A股CPO概念股再度集體下跌，新易盛跌超4%",
+     "u": "https://tw.tradingview.com/news/gelonghui:80428233dacdf:0/",
+     "s": "TradingView"
+    },
+    {
+     "t": "算力硬件股午後全線走弱 聯訊儀器、深南電路跌超8%",
+     "u": "https://www.guandian.hk/article/20261222/10105228.html",
+     "s": "觀點網"
+    },
+    {
+     "t": "A股CPO概念股集體下挫，新易盛、天孚通信跌超7%",
+     "u": "https://tw.tradingview.com/news/gelonghui:332894522acdf:0/",
+     "s": "TradingView"
     }
    ]
   },
@@ -616,5 +737,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T15:21+08:00"
+ "updated": "2026-12-23T16:48+08:00"
 }
