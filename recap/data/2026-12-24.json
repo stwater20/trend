@@ -25,6 +25,14 @@
    ]
   },
   {
+   "kw": "軍 公教",
+   "label": "軍公教",
+   "traffic": "5000+",
+   "start": "2026-12-24T18:20+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
    "kw": "川普",
    "label": "川普",
    "traffic": "2000+",
@@ -47,6 +55,31 @@
      "s": "Yahoo新聞"
     }
    ]
+  },
+  {
+   "kw": "台股重返38,000點與三大法人最新買賣超動向",
+   "label": "台股重返38,000點與三大法人最新買賣超動向",
+   "traffic": "1000+",
+   "start": "2026-12-24T17:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答",
+     "u": "https://tw.stock.yahoo.com/news/%E8%81%96%E8%AA%95%E9%80%A3%E5%81%87%E5%89%8D%E4%B8%8D%E6%95%A2%E8%B2%B7%EF%BC%9F-%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A93%E8%90%AC8-%E9%87%8F%E7%B8%AE%E4%B8%8D%E5%88%B06%E5%8D%83%E5%84%84%E5%85%83%E3%80%8C1%E5%91%A8%E6%9C%80%E4%BD%8E%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%E8%A7%A3%E7%AD%94-071924633.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "沒有永遠的敵人！外資5天狂掃878億變好朋友 專家點破台股沒W底關鍵",
+     "u": "https://inews.setn.com/news/1961171",
+     "s": "三立新聞"
+    },
+    {
+     "t": "外資狂砸252億掃貨 1513家紅通通",
+     "u": "https://www.mirrormedia.mg/external/setn_1961079",
+     "s": "鏡週刊Mirror Media"
+    }
+   ],
+   "ask": 1
   },
   {
    "kw": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
@@ -164,6 +197,31 @@
      "s": "NOWnews今日新聞"
     }
    ]
+  },
+  {
+   "kw": "胡瓜與承影傳播針對《下面一位》分潤與解約爭議的最新回應",
+   "label": "胡瓜與承影傳播針對《下面一位》分潤與解約爭議的最新回應",
+   "traffic": "500+",
+   "start": "2026-12-24T17:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "承影傳播怒斥胡瓜說謊！反擊200萬分帳爭議「雙方尚未正式解約」",
+     "u": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQcEZXSGk3Q09FaTU0N09memY3MWR5LXZkVE8yb0dRVzhzbUNWVVZhV29kVzdFNXE0SDRpVk1vWE83SzdnZERod2wxaU92SWtBcFY3RG9pLWM3VGpmOE10VUs1dzRtZ0FTTll4ejUwakwtY2FfaUdYOXZXbG05TTY1OVh3OE1ZN0dHeUpTZFA5ejFVdXBWXzI5bXEtVTYwSmdkNmpjaWVlMFVhMWR3cXFIaHJkdURWQ2FaV2x4ZFNMQl85cHZjMlg4eTBZYi1LMklQZFl3SU1yYTJiOXM1M1pTX1lnSkVUX3FpVEc1VTdHWTFOLWJhMGcxQk5JaFJCVXhzNy1haUtMN2dXRExyMnNCMkNZNWNtUlNXUTZFQ2NoUF9wTXctallyTHBUYmNpV0FzeHFjNmM2Z1dMdTRCamxGa0RaX2ZmU3FHQU43X1NHVFp4RGIxOWZ1cmd2YVQtbzA1UDUyN0lFWTdfeWdwTmJMaTZZdW1kb0xfYWxVYzdJRlplOHNFSnc0UzJfN3A1ZnhKWFF3Nm9razYtaHdtRHpCX28tYmxvMzQ?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "胡瓜控200萬分潤未入帳 昔合作方2聲明怒嗆：不要說謊、不排除提告",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQXl2WDBXbkNEOGd3N2EwSl95Q1k2aU45MHVDYnFod21nQjlhejZWOWZycEtFYTNHN0RHc3ZZcjAxdWdXOTczNjIwLXJWblZHSUJTU1ZJeDEzVklRU3M1alYxYnhKcFNWd0FSR1ZyVVp5ZHFacHQ1WVZiTm1pM0VSM1lhZ1VXM2oxeWc?oc=5",
+     "s": "壹蘋新聞網"
+    },
+    {
+     "t": "遭胡瓜控2百萬沒給！《下面一位》合夥方「2聲明」怒反擊：昧於事實說謊",
+     "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUzljWG1TbGVJYUROcnFNdTlmb193UmxQTk8ta0FoOWEtX09QeWoxVmhwc3M1XzlJN3d2THMzY2ZJakVwWE1GdlJIS1JXX000c2NsanNSZW9DYU9WUEdrZXljYWtSMHpFUG0zT1h6UHhPWEx5Q2Y1QUk4VHZTOXBPS2dUS3lCQkJKZm9rQi1OZ0VCMW5pSURUR185bmt2cjlUbTlIeG42STdJdjB4UlNYMmpfUk5EZGw4amhBeGV3am1HU0x1UVN4Y0ZMOW9LZlNfVTFVRFpfU1VrTTJmVVh3WmJrMTdZQWY5bG84MERkSlkyNUdPTGJQSG9XSGZpeDl0b3hwTFE1RXVESXlPeU9GT2JqVkhBcDdjUlNF?oc=5",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "ask": 1
   },
   {
    "kw": "退休",
@@ -332,7 +390,127 @@
      "s": "風傳媒"
     }
    ]
+  },
+  {
+   "kw": "林明佐",
+   "label": "林明佐",
+   "traffic": "200+",
+   "start": "2026-12-24T17:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "確定不用戴電子手環腳環 法院：林明佐已癱瘓無恢復可能",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SYzhYZmlXVUt0akZ0MGV2UXU5SS1oVGpCQmNaZFNUV0NqbjN4LW9wNC1pTkVPTkRJY0ZreTNzeUVCakZzM1RiMlUwLTI5ZmtKdW5sQllraw?oc=5",
+     "s": "焦點時報"
+    },
+    {
+     "t": "前刑事戰將林明佐涉貪...確定不用戴電子手環監控 法院：他已癱瘓",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92OVVSU0pKVnpVRzJTQjhZd2FlNk9hQ0RNbWN6Ti0yZ1BydERKcWc2OHdPUVg1bUl0WG1WMW8zS0FUS0QzOGFZS04xUDFvbGNT0gFWQVVfeXFMTTVuaWgxWUNIZHNiUVhKdzJ5RFZuWHk5c1AweDk1QXEtdUdlRVlxcGQ4VE13ZXZYSzJCanMta2lMc1E4bWJENmpMRmZpRkdHZGw1QXNGY0E?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "前刑事戰將林明佐涉貪！確定免戴電子手環監控　法院：他已癱瘓",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92T1BrSDgxOWRuQ1dEMTFSS2QwNmdhaEhMQTE3cmxOaTdjV1JFekZYeDQ3VnRqcXMyRmxpbzZzQ1U0MWRUaGxuRNIBTEFVX3lxTE5uejVJUGU4SW1kbVRrcGV2c056bmd3YlBFX1Z2VVJZeTZ4RV9lUVhMM1QzVC1EZGZtR1NZMmFSUERPOWFfaFZ0bUg4SEU?oc=5",
+     "s": "三立新聞"
+    }
+   ]
+  },
+  {
+   "kw": "林飛帆",
+   "label": "林飛帆",
+   "traffic": "200+",
+   "start": "2026-12-24T17:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "「林飛帆貸款已撥款」 林飛帆自訴王鴻薇一審無罪",
+     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41QkNVcHMzNkVEaGVYZjM2R3pIU01DNnN5enBmVnRYYzZOcmJrZl9Ra2hldjd0cHVCOXgyd0VPOU8zcE45RW5Mblln?oc=5",
+     "s": "匯流新聞網"
+    },
+    {
+     "t": "林飛帆輸了！王鴻薇爆他找卓榮泰「喬貸款」挨告 法院一審認定無罪理由曝光 | 李瑋萱 | 新聞",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMNm1kb0tFSmJiUloxcWthTkFwaW9yRFpSQWdva1p6YVNvN2Y5TzNxaWNGbDVjVzZuNzZvZ09BUjcwMzV0Vml0cEtxZlctdw?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "爆卓榮泰幫林飛帆喬貸款無罪 法官：王鴻薇有公益辯論的貢獻度",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WWUY3bmwtbWpOLWtCUzRYMUZhbFo2ZGMzRU41Qkpyc0IyNTRuWEwwUU95X09MR0UtaGdLOFZEY1lPaDcwb1ZLeXlaT2Z5QWQ30gFWQVVfeXFMT0VXVi1NbVBzLU1rZXFTOGhYdUpTbmI5d2NLSUZWbG53LW9WQ1h2elljR2RUejVmWXhvNDczclcyR3ViVDl6VjYxcWUzWkdLZGtNZTFQaHc?oc=5",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "台南好 young",
+   "label": "台南好 young",
+   "traffic": "200+",
+   "start": "2026-12-24T18:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台南搖滾耶誕演唱會將登場周邊23日晚上8時起交管| 生活",
+     "u": "https://www.cna.com.tw/news/ahel/202612230114.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "日韓超強卡司搶先抵台！THE BEAT GARDEN、玉澤演接力現身台南 黃偉哲備滿桌「台南味」大禮包幽默迎賓",
+     "u": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8853246",
+     "s": "臺南市政府全球資訊網"
+    },
+    {
+     "t": "搖滾耶誕 台韓日荷巨星平安夜開唱",
+     "u": "https://www.cdns.com.tw/articles/1510107",
+     "s": "中華新聞雲／中華日報"
+    }
+   ]
+  },
+  {
+   "kw": "許原龍",
+   "label": "許原龍",
+   "traffic": "200+",
+   "start": "2026-12-24T18:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "陳素月出手倒戈！彰化首位綠營副議長有望",
+     "u": "https://tw.news.yahoo.com/%E9%99%B3%E7%B4%A0%E6%9C%88%E5%87%BA%E6%89%8B%E5%80%92%E6%88%88-%E5%BD%B0%E5%8C%96%E9%A6%96%E4%BD%8D%E7%B6%A0%E7%87%9F%E5%89%AF%E8%AD%B0%E9%95%B7%E6%9C%89%E6%9C%9B-095406278.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "快評》國民黨提名謝家「代理人」選彰化議長？ 恐呼應政治學者「主子變附庸」觀察",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5682791",
+     "s": "自由時報"
+    },
+    {
+     "t": "明就要宣誓就職縣議員彰議長謝典霖家屬今再發聲對司法裁判感到遺憾| 2026九合一選舉",
+     "u": "https://udn.com/vote2026/story/125082/9959608",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "寒潮",
+   "label": "寒潮",
+   "traffic": "100+",
+   "start": "2026-12-24T18:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "农业农村部和中国气象局联合发布农业低温寒冻害风险预警",
+     "u": "https://wap.cj.sina.cn/pc/7x24/5300926",
+     "s": "新浪网"
+    },
+    {
+     "t": "大陸今冬第四波寒潮來襲 局地降溫超過14℃",
+     "u": "https://www.epochtimes.com/gb/26/12/23/n14912726.htm",
+     "s": "大紀元"
+    },
+    {
+     "t": "本轮寒潮防什么？",
+     "u": "https://www.weather.com.cn/video/2026/12/4908116.shtml",
+     "s": "天气网"
+    }
+   ]
   }
  ],
- "updated": "2026-12-24T10:43+08:00"
+ "updated": "2026-12-24T18:37+08:00"
 }
