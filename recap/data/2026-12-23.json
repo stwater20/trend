@@ -201,7 +201,23 @@
    "traffic": "1000+",
    "start": "2026-12-23T22:50+08:00",
    "cat": "",
-   "news": []
+   "news": [
+    {
+     "t": "0050今年含息報酬率飆40% 一票人竟賠錢？ 達人揭定期定額迷思",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZb2Y1dmpiTHVKaElPcEluRDJhWURHWi0wTm9lN1FHWW8tOHN4RTNmaHJLcmZyanhvQzFjcE5UNWlpMkE4YkJKc3BkNUNmT0E2VjRaZ1ZhLTZtUQ?oc=5",
+     "s": "東森電視"
+    },
+    {
+     "t": "台股基金、ETF 今年來績效出爐 14檔報酬率突破五成",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRldiM25qNTIzR25VZS1ZOXlrdHpuMjJpeDJOcnhTdjRvZnpYWUlveVFjSDc3NXBxWkM1eTVyODNZTmJaRl9YQ0hnLWhZRFZuU0FvRzN1V0EzQdIBX0FVX3lxTE00LTFLcW5GRENMbnp0c0hrN2tsYVNxS0hxaHVwTTgyamw2aEM3S0NSd0hMZnVld0UweGVGZGpEemh3X1YtMG04cEVWM3JyNThTdS1RX0VnanNmekVlc2tF?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "韓國Toss Securities報告：頻繁進出投資人報酬率僅高報酬群的13分之1",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11S1BYUkZXOVdHZjh2ZW16SV95Vzk4VHlCWHZ4YnFaQ19zOXI4S0pxbXhIR0dxdjh0Y09EWFpzendKSXZYTXJRN3JyWmtHd0tmUnBQa2FxWmNJVEYzNHducHpsRmNYVWZzc0ZLVE9fTjc2NUdIR00xeWR3?oc=5",
+     "s": "BigGo 財經"
+    }
+   ]
   },
   {
    "kw": "垃圾",
@@ -768,7 +784,23 @@
    "traffic": "200+",
    "start": "2026-12-23T22:50+08:00",
    "cat": "",
-   "news": []
+   "news": [
+    {
+     "t": "盤點2026年ChatGPT、Gemini爆紅玩法！指令複製貼上算命、變動物 | 3C車市 | 生活",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90S3lDY213NUxjWmtrQW93MGFHUDFDb0dLT0NiMVF3TEVHa1dhX29sRWx0b0d0Qmhpb0FGNjFnZ3I5N0FfY0x3ZEdZYV8?oc=5",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "ChatGPT又有新玩法！妳是貓系、狐狸系還是水獺系長相？一鍵生成動物同框寫真，3款AI指令直接複製",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WOHBmcWNlLXVYZEF2azh4ZE5hVU5nUVBkUm9rUjVmdU9BendSOE1tOGZwWkxkendKTUJvbXBYdjZidVZzNkdSYkcwVERHLU1rV1B6alVZeG5qRjlZ0gFiQVVfeXFMTUFZRi1ad1dRUzBncXdjZ3V6T0FJUEpTQWk4WWhzN3Y4b3lwZXk1YzR3VzAtWDVsRndVM1VVZF9ZRFRUalRkb2dDX2ZfcXRaaktVRHFTeXpiWTgyZzBuVkIwT2c?oc=5",
+     "s": "udn 女子漾"
+    },
+    {
+     "t": "他不會說痛，不代表他不痛：重度智能障礙者的疼痛辨識與 RAPPID 工具",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HY1M2VnB3NkRJSS02R0pGMUJrRkRReFJrQVdyUy1NRXR0QS1jaVEwYVNyakpzVWxCdWVVcENyNVBaMWpKMklVbHd5Y1l0YU5Da0ZJS1BCZC1LcGlJcVHSAWNBVV95cUxNaW51by0yR0VUSTI0VElvb0NESTFJUFp4eE04cjhvNlQzRzM5UWZEN2dZa2RyMXhMdm0xYjFiR3kyaDlKZjJtTWlMYXVpNGVqSHdXM1JNdU1DUU5EcjdCVVZpdFU?oc=5",
+     "s": "vocus.cc"
+    }
+   ]
   },
   {
    "kw": "庫藏股",
@@ -915,5 +947,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T05:22+08:00"
+ "updated": "2026-12-24T10:43+08:00"
 }
