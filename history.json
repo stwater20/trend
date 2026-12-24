@@ -2,6 +2,31 @@
  "days": {
   "2026-12-25": [
    {
+    "kw": "股災",
+    "label": "股災",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "消費 券",
+    "label": "消費券",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "母親",
+    "label": "母親",
+    "traffic": "500+"
+   },
+   {
+    "kw": "2027",
+    "label": "2027",
+    "traffic": "200+"
+   },
+   {
+    "kw": "台中市政府",
+    "label": "台中市政府",
+    "traffic": "200+"
+   },
+   {
     "kw": "台南市長",
     "label": "台南市長",
     "traffic": "100+"
@@ -9,6 +34,21 @@
    {
     "kw": "swift",
     "label": "swift",
+    "traffic": "100+"
+   },
+   {
+    "kw": "經濟 衰退",
+    "label": "經濟衰退",
+    "traffic": "100+"
+   },
+   {
+    "kw": "taiwan",
+    "label": "taiwan",
+    "traffic": "100+"
+   },
+   {
+    "kw": "高雄市政府",
+    "label": "高雄市政府",
     "traffic": "100+"
    }
   ],

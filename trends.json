@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 01:48",
- "updated_iso": "2026-12-25T01:48+08:00",
+ "updated": "2026-12-25 07:02",
+ "updated_iso": "2026-12-25T07:02+08:00",
  "items": [
   {
    "kw": "軍 公教",
@@ -57,31 +57,58 @@
    "nt": "2026-12-24T10:43+08:00"
   },
   {
-   "kw": "川普",
-   "traffic": "2000+",
-   "start": "2026-12-24T05:10+08:00",
+   "kw": "股災",
+   "traffic": "1000+",
+   "start": "2026-12-25T06:50+08:00",
    "pic": "",
    "news": [
     {
-     "t": "川普再說重話！限制晶片出口「恐引發大規模貿易戰」只保留Blackwell 其他都可賣給中國",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVnF0T3dyRkd4U095Xzd1MHhnNWtEem1jcTRnbnF4NGJvSlM1U0Y1cThyYmtVaWt1QUJlR1pKSG1WT1E0RXFXS3RocnhTdnN6VFlVWEw1TkNxUmxEUFBJ0gFkQVVfeXFMT0dmMDFMTWJkZkFBMy12UmZnaVlRNE1SZFV4NlFzQ19IN2VkbjlzejE1VkE0MjhEVzB4VnB1SXdzaHV0VUVMay1RemVEVHJ2OHI5XzZVVUVzN1FTS3YzYlZpa3RQUQ?oc=5",
-     "s": "自由財經"
+     "t": "股市老手怎麼熬過股災？新手嘆入場就遇連環大跌 過來人曝經驗：長線買大盤不用怕",
+     "u": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPQi1KZTlkR1laUjhTQ3lYMEZLVndPZUhyYkhpVmUtQkVZZTJTRmVpMllzZmlreU0xZjFMNTFpeUNRZ0ZMUXIzUzVrY2VBTUdkNVVTYjktY29LekNxWjlQZUhYeU1HeDVBS0ZJSENSdUxqMHd0dERUU3FRZUtPQzdDNXNjd3Jsa21mMjFUNTRUcVlaZjNZSlRUZm1MX1FGVE1jcnZocmhmQ01SRndVd2Vha3dKZGc0WmMyeGNyT2NmVmNhR05JRDF1OUE1ZUtvbndJLVkyaTFGNFhZR3h1Y2tkaTVHc3dJa1pPbGJ1LW5GRWE4ejhPS1QwVDhDZWs1UUFnNG9mbXhpZUZNYmMxZDJCLW0wRFByUUFpUDAxd2tER1NNLUxKVW5lYnNBcnM4NlA0ZVZibkh5cGFEdkI0WnZuRThEY0pCdEh4anNraXJIc3pEbWd4cWN3WHRzeHE3RDQ4Zk8wbGZUcEpteFZzQlZBUG1IdXgxVjZHd0R5cnlNZkFtZEtrQm1MSmpyYURMdzN5U243ZW9GSEhPSlp5WHFqclRzcHFsbUdHY2dGWnZIZlY3SFF4b0hFR0UzaWR1Tnh3NHdmTXM2YkVUZFgzXzdvZ2g0bjdxc1RQSUlRazBEWElwbUpZSG1LTVJwY0NRQkQwWWo1cFlLMWkzVlpDblByV0Z0dw?oc=5",
+     "s": "Yahoo股市"
     },
     {
-     "t": "川普：晶片管制法案將引發大規模貿易戰",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5raUxuWEJWbUFmUjBpa1R1U2tIbEpLcjc3dmVHUGY1NFpEN3FmbC1sOXVLeHhYclhXRXdaSEtBSXZXQ0FfUVpYc0kzRTY1NGdvZF9jYUE2S2Uwd9IBX0FVX3lxTE1aTHJxWk1mbW8ycjFKSk1MeHlodEs0UlRBcFI4cWRLaTRUaER1YUo4TkNrRjROemliM3pvaDZmVjBqYlVfMGJ2MjQ0cjVVSlRjLWl6eEdMald3ZmtyTzV3?oc=5",
-     "s": "經濟日報"
+     "t": "股災才是好買點？專家教看「恐懼與貪婪指數」：這時候才該跑",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jWUQtY19EZFpXdmRNMVpiS2s1aGN2bmRxTGtsR2lWRFg4ZHFuQXliVmluSW9fOGRBdHp0blQtOWU0WkVRSlkzVzNuTThXUQ?oc=5",
+     "s": "遠見雜誌"
     },
     {
-     "t": "川普凌晨兩點狂傳簡訊：晶片市場正在崩跌",
-     "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZ2VoeWNxRXcxSW5uUGlKcGRiUWJmOTI4eU9XM0twTElSX3BMMGh4dWxtYUkwajJpV053QURnZFgwYVpJQ2RPbXdKLUtlR2dpRnB3SnBaYXBRdG5yS214cVJZelZjUGVWaWZOS3ZrcktISkMwT1JuSW1EU3kzVTBRZ0Y2dWFFX09veEIxTkxnS1pzcEZGMEpqMGFadldmazhiYWZLb05VYkF3TTNrclFnTUtMUmpNMHBod1l6OVlrWWZjZHB5R3labGhGY2QtMjZiMXdOeEFNVmNmcDZIYkxZaVpSU05IVE1LR3JfY1FCSFNoa05OcGpsZ1VwTDh2eEs1MEZmOV9Hb0xtZ1NsU0FJcFNhYzJLbE5XaVg3Zk1ocTFmNG12R3lrLTVSOEE?oc=5",
-     "s": "Yahoo新聞"
+     "t": "股市不再出現長期大型股災？ 網曝2008年後市場變化 「這件事」更關鍵",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MR2FfdW1QN0pYa05URlFKZmw5WWJzSkJUR1h2Y3A3U1o2d1p4eHR0NUFIdFlLb1d2b1FQbHVNUkxSdEFjdVUtYksyajZ2dG9HUmdfdlZIVQ?oc=5",
+     "s": "東森新聞"
     }
    ],
    "cat": "",
-   "label": "川普",
-   "q": "川普",
-   "nt": "2026-12-24T05:22+08:00"
+   "label": "股災",
+   "q": "股災",
+   "nt": "2026-12-25T07:02+08:00"
+  },
+  {
+   "kw": "消費 券",
+   "traffic": "1000+",
+   "start": "2026-12-25T05:50+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "政府加碼發小紅包！每人500元消費券「全台符合條件都能領」， 領取時間方式一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53dTZCdzNmV2tzazNheUdNUENvMGczcGdXdWRMWkhjZFZ5OW9WOTJ6RWw3RE51ZUNHMlM3N1I2ZUNyNlRZenBWMnlKdkt4MlI5?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "馬祖莒光500元消費券剩325份！非連江縣民住一晚可領，東莒已全數發完！",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02N0U2aHVQSW9DU3haZ2hSVnFxd3NQdm84LUF2S1BITTdndEU1UzJ5QkI0dVdmNkxOeHhxYkJjYVplNTlLQ2x3MFF3TDI?oc=5",
+     "s": "JUKSY 街星"
+    },
+    {
+     "t": "韓國發放13.9兆韓元消費券仍救不了？「零營收」事業主達36萬人創新高",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0MVZLeEhuSm1Jb1ZMdGRfX05Ua3VJSE5NNHp4WmIyY1VhNms0ZkxOT3JiWl9rQWFHMnpad0kyVXM4ZURYOGVNZXZxUHdNclBKSlI2TmxtbVdVTElpYWVHanpCRVF5am0xdTk2amdZektsdFQ2VDl5MGx3?oc=5",
+     "s": "BigGo 財經"
+    }
+   ],
+   "cat": "",
+   "label": "消費券",
+   "q": "消費券",
+   "nt": "2026-12-25T07:02+08:00"
   },
   {
    "kw": "技嘉",
@@ -135,6 +162,32 @@
    "ask": 1,
    "label": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答",
    "q": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答"
+  },
+  {
+   "kw": "母親",
+   "traffic": "500+",
+   "start": "2026-12-25T01:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSCjdH6thXa0VQ6HbnTWROKLnxSH4w1lTXjo5gS7kbw7HSBSflZFKk9BS9nPg",
+   "news": [
+    {
+     "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+     "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb",
+     "s": "MarketWatch"
+    },
+    {
+     "t": "Tiny joys: I phone my mother at 5pm Monday to Friday to tell her about my day. Her voice sounds like home",
+     "u": "https://www.theguardian.com/lifeandstyle/2026/dec/22/tiny-joys-i-phone-my-mum-each-day-mother-son-family-relationships",
+     "s": "The Guardian"
+    },
+    {
+     "t": "Tiny joys: I phone my mother at 5pm Monday to Friday to tell her about my day. Her voice sounds like home",
+     "u": "https://www.aol.co.uk/articles/tiny-joys-phone-mother-5pm-140037000.html",
+     "s": "AOL.co.uk"
+    }
+   ],
+   "cat": "",
+   "label": "母親",
+   "q": "母親"
   },
   {
    "kw": "鄭朝方",
@@ -246,31 +299,57 @@
    "nt": "2026-12-24T10:43+08:00"
   },
   {
-   "kw": "韓國",
-   "traffic": "500+",
-   "start": "2026-12-24T02:00+08:00",
+   "kw": "2027",
+   "traffic": "200+",
+   "start": "2026-12-25T06:50+08:00",
    "pic": "",
    "news": [
     {
-     "t": "韓國大學生為何串連示威？抗議大法院長彈劾案、憂國會濫用權力| 國際",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBocjUzZU9GOUZJMFUxb3dDblVMTnNxR2lERWhJOFMxbS11N3BSanVnaUhYbEZqNXFZa2lRbzBGRnpsTnVVMTdvN01Sa1NwU25JZlEwTE9idzNMWm80VmY4?oc=5",
-     "s": "中央社 CNA"
+     "t": "0056配息1.72元守不住？專家估2027第一季降至1.07元，除息日、發放日一次看",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wUUpyRk15TWJ2WDl0c1ROelFXZjlCUzNvQkk1Z2UzSWNpbllXbFpLLU5VTlloMHZmQ1pWY1BLWUdXVVJpa29pbi1OejlzNEVsdnd4VG1sd05fa3BjSURzLXFyblNMcUlfYmxHMw?oc=5",
+     "s": "數位時代"
     },
     {
-     "t": "韓國大法院長遭彈劾惹公憤 32校大學生5000人夜襲國會抗議",
-     "u": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPVWpyU1lnQ2Nnc1ozX2RuakRjQXVRNS13cHM3OHJzUTByTkJfRlQ1WHExMWdSVTdVdUlSZkNqeDIwa0pLTTlWaEQzTWQ2ZmN4WVpBMkpZem1ZY1djOFV6TXRjWHdiYnE4ZGRyRzVIUHJONUhBNkFqYlNfNjAtb01BVEZjNG1jR2xlTXNUQUIzUmpsbW1XNU5IOXdrNTdFeF80RHZoTlNpS2U1M2hkVE5lRm50b2xKb3ZnMmQxSFVheVNEZnJXOU1ObUVhZ0JRWktTa0Zkc3lSNW85Y2NjQlEwb1AtMlJCc3F5aC16dGVYb2NFUk1VNnI1X21fZTg4bHRkY2VPbzhJRTBYRllFRTlINmxFa25SaXZoUTJlY2xXdHhnRVlWZWpTVUFqVzBmMEhuamJVODB5eVd3WXZ4US0tcHNNVnJ5ZjQtUTR4N0VJMW1BT3VpZGdGdUYtRGJCSXYyRDNuR3dQNkRHVG83MTlzNlZyYnJtRF9HQjVSMzh4b1VVMDNwb0hsaGVvQkpnZHh2Unlr?oc=5",
-     "s": "香港01"
+     "t": "【2027年惠民措施曝光！ 最低工資破3萬、0到18歲月領5千、擴大減稅】\n2027要來了  （#嘴邊肉）",
+     "u": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOa1NiNnM1dHI5aXhmQ1hNMDEwNTVxa0FQSnZxQVRrbGtseDlVMmY5NEZjWlZLOXRpa3pMUzludFhnVEM4dmJXZ1hmMW1MZ0NyMThOc0RnWmZEdFN1TVZBeXZGdzcyUk5kU2I1Zncya0hRSTB6OENPcjB5XzRlRnpLNmcwLXNvNGQ2Zkl1S3lMRnNrdUhUYXVIaXljT3lydXFhRndwbjR4WHIyVXM3ejlSeWxzcG1WQ2U4NnJHa0ZGS2xVVmdobV9FTzh1Y0YxTnhfZmZNalVtZktrTWU2Q1JzR1ZqSklrUkVnYmRrVUhaSFRuX1lOOHc5SUlTRkdjeENEVXVDbVJWbU5TUzBQZWhRQ2FHODJpd2U1QUJ3Zm94WTBuOE9yN1l5WTRGcTVWMHpYcFdCTTFSTUduOXBzaU1FRWdoalVwd2VWb3AwMEZzcmpJemI5X2YxN3pJWXBaLWNwS21GUVNHYTkzSjc3WGE3UkxjdVZ3bmpkM0N0aDFjVEIwOFRXX2FVWWd5SmZ3YzB3S2lHUjh0YmtHVTlVWGU5NUl2Nzl4T3VjRVFZTVpoMXItaTloY2l2MlVKZnlNeXl4QVFWSlN0bEdaQXgtbFE?oc=5",
+     "s": "Facebook"
     },
     {
-     "t": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wRk5waVpmb0hSUFQ5bmRRNVNBTnU1N01fVTVtb2hyNXFNakpCY2JqNDBTM3ctd1daSFJSZzdZaWNhNGg2Y2ZxdUpzcGx2Zw?oc=5",
-     "s": "iThome"
+     "t": "【藝術文化】故宮2027重大計畫宣告 推動主權AI、文物盤點、龍藏經移展佛光山",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wVzE4NHJyWkhMeFdMYWwxSGNiZXMwbTJxbXBDTXNWaG45WUdUU08yVVNKbGJ2S2VNZ0dqQkF2WER2RnEtUDJpV1RZRnYzaDBJWkZKZUJqVdIBXEFVX3lxTE5pWm0zaFdPM2pCOVk5LWg3Rmtya3VjaWJuVGtOenJadEtOWjhQX2xUSzVhTWllQi1TZm9RV21xTmkxV3ZwMU5TOVY4SzZ3cjByN3lqYzJvcTV5UHRY?oc=5",
+     "s": "自由藝文網"
     }
    ],
    "cat": "",
-   "label": "韓國",
-   "q": "韓國",
-   "nt": "2026-12-24T05:22+08:00"
+   "label": "2027",
+   "q": "2027",
+   "nt": "2026-12-25T07:02+08:00"
+  },
+  {
+   "kw": "台中市政府",
+   "traffic": "200+",
+   "start": "2026-12-25T01:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNhHHSa25OVcRYXBc7bCaos4EnTdgiI0sfUNdnEeoy3VoIDrHgc7AtCi_cXiA",
+   "news": [
+    {
+     "t": "北屯停車添量能 敦化公園地下停車場驗收中、兒童公園明年6月啟用",
+     "u": "https://tw.news.yahoo.com/%E5%8C%97%E5%B1%AF%E5%81%9C%E8%BB%8A%E6%B7%BB%E9%87%8F%E8%83%BD-%E6%95%A6%E5%8C%96%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%E9%A9%97%E6%94%B6%E4%B8%AD-%E5%85%92%E7%AB%A5%E5%85%AC%E5%9C%92%E6%98%8E%E5%B9%B46%E6%9C%88%E5%95%9F%E7%94%A8-070949832.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "卸任前最後巡禮！葉昭甫視察北屯雙地下停車場 416席汽車位拚啟用",
+     "u": "https://news.pchome.com.tw/society/news586/20261223/index-79802728811635290002.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "台中北屯停車空間再升級 兒童、敦化公園地下停車場將增416席汽車位",
+     "u": "https://n.yam.com/Article/20261223605327",
+     "s": "蕃新聞"
+    }
+   ],
+   "cat": "",
+   "label": "台中市政府",
+   "q": "台中市政府"
   },
   {
    "kw": "李稻葵",
@@ -614,30 +693,82 @@
    "q": "中磊"
   },
   {
-   "kw": "退休",
-   "traffic": "200+",
-   "start": "2026-12-24T04:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaUK55RL0w5fD_AGQpjNCLxf6Z7agNuV0gk13dL_lJgeshk07vnR-0LbevAnE",
+   "kw": "經濟 衰退",
+   "traffic": "100+",
+   "start": "2026-12-25T06:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1CmJKvLxJRsXANMctq8EP-0jcpYujQdOt7u6VekhVt4gzMs4mOKCl3IUlXgU",
    "news": [
     {
-     "t": "麥肯錫：臺灣退休族該準備的是「現金流量表」",
-     "u": "https://www.ctee.com.tw/news/20261222701283-430102",
-     "s": "工商時報"
+     "t": "2027年恐經濟衰退？巴菲特昔日「1名言」藏致富關鍵",
+     "u": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E6%81%90%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80-%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%98%94%E6%97%A5-1%E5%90%8D%E8%A8%80-%E8%97%8F%E8%87%B4%E5%AF%8C%E9%97%9C%E9%8D%B5-143452340.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "中國信託銀行洞察高齡需求 以創新服務守護跨世代家庭",
-     "u": "https://market.ltn.com.tw/article/19163",
-     "s": "自由時報"
+     "t": "2027年若爆發經濟衰退怎辦？股神巴菲特「這句話」一定要聽",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5683200",
+     "s": "自由財經"
     },
     {
-     "t": "84歲妹照顧91歲失能姊，有房產為何仍陷長照困境？吳挺絹律師：趁還能做決定，先做好5項長照規劃",
-     "u": "https://www.fiftyplus.com.tw/articles/37592",
-     "s": "50+全國最大熟齡媒體"
+     "t": "巴菲特的最後篇章：意外、接班與最後一次選股",
+     "u": "https://www.businessinsider.tw/article/11361",
+     "s": "Business Insider Taiwan"
     }
    ],
    "cat": "",
-   "label": "退休",
-   "q": "退休"
+   "label": "經濟衰退",
+   "q": "經濟衰退"
+  },
+  {
+   "kw": "taiwan",
+   "traffic": "100+",
+   "start": "2026-12-25T06:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA9jz65BI7kV25vfuAQhr7tYA3U9Wqbg2DGrgjLQiakUwAEQrO1cFCgRkbqwo",
+   "news": [
+    {
+     "t": "Taiwan donates 228 tonnes of rice to Somaliland",
+     "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870084",
+     "s": "Taipei Times"
+    },
+    {
+     "t": "Taiwan gifts 288 tonnes of rice to Somaliland",
+     "u": "https://www.taiwannews.com.tw/en/news/6492641",
+     "s": "Taiwan News"
+    },
+    {
+     "t": "Taiwan donates 288 metric tons of rice to Somaliland",
+     "u": "https://focustaiwan.tw/politics/202612240011",
+     "s": "Focus Taiwan"
+    }
+   ],
+   "cat": "",
+   "label": "taiwan",
+   "q": "taiwan"
+  },
+  {
+   "kw": "高雄市政府",
+   "traffic": "100+",
+   "start": "2026-12-25T00:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQciwA_zcCo0r57xx9TZTOPyGXf32r8eJrvVtY-xz1xQ7h_RQnBTWnI4v1YEHk",
+   "news": [
+    {
+     "t": "高雄地下管線智慧管理獲中央評鑑優等！3D圖資結合防災應用降低道路挖損風險| 徐炳文 | 地方新聞",
+     "u": "https://www.storm.mg/article/11194232",
+     "s": "風傳媒"
+    },
+    {
+     "t": "持續推動3D圖資結合防災應用 高雄地下管線智慧管理獲中央優等！",
+     "u": "https://news.pchome.com.tw/living/focusnews/20261224/index-79812170423867302009.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "高雄地下管線管理獲優等 3D圖資整合防災應用",
+     "u": "https://n.yam.com/Article/20261224494776",
+     "s": "蕃新聞"
+    }
+   ],
+   "cat": "",
+   "label": "高雄市政府",
+   "q": "高雄市政府"
   },
   {
    "kw": "台南市長",
@@ -661,145 +792,39 @@
      "s": "LINE TODAY"
     }
    ],
+   "nt": "2026-12-25T01:48+08:00",
    "cat": "",
    "label": "台南市長",
-   "q": "台南市長",
-   "nt": "2026-12-25T01:48+08:00"
-  },
-  {
-   "kw": "swift",
-   "traffic": "100+",
-   "start": "2026-12-25T00:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAycbw_wZgsmAsNIOkyKYvcXX5zSHLizlIcxuxC9ze9cE7SZ0h82ObwMz5Hs",
-   "news": [
-    {
-     "t": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
-     "u": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
-     "s": "ESPN"
-    },
-    {
-     "t": "Taylor Swift Surprises Arrowhead Stadium Crew Workers with Cash Gifts After Chiefs Game",
-     "u": "https://people.com/taylor-swift-surprises-workers-with-cash-gifts-after-chiefs-game-12408505",
-     "s": "People.com"
-    },
-    {
-     "t": "Taylor Swift handed out $100 bills to Arrowhead Stadium workers after Chiefs loss to Patriots",
-     "u": "https://www.foxnews.com/outkick-sports/taylor-swift-handed-100-bills-arrowhead-stadium-workers-chiefs-loss-patriots",
-     "s": "Fox News"
-    }
-   ],
-   "cat": "",
-   "label": "swift",
-   "q": "swift"
-  },
-  {
-   "kw": "張硯卿",
-   "traffic": "100+",
-   "start": "2026-12-24T23:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "卸任倒數腳步不停歇！張硯卿壓線談妥16國際優惠",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EdHFLWXdXcnBuVGtaTlByU0lWTDlqNTA2U3lMRm04ODd1aGJQZFJSNGRKZy1NQnBtX0pvd0xNUENOOWpOUk9sUFBGOVZ1N1MteU9SYk91azNySjA?oc=5",
-     "s": "Newtalk新聞"
-    },
-    {
-     "t": "冷門外交拚出百萬流量！最美處長和陳其邁一起畢業了　張硯卿親曝新動向",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EZjJyeE14ZjBnNkR3ZFlZNXBrTUlYX3Y1ZkdzVGZnM0FyZngxa1BRTGJtLUtWYjJkOFphNU1KYl94My15Vzdlb9IBTEFVX3lxTE1NeFN5ZXNBSmpnQ1NJaFpzZnNBMkp5QmhnVDRoYU5LVW5vQU4xUkNYcGp0RkNJbjBIaE1sUGVGQkxDMHQ0SUhsWjMwLWs?oc=5",
-     "s": "三立新聞"
-    },
-    {
-     "t": "高雄人遊神戶4大景點免費！2027元旦先開2館，身分證要帶、換票別跑錯",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHTjgxWWJvVV9TdEhzN0JINGc2ZWdDMmVsZjZ2bFh5dVV3ckV5RnAweU9qVkN3WFJnMi1sdjZvMkcxOHk2QWpPdHN5UDc2a19HZXc?oc=5",
-     "s": "蕃新聞"
-    }
-   ],
-   "cat": "",
-   "label": "張硯卿",
-   "q": "張硯卿",
-   "nt": "2026-12-25T01:48+08:00"
-  },
-  {
-   "kw": "翁章梁",
-   "traffic": "100+",
-   "start": "2026-12-24T23:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoyI3MadsRIJ0uYtEsYaNpLm1PpWUPC2ZAritMC4XEY1_AxnJYfRPp3MQ6FBo",
-   "news": [
-    {
-     "t": "台積電進駐嘉義縣 迎轉型黃金十年",
-     "u": "https://www.cna.com.tw/video/news/4358025",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "翁章梁鬆口 將慎重考慮參選嘉義海區立委",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5682442",
-     "s": "自由時報"
-    },
-    {
-     "t": "新科縣長蔡易餘拚台積電進駐！ 喊嘉義迎黃金10年",
-     "u": "https://fnc.ebc.net.tw/fncnews/headline/225331",
-     "s": "東森電視"
-    }
-   ],
-   "cat": "",
-   "label": "翁章梁",
-   "q": "翁章梁"
-  },
-  {
-   "kw": "習近平",
-   "traffic": "100+",
-   "start": "2026-12-24T23:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-rxoFmcp6tV9QE96aM2Kudo3fXjuTZzJLleYLOml7OGZzfGrXrOuxxlrZ2rM",
-   "news": [
-    {
-     "t": "香港特区の李家超行政長官が習近平国家主席に活動状況を報告",
-     "u": "http://j.people.com.cn/n3/2026/1222/c94474-20531790.html",
-     "s": "人民網日本語版"
-    },
-    {
-     "t": "中国本土との一体化推進を評価、習氏",
-     "u": "https://www.nna.jp/news/3001947",
-     "s": "NNAアジア"
-    },
-    {
-     "t": "マカオ行政長官、北京で習近平国家主席に施政報告…2027年は経済多元化と横琴開発を重点推進（マカオ新聞）",
-     "u": "https://news.yahoo.co.jp/articles/c070ec5fac381469f782925f820ce42e2f5fc9ef",
-     "s": "Yahoo!ニュース"
-    }
-   ],
-   "cat": "",
-   "label": "習近平",
-   "q": "習近平"
-  },
-  {
-   "kw": "寒潮",
-   "traffic": "100+",
-   "start": "2026-12-24T18:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu3_Sos6o9O9xGzhbTdtgtO4emvvJTZ12dNw5AUEmaSPyOWwhP9hbGLdDbERA",
-   "news": [
-    {
-     "t": "农业农村部和中国气象局联合发布农业低温寒冻害风险预警",
-     "u": "https://wap.cj.sina.cn/pc/7x24/5300926",
-     "s": "新浪网"
-    },
-    {
-     "t": "大陸今冬第四波寒潮來襲 局地降溫超過14℃",
-     "u": "https://www.epochtimes.com/gb/26/12/23/n14912726.htm",
-     "s": "大紀元"
-    },
-    {
-     "t": "本轮寒潮防什么？",
-     "u": "https://www.weather.com.cn/video/2026/12/4908116.shtml",
-     "s": "天气网"
-    }
-   ],
-   "cat": "",
-   "label": "寒潮",
-   "q": "寒潮"
+   "q": "台南市長"
   }
  ],
  "history": {
   "2026-12-25": [
+   {
+    "kw": "股災",
+    "label": "股災",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "消費 券",
+    "label": "消費券",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "母親",
+    "label": "母親",
+    "traffic": "500+"
+   },
+   {
+    "kw": "2027",
+    "label": "2027",
+    "traffic": "200+"
+   },
+   {
+    "kw": "台中市政府",
+    "label": "台中市政府",
+    "traffic": "200+"
+   },
    {
     "kw": "台南市長",
     "label": "台南市長",
@@ -808,6 +833,21 @@
    {
     "kw": "swift",
     "label": "swift",
+    "traffic": "100+"
+   },
+   {
+    "kw": "經濟 衰退",
+    "label": "經濟衰退",
+    "traffic": "100+"
+   },
+   {
+    "kw": "taiwan",
+    "label": "taiwan",
+    "traffic": "100+"
+   },
+   {
+    "kw": "高雄市政府",
+    "label": "高雄市政府",
     "traffic": "100+"
    }
   ],
@@ -1433,26 +1473,26 @@
     "200+"
    ],
    [
-    "鄭朝方",
-    "500+",
-    "鵜鶘 vs 雷霆",
+    "川普",
+    "2000+",
+    "退休",
     "200+"
    ],
    [
-    "韓國",
-    "500+",
-    "中磊",
-    "200+"
-   ],
-   [
-    "迷客夏",
+    "吳淡如",
     "200+",
-    "台南市長",
-    "100+"
+    "消費券",
+    "1000+"
    ],
    [
-    "技嘉",
-    "1000+",
+    "鵜鶘 vs 雷霆",
+    "200+",
+    "韓國",
+    "500+"
+   ],
+   [
+    "灰熊 vs 暴龍",
+    "200+",
     "1日手術不住院 商保也能理賠",
     "500+"
    ]
