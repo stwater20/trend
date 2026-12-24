@@ -30,7 +30,23 @@
    "traffic": "5000+",
    "start": "2026-12-24T18:20+08:00",
    "cat": "",
-   "news": []
+   "news": [
+    {
+     "t": "軍公教明年加薪4% 高考起薪破6萬、普考逾4.7萬",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RUXhCM3VaSm0wLVFVU0J0TnJKaE9WdUhlcGtDaW9PMjRsdlVfVDBXcTZVR1BPLVh5blV5a1VaTFpwX1RpRFRxeEY3V0RhOGpCX01COEJ5S3JGNDNzNUIw?oc=5",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "軍公教調薪再加碼！專業加給簡併拍板，21.9 萬人受惠、基層調幅最高 13.21%",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUV81TlROVWtHa0Q2dGNpSnlKcWQ1VUNaUHE0Sk00ZVNNZEUzSzhWMzFMS3dqcmpMbldCdzRPbks4WUNrYmN2Rm1YZFBlVVJHQ29LS1pScjJzWWxGUEIwUw?oc=5",
+     "s": "經理人"
+    },
+    {
+     "t": "軍公教月退金有望變多！退休人員擬調升5.89%「差額追溯補發」， 發放時程一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WSUlycUFHX2JpMGgzS2FLbmdSbDNvUzNTbFIzVmdlNGtiRnVITGp5R3RTTExhc0dqMWY0UVZkclRTcG04cDdIdTBZRHd3UC1p?oc=5",
+     "s": "風傳媒"
+    }
+   ]
   },
   {
    "kw": "川普",
@@ -80,6 +96,30 @@
     }
    ],
    "ask": 1
+  },
+  {
+   "kw": "技嘉",
+   "label": "技嘉",
+   "traffic": "1000+",
+   "start": "2026-12-24T22:50+08:00",
+   "cat": "stock",
+   "news": [
+    {
+     "t": "技嘉尾牙》捲輝達風波！葉培城霸氣喊「沒在怕、不碰灰色地帶」...明年不算東南亞業績仍高度成長",
+     "u": "https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89%E5%B0%BE%E7%89%99%E3%80%8B%E6%8D%B2%E8%BC%9D%E9%81%94%E9%A2%A8%E6%B3%A2%EF%BC%81%E8%91%89%E5%9F%B9%E5%9F%8E%E9%9C%B8%E6%B0%A3%E5%96%8A%E3%80%8C%E6%B2%92%E5%9C%A8%E6%80%95%E3%80%81%E4%B8%8D%E7%A2%B0%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%B6%E3%80%8D%E6%98%8E%E5%B9%B4%E4%B8%8D%E7%AE%97%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%A5%AD%E7%B8%BE%E4%BB%8D%E9%AB%98%E5%BA%A6%E6%88%90%E9%95%B7-111151756.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "技嘉40週年旺年會！11道美食上桌 華莎壓軸開唱",
+     "u": "https://inews.setn.com/news/1961188",
+     "s": "三立新聞"
+    },
+    {
+     "t": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
+     "u": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
+     "s": "TechNews 科技新報"
+    }
+   ]
   },
   {
    "kw": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
@@ -222,6 +262,30 @@
     }
    ],
    "ask": 1
+  },
+  {
+   "kw": "鄭朝方",
+   "label": "鄭朝方",
+   "traffic": "500+",
+   "start": "2026-12-24T23:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "鄭朝方布局竹縣小內閣　邀陳家緯掌交通處",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56MlNfZ1lRRVJiZ2xlS2VYSjFZVmRUc3l3bVZwOTVIdWRMazFtTV9UbkdyOUpWc2RWRWVHX2NmSlZMcFVIWDlmV29zUDdMbGxyY3VmRGJ2ZXA4T0o1NWRSclN6T3pnSzdO0gFuQVVfeXFMTjk0RGtHd1ZLUTExNThLUXBlS084ZE5LektScTluMmxtWWhWZ25zR3JWWUVqVFJ6WENpa3JXWTFYSWFEZGVybjJGV1Z1R3lsSG1WeGVQd3BEY1R1MUZNRFJqUGhoNTM0c1NvekxnOHc?oc=5",
+     "s": "自由時報"
+    },
+    {
+     "t": "鄭朝方找陳家緯 治竹縣塞車",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVN2o1S0ZIX3lHc0NwT0Z0TWdDeDNScTJOQVpteFpiekJkaVdILThWYmN6eVl3YkkzNkJ6aUJpdTFFcmxyUkJxSTljNU9VQ2x0eGQ2M1RR0gFWQVVfeXFMTU5HZUhqd3V6bHFpSGpoWVZqTlV3TjJDMWFPaWh6dGMwWnNib1lCRjd0NnRXeWM3aGxzYS1YVzNnN2s3R1J3NVlHR2JDN2JsckNyWUM4X1E?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "鄭朝方小內閣亮牌！陳家緯掌交通處 副縣長人選仍留懸念",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZQ2dGZUdwd1NKN3E4MTh3VGdmbFd0NDJTOVQzWWhramg0N0VDM2dWVWlNMHZvQ3NIVG4xY1JfNUgzR2tIZlNYY05yZUVaM3U5SGV3OXdUZlVPUmhrdl81SDZKUW90cV9TSUNOdVJn?oc=5",
+     "s": "中時新聞網"
+    }
+   ]
   },
   {
    "kw": "退休",
@@ -488,6 +552,78 @@
    ]
   },
   {
+   "kw": "哈利波特",
+   "label": "哈利波特",
+   "traffic": "200+",
+   "start": "2026-12-24T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
+     "u": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+     "s": "The Guardian"
+    },
+    {
+     "t": "JK Rowling isn’t why you should boycott HBO’s Harry Potter",
+     "u": "https://www.telegraph.co.uk/news/2026/12/24/jk-rowling-isnt-why-you-should-boycott-hbos-harry-potter/",
+     "s": "The Telegraph"
+    },
+    {
+     "t": "I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter'",
+     "u": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+     "s": "USA Today"
+    }
+   ]
+  },
+  {
+   "kw": "高乘載",
+   "label": "高乘載",
+   "traffic": "200+",
+   "start": "2026-12-24T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "交通部：雙連假高鐵預期湧排隊人潮台鐵國道客運仍有餘位| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612240273.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "聖誕連假疏運攻略一次看！21處省道地雷曝 高鐵超尖峰恐閘門管制",
+     "u": "https://news.tvbs.com.tw/life/4070127",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "行憲紀念日連假車潮來了！全台21處省道恐塞車 合歡山啟動高乘載",
+     "u": "https://tw.news.yahoo.com/%E8%A1%8C%E6%86%B2%E7%B4%80%E5%BF%B5%E6%97%A5%E9%80%A3%E5%81%87%E8%BB%8A%E6%BD%AE%E4%BE%86%E4%BA%86-%E5%85%A8%E5%8F%B021%E8%99%95%E7%9C%81%E9%81%93%E6%81%90%E5%A1%9E%E8%BB%8A-%E5%90%88%E6%AD%A1%E5%B1%B1%E5%95%9F%E5%8B%95%E9%AB%98%E4%B9%98%E8%BC%89-072400893.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "李稻葵",
+   "label": "李稻葵",
+   "traffic": "200+",
+   "start": "2026-12-24T23:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
+     "u": "https://www.worldjournal.com/wj/story/121343/9959931",
+     "s": "世界新聞網"
+    },
+    {
+     "t": "清华教授李稻葵：财富自由要20倍家庭年开支，中国多数人一生难达",
+     "u": "https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60425516/%E6%B8%85%E5%8D%8E%E6%95%99%E6%8E%88%E6%9D%8E%E7%A8%BB%E8%91%B5-%E8%B4%A2%E5%AF%8C%E8%87%AA%E7%94%B1%E8%A6%8120%E5%80%8D%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BC%80%E6%94%AF-%E4%B8%AD%E5%9B%BD%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%B8%80%E7%94%9F%E9%9A%BE%E8%BE%BE",
+     "s": "香港01"
+    },
+    {
+     "t": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
+     "u": "https://www.worldjournal.com/wj/story/121343/9959931?zh-cn",
+     "s": "世界新聞網"
+    }
+   ]
+  },
+  {
    "kw": "寒潮",
    "label": "寒潮",
    "traffic": "100+",
@@ -510,7 +646,79 @@
      "s": "天气网"
     }
    ]
+  },
+  {
+   "kw": "習近平",
+   "label": "習近平",
+   "traffic": "100+",
+   "start": "2026-12-24T23:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "香港特区の李家超行政長官が習近平国家主席に活動状況を報告",
+     "u": "http://j.people.com.cn/n3/2026/1222/c94474-20531790.html",
+     "s": "人民網日本語版"
+    },
+    {
+     "t": "中国本土との一体化推進を評価、習氏",
+     "u": "https://www.nna.jp/news/3001947",
+     "s": "NNAアジア"
+    },
+    {
+     "t": "マカオ行政長官、北京で習近平国家主席に施政報告…2027年は経済多元化と横琴開発を重点推進（マカオ新聞）",
+     "u": "https://news.yahoo.co.jp/articles/c070ec5fac381469f782925f820ce42e2f5fc9ef",
+     "s": "Yahoo!ニュース"
+    }
+   ]
+  },
+  {
+   "kw": "翁章梁",
+   "label": "翁章梁",
+   "traffic": "100+",
+   "start": "2026-12-24T23:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台積電進駐嘉義縣 迎轉型黃金十年",
+     "u": "https://www.cna.com.tw/video/news/4358025",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "翁章梁鬆口 將慎重考慮參選嘉義海區立委",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5682442",
+     "s": "自由時報"
+    },
+    {
+     "t": "新科縣長蔡易餘拚台積電進駐！ 喊嘉義迎黃金10年",
+     "u": "https://fnc.ebc.net.tw/fncnews/headline/225331",
+     "s": "東森電視"
+    }
+   ]
+  },
+  {
+   "kw": "張硯卿",
+   "label": "張硯卿",
+   "traffic": "100+",
+   "start": "2026-12-24T23:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "卸任倒數腳步不停歇！張硯卿壓線談妥16國際優惠",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EdHFLWXdXcnBuVGtaTlByU0lWTDlqNTA2U3lMRm04ODd1aGJQZFJSNGRKZy1NQnBtX0pvd0xNUENOOWpOUk9sUFBGOVZ1N1MteU9SYk91azNySjA?oc=5",
+     "s": "Newtalk新聞"
+    },
+    {
+     "t": "冷門外交拚出百萬流量！最美處長和陳其邁一起畢業了　張硯卿親曝新動向",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EZjJyeE14ZjBnNkR3ZFlZNXBrTUlYX3Y1ZkdzVGZnM0FyZngxa1BRTGJtLUtWYjJkOFphNU1KYl94My15Vzdlb9IBTEFVX3lxTE1NeFN5ZXNBSmpnQ1NJaFpzZnNBMkp5QmhnVDRoYU5LVW5vQU4xUkNYcGp0RkNJbjBIaE1sUGVGQkxDMHQ0SUhsWjMwLWs?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "高雄人遊神戶4大景點免費！2027元旦先開2館，身分證要帶、換票別跑錯",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHTjgxWWJvVV9TdEhzN0JINGc2ZWdDMmVsZjZ2bFh5dVV3ckV5RnAweU9qVkN3WFJnMi1sdjZvMkcxOHk2QWpPdHN5UDc2a19HZXc?oc=5",
+     "s": "蕃新聞"
+    }
+   ]
   }
  ],
- "updated": "2026-12-24T18:37+08:00"
+ "updated": "2026-12-25T01:48+08:00"
 }

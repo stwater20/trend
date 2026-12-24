@@ -1,17 +1,33 @@
 {
- "updated": "2026-12-24 18:37",
- "updated_iso": "2026-12-24T18:37+08:00",
+ "updated": "2026-12-25 01:48",
+ "updated_iso": "2026-12-25T01:48+08:00",
  "items": [
   {
    "kw": "軍 公教",
    "traffic": "5000+",
    "start": "2026-12-24T18:20+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "軍公教明年加薪4% 高考起薪破6萬、普考逾4.7萬",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RUXhCM3VaSm0wLVFVU0J0TnJKaE9WdUhlcGtDaW9PMjRsdlVfVDBXcTZVR1BPLVh5blV5a1VaTFpwX1RpRFRxeEY3V0RhOGpCX01COEJ5S3JGNDNzNUIw?oc=5",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "軍公教調薪再加碼！專業加給簡併拍板，21.9 萬人受惠、基層調幅最高 13.21%",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUV81TlROVWtHa0Q2dGNpSnlKcWQ1VUNaUHE0Sk00ZVNNZEUzSzhWMzFMS3dqcmpMbldCdzRPbks4WUNrYmN2Rm1YZFBlVVJHQ29LS1pScjJzWWxGUEIwUw?oc=5",
+     "s": "經理人"
+    },
+    {
+     "t": "軍公教月退金有望變多！退休人員擬調升5.89%「差額追溯補發」， 發放時程一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WSUlycUFHX2JpMGgzS2FLbmdSbDNvUzNTbFIzVmdlNGtiRnVITGp5R3RTTExhc0dqMWY0UVZkclRTcG04cDdIdTBZRHd3UC1p?oc=5",
+     "s": "風傳媒"
+    }
+   ],
    "cat": "",
    "label": "軍公教",
    "q": "軍公教",
-   "nt": "2026-12-24T18:37+08:00"
+   "nt": "2026-12-25T01:48+08:00"
   },
   {
    "kw": "紅包",
@@ -68,6 +84,32 @@
    "nt": "2026-12-24T05:22+08:00"
   },
   {
+   "kw": "技嘉",
+   "traffic": "1000+",
+   "start": "2026-12-24T22:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq9z013B8PH3ejGqOgQCTUivTy8IXzdnLqi98w0_Jj4rxiicQm33y52K9tbvw",
+   "news": [
+    {
+     "t": "技嘉尾牙》捲輝達風波！葉培城霸氣喊「沒在怕、不碰灰色地帶」...明年不算東南亞業績仍高度成長",
+     "u": "https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89%E5%B0%BE%E7%89%99%E3%80%8B%E6%8D%B2%E8%BC%9D%E9%81%94%E9%A2%A8%E6%B3%A2%EF%BC%81%E8%91%89%E5%9F%B9%E5%9F%8E%E9%9C%B8%E6%B0%A3%E5%96%8A%E3%80%8C%E6%B2%92%E5%9C%A8%E6%80%95%E3%80%81%E4%B8%8D%E7%A2%B0%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%B6%E3%80%8D%E6%98%8E%E5%B9%B4%E4%B8%8D%E7%AE%97%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%A5%AD%E7%B8%BE%E4%BB%8D%E9%AB%98%E5%BA%A6%E6%88%90%E9%95%B7-111151756.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "技嘉40週年旺年會！11道美食上桌 華莎壓軸開唱",
+     "u": "https://inews.setn.com/news/1961188",
+     "s": "三立新聞"
+    },
+    {
+     "t": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
+     "u": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
+     "s": "TechNews 科技新報"
+    }
+   ],
+   "cat": "stock",
+   "label": "技嘉",
+   "q": "技嘉"
+  },
+  {
    "kw": "台股重返38,000點與三大法人最新買賣超動向",
    "traffic": "1000+",
    "start": "2026-12-24T17:30+08:00",
@@ -95,58 +137,31 @@
    "q": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答"
   },
   {
-   "kw": "報酬 率",
-   "traffic": "1000+",
-   "start": "2026-12-23T22:50+08:00",
+   "kw": "鄭朝方",
+   "traffic": "500+",
+   "start": "2026-12-24T23:20+08:00",
    "pic": "",
    "news": [
     {
-     "t": "0050今年含息報酬率飆40% 一票人竟賠錢？ 達人揭定期定額迷思",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZb2Y1dmpiTHVKaElPcEluRDJhWURHWi0wTm9lN1FHWW8tOHN4RTNmaHJLcmZyanhvQzFjcE5UNWlpMkE4YkJKc3BkNUNmT0E2VjRaZ1ZhLTZtUQ?oc=5",
-     "s": "東森電視"
+     "t": "鄭朝方布局竹縣小內閣　邀陳家緯掌交通處",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56MlNfZ1lRRVJiZ2xlS2VYSjFZVmRUc3l3bVZwOTVIdWRMazFtTV9UbkdyOUpWc2RWRWVHX2NmSlZMcFVIWDlmV29zUDdMbGxyY3VmRGJ2ZXA4T0o1NWRSclN6T3pnSzdO0gFuQVVfeXFMTjk0RGtHd1ZLUTExNThLUXBlS084ZE5LektScTluMmxtWWhWZ25zR3JWWUVqVFJ6WENpa3JXWTFYSWFEZGVybjJGV1Z1R3lsSG1WeGVQd3BEY1R1MUZNRFJqUGhoNTM0c1NvekxnOHc?oc=5",
+     "s": "自由時報"
     },
     {
-     "t": "台股基金、ETF 今年來績效出爐 14檔報酬率突破五成",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRldiM25qNTIzR25VZS1ZOXlrdHpuMjJpeDJOcnhTdjRvZnpYWUlveVFjSDc3NXBxWkM1eTVyODNZTmJaRl9YQ0hnLWhZRFZuU0FvRzN1V0EzQdIBX0FVX3lxTE00LTFLcW5GRENMbnp0c0hrN2tsYVNxS0hxaHVwTTgyamw2aEM3S0NSd0hMZnVld0UweGVGZGpEemh3X1YtMG04cEVWM3JyNThTdS1RX0VnanNmekVlc2tF?oc=5",
-     "s": "經濟日報"
+     "t": "鄭朝方找陳家緯 治竹縣塞車",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVN2o1S0ZIX3lHc0NwT0Z0TWdDeDNScTJOQVpteFpiekJkaVdILThWYmN6eVl3YkkzNkJ6aUJpdTFFcmxyUkJxSTljNU9VQ2x0eGQ2M1RR0gFWQVVfeXFMTU5HZUhqd3V6bHFpSGpoWVZqTlV3TjJDMWFPaWh6dGMwWnNib1lCRjd0NnRXeWM3aGxzYS1YVzNnN2s3R1J3NVlHR2JDN2JsckNyWUM4X1E?oc=5",
+     "s": "UDN"
     },
     {
-     "t": "韓國Toss Securities報告：頻繁進出投資人報酬率僅高報酬群的13分之1",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11S1BYUkZXOVdHZjh2ZW16SV95Vzk4VHlCWHZ4YnFaQ19zOXI4S0pxbXhIR0dxdjh0Y09EWFpzendKSXZYTXJRN3JyWmtHd0tmUnBQa2FxWmNJVEYzNHducHpsRmNYVWZzc0ZLVE9fTjc2NUdIR00xeWR3?oc=5",
-     "s": "BigGo 財經"
+     "t": "鄭朝方小內閣亮牌！陳家緯掌交通處 副縣長人選仍留懸念",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZQ2dGZUdwd1NKN3E4MTh3VGdmbFd0NDJTOVQzWWhramg0N0VDM2dWVWlNMHZvQ3NIVG4xY1JfNUgzR2tIZlNYY05yZUVaM3U5SGV3OXdUZlVPUmhrdl81SDZKUW90cV9TSUNOdVJn?oc=5",
+     "s": "中時新聞網"
     }
    ],
    "cat": "",
-   "label": "報酬率",
-   "q": "報酬率",
-   "nt": "2026-12-24T10:43+08:00"
-  },
-  {
-   "kw": "klasemen persib bandung vs bhayangkara fc",
-   "traffic": "1000+",
-   "start": "2026-12-23T22:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSgug6nk9X2Rs55zbvVjwlywQFW6UrrdrQ0k1cUj_cQrPNnU8Gk44QvQZfdEM",
-   "news": [
-    {
-     "t": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
-     "u": "https://news.republika.co.id/berita/tqik7f5030000/adam-alis-tetap-optimistis-persib-bandung-pertahankan-gelar-juara-liga-1",
-     "s": "republika.co.id"
-    },
-    {
-     "t": "Biarkan Paruh Musim Dikuasai Mereka Dulu, Mari Bung Rebut Kembali di Akhir Musim!",
-     "u": "https://jabar.tribunnews.com/superball/1193453/biarkan-paruh-musim-dikuasai-mereka-dulu-mari-bung-rebut-kembali-di-akhir-musim",
-     "s": "Tribunjabar.id"
-    },
-    {
-     "t": "Persib Vs Bhayangkara FC Nihil Gol di Babak Pertama",
-     "u": "https://www.detik.com/jabar/sepakbola/d-8811411/persib-vs-bhayangkara-fc-nihil-gol-di-babak-pertama",
-     "s": "detikcom"
-    }
-   ],
-   "cat": "sports",
-   "ask": 1,
-   "label": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
-   "q": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1"
+   "label": "鄭朝方",
+   "q": "鄭朝方",
+   "nt": "2026-12-25T01:48+08:00"
   },
   {
    "kw": "胡瓜與承影傳播針對《下面一位》分潤與解約爭議的最新回應",
@@ -258,91 +273,82 @@
    "nt": "2026-12-24T05:22+08:00"
   },
   {
-   "kw": "al nassr",
-   "traffic": "500+",
-   "start": "2026-12-24T00:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jh9_zmhJfDJk4U-_0867DmovcZaAQYjWMat4cdE9YEeJKRvkR3jOFWznCZo",
+   "kw": "李稻葵",
+   "traffic": "200+",
+   "start": "2026-12-24T23:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz4zMT6m1bZH5-Bh7GWEmUY3-1VbjfRhmbozfBybfF6UiQhqUpWhO0vtLrn84",
    "news": [
     {
-     "t": "Licensable picture: Logo of fashion house Dior in Paris",
-     "u": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUWTk0Tg",
-     "s": "Reuters Connect"
+     "t": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
+     "u": "https://www.worldjournal.com/wj/story/121343/9959931",
+     "s": "世界新聞網"
     },
     {
-     "t": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
-     "u": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xRzE2NUk",
-     "s": "Reuters Connect"
+     "t": "清华教授李稻葵：财富自由要20倍家庭年开支，中国多数人一生难达",
+     "u": "https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60425516/%E6%B8%85%E5%8D%8E%E6%95%99%E6%8E%88%E6%9D%8E%E7%A8%BB%E8%91%B5-%E8%B4%A2%E5%AF%8C%E8%87%AA%E7%94%B1%E8%A6%8120%E5%80%8D%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BC%80%E6%94%AF-%E4%B8%AD%E5%9B%BD%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%B8%80%E7%94%9F%E9%9A%BE%E8%BE%BE",
+     "s": "香港01"
     },
     {
-     "t": "Licensable picture: The Cold Moon, which is December's full moon and this year's closest supermoon, rises near the Makkah Royal Clock Tower in the holy city of Mecca",
-     "u": "https://www.reutersconnect.com/item/the-cold-moon-which-is-decembers-full-moon-and-this-years-closest-supermoon-rises-near-the-makkah-royal-clock-tower-in-the-holy-city-of-mecca/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlVEUEE1WVdDVg",
-     "s": "Reuters Connect"
+     "t": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
+     "u": "https://www.worldjournal.com/wj/story/121343/9959931?zh-cn",
+     "s": "世界新聞網"
     }
    ],
    "cat": "",
-   "label": "al nassr",
-   "q": "al nassr"
+   "label": "李稻葵",
+   "q": "李稻葵"
   },
   {
-   "kw": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
-   "traffic": "500+",
-   "start": "2026-12-24T00:20+08:00",
-   "pic": "",
+   "kw": "哈利波特",
+   "traffic": "200+",
+   "start": "2026-12-24T23:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfrg4cwKqPaKqvrcUoW6ZaPbd4MrCBY5Nmiow2nGl4OBkMAKxT4l3IroWsW9s",
    "news": [
     {
-     "t": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
-     "u": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOTzh1ck15MXNjRm1GU2UxbmZ4eW9kR2ZaeWkwdWxKejRoMlB4NnZMbF8zYW9LcWhQQnQwQWdONWsySUZKdUh6Q200LU80SHl0bTFkcmdyVTBQX0NVcEZZd2lJSG8wakxPV0dERGNyd2dvOWFxTEdSam5JU1lxZm5mRTJSX1ZRSHMtYzBuYnVqSllBN3lfRVJtNnQ3Vmw1T0J3UFJ3bV91VS1jcGNKNzV2ZDVfbWZlMXBwMU1IQzhrRGtpeU43Y2RTcV93aW5YWF9uOHl0cXBRdUdzNmxpRUd5dkFDMTNDdXF4V3VNcjE2OWxlcjRQLXg3dmpZb0hROWw1OWVobzQyM3hCSWVObEtlUl9xdENQRTZZaWJLY0R2NVRWWWNWNF9EbWhEN3UteHZjREhPMU52Y0c2NkQyX055bkhLRHBRcFJFQjBJd0o1YzFBanlxUlQycy0xRGx5RFZPTjRmWWlCUkFVMm9XRXc0eTI2TWhnR1gtWUU3QksxNUdjMlV2MlNfTU5iSnJsWC1zWlg2UEhZdXc3Zw?oc=5",
+     "t": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
+     "u": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+     "s": "The Guardian"
+    },
+    {
+     "t": "JK Rowling isn’t why you should boycott HBO’s Harry Potter",
+     "u": "https://www.telegraph.co.uk/news/2026/12/24/jk-rowling-isnt-why-you-should-boycott-hbos-harry-potter/",
+     "s": "The Telegraph"
+    },
+    {
+     "t": "I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter'",
+     "u": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+     "s": "USA Today"
+    }
+   ],
+   "cat": "",
+   "label": "哈利波特",
+   "q": "哈利波特"
+  },
+  {
+   "kw": "高乘載",
+   "traffic": "200+",
+   "start": "2026-12-24T23:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBQLj4m9eH2d74wqhFwMt8eF4eneup9Yvcc-v11EW8jEGsm1pJrXdhQtMnL8M",
+   "news": [
+    {
+     "t": "交通部：雙連假高鐵預期湧排隊人潮台鐵國道客運仍有餘位| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612240273.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "聖誕連假疏運攻略一次看！21處省道地雷曝 高鐵超尖峰恐閘門管制",
+     "u": "https://news.tvbs.com.tw/life/4070127",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "行憲紀念日連假車潮來了！全台21處省道恐塞車 合歡山啟動高乘載",
+     "u": "https://tw.news.yahoo.com/%E8%A1%8C%E6%86%B2%E7%B4%80%E5%BF%B5%E6%97%A5%E9%80%A3%E5%81%87%E8%BB%8A%E6%BD%AE%E4%BE%86%E4%BA%86-%E5%85%A8%E5%8F%B021%E8%99%95%E7%9C%81%E9%81%93%E6%81%90%E5%A1%9E%E8%BB%8A-%E5%90%88%E6%AD%A1%E5%B1%B1%E5%95%9F%E5%8B%95%E9%AB%98%E4%B9%98%E8%BC%89-072400893.html",
      "s": "Yahoo新聞"
-    },
-    {
-     "t": "本土男星爆「積蓄全賠光」！改當「餐廳洗碗工」　求生近況曝光",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpSlY3YmM4WHNLeE15NEJ3MmtmdTFqNGxRTXZvaU1ZeUtlSFBnY1JKSHV6d2I2WkZwMmZBSVBxV0JQcmd6ZXJ1T9IBTEFVX3lxTE54X0FGU2pZQm1WZ0JNZ09ZQ0xocHkydzk4c21qcm9vaFVtaVRkS3ZDRl9BWEUwbE94aGE4TDltR0lYa1gtelYzVFp3RzM?oc=5",
-     "s": "三立新聞"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
-   "q": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
-   "nt": "2026-12-24T05:22+08:00"
-  },
-  {
-   "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
-   "traffic": "500+",
-   "start": "2026-12-23T23:30+08:00",
-   "pic": "",
-   "news": [],
-   "nt": "2026-12-24T18:37+08:00",
-   "cat": "",
-   "ask": 1,
-   "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
-   "q": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節"
-  },
-  {
-   "kw": "金宣虎",
-   "traffic": "500+",
-   "start": "2026-12-23T22:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVNg3lpiKTQi3L50KfbFYUb05cEKUWA9Y0kQLJt2RT7lS57_v42eCHEJcLFH0",
-   "news": [
-    {
-     "t": "金宣虎、高允貞遭抓包貼文藏戀愛蛛絲馬跡 粉絲：坐等元旦情侶",
-     "u": "https://tw.news.yahoo.com/%E9%87%91%E5%AE%A3%E8%99%8E-%E9%AB%98%E5%85%81%E8%B2%9E%E9%81%AD%E6%8A%93%E5%8C%85%E8%B2%BC%E6%96%87%E8%97%8F%E6%88%80%E6%84%9B%E8%9B%9B%E7%B5%B2%E9%A6%AC%E8%B7%A1-%E7%B2%89%E7%B5%B2-%E5%9D%90%E7%AD%89%E5%85%83%E6%97%A6%E6%83%85%E4%BE%B6-115600500.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "金宣虎、高允貞爆戀愛ing？ 同款愛心符號露端倪",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5682031",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "金宣虎、高允貞IG貼文疑藏戀愛證據！粉絲嗨翻：坐等元旦情侶 | 日韓 | 娛樂",
-     "u": "https://www.nownews.com/news/6903178",
-     "s": "NOWnews今日新聞"
-    }
-   ],
-   "cat": "",
-   "label": "金宣虎",
-   "q": "金宣虎"
+   "label": "高乘載",
+   "q": "高乘載"
   },
   {
    "kw": "許原龍",
@@ -634,110 +640,136 @@
    "q": "退休"
   },
   {
-   "kw": "個人資訊",
-   "traffic": "200+",
-   "start": "2026-12-23T23:00+08:00",
+   "kw": "台南市長",
+   "traffic": "100+",
+   "start": "2026-12-25T00:30+08:00",
    "pic": "",
    "news": [
     {
-     "t": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mRlBHSDR5WnRib2pHOGRIWkc0UllzRXF5c280Z0g3N29HTFlWSG82Qm9MU0Q3V0dReUdlQnczRVk4T0RPUHRSSTkxVDJiZw?oc=5",
-     "s": "iThome"
+     "t": "卸任台南市長投入立委補選？ 黃偉哲：再看看- 政治",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd3ZjelNKQ09FVjRKaDBfMmVEYUdWQzRtdDRBYzJpckxiZU14dmNxRUFLc3VIbmlJcjZCT2pnWjdxbjN2YTRrdU9JRDZwWUFwb2ZnblY3X2lVZDBVX3E2MXduQlFLV3BYejNQYUN1ZlJOdw?oc=5",
+     "s": "華視新聞網"
     },
     {
-     "t": "COVER使用的Notion AI外包商遭駭 784筆個資外洩波及交易對象與客戶",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkpqXzRHNml1N3BrZk5nWXNSc21saXVKOXlOT0FTakUxNURrT3BqTTBmSDhnUkFtYUd0M2kwYkVScXppVlp1NWIwVUVZeTVDbGw1Sk9QYWo4elNfV183WW5YQkVfTEJlYTN1LWtpbkxaeVRPQXlsZXFPZDBMdFYydUwyMUpfRUJ2dzVoSXhrRklXalc3SzlscEllbw?oc=5",
-     "s": "4Gamers"
+     "t": "告別最後上班日! 台南市長黃偉哲 市府進行告別巡禮狂收鮮花",
+     "u": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPbHZQeDFlS1YxM3ZjczBuaHZ1aGFxSElTVGRoYUlsTVBXVzZTRlptbDZmbjBncVhZWmE0bFJUVWJrQTdMWFVrTFVPVVhvMmF0TFVCV0ZncmtqZGtycHBGM2pVN0NwU1FJb2RWUTZIQ2tROEFibnpMN1oxRFI0cVJldXZ3TTgxcGZwYzVPV1hYc0s5MkpQaDk5c25tN0d6TFJySWNjelh1OFk5UVpKdm91SlVNTjNlSWMwTEZRWFYtRVhUREZSSzhyUDVhOXNud2MzeWlsbmxpS2dfZkxPU1hQa3BCcXlBVWowYVZzZzJzUGdCZGdHeXp2MDlmeHUwLTRhWWtoRmJQenpHOFd5QjU5d3NNQUprQ2RXbmk1TmRKQmtMc2dibmhQZzEwX0ZpcENNM3NtSnJYR21aMWlZbEQwNlBmTVRwTURzWXFjbUtIQVJ5YUpLdmRJNXdxSlVBUHRqa2c4bUNpME5iVzRwMDNacVFLR2NOMzFWT21OWWZ1NDJiQ3hiMi1GYW41OU5xUQ?oc=5",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "じゃんぱら經委託業者遭非法存取，78萬筆個資外洩 含銀行帳戶資訊與身分證件號碼",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XVnhyNF9lTHRfVnVWSHc1b1p5emd5aUMtd2Nxam1ZUUZ3cE9XcDRRTTI1ek5LemdVTnFQRl9sMUl2aXZ3aEc1N0VkNERDWHZha0M5U2JfdGVTS2c5ZzZqSENad1Jmc05Lazg2TEJhUGE0akNFUUs1Ny1n?oc=5",
-     "s": "BigGo 財經"
-    }
-   ],
-   "cat": "",
-   "label": "個人資訊",
-   "q": "個人資訊",
-   "nt": "2026-12-24T05:22+08:00"
-  },
-  {
-   "kw": "庫藏股",
-   "traffic": "200+",
-   "start": "2026-12-23T22:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQenzQy8Qt81pUXLX_hBkshq_fsgNesdZGpHwf5FwPWEjL2o2OeBYwexdcwZ2M",
-   "news": [
-    {
-     "t": "AI電源大廠光寶科祭庫藏股 148元至255元買回1萬張轉讓員工 | 蕭宥宸 | 新聞",
-     "u": "https://www.storm.mg/article/11193919",
-     "s": "風傳媒"
-    },
-    {
-     "t": "光寶科擬斥最高25.5億元買回1萬張庫藏股轉讓員工| 優分析",
-     "u": "https://today.line.me/tw/v3/article/wJXQLZY",
+     "t": "卸任台南市長投入立委補選？ 黃偉哲：再看看 | 華視新聞",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ydzZjU1dsdllUWFY0UkJvWS11cndGcXVNNzBwS2Y5dG44VkdDaFhVNUxqU3hmMmxtS0phcmZ3NXZ6dGlTMVd5ZV95ZEpWcVRDUmY3SGxoMnZ4al9qdDEzbHRDU2cyUVlVbThoeVIzR2V3R1FaaVBXTW12Tnk?oc=5",
      "s": "LINE TODAY"
-    },
-    {
-     "t": "股價回檔近4成！光寶科宣布「買回1萬張庫藏股」 全數轉讓員工",
-     "u": "https://news.tvbs.com.tw/money/4069623",
-     "s": "TVBS新聞"
     }
    ],
    "cat": "",
-   "label": "庫藏股",
-   "q": "庫藏股"
+   "label": "台南市長",
+   "q": "台南市長",
+   "nt": "2026-12-25T01:48+08:00"
   },
   {
-   "kw": "ai 動物指令",
-   "traffic": "200+",
-   "start": "2026-12-23T22:50+08:00",
+   "kw": "swift",
+   "traffic": "100+",
+   "start": "2026-12-25T00:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAycbw_wZgsmAsNIOkyKYvcXX5zSHLizlIcxuxC9ze9cE7SZ0h82ObwMz5Hs",
+   "news": [
+    {
+     "t": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
+     "u": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
+     "s": "ESPN"
+    },
+    {
+     "t": "Taylor Swift Surprises Arrowhead Stadium Crew Workers with Cash Gifts After Chiefs Game",
+     "u": "https://people.com/taylor-swift-surprises-workers-with-cash-gifts-after-chiefs-game-12408505",
+     "s": "People.com"
+    },
+    {
+     "t": "Taylor Swift handed out $100 bills to Arrowhead Stadium workers after Chiefs loss to Patriots",
+     "u": "https://www.foxnews.com/outkick-sports/taylor-swift-handed-100-bills-arrowhead-stadium-workers-chiefs-loss-patriots",
+     "s": "Fox News"
+    }
+   ],
+   "cat": "",
+   "label": "swift",
+   "q": "swift"
+  },
+  {
+   "kw": "張硯卿",
+   "traffic": "100+",
+   "start": "2026-12-24T23:50+08:00",
    "pic": "",
    "news": [
     {
-     "t": "盤點2026年ChatGPT、Gemini爆紅玩法！指令複製貼上算命、變動物 | 3C車市 | 生活",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90S3lDY213NUxjWmtrQW93MGFHUDFDb0dLT0NiMVF3TEVHa1dhX29sRWx0b0d0Qmhpb0FGNjFnZ3I5N0FfY0x3ZEdZYV8?oc=5",
-     "s": "NOWnews今日新聞"
+     "t": "卸任倒數腳步不停歇！張硯卿壓線談妥16國際優惠",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EdHFLWXdXcnBuVGtaTlByU0lWTDlqNTA2U3lMRm04ODd1aGJQZFJSNGRKZy1NQnBtX0pvd0xNUENOOWpOUk9sUFBGOVZ1N1MteU9SYk91azNySjA?oc=5",
+     "s": "Newtalk新聞"
     },
     {
-     "t": "ChatGPT又有新玩法！妳是貓系、狐狸系還是水獺系長相？一鍵生成動物同框寫真，3款AI指令直接複製",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WOHBmcWNlLXVYZEF2azh4ZE5hVU5nUVBkUm9rUjVmdU9BendSOE1tOGZwWkxkendKTUJvbXBYdjZidVZzNkdSYkcwVERHLU1rV1B6alVZeG5qRjlZ0gFiQVVfeXFMTUFZRi1ad1dRUzBncXdjZ3V6T0FJUEpTQWk4WWhzN3Y4b3lwZXk1YzR3VzAtWDVsRndVM1VVZF9ZRFRUalRkb2dDX2ZfcXRaaktVRHFTeXpiWTgyZzBuVkIwT2c?oc=5",
-     "s": "udn 女子漾"
+     "t": "冷門外交拚出百萬流量！最美處長和陳其邁一起畢業了　張硯卿親曝新動向",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EZjJyeE14ZjBnNkR3ZFlZNXBrTUlYX3Y1ZkdzVGZnM0FyZngxa1BRTGJtLUtWYjJkOFphNU1KYl94My15Vzdlb9IBTEFVX3lxTE1NeFN5ZXNBSmpnQ1NJaFpzZnNBMkp5QmhnVDRoYU5LVW5vQU4xUkNYcGp0RkNJbjBIaE1sUGVGQkxDMHQ0SUhsWjMwLWs?oc=5",
+     "s": "三立新聞"
     },
     {
-     "t": "他不會說痛，不代表他不痛：重度智能障礙者的疼痛辨識與 RAPPID 工具",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HY1M2VnB3NkRJSS02R0pGMUJrRkRReFJrQVdyUy1NRXR0QS1jaVEwYVNyakpzVWxCdWVVcENyNVBaMWpKMklVbHd5Y1l0YU5Da0ZJS1BCZC1LcGlJcVHSAWNBVV95cUxNaW51by0yR0VUSTI0VElvb0NESTFJUFp4eE04cjhvNlQzRzM5UWZEN2dZa2RyMXhMdm0xYjFiR3kyaDlKZjJtTWlMYXVpNGVqSHdXM1JNdU1DUU5EcjdCVVZpdFU?oc=5",
-     "s": "vocus.cc"
+     "t": "高雄人遊神戶4大景點免費！2027元旦先開2館，身分證要帶、換票別跑錯",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHTjgxWWJvVV9TdEhzN0JINGc2ZWdDMmVsZjZ2bFh5dVV3ckV5RnAweU9qVkN3WFJnMi1sdjZvMkcxOHk2QWpPdHN5UDc2a19HZXc?oc=5",
+     "s": "蕃新聞"
     }
    ],
    "cat": "",
-   "label": "ai 動物指令",
-   "q": "ai 動物指令",
-   "nt": "2026-12-24T10:43+08:00"
+   "label": "張硯卿",
+   "q": "張硯卿",
+   "nt": "2026-12-25T01:48+08:00"
   },
   {
-   "kw": "研華股份有限公司",
-   "traffic": "200+",
-   "start": "2026-12-23T22:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQks1_2Ie_fkMlBwiaw0QNkd5D_Punjb58by9w_ZQZwzgzVMzLUAthgKARQ5Fw",
+   "kw": "翁章梁",
+   "traffic": "100+",
+   "start": "2026-12-24T23:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoyI3MadsRIJ0uYtEsYaNpLm1PpWUPC2ZAritMC4XEY1_AxnJYfRPp3MQ6FBo",
    "news": [
     {
-     "t": "上周狂飆近2成還沒完？「工業電腦大廠」今攻853元漲停 明年營收有望高雙位數成長",
-     "u": "https://tw.stock.yahoo.com/news/%E4%B8%8A%E5%91%A8%E7%8B%82%E9%A3%86%E8%BF%912%E6%88%90%E9%82%84%E6%B2%92%E5%AE%8C-%E5%B7%A5%E6%A5%AD%E9%9B%BB%E8%85%A6%E5%A4%A7%E5%BB%A0-%E4%BB%8A%E6%94%BB853%E5%85%83%E6%BC%B2%E5%81%9C-%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E6%9C%89%E6%9C%9B%E9%AB%98%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-091600292.html",
-     "s": "Yahoo股市"
+     "t": "台積電進駐嘉義縣 迎轉型黃金十年",
+     "u": "https://www.cna.com.tw/video/news/4358025",
+     "s": "中央社 CNA"
     },
     {
-     "t": "研華營收近翻倍！工業電腦為何成AI新焦點？16檔工業電腦概念股一表看",
-     "u": "https://www.bnext.com.tw/article/93587/industrial-pc-concept-stocks-taiwan-2026",
-     "s": "數位時代"
+     "t": "翁章梁鬆口 將慎重考慮參選嘉義海區立委",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5682442",
+     "s": "自由時報"
     },
     {
-     "t": "專案逐步進入量產交付 營運迎結構性獲利成長",
-     "u": "https://www.taiwanhot.net/news/1157958/%E5%B0%88%E6%A1%88%E9%80%90%E6%AD%A5%E9%80%B2%E5%85%A5%E9%87%8F%E7%94%A2%E4%BA%A4%E4%BB%98+%E7%87%9F%E9%81%8B%E8%BF%8E%E7%B5%90%E6%A7%8B%E6%80%A7%E7%8D%B2%E5%88%A9%E6%88%90%E9%95%B7",
-     "s": "台灣好新聞"
+     "t": "新科縣長蔡易餘拚台積電進駐！ 喊嘉義迎黃金10年",
+     "u": "https://fnc.ebc.net.tw/fncnews/headline/225331",
+     "s": "東森電視"
     }
    ],
    "cat": "",
-   "label": "研華股份有限公司",
-   "q": "研華股份有限公司"
+   "label": "翁章梁",
+   "q": "翁章梁"
+  },
+  {
+   "kw": "習近平",
+   "traffic": "100+",
+   "start": "2026-12-24T23:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-rxoFmcp6tV9QE96aM2Kudo3fXjuTZzJLleYLOml7OGZzfGrXrOuxxlrZ2rM",
+   "news": [
+    {
+     "t": "香港特区の李家超行政長官が習近平国家主席に活動状況を報告",
+     "u": "http://j.people.com.cn/n3/2026/1222/c94474-20531790.html",
+     "s": "人民網日本語版"
+    },
+    {
+     "t": "中国本土との一体化推進を評価、習氏",
+     "u": "https://www.nna.jp/news/3001947",
+     "s": "NNAアジア"
+    },
+    {
+     "t": "マカオ行政長官、北京で習近平国家主席に施政報告…2027年は経済多元化と横琴開発を重点推進（マカオ新聞）",
+     "u": "https://news.yahoo.co.jp/articles/c070ec5fac381469f782925f820ce42e2f5fc9ef",
+     "s": "Yahoo!ニュース"
+    }
+   ],
+   "cat": "",
+   "label": "習近平",
+   "q": "習近平"
   },
   {
    "kw": "寒潮",
@@ -767,6 +799,18 @@
   }
  ],
  "history": {
+  "2026-12-25": [
+   {
+    "kw": "台南市長",
+    "label": "台南市長",
+    "traffic": "100+"
+   },
+   {
+    "kw": "swift",
+    "label": "swift",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-24": [
    {
     "kw": "紅包",
@@ -786,6 +830,11 @@
    {
     "kw": "台股重返38,000點與三大法人最新買賣超動向",
     "label": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "技嘉",
+    "label": "技嘉",
     "traffic": "1000+"
    },
    {
@@ -816,6 +865,11 @@
    {
     "kw": "胡瓜與承影傳播針對《下面一位》分潤與解約爭議的最新回應",
     "label": "承影傳播怒斥胡瓜說謊！反擊200萬分帳爭議「雙方尚未正式解約」",
+    "traffic": "500+"
+   },
+   {
+    "kw": "鄭朝方",
+    "label": "鄭朝方",
     "traffic": "500+"
    },
    {
@@ -856,16 +910,6 @@
    {
     "kw": "許原龍",
     "label": "許原龍",
-    "traffic": "200+"
-   },
-   {
-    "kw": "台南好 young",
-    "label": "台南好 young",
-    "traffic": "200+"
-   },
-   {
-    "kw": "林飛帆",
-    "label": "林飛帆",
     "traffic": "200+"
    }
   ],
@@ -1378,111 +1422,41 @@
     "label": "標普500指數",
     "traffic": "200+"
    }
-  ],
-  "2026-12-18": [
-   {
-    "kw": "明天的天氣",
-    "label": "明天的天氣",
-    "traffic": "50000+"
-   },
-   {
-    "kw": "股利",
-    "label": "股利",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "gemini",
-    "label": "gemini",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "2344",
-    "label": "華邦電 2344",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "謝金河",
-    "label": "謝金河",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "大錢入港",
-    "label": "大錢入港",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "日本地震",
-    "label": "日本地震",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "cuaca besok",
-    "label": "cuaca besok",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "thời tiết ngày mai",
-    "label": "thời tiết ngày mai",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "12月18日大樂透第115000115期及今彩539開獎號碼與派彩結果",
-    "label": "大樂透12/18頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一次對 | 生活消費 | 生活",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "76人 對 獨行俠",
-    "label": "76人 vs 獨行俠",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "weather tomorrow",
-    "label": "weather tomorrow",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "外資",
-    "label": "外資",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "美光",
-    "label": "美光",
-    "traffic": "500+"
-   },
-   {
-    "kw": "高鐵訂票",
-    "label": "高鐵訂票",
-    "traffic": "500+"
-   },
-   {
-    "kw": "京元電子",
-    "label": "京元電子",
-    "traffic": "500+"
-   },
-   {
-    "kw": "空氣品質",
-    "label": "空氣品質",
-    "traffic": "500+"
-   },
-   {
-    "kw": "分析師",
-    "label": "分析師",
-    "traffic": "500+"
-   },
-   {
-    "kw": "2408",
-    "label": "南亞科 2408",
-    "traffic": "500+"
-   },
-   {
-    "kw": "曾盈富",
-    "label": "曾盈富",
-    "traffic": "500+"
-   }
   ]
  },
  "daily": {
+  "2026-12-26": [
+   [
+    "紅包",
+    "5000+",
+    "許原龍",
+    "200+"
+   ],
+   [
+    "鄭朝方",
+    "500+",
+    "鵜鶘 vs 雷霆",
+    "200+"
+   ],
+   [
+    "韓國",
+    "500+",
+    "中磊",
+    "200+"
+   ],
+   [
+    "迷客夏",
+    "200+",
+    "台南市長",
+    "100+"
+   ],
+   [
+    "技嘉",
+    "1000+",
+    "1日手術不住院 商保也能理賠",
+    "500+"
+   ]
+  ],
   "2026-12-25": [
    [
     "灰熊 vs 暴龍",
