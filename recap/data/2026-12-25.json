@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "kw": "做多",
+   "label": "做多",
+   "traffic": "2000+",
+   "start": "2026-12-25T10:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台股平安夜飆768點奪回3萬8！台積漲55元領逾1500檔收紅、股王卻掉隊失守萬元｜Yahoo財經掃描",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%A3%86768%E9%BB%9E%E5%A5%AA%E5%9B%9E3%E8%90%AC8%EF%BC%81%E5%8F%B0%E7%A9%8D%E6%BC%B255%E5%85%83%E9%A0%98%E9%80%BE1500%E6%AA%94%E6%94%B6%E7%B4%85%E3%80%81%E8%82%A1%E7%8E%8B%E5%8D%BB%E6%8E%89%E9%9A%8A%E5%A4%B1%E5%AE%88%E8%90%AC%E5%85%83%EF%BD%9Cyahoo%E8%B2%A1%E7%B6%93%E6%8E%83%E6%8F%8F-091250775.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "盤勢分析》下週看內資作帳 指數震盪 外資已低接",
+     "u": "https://ec.ltn.com.tw/article/paper/1783626",
+     "s": "自由財經"
+    },
+    {
+     "t": "台股迎「5大利多、6大利空」試煉　明年Q1仍處餘震期",
+     "u": "https://finance.ettoday.net/news/3294490",
+     "s": "ETtoday財經雲"
+    }
+   ]
+  },
+  {
    "kw": "消費 券",
    "label": "消費券",
    "traffic": "1000+",
@@ -73,6 +97,54 @@
    ]
   },
   {
+   "kw": "狄鶯",
+   "label": "狄鶯",
+   "traffic": "500+",
+   "start": "2026-12-25T09:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "葉青切割愛徒真正原因又有新說法 疑不滿狄鶯赴中發展",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5683215",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "狄鶯遭恩師葉青切割！不准再打「葉青徒弟」名號 親吐決裂原因",
+     "u": "https://stars.udn.com/star/story/10088/9957239",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "爆進軍中國開戲團！狄鶯又飛廈門唱歌仔戲　親曬「超狂影片」",
+     "u": "https://star.setn.com/news/1960737",
+     "s": "娛樂星聞"
+    }
+   ]
+  },
+  {
+   "kw": "彰化議長",
+   "label": "彰化議長",
+   "traffic": "500+",
+   "start": "2026-12-25T10:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "藍軍鬩牆…彰化議長 綠16席撐許原龍",
+     "u": "https://udn.com/news/story/125082/9961445",
+     "s": "UDN"
+    },
+    {
+     "t": "陳素月出手倒戈！彰化首位綠營副議長有望",
+     "u": "https://tw.news.yahoo.com/%E9%99%B3%E7%B4%A0%E6%9C%88%E5%87%BA%E6%89%8B%E5%80%92%E6%88%88-%E5%BD%B0%E5%8C%96%E9%A6%96%E4%BD%8D%E7%B6%A0%E7%87%9F%E5%89%AF%E8%AD%B0%E9%95%B7%E6%9C%89%E6%9C%9B-095406278.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "謝家沒退出？ 藍決定推當過鄭汝芬秘書曾溫泉為彰化議長人選",
+     "u": "https://newtalk.tw/news/view/2026-12-24/1078630",
+     "s": "Newtalk新聞"
+    }
+   ]
+  },
+  {
    "kw": "台中市政府",
    "label": "台中市政府",
    "traffic": "200+",
@@ -117,6 +189,78 @@
      "t": "【藝術文化】故宮2027重大計畫宣告 推動主權AI、文物盤點、龍藏經移展佛光山",
      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wVzE4NHJyWkhMeFdMYWwxSGNiZXMwbTJxbXBDTXNWaG45WUdUU08yVVNKbGJ2S2VNZ0dqQkF2WER2RnEtUDJpV1RZRnYzaDBJWkZKZUJqVdIBXEFVX3lxTE5pWm0zaFdPM2pCOVk5LWg3Rmtya3VjaWJuVGtOenJadEtOWjhQX2xUSzVhTWllQi1TZm9RV21xTmkxV3ZwMU5TOVY4SzZ3cjByN3lqYzJvcTV5UHRY?oc=5",
      "s": "自由藝文網"
+    }
+   ]
+  },
+  {
+   "kw": "nike",
+   "label": "nike",
+   "traffic": "200+",
+   "start": "2026-12-25T09:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+     "u": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+     "s": "ESPN"
+    },
+    {
+     "t": "LeBron James to stay with Nike, has sold stake in Futures Basketball League - The Athletic",
+     "u": "https://www.nytimes.com/athletic/7887032/2026/12/23/lebron-james-nike-statement-durant-fbl-investment/",
+     "s": "The New York Times"
+    },
+    {
+     "t": "LeBron James says 'nothing is changing with Nike and me' after Kevin Durant fallout",
+     "u": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-says-nothing-is-changing-with-nike-and-me-after-kevin-durant-fallout-025320211.html",
+     "s": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "kw": "南港lalaport",
+   "label": "南港lalaport",
+   "traffic": "200+",
+   "start": "2026-12-25T09:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "籃球／新莊主場被全中運借走 特攻主場搬進南港LaLaport、國王外縣市找場地",
+     "u": "https://tw.sports.yahoo.com/news/%E7%B1%83%E7%90%83-%E6%96%B0%E8%8E%8A%E4%B8%BB%E5%A0%B4%E8%A2%AB%E5%85%A8%E4%B8%AD%E9%81%8B%E5%80%9F%E8%B5%B0-%E7%89%B9%E6%94%BB%E4%B8%BB%E5%A0%B4%E6%90%AC%E9%80%B2%E5%8D%97%E6%B8%AFlalaport-%E5%9C%8B%E7%8E%8B%E5%A4%96%E7%B8%A3%E5%B8%82%E6%89%BE%E5%A0%B4%E5%9C%B0-005350288.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "TPBL》因全中運暫別新莊？特攻明年3、4月移師南港LaLaport 國王4主場花蓮呼聲最高",
+     "u": "https://sport.vl.com.tw/newspage01.aspx?sno=89211",
+     "s": "緯來體育台"
+    },
+    {
+     "t": "TPBL／寫下台籃首例 中信特攻明年3、4月移師南港LaLaport開打",
+     "u": "https://udn.com/news/story/7003/9960714",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "新光三越",
+   "label": "新光三越",
+   "traffic": "200+",
+   "start": "2026-12-25T10:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "新光三越拚了！平安夜豪發1.5億點 元旦100點抽199萬元賓士電動車",
+     "u": "https://udn.com/news/story/7241/9958393",
+     "s": "udn"
+    },
+    {
+     "t": "免排隊！「孔劉牛軋餅」1招免費拿 聖誕節限量1000份",
+     "u": "https://tw.news.yahoo.com/%E5%85%8D%E6%8E%92%E9%9A%8A-%E5%AD%94%E5%8A%89%E7%89%9B%E8%BB%8B%E9%A4%85-1%E6%8B%9B%E5%85%8D%E8%B2%BB%E6%8B%BF-%E8%81%96%E8%AA%95%E7%AF%80%E9%99%90%E9%87%8F1000%E4%BB%BD-032600915.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "你領了嗎？新光三越平安夜豪發1.5億點 元旦再抽賓士電動車",
+     "u": "https://www.taiwannews.com.tw/zh/news/6492692",
+     "s": "Taiwan News"
     }
    ]
   },
@@ -239,7 +383,103 @@
      "s": "Business Insider Taiwan"
     }
    ]
+  },
+  {
+   "kw": "李四川",
+   "label": "李四川",
+   "traffic": "100+",
+   "start": "2026-12-25T09:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "侯友宜送2份「大禮」拚市政！李四川笑喊：剛剛叫我宣誓我有點猶豫",
+     "u": "https://tw.news.yahoo.com/%E4%BE%AF%E5%8F%8B%E5%AE%9C%E9%80%812%E4%BB%BD-%E5%A4%A7%E7%A6%AE-%E6%8B%9A%E5%B8%82%E6%94%BF-%E6%9D%8E%E5%9B%9B%E5%B7%9D%E7%AC%91%E5%96%8A-%E5%89%9B%E5%89%9B%E5%8F%AB%E6%88%91%E5%AE%A3%E8%AA%93%E6%88%91%E6%9C%89%E9%BB%9E%E7%8C%B6%E8%B1%AB-023300305.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "李四川就職主視覺展Ace王牌精神張麗善延後補宣誓| 政治",
+     "u": "https://www.cna.com.tw/news/aipl/202612240076.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "李四川上任後將視察新北大巨蛋 列首項施政願景",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1059572",
+     "s": "Rti 中央廣播電臺"
+    }
+   ]
+  },
+  {
+   "kw": "陳美鳳",
+   "label": "陳美鳳",
+   "traffic": "100+",
+   "start": "2026-12-25T09:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "陳美鳳台北東區買預售屋踩雷！房子快蓋好竟出事近千萬血本無歸",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdXRVbjNPblVwSlMyUDg2TTNzdmlGMjVOU0EzbG9yck1xS05GNFNENHVEWTRSalRENS01TXZJYnJLVDFvSEVybWR2b0ZaTWUtYWkzUjdYQ2w0Z9IBX0FVX3lxTE56RUNxZXNQYTFxUElCb1ZWT3gtbVJGZXYwUDNEWVVvQzFPOFhlaFV1WHdPNGROUE53cHBCMWtKT0swaU1jajdCbkx1SWhsZFpTNXJpdFNoNWRKUU40WllB?oc=5",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "陳美鳳辣穿深V炸出好料！被誇「神似LISA」急求饒",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBISVJQTzlyRTNPOUNPbzZkSGkxYWlNZkE3el9OOHMzUzVnT2VKUkRwRkZ6Wm1kX1dlSkIwczlCOG1tMFFWTkRxalZXc0w2RWRoXy1GRDhtdlNUYUZtTWxaUQ?oc=5",
+     "s": "民視新聞網"
+    },
+    {
+     "t": "陳美鳳自豪「買房像買菜」 笑認勞碌命 曾遇建商跳票賠千萬",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpR3R1X29NNlhGbkpLWXVJeUlVcnExaGZsWFNGOURkZklfMUxUTHhEWUhTV0tOeTVaUWxTSXhRb1ZtY21wWl8tREFMV1dKOUZlRFhN0gFYQVVfeXFMTVFRWHNBbE5xeWMxMjVOUmphNzlqVzBXcHVBa01pYkd1dnJaN2t4WEFOMWszMkxFX2h0QzBKVHNMT25vaDNmMmpIYl96NUp0X19wTmI5MzJLSA?oc=5",
+     "s": "自由娛樂"
+    }
+   ]
+  },
+  {
+   "kw": "賈永婕",
+   "label": "賈永婕",
+   "traffic": "100+",
+   "start": "2026-12-25T10:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "賈永婕當奧客！要求濃湯89.5度　服務生回應讓她破防",
+     "u": "https://www.ettoday.net/news/20261225/3294508.htm",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "賈永婕當澳客「鐵證遭公開」！現身高檔店「真面目流出」網驚看",
+     "u": "https://tw.news.yahoo.com/%E8%B3%88%E6%B0%B8%E5%A9%95%E7%95%B6%E6%BE%B3%E5%AE%A2-%E9%90%B5%E8%AD%89%E9%81%AD%E5%85%AC%E9%96%8B-%E7%8F%BE%E8%BA%AB%E9%AB%98%E6%AA%94%E5%BA%97-%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%B5%81%E5%87%BA-%E7%B6%B2%E9%A9%9A%E7%9C%8B-064809571.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "教父牛排台北101旗艦店開放訂位先搶！獨家乾式熟成老饕、和牛戰斧必吃",
+     "u": "https://playing.ltn.com.tw/article/32792",
+     "s": "玩咖Playing"
+    }
+   ]
+  },
+  {
+   "kw": "證券商",
+   "label": "證券商",
+   "traffic": "100+",
+   "start": "2026-12-25T10:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "駭客攻擊事件頻傳證券商公會提醒重視行動裝置資安防護| 股市要聞| 股市",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yYnJDVzA2RDN4b2kxM1FZTDBDQWZpV0RNM1ZkQWl0bHVNaVNrcWhZeEM4b2VhQkVvQWlkQnZKeVU3ZUN6Q0p1aVVzTE93SjlBcW93dFJZaU9vR2w2TnNwNVhJdk96MnlmMWJ5YW5yQlVLcDZFU1lRbVVGWQ?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "手機千萬別亂開權限！詐團恐遠端操控偷個資 券商公會急示警3原則",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xMzFkTXFOcVAwV1lZYnVrMUxRd3FJQUdtMFVadGVuVlJqMkdoQ08tLTgzTTEwVU96eHp2V25YV1hLVGZRenVuOFFRcw?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "券商公會：手機下單非採簡訊OTP驗證籲投資人重視資安防護| 證券",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YT0hYQ1d5ek1sOFFiTDBZeG5uaVlmejNqT05pUXVzZl95WXZmSXJEdnJCRUhmRXp5RzNzTmhlT09wZDN2ZHZ1UEp0dW1taGpuYkxSUFNTV3FJemRvd1E?oc=5",
+     "s": "中央社 CNA"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25T07:02+08:00"
+ "updated": "2026-12-25T11:12+08:00"
 }
