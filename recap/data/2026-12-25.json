@@ -112,6 +112,30 @@
    ]
   },
   {
+   "kw": "郭美珠",
+   "label": "郭美珠",
+   "traffic": "1000+",
+   "start": "2026-12-25T21:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "狄鶯現身中國嗨喊「我是溫州人咧」 激動：終於來到家鄉",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5684040",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "葉青切割愛徒狄鶯！郭美珠再爆「驚人內幕」：文英阿姨借出數百萬沒拿回",
+     "u": "https://tw.news.yahoo.com/%E8%91%89%E9%9D%92%E5%88%87%E5%89%B2%E6%84%9B%E5%BE%92%E7%8B%84%E9%B6%AF-%E9%83%AD%E7%BE%8E%E7%8F%A0%E5%86%8D%E7%88%86-%E9%A9%9A%E4%BA%BA%E5%85%A7%E5%B9%95-%E6%96%87%E8%8B%B1%E9%98%BF%E5%A7%A8%E5%80%9F%E6%95%B8%E7%99%BE%E8%90%AC%E6%B2%92%E6%8B%BF%E5%9B%9E-000100014.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "葉青切割狄鶯郭美珠爆金錢糾紛、昔日恩怨- 娛樂",
+     "u": "https://www.chinatimes.com/realtimenews/20261225001853-260404",
+     "s": "中時新聞網"
+    }
+   ]
+  },
+  {
    "kw": "母親",
    "label": "母親",
    "traffic": "500+",
@@ -180,6 +204,30 @@
      "t": "謝家沒退出？ 藍決定推當過鄭汝芬秘書曾溫泉為彰化議長人選",
      "u": "https://newtalk.tw/news/view/2026-12-24/1078630",
      "s": "Newtalk新聞"
+    }
+   ]
+  },
+  {
+   "kw": "储蓄",
+   "label": "储蓄",
+   "traffic": "500+",
+   "start": "2026-12-25T22:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈",
+     "u": "https://cn.inform.kz/news/min2935-d8710890/",
+     "s": "哈通社"
+    },
+    {
+     "t": "韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业",
+     "u": "https://cn.yna.co.kr/view/MYH20261222012400881",
+     "s": "韩联社"
+    },
+    {
+     "t": "惠誉维持韩国主权信用评级AA-，预计2027年经济增长3.7% : 商务 | 焦点新闻",
+     "u": "https://chinese.korea.net/NewsFocus/Business/view?articleId=305248",
+     "s": "Korea.net"
     }
    ]
   },
@@ -368,6 +416,44 @@
    "cat": "",
    "news": [],
    "ask": 1
+  },
+  {
+   "kw": "淡水火災",
+   "label": "淡水火災",
+   "traffic": "200+",
+   "start": "2026-12-25T21:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "新北淡水住宅大樓地下室竄濃煙 男子嗆傷送醫",
+     "u": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdVZWeXlBQVV0M3VqMDQ5ZFpHR0NXaC1wR1ZNaW4zdDhKX2FONG9zZXRmOWZUcWRWM0dKbGIxaHByUThpSmE5cXl0UUhUVEF3d0UxWm9GQVp3Qm5Nb3doQnRwOHlMTlFWNVBpTlg0M1NpYS13M083VWZUNkxyaUo4TGVVYTRNZFcwOEFHdzVPX0ZQc0VaeGxvaWdNUUlHOHdRNmpKcVlwTEs2Q1pZZEtHVjQ1ODg5eXo5SWRzVWxBMTNIdDZmY1pVVXdTcnhWd0xWdEVzTW05eDBoalZRXzIwTWNabURBVnpOU2NlbGVLREtSX2VaanF5dmx2Ny14VlB3MUlHV1BnNGZPUldlMWxoVWU0Z2Fob1FubFNrUDlqVy13c3RkazNEckljdmhuTldEckhhWXNDUzE?oc=5",
+     "s": "LIFE 生活網"
+    }
+   ]
+  },
+  {
+   "kw": "王祖賢",
+   "label": "王祖賢",
+   "traffic": "200+",
+   "start": "2026-12-25T22:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "59歲王祖賢曬93秒耶誕影片！人比楓紅美 每一幕都像電影劇照",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42YzdwRkhfRWZwZVhvTlRZYkNmdWwtbDdzTlBoZ3A3MWQ4TkVFaXBuZ3Q4M1p2a0NodVlGdWQ0TWlJOExOR3IyMy11U21SZGpjbl9yMnRSSmo3aXM?oc=5",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "【昔因王祖賢離婚 70歲女星逆襲成億萬富豪】\n絕對是個狠人！！  （#豬頭皮）",
+     "u": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOZ1NPc2V1TmpKQnFQWEVVaEJxZ00wRG9fN0U1d3ZCMGNZUGxqZTVSSTNURDBrQWxvRFFFSWpHVE9nSzhhVWU1X0t0eW5RbE1CQ0tnVnJ5WTg1ZEpGdWRGbDNIUE4zX1M4R2FGc2RHY05KWGZMNmFkUWFZQTZZX1dlMFBQY0hkdW5wczhPZjZnejVUOGJOa0Vyck1ScU9vb2FlSGhuNzVUbWxDczI2eE53by0wWE9ybjdpamxaOFh3T0NFdVBtX0VMMjEycEY0ak1FRWVTUEtSOWNnQjlRbTZsUElBblJmUDNNd0FJVXFRN3FXRUlSTmxZcEFtVHI4WDlXWnJTbFgzcTV4ZlRKVDBiMkJiVVhKQVJqYXBEX1kyaGJMdUlzV21OVHA5RDU0cjQ1Rlc1ajJtS1dHYzItd29LMklsQTRDSG9GRGZpUUgxcjBLN1hfMDB5a245SmNGTV80OUR3am41ZENVbURfaUs0N0F6VzhuUjMxVE1KNWZwNTU1elZzNWRfN25wMk9iajlOMFYxTW9ldFZiSVAtTWE0V2FXZUZGaG8?oc=5",
+     "s": "Facebook"
+    },
+    {
+     "t": "王祖賢59歲曬93秒耶誕影片！紅楓前甩長髮像拍電影，網友喊：「小倩聖誕快樂！」",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1UjJVV2lYQkdEcXRvajJUZ0RoV0xpN28wWllXRGsyeUtadWMxX1B0d3BmUlBBdGdCVEttLWs2OVZld05vaTJGM2tUV0c?oc=5",
+     "s": "JUKSY 街星"
+    }
+   ]
   },
   {
    "kw": "swift",
@@ -680,7 +766,55 @@
      "s": "商周"
     }
    ]
+  },
+  {
+   "kw": "芬蘭",
+   "label": "芬蘭",
+   "traffic": "100+",
+   "start": "2026-12-25T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "芬蘭擊落無人飛行物疑是俄羅斯飛彈北約秘書長譴責| 國際",
+     "u": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "芬蘭二戰後首度擊落不明飛行物 總統：「極可能」是俄巡弋飛彈",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5684055",
+     "s": "自由時報"
+    },
+    {
+     "t": "芬蘭據信二戰以來首度在境內對敵對目標開火！總統指越境飛行物極可能是攜帶炸藥的俄羅斯Kh-101 巡弋飛彈",
+     "u": "https://www.storm.mg/article/11194544",
+     "s": "風傳媒"
+    }
+   ]
+  },
+  {
+   "kw": "火灾",
+   "label": "火灾",
+   "traffic": "100+",
+   "start": "2026-12-25T23:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "今年64起重大和较大火灾事故有何共因？国家消防救援局：过半未按要求培训演练",
+     "u": "https://m.sohu.com/a/1119303747_120952561?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
+    },
+    {
+     "t": "新版《社会消防技术服务规定》明年起实施 提高执业人员配备人数要求",
+     "u": "https://sdxw.iqilu.com/share/YS0yMS0xNzU1OTMxOA.html",
+     "s": "闪电新闻"
+    },
+    {
+     "t": "官方披露佛山高层住宅失火致3死细节：报警器响后保安未去现场核查反消音，40分钟后其他住户发现冒烟才报警",
+     "u": "https://news.china.com/socialgd/10000169/20261224/50082314.html",
+     "s": "中华网"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25T18:46+08:00"
+ "updated": "2026-12-26T01:49+08:00"
 }

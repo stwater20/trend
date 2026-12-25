@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-25 18:46",
- "updated_iso": "2026-12-25T18:46+08:00",
+ "updated": "2026-12-26 01:49",
+ "updated_iso": "2026-12-26T01:49+08:00",
  "items": [
+  {
+   "kw": "尼克 對 馬刺",
+   "traffic": "2000+",
+   "start": "2026-12-26T00:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS3KWDi44qWu34X9rY_re0UN78caLsAeIiXVF6E2fEL-39IdCG7VJMt1DO6xQ",
+   "news": [
+    {
+     "t": "【緯來運動STUDIO LIVE】耶誕大戰懶人包最新看點都在這｜NBA年度好戲耶誕大戰鎖定緯來2026.12.25",
+     "u": "https://tw.sports.yahoo.com/video/%E7%B7%AF%E4%BE%86%E9%81%8B%E5%8B%95-studio-live-%E8%80%B6%E8%AA%95%E5%A4%A7%E6%88%B0%E6%87%B6%E4%BA%BA%E5%8C%85-%E6%9C%80%E6%96%B0%E7%9C%8B%E9%BB%9E%E9%83%BD%E5%9C%A8%E9%80%99-131010088.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA「聖誕大戰」運彩場場提供「場中投注」陪您歡度聖誕(20261222中時電子報)",
+     "u": "https://article.sportslottery.com.tw/zh-tw/news/gm-talk/5785",
+     "s": "台灣運彩"
+    },
+    {
+     "t": "NBA／詹姆斯披76人戰袍重返洛城 里夫斯放話「我要宰了他」",
+     "u": "https://udn.com/news/story/7002/9962152",
+     "s": "UDN"
+    }
+   ],
+   "cat": "sports",
+   "label": "尼克 vs 馬刺",
+   "q": "尼克 vs 馬刺"
+  },
   {
    "kw": "做多",
    "traffic": "2000+",
@@ -27,6 +53,32 @@
    "cat": "",
    "label": "做多",
    "q": "做多"
+  },
+  {
+   "kw": "郭美珠",
+   "traffic": "1000+",
+   "start": "2026-12-25T21:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOPrm8nweUoSVk1VjZCqTtF4VVsyKf2anGZkoYNDHWMtZPS5vVjrFF53-X06I",
+   "news": [
+    {
+     "t": "狄鶯現身中國嗨喊「我是溫州人咧」 激動：終於來到家鄉",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5684040",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "葉青切割愛徒狄鶯！郭美珠再爆「驚人內幕」：文英阿姨借出數百萬沒拿回",
+     "u": "https://tw.news.yahoo.com/%E8%91%89%E9%9D%92%E5%88%87%E5%89%B2%E6%84%9B%E5%BE%92%E7%8B%84%E9%B6%AF-%E9%83%AD%E7%BE%8E%E7%8F%A0%E5%86%8D%E7%88%86-%E9%A9%9A%E4%BA%BA%E5%85%A7%E5%B9%95-%E6%96%87%E8%8B%B1%E9%98%BF%E5%A7%A8%E5%80%9F%E6%95%B8%E7%99%BE%E8%90%AC%E6%B2%92%E6%8B%BF%E5%9B%9E-000100014.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "葉青切割狄鶯郭美珠爆金錢糾紛、昔日恩怨- 娛樂",
+     "u": "https://www.chinatimes.com/realtimenews/20261225001853-260404",
+     "s": "中時新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "郭美珠",
+   "q": "郭美珠"
   },
   {
    "kw": "李㼈兒子李奕龍神似謝霆鋒爆紅,姊姊李紫嫣透露的弟弟最新近況與出道規劃是什麼?",
@@ -126,30 +178,30 @@
    "nt": "2026-12-25T07:02+08:00"
   },
   {
-   "kw": "技嘉",
-   "traffic": "1000+",
-   "start": "2026-12-24T22:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq9z013B8PH3ejGqOgQCTUivTy8IXzdnLqi98w0_Jj4rxiicQm33y52K9tbvw",
+   "kw": "储蓄",
+   "traffic": "500+",
+   "start": "2026-12-25T22:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT9wCbS9GGWwRu9SgpNH_EQQ4FEO81YCgIWsraZOUfN6k0e59OR9dMn3fqr70",
    "news": [
     {
-     "t": "技嘉尾牙》捲輝達風波！葉培城霸氣喊「沒在怕、不碰灰色地帶」...明年不算東南亞業績仍高度成長",
-     "u": "https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89%E5%B0%BE%E7%89%99%E3%80%8B%E6%8D%B2%E8%BC%9D%E9%81%94%E9%A2%A8%E6%B3%A2%EF%BC%81%E8%91%89%E5%9F%B9%E5%9F%8E%E9%9C%B8%E6%B0%A3%E5%96%8A%E3%80%8C%E6%B2%92%E5%9C%A8%E6%80%95%E3%80%81%E4%B8%8D%E7%A2%B0%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%B6%E3%80%8D%E6%98%8E%E5%B9%B4%E4%B8%8D%E7%AE%97%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%A5%AD%E7%B8%BE%E4%BB%8D%E9%AB%98%E5%BA%A6%E6%88%90%E9%95%B7-111151756.html",
-     "s": "Yahoo股市"
+     "t": "哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈",
+     "u": "https://cn.inform.kz/news/min2935-d8710890/",
+     "s": "哈通社"
     },
     {
-     "t": "技嘉40週年旺年會！11道美食上桌 華莎壓軸開唱",
-     "u": "https://inews.setn.com/news/1961188",
-     "s": "三立新聞"
+     "t": "韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业",
+     "u": "https://cn.yna.co.kr/view/MYH20261222012400881",
+     "s": "韩联社"
     },
     {
-     "t": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
-     "u": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
-     "s": "TechNews 科技新報"
+     "t": "惠誉维持韩国主权信用评级AA-，预计2027年经济增长3.7% : 商务 | 焦点新闻",
+     "u": "https://chinese.korea.net/NewsFocus/Business/view?articleId=305248",
+     "s": "Korea.net"
     }
    ],
-   "cat": "stock",
-   "label": "技嘉",
-   "q": "技嘉"
+   "cat": "",
+   "label": "储蓄",
+   "q": "储蓄"
   },
   {
    "kw": "彰化議長",
@@ -204,57 +256,74 @@
    "q": "狄鶯"
   },
   {
-   "kw": "母親",
-   "traffic": "500+",
-   "start": "2026-12-25T01:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSCjdH6thXa0VQ6HbnTWROKLnxSH4w1lTXjo5gS7kbw7HSBSflZFKk9BS9nPg",
+   "kw": "nba直播",
+   "traffic": "200+",
+   "start": "2026-12-26T01:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfOsLckD96IB-AZHgcCBWzDBRcvw0OwuC06bcksVKPxtyoDLYrIcrVnA35dSQ",
    "news": [
     {
-     "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-     "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb",
-     "s": "MarketWatch"
+     "t": "勇士vs太阳直播在线观看直播_无插件观看_高清流畅_24直播网",
+     "u": "https://m.igao7.com/index.php/answer/42529636.html",
+     "s": "爱搞机"
     },
     {
-     "t": "Tiny joys: I phone my mother at 5pm Monday to Friday to tell her about my day. Her voice sounds like home",
-     "u": "https://www.theguardian.com/lifeandstyle/2026/dec/22/tiny-joys-i-phone-my-mum-each-day-mother-son-family-relationships",
-     "s": "The Guardian"
+     "t": "NBA直播_勇士现场免费在线观看_NBA勇士实时弹幕互动直播-2265安卓网",
+     "u": "https://www.meihua.info/index.php?/answer/L26729I6LKPU3-740.html",
+     "s": "梅花网"
     },
     {
-     "t": "Tiny joys: I phone my mother at 5pm Monday to Friday to tell her about my day. Her voice sounds like home",
-     "u": "https://www.aol.co.uk/articles/tiny-joys-phone-mother-5pm-140037000.html",
-     "s": "AOL.co.uk"
+     "t": "克亚女联最新消息_克亚女联新闻资讯_克亚女联视频集锦-蜘蛛直播网",
+     "u": "https://m.igao7.com/index.php/tags/03322724.html",
+     "s": "爱搞机"
     }
    ],
-   "cat": "",
-   "label": "母親",
-   "q": "母親"
+   "cat": "sports",
+   "label": "nba直播",
+   "q": "nba直播"
   },
   {
-   "kw": "鄭朝方",
-   "traffic": "500+",
-   "start": "2026-12-24T23:20+08:00",
+   "kw": "王祖賢",
+   "traffic": "200+",
+   "start": "2026-12-25T22:00+08:00",
    "pic": "",
    "news": [
     {
-     "t": "鄭朝方布局竹縣小內閣　邀陳家緯掌交通處",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56MlNfZ1lRRVJiZ2xlS2VYSjFZVmRUc3l3bVZwOTVIdWRMazFtTV9UbkdyOUpWc2RWRWVHX2NmSlZMcFVIWDlmV29zUDdMbGxyY3VmRGJ2ZXA4T0o1NWRSclN6T3pnSzdO0gFuQVVfeXFMTjk0RGtHd1ZLUTExNThLUXBlS084ZE5LektScTluMmxtWWhWZ25zR3JWWUVqVFJ6WENpa3JXWTFYSWFEZGVybjJGV1Z1R3lsSG1WeGVQd3BEY1R1MUZNRFJqUGhoNTM0c1NvekxnOHc?oc=5",
-     "s": "自由時報"
+     "t": "59歲王祖賢曬93秒耶誕影片！人比楓紅美 每一幕都像電影劇照",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42YzdwRkhfRWZwZVhvTlRZYkNmdWwtbDdzTlBoZ3A3MWQ4TkVFaXBuZ3Q4M1p2a0NodVlGdWQ0TWlJOExOR3IyMy11U21SZGpjbl9yMnRSSmo3aXM?oc=5",
+     "s": "鏡週刊Mirror Media"
     },
     {
-     "t": "鄭朝方找陳家緯 治竹縣塞車",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVN2o1S0ZIX3lHc0NwT0Z0TWdDeDNScTJOQVpteFpiekJkaVdILThWYmN6eVl3YkkzNkJ6aUJpdTFFcmxyUkJxSTljNU9VQ2x0eGQ2M1RR0gFWQVVfeXFMTU5HZUhqd3V6bHFpSGpoWVZqTlV3TjJDMWFPaWh6dGMwWnNib1lCRjd0NnRXeWM3aGxzYS1YVzNnN2s3R1J3NVlHR2JDN2JsckNyWUM4X1E?oc=5",
-     "s": "UDN"
+     "t": "【昔因王祖賢離婚 70歲女星逆襲成億萬富豪】\n絕對是個狠人！！  （#豬頭皮）",
+     "u": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOZ1NPc2V1TmpKQnFQWEVVaEJxZ00wRG9fN0U1d3ZCMGNZUGxqZTVSSTNURDBrQWxvRFFFSWpHVE9nSzhhVWU1X0t0eW5RbE1CQ0tnVnJ5WTg1ZEpGdWRGbDNIUE4zX1M4R2FGc2RHY05KWGZMNmFkUWFZQTZZX1dlMFBQY0hkdW5wczhPZjZnejVUOGJOa0Vyck1ScU9vb2FlSGhuNzVUbWxDczI2eE53by0wWE9ybjdpamxaOFh3T0NFdVBtX0VMMjEycEY0ak1FRWVTUEtSOWNnQjlRbTZsUElBblJmUDNNd0FJVXFRN3FXRUlSTmxZcEFtVHI4WDlXWnJTbFgzcTV4ZlRKVDBiMkJiVVhKQVJqYXBEX1kyaGJMdUlzV21OVHA5RDU0cjQ1Rlc1ajJtS1dHYzItd29LMklsQTRDSG9GRGZpUUgxcjBLN1hfMDB5a245SmNGTV80OUR3am41ZENVbURfaUs0N0F6VzhuUjMxVE1KNWZwNTU1elZzNWRfN25wMk9iajlOMFYxTW9ldFZiSVAtTWE0V2FXZUZGaG8?oc=5",
+     "s": "Facebook"
     },
     {
-     "t": "鄭朝方小內閣亮牌！陳家緯掌交通處 副縣長人選仍留懸念",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZQ2dGZUdwd1NKN3E4MTh3VGdmbFd0NDJTOVQzWWhramg0N0VDM2dWVWlNMHZvQ3NIVG4xY1JfNUgzR2tIZlNYY05yZUVaM3U5SGV3OXdUZlVPUmhrdl81SDZKUW90cV9TSUNOdVJn?oc=5",
-     "s": "中時新聞網"
+     "t": "王祖賢59歲曬93秒耶誕影片！紅楓前甩長髮像拍電影，網友喊：「小倩聖誕快樂！」",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1UjJVV2lYQkdEcXRvajJUZ0RoV0xpN28wWllXRGsyeUtadWMxX1B0d3BmUlBBdGdCVEttLWs2OVZld05vaTJGM2tUV0c?oc=5",
+     "s": "JUKSY 街星"
     }
    ],
    "cat": "",
-   "label": "鄭朝方",
-   "q": "鄭朝方",
-   "nt": "2026-12-25T01:48+08:00"
+   "label": "王祖賢",
+   "q": "王祖賢",
+   "nt": "2026-12-26T01:49+08:00"
+  },
+  {
+   "kw": "淡水火災",
+   "traffic": "200+",
+   "start": "2026-12-25T21:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "新北淡水住宅大樓地下室竄濃煙 男子嗆傷送醫",
+     "u": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdVZWeXlBQVV0M3VqMDQ5ZFpHR0NXaC1wR1ZNaW4zdDhKX2FONG9zZXRmOWZUcWRWM0dKbGIxaHByUThpSmE5cXl0UUhUVEF3d0UxWm9GQVp3Qm5Nb3doQnRwOHlMTlFWNVBpTlg0M1NpYS13M083VWZUNkxyaUo4TGVVYTRNZFcwOEFHdzVPX0ZQc0VaeGxvaWdNUUlHOHdRNmpKcVlwTEs2Q1pZZEtHVjQ1ODg5eXo5SWRzVWxBMTNIdDZmY1pVVXdTcnhWd0xWdEVzTW05eDBoalZRXzIwTWNabURBVnpOU2NlbGVLREtSX2VaanF5dmx2Ny14VlB3MUlHV1BnNGZPUldlMWxoVWU0Z2Fob1FubFNrUDlqVy13c3RkazNEckljdmhuTldEckhhWXNDUzE?oc=5",
+     "s": "LIFE 生活網"
+    }
+   ],
+   "cat": "",
+   "label": "淡水火災",
+   "q": "淡水火災",
+   "nt": "2026-12-26T01:49+08:00"
   },
   {
    "kw": "請告訴我唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點。",
@@ -266,7 +335,7 @@
    "ask": 1,
    "label": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
    "q": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
-   "nt": "2026-12-25T18:46+08:00"
+   "nt": "2026-12-26T01:49+08:00"
   },
   {
    "kw": "米津 玄 師 演唱 會",
@@ -330,7 +399,7 @@
    "ask": 1,
    "label": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
    "q": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
-   "nt": "2026-12-25T18:46+08:00"
+   "nt": "2026-12-26T01:49+08:00"
   },
   {
    "kw": "新光三越",
@@ -438,108 +507,104 @@
    "nt": "2026-12-25T07:02+08:00"
   },
   {
-   "kw": "台中市政府",
-   "traffic": "200+",
-   "start": "2026-12-25T01:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNhHHSa25OVcRYXBc7bCaos4EnTdgiI0sfUNdnEeoy3VoIDrHgc7AtCi_cXiA",
+   "kw": "陶晶瑩",
+   "traffic": "100+",
+   "start": "2026-12-26T00:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKHY1auUDkfDr3tZkepYMe0HqocxBKUcBIVB1UPc6NUcIhzGNwHuwAW9I-E0c",
    "news": [
     {
-     "t": "北屯停車添量能 敦化公園地下停車場驗收中、兒童公園明年6月啟用",
-     "u": "https://tw.news.yahoo.com/%E5%8C%97%E5%B1%AF%E5%81%9C%E8%BB%8A%E6%B7%BB%E9%87%8F%E8%83%BD-%E6%95%A6%E5%8C%96%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%E9%A9%97%E6%94%B6%E4%B8%AD-%E5%85%92%E7%AB%A5%E5%85%AC%E5%9C%92%E6%98%8E%E5%B9%B46%E6%9C%88%E5%95%9F%E7%94%A8-070949832.html",
-     "s": "Yahoo新聞"
+     "t": "陶晶瑩爭議再起 節目談沈伯洋選舉花費 昔日粉絲喊抵制",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5683968",
+     "s": "自由娛樂"
     },
     {
-     "t": "卸任前最後巡禮！葉昭甫視察北屯雙地下停車場 416席汽車位拚啟用",
-     "u": "https://news.pchome.com.tw/society/news586/20261223/index-79802728811635290002.html",
-     "s": "PChome Online 新聞"
+     "t": "陶晶瑩好奇網軍要花多少錢！　首談按讚毒油上凱道就被炎上心聲",
+     "u": "https://www.ettoday.net/news/20261224/3294381.htm",
+     "s": "ETtoday新聞雲"
     },
     {
-     "t": "台中北屯停車空間再升級 兒童、敦化公園地下停車場將增416席汽車位",
-     "u": "https://n.yam.com/Article/20261223605327",
-     "s": "蕃新聞"
+     "t": "陳世軒估選舉「破億」 沈伯洋辦：未來一目瞭然- 政治",
+     "u": "https://news.cts.com.tw/cts/politics/202612/202612243115749.html",
+     "s": "華視新聞網"
     }
    ],
    "cat": "",
-   "label": "台中市政府",
-   "q": "台中市政府"
+   "label": "陶晶瑩",
+   "q": "陶晶瑩"
   },
   {
-   "kw": "李稻葵",
-   "traffic": "200+",
-   "start": "2026-12-24T23:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz4zMT6m1bZH5-Bh7GWEmUY3-1VbjfRhmbozfBybfF6UiQhqUpWhO0vtLrn84",
+   "kw": "蘆洲火災",
+   "traffic": "100+",
+   "start": "2026-12-26T00:40+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
-     "u": "https://www.worldjournal.com/wj/story/121343/9959931",
-     "s": "世界新聞網"
+     "t": "台南公車行駛中起火 司機疏散乘客後不適送醫",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XMUdyS0Z6SXphdDZ2eW9ralpqQkJkNGF4X21zbDlZbDM1RmtoTDM0TlFtV0tRLWlYek8tek9saVZ0ZWNrbVRhcE1IU0hFdDA?oc=5",
+     "s": "公視新聞"
     },
     {
-     "t": "清华教授李稻葵：财富自由要20倍家庭年开支，中国多数人一生难达",
-     "u": "https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60425516/%E6%B8%85%E5%8D%8E%E6%95%99%E6%8E%88%E6%9D%8E%E7%A8%BB%E8%91%B5-%E8%B4%A2%E5%AF%8C%E8%87%AA%E7%94%B1%E8%A6%8120%E5%80%8D%E5%AE%B6%E5%BA%AD%E5%B9%B4%E5%BC%80%E6%94%AF-%E4%B8%AD%E5%9B%BD%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%B8%80%E7%94%9F%E9%9A%BE%E8%BE%BE",
-     "s": "香港01"
-    },
-    {
-     "t": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
-     "u": "https://www.worldjournal.com/wj/story/121343/9959931?zh-cn",
-     "s": "世界新聞網"
+     "t": "仁武透天厝火警母子3人困3樓！ 119隔空引導「關門」獲救",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dWlfYlF6Q3UxbEZ5eDFZekhWMnJScWdfbUlIcm1KVmJZQnhuYTRyX0FsaWRBNE8wMGVLNUp6enFveDJ1VHdpazlrRDBOclNkOWV4SFdjWDMzZ2QzdTJXV3I2WmNIa3JzOVVJejlR?oc=5",
+     "s": "中時新聞網"
     }
    ],
    "cat": "",
-   "label": "李稻葵",
-   "q": "李稻葵"
+   "label": "蘆洲火災",
+   "q": "蘆洲火災",
+   "nt": "2026-12-26T01:49+08:00"
   },
   {
-   "kw": "哈利波特",
-   "traffic": "200+",
-   "start": "2026-12-24T23:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfrg4cwKqPaKqvrcUoW6ZaPbd4MrCBY5Nmiow2nGl4OBkMAKxT4l3IroWsW9s",
+   "kw": "火灾",
+   "traffic": "100+",
+   "start": "2026-12-25T23:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS7bUuqchqe7JJhkY3KS1FOeR3P1lQFfeUemDGQallSQwwB2d9t8TFsMF9X5M",
    "news": [
     {
-     "t": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
-     "u": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
-     "s": "The Guardian"
+     "t": "今年64起重大和较大火灾事故有何共因？国家消防救援局：过半未按要求培训演练",
+     "u": "https://m.sohu.com/a/1119303747_120952561?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
     },
     {
-     "t": "JK Rowling isn’t why you should boycott HBO’s Harry Potter",
-     "u": "https://www.telegraph.co.uk/news/2026/12/24/jk-rowling-isnt-why-you-should-boycott-hbos-harry-potter/",
-     "s": "The Telegraph"
+     "t": "新版《社会消防技术服务规定》明年起实施 提高执业人员配备人数要求",
+     "u": "https://sdxw.iqilu.com/share/YS0yMS0xNzU1OTMxOA.html",
+     "s": "闪电新闻"
     },
     {
-     "t": "I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter'",
-     "u": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
-     "s": "USA Today"
+     "t": "官方披露佛山高层住宅失火致3死细节：报警器响后保安未去现场核查反消音，40分钟后其他住户发现冒烟才报警",
+     "u": "https://news.china.com/socialgd/10000169/20261224/50082314.html",
+     "s": "中华网"
     }
    ],
    "cat": "",
-   "label": "哈利波特",
-   "q": "哈利波特"
+   "label": "火灾",
+   "q": "火灾"
   },
   {
-   "kw": "高乘載",
-   "traffic": "200+",
-   "start": "2026-12-24T23:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBQLj4m9eH2d74wqhFwMt8eF4eneup9Yvcc-v11EW8jEGsm1pJrXdhQtMnL8M",
+   "kw": "芬蘭",
+   "traffic": "100+",
+   "start": "2026-12-25T23:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3wyAP8n0AESob9QYzKqvuUNsZmavwBmtHdYgbluw2O12AvZyX7znFsRzu8sw",
    "news": [
     {
-     "t": "交通部：雙連假高鐵預期湧排隊人潮台鐵國道客運仍有餘位| 政治",
-     "u": "https://www.cna.com.tw/news/aipl/202612240273.aspx",
+     "t": "芬蘭擊落無人飛行物疑是俄羅斯飛彈北約秘書長譴責| 國際",
+     "u": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
      "s": "中央社 CNA"
     },
     {
-     "t": "聖誕連假疏運攻略一次看！21處省道地雷曝 高鐵超尖峰恐閘門管制",
-     "u": "https://news.tvbs.com.tw/life/4070127",
-     "s": "TVBS新聞"
+     "t": "芬蘭二戰後首度擊落不明飛行物 總統：「極可能」是俄巡弋飛彈",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5684055",
+     "s": "自由時報"
     },
     {
-     "t": "行憲紀念日連假車潮來了！全台21處省道恐塞車 合歡山啟動高乘載",
-     "u": "https://tw.news.yahoo.com/%E8%A1%8C%E6%86%B2%E7%B4%80%E5%BF%B5%E6%97%A5%E9%80%A3%E5%81%87%E8%BB%8A%E6%BD%AE%E4%BE%86%E4%BA%86-%E5%85%A8%E5%8F%B021%E8%99%95%E7%9C%81%E9%81%93%E6%81%90%E5%A1%9E%E8%BB%8A-%E5%90%88%E6%AD%A1%E5%B1%B1%E5%95%9F%E5%8B%95%E9%AB%98%E4%B9%98%E8%BC%89-072400893.html",
-     "s": "Yahoo新聞"
+     "t": "芬蘭據信二戰以來首度在境內對敵對目標開火！總統指越境飛行物極可能是攜帶炸藥的俄羅斯Kh-101 巡弋飛彈",
+     "u": "https://www.storm.mg/article/11194544",
+     "s": "風傳媒"
     }
    ],
    "cat": "",
-   "label": "高乘載",
-   "q": "高乘載"
+   "label": "芬蘭",
+   "q": "芬蘭"
   },
   {
    "kw": "台茂煙火",
@@ -673,88 +738,31 @@
    "label": "證券商",
    "q": "證券商",
    "nt": "2026-12-25T11:12+08:00"
-  },
-  {
-   "kw": "賈永婕",
-   "traffic": "100+",
-   "start": "2026-12-25T10:00+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTouDCUebKsakKoIL2lBmuRjE73oFDyykEJnjEkYk8BkDWmw-luniX3gnpKWDc",
-   "news": [
-    {
-     "t": "賈永婕當奧客！要求濃湯89.5度　服務生回應讓她破防",
-     "u": "https://www.ettoday.net/news/20261225/3294508.htm",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "賈永婕當澳客「鐵證遭公開」！現身高檔店「真面目流出」網驚看",
-     "u": "https://tw.news.yahoo.com/%E8%B3%88%E6%B0%B8%E5%A9%95%E7%95%B6%E6%BE%B3%E5%AE%A2-%E9%90%B5%E8%AD%89%E9%81%AD%E5%85%AC%E9%96%8B-%E7%8F%BE%E8%BA%AB%E9%AB%98%E6%AA%94%E5%BA%97-%E7%9C%9F%E9%9D%A2%E7%9B%AE%E6%B5%81%E5%87%BA-%E7%B6%B2%E9%A9%9A%E7%9C%8B-064809571.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "教父牛排台北101旗艦店開放訂位先搶！獨家乾式熟成老饕、和牛戰斧必吃",
-     "u": "https://playing.ltn.com.tw/article/32792",
-     "s": "玩咖Playing"
-    }
-   ],
-   "cat": "",
-   "label": "賈永婕",
-   "q": "賈永婕"
-  },
-  {
-   "kw": "陳美鳳",
-   "traffic": "100+",
-   "start": "2026-12-25T09:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "陳美鳳台北東區買預售屋踩雷！房子快蓋好竟出事近千萬血本無歸",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdXRVbjNPblVwSlMyUDg2TTNzdmlGMjVOU0EzbG9yck1xS05GNFNENHVEWTRSalRENS01TXZJYnJLVDFvSEVybWR2b0ZaTWUtYWkzUjdYQ2w0Z9IBX0FVX3lxTE56RUNxZXNQYTFxUElCb1ZWT3gtbVJGZXYwUDNEWVVvQzFPOFhlaFV1WHdPNGROUE53cHBCMWtKT0swaU1jajdCbkx1SWhsZFpTNXJpdFNoNWRKUU40WllB?oc=5",
-     "s": "噓！星聞"
-    },
-    {
-     "t": "陳美鳳辣穿深V炸出好料！被誇「神似LISA」急求饒",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBISVJQTzlyRTNPOUNPbzZkSGkxYWlNZkE3el9OOHMzUzVnT2VKUkRwRkZ6Wm1kX1dlSkIwczlCOG1tMFFWTkRxalZXc0w2RWRoXy1GRDhtdlNUYUZtTWxaUQ?oc=5",
-     "s": "民視新聞網"
-    },
-    {
-     "t": "陳美鳳自豪「買房像買菜」 笑認勞碌命 曾遇建商跳票賠千萬",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpR3R1X29NNlhGbkpLWXVJeUlVcnExaGZsWFNGOURkZklfMUxUTHhEWUhTV0tOeTVaUWxTSXhRb1ZtY21wWl8tREFMV1dKOUZlRFhN0gFYQVVfeXFMTVFRWHNBbE5xeWMxMjVOUmphNzlqVzBXcHVBa01pYkd1dnJaN2t4WEFOMWszMkxFX2h0QzBKVHNMT25vaDNmMmpIYl96NUp0X19wTmI5MzJLSA?oc=5",
-     "s": "自由娛樂"
-    }
-   ],
-   "cat": "",
-   "label": "陳美鳳",
-   "q": "陳美鳳",
-   "nt": "2026-12-25T11:12+08:00"
-  },
-  {
-   "kw": "李四川",
-   "traffic": "100+",
-   "start": "2026-12-25T09:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY1AWKXCApyYI_r1AQN8tCGLwvE2bxTSPREID6WCSX0wLKfg2uMvdjwnjLrjs",
-   "news": [
-    {
-     "t": "侯友宜送2份「大禮」拚市政！李四川笑喊：剛剛叫我宣誓我有點猶豫",
-     "u": "https://tw.news.yahoo.com/%E4%BE%AF%E5%8F%8B%E5%AE%9C%E9%80%812%E4%BB%BD-%E5%A4%A7%E7%A6%AE-%E6%8B%9A%E5%B8%82%E6%94%BF-%E6%9D%8E%E5%9B%9B%E5%B7%9D%E7%AC%91%E5%96%8A-%E5%89%9B%E5%89%9B%E5%8F%AB%E6%88%91%E5%AE%A3%E8%AA%93%E6%88%91%E6%9C%89%E9%BB%9E%E7%8C%B6%E8%B1%AB-023300305.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "李四川就職主視覺展Ace王牌精神張麗善延後補宣誓| 政治",
-     "u": "https://www.cna.com.tw/news/aipl/202612240076.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "李四川上任後將視察新北大巨蛋 列首項施政願景",
-     "u": "https://www.rti.org.tw/news?uid=3&pid=1059572",
-     "s": "Rti 中央廣播電臺"
-    }
-   ],
-   "cat": "",
-   "label": "李四川",
-   "q": "李四川"
   }
  ],
  "history": {
+  "2026-12-26": [
+   {
+    "kw": "尼克 對 馬刺",
+    "label": "尼克 vs 馬刺",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "nba直播",
+    "label": "nba直播",
+    "traffic": "200+"
+   },
+   {
+    "kw": "陶晶瑩",
+    "label": "陶晶瑩",
+    "traffic": "100+"
+   },
+   {
+    "kw": "蘆洲火災",
+    "label": "蘆洲火災",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-25": [
    {
     "kw": "做多",
@@ -782,6 +790,11 @@
     "traffic": "1000+"
    },
    {
+    "kw": "郭美珠",
+    "label": "郭美珠",
+    "traffic": "1000+"
+   },
+   {
     "kw": "母親",
     "label": "母親",
     "traffic": "500+"
@@ -794,6 +807,11 @@
    {
     "kw": "狄鶯",
     "label": "狄鶯",
+    "traffic": "500+"
+   },
+   {
+    "kw": "储蓄",
+    "label": "储蓄",
     "traffic": "500+"
    },
    {
@@ -842,19 +860,9 @@
     "traffic": "200+"
    },
    {
-    "kw": "台南市長",
-    "label": "台南市長",
-    "traffic": "100+"
-   },
-   {
-    "kw": "swift",
-    "label": "swift",
-    "traffic": "100+"
-   },
-   {
-    "kw": "經濟 衰退",
-    "label": "經濟衰退",
-    "traffic": "100+"
+    "kw": "王祖賢",
+    "label": "王祖賢",
+    "traffic": "200+"
    }
   ],
   "2026-12-24": [
@@ -1366,111 +1374,41 @@
     "label": "獨行俠 vs 公牛",
     "traffic": "500+"
    }
-  ],
-  "2026-12-19": [
-   {
-    "kw": "周榆修",
-    "label": "周榆修",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "thời tiết",
-    "label": "thời tiết",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "普 發 兩 萬",
-    "label": "普發兩萬",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "民眾黨黨代表",
-    "label": "民眾黨黨代表",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "請告訴我北海道規模7.4強震後,日本發布後續大地震警戒的最新消息與防災區域。",
-    "label": "北海道規模7.2強震！ 日本氣象廳急呼籲：未來一週恐有更大地震",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "台指期夜盤反彈重返39,000點大關的最新盤勢分析與後續展望",
-    "label": "台股漲逾千點後拉回收38437點 台積電收2125元",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "鍾欣凌",
-    "label": "鍾欣凌",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "台指期夜盤大漲842點,法人看好的14檔台股反攻個股與最新大盤走勢分析",
-    "label": "台指期夜盤又飆842點！外資買超207億卻連4日增空單與投信上演10萬口多空對決- 上市櫃",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "สภาพอากาศ",
-    "label": "สภาพอากาศ",
-    "traffic": "500+"
-   },
-   {
-    "kw": "盟立股價",
-    "label": "盟立股價",
-    "traffic": "500+"
-   },
-   {
-    "kw": "川普稱台灣晶片是中國製造,這對台灣半導體地位與民主自治有何影響的最新報導",
-    "label": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
-    "traffic": "500+"
-   },
-   {
-    "kw": "台北市小內閣",
-    "label": "台北市小內閣",
-    "traffic": "500+"
-   },
-   {
-    "kw": "席曼寧",
-    "label": "席曼寧",
-    "traffic": "500+"
-   },
-   {
-    "kw": "颱風",
-    "label": "颱風",
-    "traffic": "500+"
-   },
-   {
-    "kw": "泡麵",
-    "label": "泡麵",
-    "traffic": "500+"
-   },
-   {
-    "kw": "沙丘3",
-    "label": "沙丘3",
-    "traffic": "200+"
-   },
-   {
-    "kw": "gemini helium",
-    "label": "gemini helium",
-    "traffic": "200+"
-   },
-   {
-    "kw": "天气",
-    "label": "天气",
-    "traffic": "200+"
-   },
-   {
-    "kw": "台指期貨夜盤",
-    "label": "台指期貨夜盤",
-    "traffic": "200+"
-   },
-   {
-    "kw": "標普500指數",
-    "label": "標普500指數",
-    "traffic": "200+"
-   }
   ]
  },
  "daily": {
+  "2026-12-27": [
+   [
+    "尼克 vs 馬刺",
+    "2000+",
+    "王祖賢",
+    "200+"
+   ],
+   [
+    "米津玄師演唱會",
+    "200+",
+    "消費券",
+    "1000+"
+   ],
+   [
+    "母親",
+    "500+",
+    "南港lalaport",
+    "200+"
+   ],
+   [
+    "储蓄",
+    "500+",
+    "nba直播",
+    "200+"
+   ],
+   [
+    "做多",
+    "2000+",
+    "鄭朝鐘",
+    "1000+"
+   ]
+  ],
   "2026-12-26": [
    [
     "消費券",
