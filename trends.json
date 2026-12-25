@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-26 01:49",
- "updated_iso": "2026-12-26T01:49+08:00",
+ "updated": "2026-12-26 07:02",
+ "updated_iso": "2026-12-26T07:02+08:00",
  "items": [
+  {
+   "kw": "thời tiết",
+   "traffic": "2000+",
+   "start": "2026-12-26T06:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST3kZYQ2LpHeIccf9jai0bcXlgz6qagEIZmS1JSDjXwWHH_e7Z9Vc53kqe-vo",
+   "news": [
+    {
+     "t": "Không khí lạnh mạnh bao trùm, miền Bắc rét đỉnh điểm khi nào?",
+     "u": "https://vietnamnet.vn/khong-khi-lanh-manh-bao-trum-mien-bac-ret-sau-dinh-diem-khi-nao-2582458.html",
+     "s": "Báo VietNamNet"
+    },
+    {
+     "t": "Miền Bắc khả năng đón không khí lạnh dịp Tết Dương lịch 2027",
+     "u": "https://tuoitre.vn/mien-bac-kha-nang-don-khong-khi-lanh-dip-tet-duong-lich-2027-100261225173844121.htm",
+     "s": "Báo Tuổi Trẻ"
+    },
+    {
+     "t": "Miền núi phía Bắc rét chỉ còn 3 độ C, có thể xuất hiện mưa tuyết",
+     "u": "https://congdoanvietnam.vn/thoi-su/mien-nui-phia-bac-ret-chi-con-3-do-c-co-the-xuat-hien-mua-tuyet-50807.tld",
+     "s": "Tổng Liên Đoàn Lao Động Việt Nam"
+    }
+   ],
+   "cat": "",
+   "label": "thời tiết",
+   "q": "thời tiết"
+  },
   {
    "kw": "尼克 對 馬刺",
    "traffic": "2000+",
@@ -124,58 +150,56 @@
    "q": "鄭朝鐘"
   },
   {
-   "kw": "股災",
-   "traffic": "1000+",
-   "start": "2026-12-25T06:50+08:00",
-   "pic": "",
+   "kw": "weather",
+   "traffic": "500+",
+   "start": "2026-12-26T06:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMH7tgI0ulUwT27ng6E6A8GNHtvieF9FHIIeflfez71gxuet1DtrqYv2QF0U0",
    "news": [
     {
-     "t": "股市老手怎麼熬過股災？新手嘆入場就遇連環大跌 過來人曝經驗：長線買大盤不用怕",
-     "u": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPQi1KZTlkR1laUjhTQ3lYMEZLVndPZUhyYkhpVmUtQkVZZTJTRmVpMllzZmlreU0xZjFMNTFpeUNRZ0ZMUXIzUzVrY2VBTUdkNVVTYjktY29LekNxWjlQZUhYeU1HeDVBS0ZJSENSdUxqMHd0dERUU3FRZUtPQzdDNXNjd3Jsa21mMjFUNTRUcVlaZjNZSlRUZm1MX1FGVE1jcnZocmhmQ01SRndVd2Vha3dKZGc0WmMyeGNyT2NmVmNhR05JRDF1OUE1ZUtvbndJLVkyaTFGNFhZR3h1Y2tkaTVHc3dJa1pPbGJ1LW5GRWE4ejhPS1QwVDhDZWs1UUFnNG9mbXhpZUZNYmMxZDJCLW0wRFByUUFpUDAxd2tER1NNLUxKVW5lYnNBcnM4NlA0ZVZibkh5cGFEdkI0WnZuRThEY0pCdEh4anNraXJIc3pEbWd4cWN3WHRzeHE3RDQ4Zk8wbGZUcEpteFZzQlZBUG1IdXgxVjZHd0R5cnlNZkFtZEtrQm1MSmpyYURMdzN5U243ZW9GSEhPSlp5WHFqclRzcHFsbUdHY2dGWnZIZlY3SFF4b0hFR0UzaWR1Tnh3NHdmTXM2YkVUZFgzXzdvZ2g0bjdxc1RQSUlRazBEWElwbUpZSG1LTVJwY0NRQkQwWWo1cFlLMWkzVlpDblByV0Z0dw?oc=5",
-     "s": "Yahoo股市"
+     "t": "Denver weather: Front Range sunshine and mountain snow this weekend",
+     "u": "https://kdvr.com/weather/weather-forecast/denver-weather-front-range-sunshine-and-mountain-snow-this-weekend/",
+     "s": "KDVR"
     },
     {
-     "t": "股災才是好買點？專家教看「恐懼與貪婪指數」：這時候才該跑",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jWUQtY19EZFpXdmRNMVpiS2s1aGN2bmRxTGtsR2lWRFg4ZHFuQXliVmluSW9fOGRBdHp0blQtOWU0WkVRSlkzVzNuTThXUQ?oc=5",
-     "s": "遠見雜誌"
+     "t": "W-SR High School Band participate in Drake Honor Band",
+     "u": "https://www.communitynewspapergroup.com/waverly_newspapers/news/local/w-sr-high-school-band-participate-in-drake-honor-band/article_53c94623-18c9-46c8-accd-2c198a6f632c.html",
+     "s": "Community Newspaper Group"
     },
     {
-     "t": "股市不再出現長期大型股災？ 網曝2008年後市場變化 「這件事」更關鍵",
-     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MR2FfdW1QN0pYa05URlFKZmw5WWJzSkJUR1h2Y3A3U1o2d1p4eHR0NUFIdFlLb1d2b1FQbHVNUkxSdEFjdVUtYksyajZ2dG9HUmdfdlZIVQ?oc=5",
-     "s": "東森新聞"
+     "t": "Wausau weather for Christmas Day and Saturday",
+     "u": "https://wausaupilotandreview.com/2026/12/25/wausau-weather-for-christmas-day-and-saturday/",
+     "s": "Wausau Pilot & Review"
     }
    ],
    "cat": "",
-   "label": "股災",
-   "q": "股災",
-   "nt": "2026-12-25T07:02+08:00"
+   "label": "weather",
+   "q": "weather"
   },
   {
-   "kw": "消費 券",
-   "traffic": "1000+",
-   "start": "2026-12-25T05:50+08:00",
-   "pic": "",
+   "kw": "สภาพอากาศ",
+   "traffic": "500+",
+   "start": "2026-12-26T06:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb5dedX_YXEmM8S7KE7c20FV-AQpZ04v1EQBFpLSZUMZ0a-wKthVnYCJL_-WI",
    "news": [
     {
-     "t": "政府加碼發小紅包！每人500元消費券「全台符合條件都能領」， 領取時間方式一次看",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53dTZCdzNmV2tzazNheUdNUENvMGczcGdXdWRMWkhjZFZ5OW9WOTJ6RWw3RE51ZUNHMlM3N1I2ZUNyNlRZenBWMnlKdkt4MlI5?oc=5",
-     "s": "風傳媒"
+     "t": "พยากรณ์อากาศ วันที่ 25 ธันวาคม 2569 กรุงเทพและปริมณฑล มีหมอกบางในตอนเช้า และอุณหภูมิจะสูงขึ้นเล็กน้อย",
+     "u": "https://today.line.me/th/v3/article/MLGv6oD?referral=Newscentral",
+     "s": "LINE TODAY"
     },
     {
-     "t": "馬祖莒光500元消費券剩325份！非連江縣民住一晚可領，東莒已全數發完！",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02N0U2aHVQSW9DU3haZ2hSVnFxd3NQdm84LUF2S1BITTdndEU1UzJ5QkI0dVdmNkxOeHhxYkJjYVplNTlLQ2x3MFF3TDI?oc=5",
-     "s": "JUKSY 街星"
+     "t": "ด่วน! กรมอุตุฯ ประกาศฉบับที่ 4 \"อีสาน\" ลดหนัก 4-8 องศาฯ \"เหนือ-กลาง-กทม.-ตะวันออก\" ลดลง 3-6 องศาฯ ยอดดอยหนาวจัดต่ำสุด 2-14 องศาฯ",
+     "u": "https://www.nationtv.tv/news/current-issue/378988063",
+     "s": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง"
     },
     {
-     "t": "韓國發放13.9兆韓元消費券仍救不了？「零營收」事業主達36萬人創新高",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0MVZLeEhuSm1Jb1ZMdGRfX05Ua3VJSE5NNHp4WmIyY1VhNms0ZkxOT3JiWl9rQWFHMnpad0kyVXM4ZURYOGVNZXZxUHdNclBKSlI2TmxtbVdVTElpYWVHanpCRVF5am0xdTk2amdZektsdFQ2VDl5MGx3?oc=5",
-     "s": "BigGo 財經"
+     "t": "หนาวรับสิ้นปี! มวลอากาศเย็นแผ่ปกคลุม อีสานลด 2-4 องศาฯ กทม.ลมแรงฝุ่นลด",
+     "u": "https://www.komchadluek.net/news/weather/627334",
+     "s": "komchadluek"
     }
    ],
    "cat": "",
-   "label": "消費券",
-   "q": "消費券",
-   "nt": "2026-12-25T07:02+08:00"
+   "label": "สภาพอากาศ",
+   "q": "สภาพอากาศ"
   },
   {
    "kw": "储蓄",
@@ -254,6 +278,112 @@
    "cat": "",
    "label": "狄鶯",
    "q": "狄鶯"
+  },
+  {
+   "kw": "lakers vs 76ers",
+   "traffic": "200+",
+   "start": "2026-12-26T06:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbHLpAl8LUpSCxbrWJIhj0VOCKKga4tH1u_BK4uCH8Pt2Rc0IR7v2mlKylxfM",
+   "news": [
+    {
+     "t": "Lakers vs. Sixers Preview: Welcome home, LeBron James",
+     "u": "https://sports.yahoo.com/nba/articles/lakers-vs-sixers-preview-welcome-015630908.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "“Don’t Know About My Mom”: Bronny James Doubts Savannah James’ Allegiance as Lakers-Sixers Set Up Family Dilemma",
+     "u": "https://sports.yahoo.com/nba/articles/don-t-know-mom-bronny-192214631.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Sixers' VJ Edgecombe discusses prepping for his Christmas debut",
+     "u": "https://sports.yahoo.com/nba/articles/sixers-vj-edgecombe-discusses-prepping-151326751.html",
+     "s": "Yahoo Sports"
+    }
+   ],
+   "cat": "sports",
+   "label": "lakers vs 76ers",
+   "q": "lakers vs 76ers"
+  },
+  {
+   "kw": "中時新聞網",
+   "traffic": "200+",
+   "start": "2026-12-26T06:30+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "莫德納標普500今年漲幅王- 全球財經- 工商時報",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTE5yMjlEVGw4M2J3YzFrRDRwMDNLY1BrMFRhU3cyb3VPSFFFaXE3a3pFSDFtR1N6dnB2QzBhMVNKanRkVzltdFc0aXgtZXctRDdtLWlSdjl6bHZtc3p6RHdrdnZnUGc1bjRpQnBCeTdXQWlEWUhibmJEWjVLSGxVZFZKWHFIOHF5RjdFNw?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "美新版《網路戰略》 強調進攻跨域整合- 軍事",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfajNQaUVIOWZDc1BqSHhFWkZmTjczc3ZfbmpFWFI1M2JITkhVMzhDMWFXbThhTmhYWkFic2xSSmtpb2RxWWpXd1E1enhZTmdnYXJiUC1jdVBuNUtQMkUtTEVQRHhxUThWN2o3N09B?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "東京通膨加速日銀料續升息- 全球財經- 工商時報",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0JxSERZOGJIZkp2MHNqM1V6WnZ0Yk5fellVemQwa2RyVjNWUDVqdnBycWQzVTRXakRBRk9aNzh2OGpFc1lRVDBKTW4tSEh5UnhraXl2Z0xFQUxFdjdzV0pkemlYaHJzNWdCWTluTHdFMkhxOHZlUEduckRETUtoeVMzVThmaEVIXzgwLQ?oc=5",
+     "s": "中時新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "中時新聞網",
+   "q": "中時新聞網",
+   "nt": "2026-12-26T07:02+08:00"
+  },
+  {
+   "kw": "老農津貼",
+   "traffic": "200+",
+   "start": "2026-12-26T05:50+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "政府年底發錢！國民年金、老農津貼等8大補助12/28起補發，領取資格、 金額一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRRVdNOXNUeEFGcFA0REJZaGtXMGZGSWRrRzlqdEFtNGU2VnhodVZBMmFtTkpjcFk1MlBPVXhTOXl4YmlzZUdSbDBuLXFfdk02?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "工商社論》從老農津貼調高 檢視追加預算編審流程",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrdWRZVWRGRFRpNEF6Y3drV0dOOWhwdE5OOVhuWmZaSVdaWmFsdHF3eXJZSklhSXNiaW9xWWNYQmpqTi1tYnJ3Vjg4c1YwMzl1RlRYQUNZOEVLUWZaVnU4SzBBVDd4ems?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "年底連4天給付入帳 老農津貼最高補領9,450元",
+     "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZFphRXlVbjNDd3dTQWV3NkdoNTR4SkhRUUd4bDBfZ05WRFdEck80bm1TZW5BUFVwZmg1TW4tajBIRk8yRzRiVUpXU2FUdktBajlZQ2VneHAxRU5lLWN4OTJvMXNGUmtDTzZwdHNubG5Od0tkWktibV9xdWJkdmlzWC04aDVuRTlySU1YSWs1b2xhcEVMc1BvTTczZ3ZtWERBamEtMkhiemRrUThpWW9EYW9oRnFCSWJsd1lueEMwanRJdEFBVzhJX19wOW1ZamVDWlg0UDhNWlNjNmJlV3JmeXkxZUtWb3lnbVpQeUlVQklqNUZLSUtrREdJSUdTUVdBa3ZsanJPUGNIUnJQNjBFQWN4eC1DSFFZZTdJ?oc=5",
+     "s": "LIFE 生活網"
+    }
+   ],
+   "cat": "",
+   "label": "老農津貼",
+   "q": "老農津貼",
+   "nt": "2026-12-26T07:02+08:00"
+  },
+  {
+   "kw": "桃園機場",
+   "traffic": "200+",
+   "start": "2026-12-26T05:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSDlJDYuskNfsOmZ3IAWGLXCIpPfU08pdOcgGI-14U8fLATgjSWoiZbCZ3YA",
+   "news": [
+    {
+     "t": "獨／行李束帶狂卡輸送帶 桃機籲不要用 旅行業巨頭：明年起全面停送",
+     "u": "https://udn.com/news/story/7266/9961826",
+     "s": "UDN"
+    },
+    {
+     "t": "桃機今年逾900起束帶卡轉盤旅行社將停送束帶- 生活",
+     "u": "https://news.cts.com.tw/cts/life/202612/202612253115935.html",
+     "s": "華視新聞網"
+    },
+    {
+     "t": "桃機行李轉盤卡異物破900起 可樂旅遊：明年起停發行李束帶",
+     "u": "https://tw.news.yahoo.com/%E6%A1%83%E6%A9%9F%E8%A1%8C%E6%9D%8E%E8%BD%89%E7%9B%A4%E5%8D%A1%E7%95%B0%E7%89%A9%E7%A0%B4900%E8%B5%B7-%E5%8F%AF%E6%A8%82%E6%97%85%E9%81%8A-%E6%98%8E%E5%B9%B4%E8%B5%B7%E5%81%9C%E7%99%BC%E8%A1%8C%E6%9D%8E%E6%9D%9F%E5%B8%B6-054900161.html",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "cat": "",
+   "label": "桃園機場",
+   "q": "桃園機場"
   },
   {
    "kw": "nba直播",
@@ -480,31 +610,67 @@
    "q": "南港lalaport"
   },
   {
-   "kw": "2027",
-   "traffic": "200+",
-   "start": "2026-12-25T06:50+08:00",
-   "pic": "",
+   "kw": "經濟 衰退",
+   "traffic": "100+",
+   "start": "2026-12-26T06:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjMXlJip9JgQyCuBsqI-jE8t3PyAf-84Vr_AFvHguv9KxX5lJP0lpcdLuuW0c",
    "news": [
     {
-     "t": "0056配息1.72元守不住？專家估2027第一季降至1.07元，除息日、發放日一次看",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wUUpyRk15TWJ2WDl0c1ROelFXZjlCUzNvQkk1Z2UzSWNpbllXbFpLLU5VTlloMHZmQ1pWY1BLWUdXVVJpa29pbi1OejlzNEVsdnd4VG1sd05fa3BjSURzLXFyblNMcUlfYmxHMw?oc=5",
-     "s": "數位時代"
+     "t": "2027年若爆發經濟衰退怎辦？股神巴菲特「這句話」一定要聽",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5683200",
+     "s": "自由財經"
     },
     {
-     "t": "【2027年惠民措施曝光！ 最低工資破3萬、0到18歲月領5千、擴大減稅】\n2027要來了  （#嘴邊肉）",
-     "u": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOa1NiNnM1dHI5aXhmQ1hNMDEwNTVxa0FQSnZxQVRrbGtseDlVMmY5NEZjWlZLOXRpa3pMUzludFhnVEM4dmJXZ1hmMW1MZ0NyMThOc0RnWmZEdFN1TVZBeXZGdzcyUk5kU2I1Zncya0hRSTB6OENPcjB5XzRlRnpLNmcwLXNvNGQ2Zkl1S3lMRnNrdUhUYXVIaXljT3lydXFhRndwbjR4WHIyVXM3ejlSeWxzcG1WQ2U4NnJHa0ZGS2xVVmdobV9FTzh1Y0YxTnhfZmZNalVtZktrTWU2Q1JzR1ZqSklrUkVnYmRrVUhaSFRuX1lOOHc5SUlTRkdjeENEVXVDbVJWbU5TUzBQZWhRQ2FHODJpd2U1QUJ3Zm94WTBuOE9yN1l5WTRGcTVWMHpYcFdCTTFSTUduOXBzaU1FRWdoalVwd2VWb3AwMEZzcmpJemI5X2YxN3pJWXBaLWNwS21GUVNHYTkzSjc3WGE3UkxjdVZ3bmpkM0N0aDFjVEIwOFRXX2FVWWd5SmZ3YzB3S2lHUjh0YmtHVTlVWGU5NUl2Nzl4T3VjRVFZTVpoMXItaTloY2l2MlVKZnlNeXl4QVFWSlN0bEdaQXgtbFE?oc=5",
-     "s": "Facebook"
+     "t": "巴菲特的最後篇章：意外、接班與最後一次選股",
+     "u": "https://www.businessinsider.tw/article/11361",
+     "s": "Business Insider Taiwan"
     },
     {
-     "t": "【藝術文化】故宮2027重大計畫宣告 推動主權AI、文物盤點、龍藏經移展佛光山",
-     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wVzE4NHJyWkhMeFdMYWwxSGNiZXMwbTJxbXBDTXNWaG45WUdUU08yVVNKbGJ2S2VNZ0dqQkF2WER2RnEtUDJpV1RZRnYzaDBJWkZKZUJqVdIBXEFVX3lxTE5pWm0zaFdPM2pCOVk5LWg3Rmtya3VjaWJuVGtOenJadEtOWjhQX2xUSzVhTWllQi1TZm9RV21xTmkxV3ZwMU5TOVY4SzZ3cjByN3lqYzJvcTV5UHRY?oc=5",
-     "s": "自由藝文網"
+     "t": "股神巴菲特Warren Buffett「方舟名言」藏致富心法！2027年衰退未定，美股曾花920個交易日回血！",
+     "u": "https://www.juksy.com/article/160855",
+     "s": "JUKSY 街星"
     }
    ],
    "cat": "",
-   "label": "2027",
-   "q": "2027",
-   "nt": "2026-12-25T07:02+08:00"
+   "label": "經濟衰退",
+   "q": "經濟衰退"
+  },
+  {
+   "kw": "cuaca hari ini",
+   "traffic": "100+",
+   "start": "2026-12-26T06:10+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "label": "cuaca hari ini",
+   "q": "cuaca hari ini",
+   "nt": "2026-12-26T07:02+08:00"
+  },
+  {
+   "kw": "weather today",
+   "traffic": "100+",
+   "start": "2026-12-26T05:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw",
+   "news": [
+    {
+     "t": "WATCH Seahawks vs Rams Live Free Score Updates, Stats and NFL Play-by-Play 2026",
+     "u": "https://steady.page/en/nflstream/posts/320f1f46-8d31-4140-aa95-4558ca1aa3e2",
+     "s": "Steady"
+    },
+    {
+     "t": "Fanatics Sportsbook Promo Code YAHOO26: Start With Bills at Broncos to Get Up To $1,000 In Bonuses",
+     "u": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-start-with-bills-at-broncos-to-get-up-to-1000-in-bonuses-210000900.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "(+!LIVESTREAMs)FREE!*Buffalo Bills vs Denver Broncos Live stream updates, TV Channel, Time, NFL Christmas game",
+     "u": "https://steady.page/en/broncos-vs-bills-live-updates-from-christmas-game/posts/398e8f26-5c99-4c19-ad5a-f9bdc25b8352",
+     "s": "Steady"
+    }
+   ],
+   "cat": "",
+   "label": "weather today",
+   "q": "weather today"
   },
   {
    "kw": "陶晶瑩",
@@ -553,191 +719,6 @@
    "label": "蘆洲火災",
    "q": "蘆洲火災",
    "nt": "2026-12-26T01:49+08:00"
-  },
-  {
-   "kw": "火灾",
-   "traffic": "100+",
-   "start": "2026-12-25T23:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS7bUuqchqe7JJhkY3KS1FOeR3P1lQFfeUemDGQallSQwwB2d9t8TFsMF9X5M",
-   "news": [
-    {
-     "t": "今年64起重大和较大火灾事故有何共因？国家消防救援局：过半未按要求培训演练",
-     "u": "https://m.sohu.com/a/1119303747_120952561?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "搜狐网"
-    },
-    {
-     "t": "新版《社会消防技术服务规定》明年起实施 提高执业人员配备人数要求",
-     "u": "https://sdxw.iqilu.com/share/YS0yMS0xNzU1OTMxOA.html",
-     "s": "闪电新闻"
-    },
-    {
-     "t": "官方披露佛山高层住宅失火致3死细节：报警器响后保安未去现场核查反消音，40分钟后其他住户发现冒烟才报警",
-     "u": "https://news.china.com/socialgd/10000169/20261224/50082314.html",
-     "s": "中华网"
-    }
-   ],
-   "cat": "",
-   "label": "火灾",
-   "q": "火灾"
-  },
-  {
-   "kw": "芬蘭",
-   "traffic": "100+",
-   "start": "2026-12-25T23:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3wyAP8n0AESob9QYzKqvuUNsZmavwBmtHdYgbluw2O12AvZyX7znFsRzu8sw",
-   "news": [
-    {
-     "t": "芬蘭擊落無人飛行物疑是俄羅斯飛彈北約秘書長譴責| 國際",
-     "u": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
-     "s": "中央社 CNA"
-    },
-    {
-     "t": "芬蘭二戰後首度擊落不明飛行物 總統：「極可能」是俄巡弋飛彈",
-     "u": "https://news.ltn.com.tw/news/world/breakingnews/5684055",
-     "s": "自由時報"
-    },
-    {
-     "t": "芬蘭據信二戰以來首度在境內對敵對目標開火！總統指越境飛行物極可能是攜帶炸藥的俄羅斯Kh-101 巡弋飛彈",
-     "u": "https://www.storm.mg/article/11194544",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "芬蘭",
-   "q": "芬蘭"
-  },
-  {
-   "kw": "台茂煙火",
-   "traffic": "100+",
-   "start": "2026-12-25T18:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "2026 台茂聖誕煙火秀 12/25 登場！19:45 施放 5 分鐘、觀賞地點、停車與取消規定一次看",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53RkpBM05tZVB3Z0sxSUtvcjBqRy1vZG1tZzc5RmlCdlRVOVFNMFpuSFZMTkdYWGl5eDdWQW9aeG52WVlKVzU3dzRSVEg?oc=5",
-     "s": "蘋果仁"
-    },
-    {
-     "t": "行憲紀念日連假嗨3天！全台大型活動一次看　桃園台茂放300秒煙火",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SbFlScmRLY0VOV2VwM01KM3pzYmxmcmE2SkNYMm80OVI5dk1HM1dqa0RYNDVSRE9uWElDZVR6NURCNU02UDRrenphb2NYZlpyTzg4WTZkdHBNaE1SZlHSAUtBVV95cUxQejF1WW8wN3RBZVBzaXZpNDF2M29vemF3VDBSODhWLUc2R0s5aGVjRXRKZnhTSzFyVHA5a1oycnp0cVVncGx5aWJKSmM?oc=5",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "2026聖誕節活動》連假3天去哪玩？全台市集、演唱會攻略－活動旅遊全攻略",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZU9ibjlIQnBJWS1Gb3pIbS03bktNS0JQT1lyRjI5TGI0V0RnQ203MjI2QzZ2TGVoNDFxektZSWNMaHFoOVNtemNSb2N4cExiLVlrZ0tENkdjOVBoZ0YwemdR?oc=5",
-     "s": "商周"
-    }
-   ],
-   "cat": "",
-   "label": "台茂煙火",
-   "q": "台茂煙火",
-   "nt": "2026-12-25T18:46+08:00"
-  },
-  {
-   "kw": "pizza",
-   "traffic": "100+",
-   "start": "2026-12-25T17:50+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtcRgt10dpU8J5SN-RA7XjG_batJE1IA6k2VcWREQDaGFjZJJHueKlVCzw3Ps",
-   "news": [
-    {
-     "t": "Florida pizza chain files for bankruptcy, blaming high-interest lenders",
-     "u": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders",
-     "s": "Fox Business"
-    },
-    {
-     "t": "Beloved pizza chain files Chapter 11 bankruptcy to cut high debt",
-     "u": "https://www.thestreet.com/restaurants/rustic-doughworks-files-chapter-11-bankruptcy-to-cut-high-debt",
-     "s": "TheStreet"
-    },
-    {
-     "t": "Pizza chain files for bankruptcy & admits ‘ticking clock’",
-     "u": "https://nypost.com/2026/12/23/lifestyle/pizza-chain-files-for-bankruptcy-admits-ticking-clock/",
-     "s": "New York Post"
-    }
-   ],
-   "cat": "",
-   "label": "pizza",
-   "q": "pizza"
-  },
-  {
-   "kw": "台南公車",
-   "traffic": "100+",
-   "start": "2026-12-25T17:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "【快訊／台南公車突竄火「燒成一團火球」 疏散20乘客司機嗆傷】\n整台公車都燒起來了！  （#豬頭皮）",
-     "u": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQcnViVkdJMVNpa3ExVDV6VC1KM0ZqTjlLX1lHbS1aSHN1RmRNdnRVYWNKaUpmYmtPdWppbjB0T0QtMzJ2WkhmWG0xcm4wbV9mQTBtNG4yQ0tWSEdCcjJzOFh0RlVtTWgtR0ZOV2RHV2FFX1hWNllDSmlWeVUtdWc5ampiUEhmekY4MWFQNS1RbVlWTWFTR0FtUmlDTElHZE8xY2NKZ2wxbGJRTkdZc211UTEyQmhzMW95dExsYkp0OVlfNDlFc2VEVGo4ZTBIUkpRbnVLNnppTjNuM1lfdHlzaURKZFJ3WUVXSUxPVlJUX2E3bzNrSUJBR1Q1YkJLVF9kaHJjbExXSUg1alVwZlZQVVdncGxpX3UwSFhZcTdaTzdmM2lCbUxITjhkSVJFWG8xTGRTN25EU0xJc1FtSVg5TzRDajUxbHU2UGpUMTdlMERQSzlfUm9KRDN1YUdHRG0xZ2ZOQ0kwNHpQQ0FLaUNVWjlqa1lXVU0zNFR2S29xR0RFNEtIRGgyOFY1QTJmMTB2OHNmX3oxT05sYzJ2ZjBhOGU5bUZmRUZIWkc5ZFJwaVN0dU53S2F0UUszU1RJeUdXREcxZ1hBOG1NcUdQa29QeG9PYno0a2dzQVRGMk9oQWVmNEwxTVo4c19JM201QUZGamJ5amFHRXY1LXF6bUoxT2s0R0gzTTZoSHhvTWU1c0dKdWM?oc=5",
-     "s": "Facebook"
-    },
-    {
-     "t": "台南公車突起火！濃煙竄天整車陷火海 民眾驚逃：好可怕",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80UlpqREdMVEs5dVV0cExsUnVkeUdydEVFWmEtY0U5cXNPOENETkNrcS1lV0NFdjR6cnl5amxwM3pRUXFNeXdmWUpSRDRrNWNEcWNz?oc=5",
-     "s": "中天新聞網"
-    },
-    {
-     "t": "快訊／台南公車火燒車「燒成火球竄黑煙」畫面曝光！陳亭妃急發聲",
-     "u": "https://news.google.com/rss/articles/CBMikANBVV95cUxQODR3SDd2a2U0UkJWd0dUekl4bTMzVWI2VDd1VU1EVy15ZF9uLWFGTE1GNHZ2cHFBNTZvdWo5bWhTeGVpc3FSVUtYZzF1UDRIMXBqUmduMWpJOUlJbjhzOVgzNUM1MnFTZVJ2cl9xeGlOblF5Nk1oMlFBTE90bnJjU0taSVFmR1VTU3UzU1hablRNa3I3V3VLaXQxX2ZSUVpRQmQ3OGxyU283VE14T3pUNmdLcE5sLVdiUFVSYVJZSURicWdxeERvU1E0c0hocEJHNnMxMWp4WDZTVnZaSlNFamprZS0wRW9WM1lqY0lEckF3VTBJcEttUVRNQlZHT0JoVXZpT1NMNjlSNWdLZTI5WkMyTER6VDNSM1M5aUZCUFNuNXNLeEM2QWZhRVdiazVQbV9mQ3N6QmhTcXJkaFotYWw5OUxPRm8tYVBJNlBSQi1UVXhCSmIzSGMwc1lxamVLel8xMnNrcFRtNGRZYXVwdVNkS1p0S1FJOXVRMW9CRktadWVsZ0FNeHRkYjB4YTY4?oc=5",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "台南公車",
-   "q": "台南公車",
-   "nt": "2026-12-25T18:46+08:00"
-  },
-  {
-   "kw": "阿波羅8號",
-   "traffic": "100+",
-   "start": "2026-12-25T17:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp7Ets_37EXeG0Ewaib_2aTx3kJL5fpJZyd6gO-livaBJWzk0eF4rL34q10rI",
-   "news": [
-    {
-     "t": "阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
-     "u": "https://udn.com/news/story/6809/9962244",
-     "s": "UDN"
-    },
-    {
-     "t": "阿波羅8號意外拍下中國氫彈試爆 近60年後AI揭開謎團",
-     "u": "https://www.rti.org.tw/news?uid=3&pid=1059707",
-     "s": "Rti 中央廣播電臺"
-    },
-    {
-     "t": "沉睡58年NASA資料庫！AI揪阿波羅8號舊照藏「陸核試閃光」",
-     "u": "https://tw.news.yahoo.com/%E6%B2%89%E7%9D%A158%E5%B9%B4nasa%E8%B3%87%E6%96%99%E5%BA%AB-ai%E6%8F%AA%E9%98%BF%E6%B3%A2%E7%BE%858%E8%99%9F%E8%88%8A%E7%85%A7%E8%97%8F-%E9%99%B8%E6%A0%B8%E8%A9%A6%E9%96%83%E5%85%89-073615600.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "阿波羅8號",
-   "q": "阿波羅8號"
-  },
-  {
-   "kw": "證券商",
-   "traffic": "100+",
-   "start": "2026-12-25T10:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "駭客攻擊事件頻傳證券商公會提醒重視行動裝置資安防護| 股市要聞| 股市",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yYnJDVzA2RDN4b2kxM1FZTDBDQWZpV0RNM1ZkQWl0bHVNaVNrcWhZeEM4b2VhQkVvQWlkQnZKeVU3ZUN6Q0p1aVVzTE93SjlBcW93dFJZaU9vR2w2TnNwNVhJdk96MnlmMWJ5YW5yQlVLcDZFU1lRbVVGWQ?oc=5",
-     "s": "UDN"
-    },
-    {
-     "t": "手機千萬別亂開權限！詐團恐遠端操控偷個資 券商公會急示警3原則",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xMzFkTXFOcVAwV1lZYnVrMUxRd3FJQUdtMFVadGVuVlJqMkdoQ08tLTgzTTEwVU96eHp2V25YV1hLVGZRenVuOFFRcw?oc=5",
-     "s": "三立新聞"
-    },
-    {
-     "t": "券商公會：手機下單非採簡訊OTP驗證籲投資人重視資安防護| 證券",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YT0hYQ1d5ek1sOFFiTDBZeG5uaVlmejNqT05pUXVzZl95WXZmSXJEdnJCRUhmRXp5RzNzTmhlT09wZDN2ZHZ1UEp0dW1taGpuYkxSUFNTV3FJemRvd1E?oc=5",
-     "s": "中央社 CNA"
-    }
-   ],
-   "cat": "",
-   "label": "證券商",
-   "q": "證券商",
-   "nt": "2026-12-25T11:12+08:00"
   }
  ],
  "history": {
@@ -748,8 +729,43 @@
     "traffic": "2000+"
    },
    {
+    "kw": "thời tiết",
+    "label": "thời tiết",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "weather",
+    "label": "weather",
+    "traffic": "500+"
+   },
+   {
+    "kw": "สภาพอากาศ",
+    "label": "สภาพอากาศ",
+    "traffic": "500+"
+   },
+   {
     "kw": "nba直播",
     "label": "nba直播",
+    "traffic": "200+"
+   },
+   {
+    "kw": "lakers vs 76ers",
+    "label": "lakers vs 76ers",
+    "traffic": "200+"
+   },
+   {
+    "kw": "中時新聞網",
+    "label": "中時新聞網",
+    "traffic": "200+"
+   },
+   {
+    "kw": "老農津貼",
+    "label": "老農津貼",
+    "traffic": "200+"
+   },
+   {
+    "kw": "桃園機場",
+    "label": "桃園機場",
     "traffic": "200+"
    },
    {
@@ -760,6 +776,21 @@
    {
     "kw": "蘆洲火災",
     "label": "蘆洲火災",
+    "traffic": "100+"
+   },
+   {
+    "kw": "經濟 衰退",
+    "label": "經濟衰退",
+    "traffic": "100+"
+   },
+   {
+    "kw": "cuaca hari ini",
+    "label": "cuaca hari ini",
+    "traffic": "100+"
+   },
+   {
+    "kw": "weather today",
+    "label": "weather today",
     "traffic": "100+"
    }
   ],
@@ -1379,33 +1410,33 @@
  "daily": {
   "2026-12-27": [
    [
-    "尼克 vs 馬刺",
-    "2000+",
-    "王祖賢",
-    "200+"
+    "蘆洲火災",
+    "100+",
+    "狄鶯",
+    "500+"
    ],
    [
-    "米津玄師演唱會",
-    "200+",
-    "消費券",
-    "1000+"
-   ],
-   [
-    "母親",
-    "500+",
-    "南港lalaport",
-    "200+"
-   ],
-   [
-    "储蓄",
-    "500+",
+    "郭美珠",
+    "1000+",
     "nba直播",
     "200+"
    ],
    [
-    "做多",
-    "2000+",
-    "鄭朝鐘",
+    "新光三越",
+    "200+",
+    "股災",
+    "1000+"
+   ],
+   [
+    "經濟衰退",
+    "100+",
+    "储蓄",
+    "500+"
+   ],
+   [
+    "彰化議長",
+    "500+",
+    "消費券",
     "1000+"
    ]
   ],

@@ -25,6 +25,78 @@
    ]
   },
   {
+   "kw": "thời tiết",
+   "label": "thời tiết",
+   "traffic": "2000+",
+   "start": "2026-12-26T06:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Không khí lạnh mạnh bao trùm, miền Bắc rét đỉnh điểm khi nào?",
+     "u": "https://vietnamnet.vn/khong-khi-lanh-manh-bao-trum-mien-bac-ret-sau-dinh-diem-khi-nao-2582458.html",
+     "s": "Báo VietNamNet"
+    },
+    {
+     "t": "Miền Bắc khả năng đón không khí lạnh dịp Tết Dương lịch 2027",
+     "u": "https://tuoitre.vn/mien-bac-kha-nang-don-khong-khi-lanh-dip-tet-duong-lich-2027-100261225173844121.htm",
+     "s": "Báo Tuổi Trẻ"
+    },
+    {
+     "t": "Miền núi phía Bắc rét chỉ còn 3 độ C, có thể xuất hiện mưa tuyết",
+     "u": "https://congdoanvietnam.vn/thoi-su/mien-nui-phia-bac-ret-chi-con-3-do-c-co-the-xuat-hien-mua-tuyet-50807.tld",
+     "s": "Tổng Liên Đoàn Lao Động Việt Nam"
+    }
+   ]
+  },
+  {
+   "kw": "สภาพอากาศ",
+   "label": "สภาพอากาศ",
+   "traffic": "500+",
+   "start": "2026-12-26T06:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "พยากรณ์อากาศ วันที่ 25 ธันวาคม 2569 กรุงเทพและปริมณฑล มีหมอกบางในตอนเช้า และอุณหภูมิจะสูงขึ้นเล็กน้อย",
+     "u": "https://today.line.me/th/v3/article/MLGv6oD?referral=Newscentral",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "ด่วน! กรมอุตุฯ ประกาศฉบับที่ 4 \"อีสาน\" ลดหนัก 4-8 องศาฯ \"เหนือ-กลาง-กทม.-ตะวันออก\" ลดลง 3-6 องศาฯ ยอดดอยหนาวจัดต่ำสุด 2-14 องศาฯ",
+     "u": "https://www.nationtv.tv/news/current-issue/378988063",
+     "s": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง"
+    },
+    {
+     "t": "หนาวรับสิ้นปี! มวลอากาศเย็นแผ่ปกคลุม อีสานลด 2-4 องศาฯ กทม.ลมแรงฝุ่นลด",
+     "u": "https://www.komchadluek.net/news/weather/627334",
+     "s": "komchadluek"
+    }
+   ]
+  },
+  {
+   "kw": "weather",
+   "label": "weather",
+   "traffic": "500+",
+   "start": "2026-12-26T06:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Denver weather: Front Range sunshine and mountain snow this weekend",
+     "u": "https://kdvr.com/weather/weather-forecast/denver-weather-front-range-sunshine-and-mountain-snow-this-weekend/",
+     "s": "KDVR"
+    },
+    {
+     "t": "W-SR High School Band participate in Drake Honor Band",
+     "u": "https://www.communitynewspapergroup.com/waverly_newspapers/news/local/w-sr-high-school-band-participate-in-drake-honor-band/article_53c94623-18c9-46c8-accd-2c198a6f632c.html",
+     "s": "Community Newspaper Group"
+    },
+    {
+     "t": "Wausau weather for Christmas Day and Saturday",
+     "u": "https://wausaupilotandreview.com/2026/12/25/wausau-weather-for-christmas-day-and-saturday/",
+     "s": "Wausau Pilot & Review"
+    }
+   ]
+  },
+  {
    "kw": "nba直播",
    "label": "nba直播",
    "traffic": "200+",
@@ -45,6 +117,102 @@
      "t": "克亚女联最新消息_克亚女联新闻资讯_克亚女联视频集锦-蜘蛛直播网",
      "u": "https://m.igao7.com/index.php/tags/03322724.html",
      "s": "爱搞机"
+    }
+   ]
+  },
+  {
+   "kw": "桃園機場",
+   "label": "桃園機場",
+   "traffic": "200+",
+   "start": "2026-12-26T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "獨／行李束帶狂卡輸送帶 桃機籲不要用 旅行業巨頭：明年起全面停送",
+     "u": "https://udn.com/news/story/7266/9961826",
+     "s": "UDN"
+    },
+    {
+     "t": "桃機今年逾900起束帶卡轉盤旅行社將停送束帶- 生活",
+     "u": "https://news.cts.com.tw/cts/life/202612/202612253115935.html",
+     "s": "華視新聞網"
+    },
+    {
+     "t": "桃機行李轉盤卡異物破900起 可樂旅遊：明年起停發行李束帶",
+     "u": "https://tw.news.yahoo.com/%E6%A1%83%E6%A9%9F%E8%A1%8C%E6%9D%8E%E8%BD%89%E7%9B%A4%E5%8D%A1%E7%95%B0%E7%89%A9%E7%A0%B4900%E8%B5%B7-%E5%8F%AF%E6%A8%82%E6%97%85%E9%81%8A-%E6%98%8E%E5%B9%B4%E8%B5%B7%E5%81%9C%E7%99%BC%E8%A1%8C%E6%9D%8E%E6%9D%9F%E5%B8%B6-054900161.html",
+     "s": "Yahoo新聞"
+    }
+   ]
+  },
+  {
+   "kw": "老農津貼",
+   "label": "老農津貼",
+   "traffic": "200+",
+   "start": "2026-12-26T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "政府年底發錢！國民年金、老農津貼等8大補助12/28起補發，領取資格、 金額一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRRVdNOXNUeEFGcFA0REJZaGtXMGZGSWRrRzlqdEFtNGU2VnhodVZBMmFtTkpjcFk1MlBPVXhTOXl4YmlzZUdSbDBuLXFfdk02?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "工商社論》從老農津貼調高 檢視追加預算編審流程",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrdWRZVWRGRFRpNEF6Y3drV0dOOWhwdE5OOVhuWmZaSVdaWmFsdHF3eXJZSklhSXNiaW9xWWNYQmpqTi1tYnJ3Vjg4c1YwMzl1RlRYQUNZOEVLUWZaVnU4SzBBVDd4ems?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "年底連4天給付入帳 老農津貼最高補領9,450元",
+     "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZFphRXlVbjNDd3dTQWV3NkdoNTR4SkhRUUd4bDBfZ05WRFdEck80bm1TZW5BUFVwZmg1TW4tajBIRk8yRzRiVUpXU2FUdktBajlZQ2VneHAxRU5lLWN4OTJvMXNGUmtDTzZwdHNubG5Od0tkWktibV9xdWJkdmlzWC04aDVuRTlySU1YSWs1b2xhcEVMc1BvTTczZ3ZtWERBamEtMkhiemRrUThpWW9EYW9oRnFCSWJsd1lueEMwanRJdEFBVzhJX19wOW1ZamVDWlg0UDhNWlNjNmJlV3JmeXkxZUtWb3lnbVpQeUlVQklqNUZLSUtrREdJSUdTUVdBa3ZsanJPUGNIUnJQNjBFQWN4eC1DSFFZZTdJ?oc=5",
+     "s": "LIFE 生活網"
+    }
+   ]
+  },
+  {
+   "kw": "中時新聞網",
+   "label": "中時新聞網",
+   "traffic": "200+",
+   "start": "2026-12-26T06:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "莫德納標普500今年漲幅王- 全球財經- 工商時報",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTE5yMjlEVGw4M2J3YzFrRDRwMDNLY1BrMFRhU3cyb3VPSFFFaXE3a3pFSDFtR1N6dnB2QzBhMVNKanRkVzltdFc0aXgtZXctRDdtLWlSdjl6bHZtc3p6RHdrdnZnUGc1bjRpQnBCeTdXQWlEWUhibmJEWjVLSGxVZFZKWHFIOHF5RjdFNw?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "美新版《網路戰略》 強調進攻跨域整合- 軍事",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfajNQaUVIOWZDc1BqSHhFWkZmTjczc3ZfbmpFWFI1M2JITkhVMzhDMWFXbThhTmhYWkFic2xSSmtpb2RxWWpXd1E1enhZTmdnYXJiUC1jdVBuNUtQMkUtTEVQRHhxUThWN2o3N09B?oc=5",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "東京通膨加速日銀料續升息- 全球財經- 工商時報",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0JxSERZOGJIZkp2MHNqM1V6WnZ0Yk5fellVemQwa2RyVjNWUDVqdnBycWQzVTRXakRBRk9aNzh2OGpFc1lRVDBKTW4tSEh5UnhraXl2Z0xFQUxFdjdzV0pkemlYaHJzNWdCWTluTHdFMkhxOHZlUEduckRETUtoeVMzVThmaEVIXzgwLQ?oc=5",
+     "s": "中時新聞網"
+    }
+   ]
+  },
+  {
+   "kw": "lakers vs 76ers",
+   "label": "lakers vs 76ers",
+   "traffic": "200+",
+   "start": "2026-12-26T06:50+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Lakers vs. Sixers Preview: Welcome home, LeBron James",
+     "u": "https://sports.yahoo.com/nba/articles/lakers-vs-sixers-preview-welcome-015630908.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "“Don’t Know About My Mom”: Bronny James Doubts Savannah James’ Allegiance as Lakers-Sixers Set Up Family Dilemma",
+     "u": "https://sports.yahoo.com/nba/articles/don-t-know-mom-bronny-192214631.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Sixers' VJ Edgecombe discusses prepping for his Christmas debut",
+     "u": "https://sports.yahoo.com/nba/articles/sixers-vj-edgecombe-discusses-prepping-151326751.html",
+     "s": "Yahoo Sports"
     }
    ]
   },
@@ -90,7 +258,63 @@
      "s": "華視新聞網"
     }
    ]
+  },
+  {
+   "kw": "weather today",
+   "label": "weather today",
+   "traffic": "100+",
+   "start": "2026-12-26T05:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "WATCH Seahawks vs Rams Live Free Score Updates, Stats and NFL Play-by-Play 2026",
+     "u": "https://steady.page/en/nflstream/posts/320f1f46-8d31-4140-aa95-4558ca1aa3e2",
+     "s": "Steady"
+    },
+    {
+     "t": "Fanatics Sportsbook Promo Code YAHOO26: Start With Bills at Broncos to Get Up To $1,000 In Bonuses",
+     "u": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-start-with-bills-at-broncos-to-get-up-to-1000-in-bonuses-210000900.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "(+!LIVESTREAMs)FREE!*Buffalo Bills vs Denver Broncos Live stream updates, TV Channel, Time, NFL Christmas game",
+     "u": "https://steady.page/en/broncos-vs-bills-live-updates-from-christmas-game/posts/398e8f26-5c99-4c19-ad5a-f9bdc25b8352",
+     "s": "Steady"
+    }
+   ]
+  },
+  {
+   "kw": "cuaca hari ini",
+   "label": "cuaca hari ini",
+   "traffic": "100+",
+   "start": "2026-12-26T06:10+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "經濟 衰退",
+   "label": "經濟衰退",
+   "traffic": "100+",
+   "start": "2026-12-26T06:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "2027年若爆發經濟衰退怎辦？股神巴菲特「這句話」一定要聽",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5683200",
+     "s": "自由財經"
+    },
+    {
+     "t": "巴菲特的最後篇章：意外、接班與最後一次選股",
+     "u": "https://www.businessinsider.tw/article/11361",
+     "s": "Business Insider Taiwan"
+    },
+    {
+     "t": "股神巴菲特Warren Buffett「方舟名言」藏致富心法！2027年衰退未定，美股曾花920個交易日回血！",
+     "u": "https://www.juksy.com/article/160855",
+     "s": "JUKSY 街星"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26T01:49+08:00"
+ "updated": "2026-12-26T07:02+08:00"
 }

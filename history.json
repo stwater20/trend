@@ -7,8 +7,43 @@
     "traffic": "2000+"
    },
    {
+    "kw": "thời tiết",
+    "label": "thời tiết",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "weather",
+    "label": "weather",
+    "traffic": "500+"
+   },
+   {
+    "kw": "สภาพอากาศ",
+    "label": "สภาพอากาศ",
+    "traffic": "500+"
+   },
+   {
     "kw": "nba直播",
     "label": "nba直播",
+    "traffic": "200+"
+   },
+   {
+    "kw": "lakers vs 76ers",
+    "label": "lakers vs 76ers",
+    "traffic": "200+"
+   },
+   {
+    "kw": "中時新聞網",
+    "label": "中時新聞網",
+    "traffic": "200+"
+   },
+   {
+    "kw": "老農津貼",
+    "label": "老農津貼",
+    "traffic": "200+"
+   },
+   {
+    "kw": "桃園機場",
+    "label": "桃園機場",
     "traffic": "200+"
    },
    {
@@ -19,6 +54,21 @@
    {
     "kw": "蘆洲火災",
     "label": "蘆洲火災",
+    "traffic": "100+"
+   },
+   {
+    "kw": "經濟 衰退",
+    "label": "經濟衰退",
+    "traffic": "100+"
+   },
+   {
+    "kw": "cuaca hari ini",
+    "label": "cuaca hari ini",
+    "traffic": "100+"
+   },
+   {
+    "kw": "weather today",
+    "label": "weather today",
     "traffic": "100+"
    }
   ],
