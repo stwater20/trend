@@ -12,6 +12,16 @@
     "traffic": "2000+"
    },
    {
+    "kw": "勇士 對 金塊",
+    "label": "勇士 vs 金塊",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "狄 鶯",
+    "label": "狄鶯",
+    "traffic": "1000+"
+   },
+   {
     "kw": "weather",
     "label": "weather",
     "traffic": "500+"
@@ -19,6 +29,16 @@
    {
     "kw": "สภาพอากาศ",
     "label": "สภาพอากาศ",
+    "traffic": "500+"
+   },
+   {
+    "kw": "徐永明",
+    "label": "徐永明",
+    "traffic": "500+"
+   },
+   {
+    "kw": "貴金屬",
+    "label": "貴金屬",
     "traffic": "500+"
    },
    {
@@ -47,6 +67,26 @@
     "traffic": "200+"
    },
    {
+    "kw": "利息",
+    "label": "利息",
+    "traffic": "200+"
+   },
+   {
+    "kw": "pgy",
+    "label": "pgy",
+    "traffic": "200+"
+   },
+   {
+    "kw": "丹特·迪文森佐",
+    "label": "丹特·迪文森佐",
+    "traffic": "200+"
+   },
+   {
+    "kw": "林昀儒",
+    "label": "林昀儒",
+    "traffic": "200+"
+   },
+   {
     "kw": "陶晶瑩",
     "label": "陶晶瑩",
     "traffic": "100+"
@@ -59,16 +99,6 @@
    {
     "kw": "經濟 衰退",
     "label": "經濟衰退",
-    "traffic": "100+"
-   },
-   {
-    "kw": "cuaca hari ini",
-    "label": "cuaca hari ini",
-    "traffic": "100+"
-   },
-   {
-    "kw": "weather today",
-    "label": "weather today",
     "traffic": "100+"
    }
   ],

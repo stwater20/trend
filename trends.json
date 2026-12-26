@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 07:02",
- "updated_iso": "2026-12-26T07:02+08:00",
+ "updated": "2026-12-26 11:06",
+ "updated_iso": "2026-12-26T11:06+08:00",
  "items": [
   {
    "kw": "thời tiết",
@@ -55,30 +55,57 @@
    "q": "尼克 vs 馬刺"
   },
   {
-   "kw": "做多",
-   "traffic": "2000+",
-   "start": "2026-12-25T10:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP5KFO3nPsote6RlvJcChK4K09LCuJ83HBGPleY3hzC7kEFOZA8UR66HiGh9c",
+   "kw": "勇士 對 金塊",
+   "traffic": "1000+",
+   "start": "2026-12-26T10:40+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "台股平安夜飆768點奪回3萬8！台積漲55元領逾1500檔收紅、股王卻掉隊失守萬元｜Yahoo財經掃描",
-     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%A3%86768%E9%BB%9E%E5%A5%AA%E5%9B%9E3%E8%90%AC8%EF%BC%81%E5%8F%B0%E7%A9%8D%E6%BC%B255%E5%85%83%E9%A0%98%E9%80%BE1500%E6%AA%94%E6%94%B6%E7%B4%85%E3%80%81%E8%82%A1%E7%8E%8B%E5%8D%BB%E6%8E%89%E9%9A%8A%E5%A4%B1%E5%AE%88%E8%90%AC%E5%85%83%EF%BD%9Cyahoo%E8%B2%A1%E7%B6%93%E6%8E%83%E6%8F%8F-091250775.html",
-     "s": "Yahoo股市"
+     "t": "丹佛 金塊 @ 金州 勇士：即時賽事更新、統計資料、逐球紀錄",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0oxTllNVk0zOE5wTjd1cjRSTVNYZ3hxa3dPXzZnQnY5QmMwc3dwbzdkUGJzb1BDdzExWVhZRUxWcmYwQU54aE9WV2ltcTJGVUw4d0YtZXE3ZjJ5WDlPUHVGeVhjbjhwa0k2Ynp6NTF3LTNLRFJZdnY5M2NRX2RNLUQzMTVnMTg?oc=5",
+     "s": "Yahoo運動"
     },
     {
-     "t": "盤勢分析》下週看內資作帳 指數震盪 外資已低接",
-     "u": "https://ec.ltn.com.tw/article/paper/1783626",
-     "s": "自由財經"
+     "t": "耶誕大戰詹皇率七六人踢館湖人老東家 今日賽事預告與轉播",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2akRhY0JmX3gtMndlYmxhcHZNbGFXZGtReS10M3RpZGUtZmRwNU9Zd0tpczlJX3pJS1VHTW1wbldoRFFvSUFfYnc2VHB1SnIyUTYzTTlwWXV0dERzS2Fod9IBZkFVX3lxTE9EenVoekw0V21wUE5FZmRCd3Jkak12WmlTZ0RRQVhLRUk1amI4RG9WcFFpdkY5b255SFZIbmNhWldsemlBOHA5WVN4RkJnN2s0OGRGRkpyaTlZaHFiSFk4NkdGa2pNZw?oc=5",
+     "s": "自由體育"
     },
     {
-     "t": "台股迎「5大利多、6大利空」試煉　明年Q1仍處餘震期",
-     "u": "https://finance.ettoday.net/news/3294490",
-     "s": "ETtoday財經雲"
+     "t": "NBA 12/26賽程》勇士聖誕大戰強碰金塊 詹皇重返洛城對決湖人 | NBA | 運動",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RWkxQNWl5U0pxUUZuMXl0UndXLWE3R0RwS1dTSmc0blFrakRBZE5qQnhVTmtkVUI0YTY4b2UwWVVXVW5oVlh4UU1qNzQ?oc=5",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "sports",
+   "label": "勇士 vs 金塊",
+   "q": "勇士 vs 金塊",
+   "nt": "2026-12-26T11:06+08:00"
+  },
+  {
+   "kw": "狄 鶯",
+   "traffic": "1000+",
+   "start": "2026-12-26T10:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmv_VSTMPCshfX73zQ89pw32pRoc3jlHOJLtCt8Niwt9njWIbjQdGuY_vYpNU",
+   "news": [
+    {
+     "t": "葉青切割狄鶯！郭美珠揭創團恩怨、金錢糾紛：連文英阿姨也受害",
+     "u": "https://stars.udn.com/star/story/10088/9961715",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "狄鶯現身中國嗨喊「我是溫州人咧」 激動：終於來到家鄉",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5684040",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "狄鶯赴陸笑稱「我是溫州人」：終於來到爺爺奶奶的家鄉- 娛樂",
+     "u": "https://www.chinatimes.com/realtimenews/20261226000755-260404",
+     "s": "中時新聞網"
     }
    ],
    "cat": "",
-   "label": "做多",
-   "q": "做多"
+   "label": "狄鶯",
+   "q": "狄鶯"
   },
   {
    "kw": "郭美珠",
@@ -148,6 +175,59 @@
    "cat": "",
    "label": "鄭朝鐘",
    "q": "鄭朝鐘"
+  },
+  {
+   "kw": "徐永明",
+   "traffic": "500+",
+   "start": "2026-12-26T10:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLDEy-WlCnIQGnTyD222OEg_tI0HJSBl_cHd1UiTMaQCgzQYs1B8cEtyNEg0A",
+   "news": [
+    {
+     "t": "徐永明宣布加入民眾黨 感慨曾無悔支持的民進黨變得如此陌生",
+     "u": "https://udn.com/news/story/6656/9963190",
+     "s": "UDN"
+    },
+    {
+     "t": "快訊／又一名前時力主席加入民眾黨！徐永明曝黃國昌親自邀請 親揭入黨轉折心路歷程",
+     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%88-%E5%90%8D%E5%89%8D%E6%99%82%E5%8A%9B%E4%B8%BB%E5%B8%AD%E5%8A%A0%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8-%E5%BE%90%E6%B0%B8%E6%98%8E%E6%9B%9D%E9%BB%83%E5%9C%8B%E6%98%8C%E8%A6%AA%E8%87%AA%E9%82%80%E8%AB%8B-%E8%A6%AA%E6%8F%AD%E5%85%A5%E9%BB%A8%E8%BD%89%E6%8A%98%E5%BF%83%E8%B7%AF%E6%AD%B7%E7%A8%8B-021300157.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "曾捲SOGO收賄案退時力！徐永明合體黃國昌 宣布加入民眾黨",
+     "u": "https://news.tvbs.com.tw/politics/4070791",
+     "s": "TVBS新聞"
+    }
+   ],
+   "cat": "",
+   "label": "徐永明",
+   "q": "徐永明"
+  },
+  {
+   "kw": "貴金屬",
+   "traffic": "500+",
+   "start": "2026-12-26T10:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "貴金屬超級牛市要來了？專家曝「極度超賣」訊號 預言聯準會轉向 | 國際要聞 | 全球",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96UEtsaXFYQzk4d0RzV3ZkNHFGbXpWUjZpYjZNLTNGdXZuN2pVVHVzWVZpOHQyVUdlNjI0YWswSURGX0NjOHAwd2Z5WUI?oc=5",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "Invesco德銀貴金屬ETF - 績效 - ETF",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQWZ1VktLSm1xWXFVbmU0N1daUS1KX3VycmVtTnZ5YnFRTzY5cEJIVW1aV2xfeHBJUFlvQmhyTllBemtBMVBpcHpyVUx1WE0yMnFz?oc=5",
+     "s": "MoneyDJ理財網"
+    },
+    {
+     "t": "金銀比衝上85倍，Crescat創辦人稱貴金屬再現本世紀僅兩次的深度超賣買點",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90YW5KZzR2ZDZhbWZZeFVnaTJubDR6c3VBTUNSSHRHOFI3cWxFQU5Hc25IWU9lQWdXRHRnR3pmd1lSOHo5RlB2TXRTNGV2V3g2YnNKbG53c1liVGhkcWJ1RjQ3Z1AzUWdydlR1MEpVVXJlcm8wQV9QTUln?oc=5",
+     "s": "BigGo 財經"
+    }
+   ],
+   "cat": "",
+   "label": "貴金屬",
+   "q": "貴金屬",
+   "nt": "2026-12-26T11:06+08:00"
   },
   {
    "kw": "weather",
@@ -228,56 +308,108 @@
    "q": "储蓄"
   },
   {
-   "kw": "彰化議長",
-   "traffic": "500+",
-   "start": "2026-12-25T10:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5zD8IqEaj8vAawKap7VUiZNrIC2xcvIFjZmJmTqkz-hDwsUk8duihkyfA0sw",
+   "kw": "利息",
+   "traffic": "200+",
+   "start": "2026-12-26T10:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCCLolgOfM2unQNV88BtMzDI2h9l648SxJHlg4fhzBar-2mAwOFJb7g9qERNw",
    "news": [
     {
-     "t": "藍軍鬩牆…彰化議長 綠16席撐許原龍",
-     "u": "https://udn.com/news/story/125082/9961445",
-     "s": "UDN"
+     "t": "升息半碼後銀行存款利率戰開打 大額定存年息衝2.7%",
+     "u": "https://money.udn.com/money/story/5613/9962773",
+     "s": "經濟日報"
     },
     {
-     "t": "陳素月出手倒戈！彰化首位綠營副議長有望",
-     "u": "https://tw.news.yahoo.com/%E9%99%B3%E7%B4%A0%E6%9C%88%E5%87%BA%E6%89%8B%E5%80%92%E6%88%88-%E5%BD%B0%E5%8C%96%E9%A6%96%E4%BD%8D%E7%B6%A0%E7%87%9F%E5%89%AF%E8%AD%B0%E9%95%B7%E6%9C%89%E6%9C%9B-095406278.html",
+     "t": "青安3.0上路不到5個月！升息至1.9%　財部不加碼補貼",
+     "u": "https://finance.ettoday.net/news/3293930",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "荷包要緊縮了！青安貸款一段式利率跳升1.9% 滿3年後逐年減補貼半碼",
+     "u": "https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%8C%85%E8%A6%81%E7%B7%8A%E7%B8%AE%E4%BA%86-%E9%9D%92%E5%AE%89%E8%B2%B8%E6%AC%BE-%E6%AE%B5%E5%BC%8F%E5%88%A9%E7%8E%87%E8%B7%B3%E5%8D%871-9-%E6%BB%BF3%E5%B9%B4%E5%BE%8C%E9%80%90%E5%B9%B4%E6%B8%9B%E8%A3%9C%E8%B2%BC%E5%8D%8A%E7%A2%BC-113642781.html",
+     "s": "Yahoo股市"
+    }
+   ],
+   "cat": "",
+   "label": "利息",
+   "q": "利息"
+  },
+  {
+   "kw": "pgy",
+   "traffic": "200+",
+   "start": "2026-12-26T10:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa1IjZcPWq84TkkOlk0RyAmoz5e2OXNrs_hGG2m_z8cWZXEoaK9W5YVNWtPqU",
+   "news": [
+    {
+     "t": "台大醫師宿舍大出血送加護病房！持續搶救中...衛福部祭2要求、必要時聯手勞動部",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E5%A4%A7%E9%86%AB%E5%B8%AB%E5%AE%BF%E8%88%8D%E5%A4%A7%E5%87%BA%E8%A1%80%E9%80%81%E5%8A%A0%E8%AD%B7%E7%97%85%E6%88%BF-%E6%8C%81%E7%BA%8C%E6%90%B6%E6%95%91%E4%B8%AD-%E8%A1%9B%E7%A6%8F%E9%83%A8%E7%A5%AD2%E8%A6%81%E6%B1%82-%E5%BF%85%E8%A6%81%E6%99%82%E8%81%AF%E6%89%8B%E5%8B%9E%E5%8B%95%E9%83%A8-110200432.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "謝家沒退出？ 藍決定推當過鄭汝芬秘書曾溫泉為彰化議長人選",
-     "u": "https://newtalk.tw/news/view/2026-12-24/1078630",
-     "s": "Newtalk新聞"
+     "t": "台大住院醫師意外事件衛福部周一發文院方- 生活",
+     "u": "https://www.ctee.com.tw/news/20261225700654-431401",
+     "s": "工商時報"
+    },
+    {
+     "t": "台大醫院爆「醫師倒臥宿舍」大量出血！院方搶救中 衛福部長回應了 | 蔣季容 | 新聞",
+     "u": "https://www.storm.mg/article/11194192",
+     "s": "風傳媒"
     }
    ],
    "cat": "",
-   "label": "彰化議長",
-   "q": "彰化議長"
+   "label": "pgy",
+   "q": "pgy"
   },
   {
-   "kw": "狄鶯",
-   "traffic": "500+",
-   "start": "2026-12-25T09:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGYs76GKsvfrqDQowFatJ-o2QTGFLOmQP2a-dHYyHCdQi6HHciTIwI-L-R1jA",
+   "kw": "丹特·迪文森佐",
+   "traffic": "200+",
+   "start": "2026-12-26T10:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSteENQgAzz2QJZLQORfPCQEAwqzDT-u-7DWRNQBteqNf2aiTyQMVFyi0m_QLk",
    "news": [
     {
-     "t": "葉青切割愛徒真正原因又有新說法 疑不滿狄鶯赴中發展",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5683215",
-     "s": "自由娛樂"
+     "t": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
+     "u": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+     "s": "ESPN"
     },
     {
-     "t": "狄鶯遭恩師葉青切割！不准再打「葉青徒弟」名號 親吐決裂原因",
-     "u": "https://stars.udn.com/star/story/10088/9957239",
-     "s": "噓！星聞"
+     "t": "Live: Wolves’ Donte DiVincenzo electrifies Target Center in Christmas Day return",
+     "u": "https://www.startribune.com/minnesota-timberwolves-thunder-score-today-nba-christmas-day-results-donte-divincenzo-injury-return/601946208",
+     "s": "Star Tribune"
     },
     {
-     "t": "爆進軍中國開戲團！狄鶯又飛廈門唱歌仔戲　親曬「超狂影片」",
-     "u": "https://star.setn.com/news/1960737",
-     "s": "娛樂星聞"
+     "t": "Draymond Green (core) available Friday vs. Denver",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/draymond-green-core-available-friday-vs-denver",
+     "s": "NBC Sports"
     }
    ],
    "cat": "",
-   "label": "狄鶯",
-   "q": "狄鶯"
+   "label": "丹特·迪文森佐",
+   "q": "丹特·迪文森佐"
+  },
+  {
+   "kw": "林昀儒",
+   "traffic": "200+",
+   "start": "2026-12-26T10:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlkPxFahHzvDF8YN1cruOyn4lp2iiKi9WxhOgkwvM2KQ68HBmC1OL3Z3_p7VM",
+   "news": [
+    {
+     "t": "林昀儒不讀北市大博士班！確定報到東華大學 科系曝光網喊太適合 | 綜合 | 運動",
+     "u": "https://www.nownews.com/news/6903725",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "林昀儒为什么时隔 3 个月重返 T 联赛？还向主办方提了个贴心建议",
+     "u": "https://m.sohu.com/a/1119806705_121390070?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
+    },
+    {
+     "t": "運動推手獎》高爾夫伉儷王政松、邱鳳玉 再度同獲殊榮",
+     "u": "https://tw.sports.yahoo.com/news/%E9%81%8B%E5%8B%95%E6%8E%A8%E6%89%8B%E7%8D%8E-%E9%AB%98%E7%88%BE%E5%A4%AB%E4%BC%89%E5%84%B7%E7%8E%8B%E6%94%BF%E6%9D%BE-%E9%82%B1%E9%B3%B3%E7%8E%89-%E5%86%8D%E5%BA%A6%E5%90%8C%E7%8D%B2%E6%AE%8A%E6%A6%AE-213000899.html",
+     "s": "Yahoo運動"
+    }
+   ],
+   "cat": "",
+   "label": "林昀儒",
+   "q": "林昀儒"
   },
   {
    "kw": "lakers vs 76ers",
@@ -465,7 +597,7 @@
    "ask": 1,
    "label": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
    "q": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
-   "nt": "2026-12-26T01:49+08:00"
+   "nt": "2026-12-26T11:06+08:00"
   },
   {
    "kw": "米津 玄 師 演唱 會",
@@ -529,85 +661,60 @@
    "ask": 1,
    "label": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
    "q": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
-   "nt": "2026-12-26T01:49+08:00"
+   "nt": "2026-12-26T11:06+08:00"
   },
   {
-   "kw": "新光三越",
-   "traffic": "200+",
-   "start": "2026-12-25T10:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6X_9L8EiIApJn6FWtpq43veITYKOKcjumt02d4ixFHtfSIaahKhe4g28V8eA",
+   "kw": "賈里德·麥凱恩",
+   "traffic": "100+",
+   "start": "2026-12-26T10:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_u_ma0aw9wuECqjL4hQZ2V_la4HC94yDfdXYAhe_dWBVIVMYiJU5RSRJGYyY",
    "news": [
     {
-     "t": "新光三越拚了！平安夜豪發1.5億點 元旦100點抽199萬元賓士電動車",
-     "u": "https://udn.com/news/story/7241/9958393",
-     "s": "udn"
+     "t": "Jared McCain Emerges as Thunder Second Scoring Option",
+     "u": "https://cwibc.co.id/en/jared-mccain-thunder-scoring-option",
+     "s": "cwibc.co.id"
     },
     {
-     "t": "免排隊！「孔劉牛軋餅」1招免費拿 聖誕節限量1000份",
-     "u": "https://tw.news.yahoo.com/%E5%85%8D%E6%8E%92%E9%9A%8A-%E5%AD%94%E5%8A%89%E7%89%9B%E8%BB%8B%E9%A4%85-1%E6%8B%9B%E5%85%8D%E8%B2%BB%E6%8B%BF-%E8%81%96%E8%AA%95%E7%AF%80%E9%99%90%E9%87%8F1000%E4%BB%BD-032600915.html",
-     "s": "Yahoo新聞"
+     "t": "Jared McCain drops 22 points Wednesday",
+     "u": "https://www.fantasypros.com/nba/news/628887/jared-mccain-drops-22-points-wednesday.php",
+     "s": "FantasyPros"
     },
     {
-     "t": "你領了嗎？新光三越平安夜豪發1.5億點 元旦再抽賓士電動車",
-     "u": "https://www.taiwannews.com.tw/zh/news/6492692",
-     "s": "Taiwan News"
+     "t": "Jared McCain chips in 22 points against Pelicans",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/jared-mccain-chips-in-22-points-against-pelicans",
+     "s": "NBC Sports"
     }
    ],
    "cat": "",
-   "label": "新光三越",
-   "q": "新光三越"
+   "label": "賈里德·麥凱恩",
+   "q": "賈里德·麥凱恩"
   },
   {
-   "kw": "nike",
-   "traffic": "200+",
-   "start": "2026-12-25T09:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ176xZCIvuc6OJT21QxVyQkUm5gf-RrTw_r39OJnMy0f23QyR9F51vsUrmqhU",
+   "kw": "timberwolves vs thunder",
+   "traffic": "100+",
+   "start": "2026-12-26T10:30+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGPZ4y8FRIMzp1udu3gjIdoPoet3lw4yzBg6xPzyna5dFXTRvbknfp3T1VUz8",
    "news": [
     {
-     "t": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
-     "u": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-     "s": "ESPN"
-    },
-    {
-     "t": "LeBron James to stay with Nike, has sold stake in Futures Basketball League - The Athletic",
-     "u": "https://www.nytimes.com/athletic/7887032/2026/12/23/lebron-james-nike-statement-durant-fbl-investment/",
-     "s": "The New York Times"
-    },
-    {
-     "t": "LeBron James says 'nothing is changing with Nike and me' after Kevin Durant fallout",
-     "u": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-says-nothing-is-changing-with-nike-and-me-after-kevin-durant-fallout-025320211.html",
+     "t": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026",
+     "u": "https://sports.yahoo.com/nba/articles/watch-thunder-vs-timberwolves-free-210000048.html",
      "s": "Yahoo Sports"
-    }
-   ],
-   "cat": "",
-   "label": "nike",
-   "q": "nike"
-  },
-  {
-   "kw": "南港lalaport",
-   "traffic": "200+",
-   "start": "2026-12-25T09:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhuZcj1U1wzVQX-lxiYeKkrF4sy2CUzWXuRwW8JnNSU4gEunkjdPaKFuTCSBg",
-   "news": [
-    {
-     "t": "籃球／新莊主場被全中運借走 特攻主場搬進南港LaLaport、國王外縣市找場地",
-     "u": "https://tw.sports.yahoo.com/news/%E7%B1%83%E7%90%83-%E6%96%B0%E8%8E%8A%E4%B8%BB%E5%A0%B4%E8%A2%AB%E5%85%A8%E4%B8%AD%E9%81%8B%E5%80%9F%E8%B5%B0-%E7%89%B9%E6%94%BB%E4%B8%BB%E5%A0%B4%E6%90%AC%E9%80%B2%E5%8D%97%E6%B8%AFlalaport-%E5%9C%8B%E7%8E%8B%E5%A4%96%E7%B8%A3%E5%B8%82%E6%89%BE%E5%A0%B4%E5%9C%B0-005350288.html",
-     "s": "Yahoo運動"
     },
     {
-     "t": "TPBL》因全中運暫別新莊？特攻明年3、4月移師南港LaLaport 國王4主場花蓮呼聲最高",
-     "u": "https://sport.vl.com.tw/newspage01.aspx?sno=89211",
-     "s": "緯來體育台"
+     "t": "Wolves Host OKC in First Home Christmas Game | Daily Howl",
+     "u": "https://twolvesblog.com/daily-howl-2026-12-25/",
+     "s": "twolvesblog.com"
     },
     {
-     "t": "TPBL／寫下台籃首例 中信特攻明年3、4月移師南港LaLaport開打",
-     "u": "https://udn.com/news/story/7003/9960714",
-     "s": "UDN"
+     "t": "NBA: Oklahoma City Thunder at Minnesota Timberwolves",
+     "u": "https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE4Nzg",
+     "s": "Reuters Connect"
     }
    ],
-   "cat": "",
-   "label": "南港lalaport",
-   "q": "南港lalaport"
+   "cat": "sports",
+   "ask": 1,
+   "label": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026",
+   "q": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026"
   },
   {
    "kw": "經濟 衰退",
@@ -634,91 +741,6 @@
    "cat": "",
    "label": "經濟衰退",
    "q": "經濟衰退"
-  },
-  {
-   "kw": "cuaca hari ini",
-   "traffic": "100+",
-   "start": "2026-12-26T06:10+08:00",
-   "pic": "",
-   "news": [],
-   "cat": "",
-   "label": "cuaca hari ini",
-   "q": "cuaca hari ini",
-   "nt": "2026-12-26T07:02+08:00"
-  },
-  {
-   "kw": "weather today",
-   "traffic": "100+",
-   "start": "2026-12-26T05:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw",
-   "news": [
-    {
-     "t": "WATCH Seahawks vs Rams Live Free Score Updates, Stats and NFL Play-by-Play 2026",
-     "u": "https://steady.page/en/nflstream/posts/320f1f46-8d31-4140-aa95-4558ca1aa3e2",
-     "s": "Steady"
-    },
-    {
-     "t": "Fanatics Sportsbook Promo Code YAHOO26: Start With Bills at Broncos to Get Up To $1,000 In Bonuses",
-     "u": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-start-with-bills-at-broncos-to-get-up-to-1000-in-bonuses-210000900.html",
-     "s": "Yahoo Sports"
-    },
-    {
-     "t": "(+!LIVESTREAMs)FREE!*Buffalo Bills vs Denver Broncos Live stream updates, TV Channel, Time, NFL Christmas game",
-     "u": "https://steady.page/en/broncos-vs-bills-live-updates-from-christmas-game/posts/398e8f26-5c99-4c19-ad5a-f9bdc25b8352",
-     "s": "Steady"
-    }
-   ],
-   "cat": "",
-   "label": "weather today",
-   "q": "weather today"
-  },
-  {
-   "kw": "陶晶瑩",
-   "traffic": "100+",
-   "start": "2026-12-26T00:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKHY1auUDkfDr3tZkepYMe0HqocxBKUcBIVB1UPc6NUcIhzGNwHuwAW9I-E0c",
-   "news": [
-    {
-     "t": "陶晶瑩爭議再起 節目談沈伯洋選舉花費 昔日粉絲喊抵制",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5683968",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "陶晶瑩好奇網軍要花多少錢！　首談按讚毒油上凱道就被炎上心聲",
-     "u": "https://www.ettoday.net/news/20261224/3294381.htm",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "陳世軒估選舉「破億」 沈伯洋辦：未來一目瞭然- 政治",
-     "u": "https://news.cts.com.tw/cts/politics/202612/202612243115749.html",
-     "s": "華視新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "陶晶瑩",
-   "q": "陶晶瑩"
-  },
-  {
-   "kw": "蘆洲火災",
-   "traffic": "100+",
-   "start": "2026-12-26T00:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "台南公車行駛中起火 司機疏散乘客後不適送醫",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XMUdyS0Z6SXphdDZ2eW9ralpqQkJkNGF4X21zbDlZbDM1RmtoTDM0TlFtV0tRLWlYek8tek9saVZ0ZWNrbVRhcE1IU0hFdDA?oc=5",
-     "s": "公視新聞"
-    },
-    {
-     "t": "仁武透天厝火警母子3人困3樓！ 119隔空引導「關門」獲救",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dWlfYlF6Q3UxbEZ5eDFZekhWMnJScWdfbUlIcm1KVmJZQnhuYTRyX0FsaWRBNE8wMGVLNUp6enFveDJ1VHdpazlrRDBOclNkOWV4SFdjWDMzZ2QzdTJXV3I2WmNIa3JzOVVJejlR?oc=5",
-     "s": "中時新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "蘆洲火災",
-   "q": "蘆洲火災",
-   "nt": "2026-12-26T01:49+08:00"
   }
  ],
  "history": {
@@ -734,6 +756,16 @@
     "traffic": "2000+"
    },
    {
+    "kw": "勇士 對 金塊",
+    "label": "勇士 vs 金塊",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "狄 鶯",
+    "label": "狄鶯",
+    "traffic": "1000+"
+   },
+   {
     "kw": "weather",
     "label": "weather",
     "traffic": "500+"
@@ -741,6 +773,16 @@
    {
     "kw": "สภาพอากาศ",
     "label": "สภาพอากาศ",
+    "traffic": "500+"
+   },
+   {
+    "kw": "徐永明",
+    "label": "徐永明",
+    "traffic": "500+"
+   },
+   {
+    "kw": "貴金屬",
+    "label": "貴金屬",
     "traffic": "500+"
    },
    {
@@ -769,6 +811,26 @@
     "traffic": "200+"
    },
    {
+    "kw": "利息",
+    "label": "利息",
+    "traffic": "200+"
+   },
+   {
+    "kw": "pgy",
+    "label": "pgy",
+    "traffic": "200+"
+   },
+   {
+    "kw": "丹特·迪文森佐",
+    "label": "丹特·迪文森佐",
+    "traffic": "200+"
+   },
+   {
+    "kw": "林昀儒",
+    "label": "林昀儒",
+    "traffic": "200+"
+   },
+   {
     "kw": "陶晶瑩",
     "label": "陶晶瑩",
     "traffic": "100+"
@@ -781,16 +843,6 @@
    {
     "kw": "經濟 衰退",
     "label": "經濟衰退",
-    "traffic": "100+"
-   },
-   {
-    "kw": "cuaca hari ini",
-    "label": "cuaca hari ini",
-    "traffic": "100+"
-   },
-   {
-    "kw": "weather today",
-    "label": "weather today",
     "traffic": "100+"
    }
   ],
@@ -1410,34 +1462,34 @@
  "daily": {
   "2026-12-27": [
    [
+    "中時新聞網",
+    "200+",
+    "尼克 vs 馬刺",
+    "2000+"
+   ],
+   [
     "蘆洲火災",
     "100+",
-    "狄鶯",
+    "貴金屬",
     "500+"
    ],
    [
-    "郭美珠",
+    "狄鶯",
     "1000+",
-    "nba直播",
+    "桃園機場",
     "200+"
    ],
    [
-    "新光三越",
+    "老農津貼",
     "200+",
-    "股災",
-    "1000+"
-   ],
-   [
-    "經濟衰退",
-    "100+",
-    "储蓄",
+    "徐永明",
     "500+"
    ],
    [
-    "彰化議長",
-    "500+",
-    "消費券",
-    "1000+"
+    "nba直播",
+    "200+",
+    "陶晶瑩",
+    "100+"
    ]
   ],
   "2026-12-26": [
