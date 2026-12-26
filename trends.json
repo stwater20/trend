@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 18:15",
- "updated_iso": "2026-12-26T18:15+08:00",
+ "updated": "2026-12-27 00:30",
+ "updated_iso": "2026-12-27T00:30+08:00",
  "items": [
   {
    "kw": "台鐵",
@@ -29,6 +29,32 @@
    "q": "台鐵"
   },
   {
+   "kw": "line 綁 定",
+   "traffic": "2000+",
+   "start": "2026-12-26T22:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgDQV_YPJ12u1WTvsnPtdfvf-30zlwnVE1EDvvl0fhrZpC_HFukFKOlSSqKNI",
+   "news": [
+    {
+     "t": "LINE不能用了！官方宣布1/1起「帳號直接刪除」無法傳訊息打電話，1 類人服務全面終止",
+     "u": "https://www.storm.mg/lifestyle/11194152",
+     "s": "風傳媒"
+    },
+    {
+     "t": "LINE 下週「砍帳號」！3 步驟快確認　小心貼圖、聊天記錄全消失",
+     "u": "https://www.ettoday.net/news/20261226/3293615.htm",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "Threads跳「安全警告」是真的，iPhone快更新！LINE「帳號驗證」要填身分證字號是假的！",
+     "u": "https://www.juksy.com/article/160701",
+     "s": "JUKSY 街星"
+    }
+   ],
+   "cat": "",
+   "label": "line 綁定",
+   "q": "line 綁定"
+  },
+  {
    "kw": "thời tiết",
    "traffic": "2000+",
    "start": "2026-12-26T06:20+08:00",
@@ -55,30 +81,57 @@
    "q": "thời tiết"
   },
   {
-   "kw": "尼克 對 馬刺",
-   "traffic": "2000+",
-   "start": "2026-12-26T00:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS3KWDi44qWu34X9rY_re0UN78caLsAeIiXVF6E2fEL-39IdCG7VJMt1DO6xQ",
+   "kw": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
+   "traffic": "1000+",
+   "start": "2026-12-26T23:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzPvJ_Hm6u9K40eJR3jA5RFeYQnuOPNbC59Ldh5AmA1JRYKi_1gjdSRnpZZ1c",
    "news": [
     {
-     "t": "【緯來運動STUDIO LIVE】耶誕大戰懶人包最新看點都在這｜NBA年度好戲耶誕大戰鎖定緯來2026.12.25",
-     "u": "https://tw.sports.yahoo.com/video/%E7%B7%AF%E4%BE%86%E9%81%8B%E5%8B%95-studio-live-%E8%80%B6%E8%AA%95%E5%A4%A7%E6%88%B0%E6%87%B6%E4%BA%BA%E5%8C%85-%E6%9C%80%E6%96%B0%E7%9C%8B%E9%BB%9E%E9%83%BD%E5%9C%A8%E9%80%99-131010088.html",
-     "s": "Yahoo運動"
+     "t": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對",
+     "u": "https://tw.stock.yahoo.com/news/%E5%86%B7%E5%86%B7%E5%86%AC%E5%A4%9C%E6%83%B3%E9%9D%A0%E4%B8%AD%E7%8D%8E%E6%9A%96%E5%BF%83-%E4%BB%8A%E5%BD%A9539%E4%BB%8A%E6%99%9A%E9%96%8B%E7%8D%8E-%E5%B9%B8%E9%81%8B%E8%99%9F%E7%A2%BC%E5%BF%AB%E4%BE%86%E5%B0%8D-132500408.html",
+     "s": "Yahoo股市"
     },
     {
-     "t": "NBA「聖誕大戰」運彩場場提供「場中投注」陪您歡度聖誕(20261222中時電子報)",
-     "u": "https://article.sportslottery.com.tw/zh-tw/news/gm-talk/5785",
-     "s": "台灣運彩"
-    },
-    {
-     "t": "NBA／詹姆斯披76人戰袍重返洛城 里夫斯放話「我要宰了他」",
-     "u": "https://udn.com/news/story/7002/9962152",
+     "t": "威力彩第115103期 頭獎槓龜",
+     "u": "https://udn.com/news/story/7266/9961257",
      "s": "UDN"
+    },
+    {
+     "t": "12/26今彩539開獎！最新中獎號碼查詢 3星彩、4星彩獎號一次看 | 生活消費 | 生活",
+     "u": "https://www.nownews.com/news/6903866",
+     "s": "NOWnews今日新聞"
     }
    ],
-   "cat": "sports",
-   "label": "尼克 vs 馬刺",
-   "q": "尼克 vs 馬刺"
+   "cat": "",
+   "ask": 1,
+   "label": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對",
+   "q": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對"
+  },
+  {
+   "kw": "台 88",
+   "traffic": "1000+",
+   "start": "2026-12-26T22:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrtS8A-ITL_sXQo-es_MvFcyGlPNX7RUXbbljzd29Y9VShBDmeSXISuJ80wxM",
+   "news": [
+    {
+     "t": "台88線遊覽車追撞砂石車！駕駛重傷不治、8乘客受傷",
+     "u": "https://news.ebc.net.tw/news/society/587648",
+     "s": "東森新聞"
+    },
+    {
+     "t": "「墾丁快線」嵌入砂石車全碎！釀1死9傷",
+     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%A2%BE%E4%B8%81%E5%BF%AB%E7%B7%9A-%E5%B5%8C%E5%85%A5%E7%A0%82%E7%9F%B3%E8%BB%8A%E5%85%A8%E7%A2%8E-%E9%87%801%E6%AD%BB9%E5%82%B7-091300948.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台灣好行遊覽車交通事故　司機送醫不治8乘客輕傷",
+     "u": "https://news.ltn.com.tw/news/society/breakingnews/5684634",
+     "s": "自由時報"
+    }
+   ],
+   "cat": "",
+   "label": "台 88",
+   "q": "台 88"
   },
   {
    "kw": "勇士 對 金塊",
@@ -134,30 +187,41 @@
    "q": "狄鶯"
   },
   {
-   "kw": "郭美珠",
-   "traffic": "1000+",
-   "start": "2026-12-25T21:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOPrm8nweUoSVk1VjZCqTtF4VVsyKf2anGZkoYNDHWMtZPS5vVjrFF53-X06I",
+   "kw": "賈永婕",
+   "traffic": "500+",
+   "start": "2026-12-26T22:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpXYVgksufYIpGH6fFK_0EbVJJlaXXX2z7XLK8JPzKeHhBEJwqgX1UN8ooo00",
    "news": [
     {
-     "t": "狄鶯現身中國嗨喊「我是溫州人咧」 激動：終於來到家鄉",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5684040",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "葉青切割愛徒狄鶯！郭美珠再爆「驚人內幕」：文英阿姨借出數百萬沒拿回",
-     "u": "https://tw.news.yahoo.com/%E8%91%89%E9%9D%92%E5%88%87%E5%89%B2%E6%84%9B%E5%BE%92%E7%8B%84%E9%B6%AF-%E9%83%AD%E7%BE%8E%E7%8F%A0%E5%86%8D%E7%88%86-%E9%A9%9A%E4%BA%BA%E5%85%A7%E5%B9%95-%E6%96%87%E8%8B%B1%E9%98%BF%E5%A7%A8%E5%80%9F%E6%95%B8%E7%99%BE%E8%90%AC%E6%B2%92%E6%8B%BF%E5%9B%9E-000100014.html",
+     "t": "拖累101遭抵制？網友勸改去新光三越「曬34萬帳單」賈永婕回應了",
+     "u": "https://tw.news.yahoo.com/%E6%8B%96%E7%B4%AF101%E9%81%AD%E6%8A%B5%E5%88%B6-%E7%B6%B2%E5%8F%8B%E5%8B%B8%E6%94%B9%E5%8E%BB%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A-%E6%9B%AC34%E8%90%AC%E5%B8%B3%E5%96%AE-%E8%B3%88%E6%B0%B8%E5%A9%95%E5%9B%9E%E6%87%89%E4%BA%86-135042292.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "葉青切割狄鶯郭美珠爆金錢糾紛、昔日恩怨- 娛樂",
-     "u": "https://www.chinatimes.com/realtimenews/20261225001853-260404",
-     "s": "中時新聞網"
+     "t": "「富貴人家狗的屎尿都不臭？」 賈永婕親上火線反擊",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5681986",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "【重磅快評】從總監到賈董 莫忘世上苦人多",
+     "u": "https://udn.com/news/story/11091/9956476",
+     "s": "UDN"
     }
    ],
    "cat": "",
-   "label": "郭美珠",
-   "q": "郭美珠"
+   "label": "賈永婕",
+   "q": "賈永婕"
+  },
+  {
+   "kw": "line tv",
+   "traffic": "500+",
+   "start": "2026-12-26T22:30+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "label": "line tv",
+   "q": "line tv",
+   "nt": "2026-12-27T00:30+08:00"
   },
   {
    "kw": "追撞",
@@ -398,30 +462,108 @@
    "q": "สภาพอากาศ"
   },
   {
-   "kw": "储蓄",
-   "traffic": "500+",
-   "start": "2026-12-25T22:10+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT9wCbS9GGWwRu9SgpNH_EQQ4FEO81YCgIWsraZOUfN6k0e59OR9dMn3fqr70",
+   "kw": "2026",
+   "traffic": "200+",
+   "start": "2026-12-26T23:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZdU5LM3ZV4xwVbFUkH39OFvhIoNo905axdbxOZ1jtUmEdUZ89k3L-94A7Pzo",
    "news": [
     {
-     "t": "哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈",
-     "u": "https://cn.inform.kz/news/min2935-d8710890/",
-     "s": "哈通社"
+     "t": "6 C lows to grip Taiwan",
+     "u": "https://www.taiwannews.com.tw/news/6493181",
+     "s": "Taiwan News"
     },
     {
-     "t": "韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业",
-     "u": "https://cn.yna.co.kr/view/MYH20261222012400881",
-     "s": "韩联社"
+     "t": "Snow pellets on Taipingshan as cold surge stays",
+     "u": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870151",
+     "s": "Taipei Times"
     },
     {
-     "t": "惠誉维持韩国主权信用评级AA-，预计2027年经济增长3.7% : 商务 | 焦点新闻",
-     "u": "https://chinese.korea.net/NewsFocus/Business/view?articleId=305248",
-     "s": "Korea.net"
+     "t": "CWA issues cold warnings as cold surge hits Taiwan",
+     "u": "https://focustaiwan.tw/society/202612250003",
+     "s": "Focus Taiwan"
     }
    ],
    "cat": "",
-   "label": "储蓄",
-   "q": "储蓄"
+   "label": "2026",
+   "q": "2026"
+  },
+  {
+   "kw": "熱刺 對 伯恩茅斯",
+   "traffic": "200+",
+   "start": "2026-12-26T23:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO1svKnBrx6Tm8MYLVIMrA5W6jWwUBxkHSH8MHPINPMfH7x_uNsiLGGuAJqgg",
+   "news": [
+    {
+     "t": "足球運彩分析》12/27 熱刺與伯恩茅斯同時陷入低潮 誰能擺脫進球荒成關鍵",
+     "u": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1227-%E7%86%B1%E5%88%BA%E8%88%87%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF%E5%90%8C%E6%99%82%E9%99%B7%E5%85%A5%E4%BD%8E%E6%BD%AE-%E8%AA%B0%E8%83%BD%E6%93%BA%E8%84%AB%E9%80%B2%E7%90%83%E8%8D%92%E6%88%90%E9%97%9C%E9%8D%B5-094419559.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "破門助熱刺領先，麥迪遜製造入球效率僅次於簡尼",
+     "u": "https://m.dongqiudi.com/hk/article/6785629.html",
+     "s": "懂球帝"
+    },
+    {
+     "t": "熱刺面臨賽季分水嶺",
+     "u": "https://www.macaodaily.com/content/202612/26/c636132.html",
+     "s": "澳門日報"
+    }
+   ],
+   "cat": "sports",
+   "label": "熱刺 vs 伯恩茅斯",
+   "q": "熱刺 vs 伯恩茅斯"
+  },
+  {
+   "kw": "lng",
+   "traffic": "200+",
+   "start": "2026-12-26T22:50+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6rtTLjMchtfp1iKlt8-J8aAMVaygu9CRN9tM4hp1rGhQ-g3-TpGohybVAnuI",
+   "news": [
+    {
+     "t": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+     "u": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+     "s": "The New York Times"
+    },
+    {
+     "t": "Qatar turns to US gas as Iran conflict disrupts LNG exports",
+     "u": "https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/",
+     "s": "Arab Times Kuwait News"
+    },
+    {
+     "t": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+     "u": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it",
+     "s": "Al Jazeera"
+    }
+   ],
+   "cat": "",
+   "label": "lng",
+   "q": "lng"
+  },
+  {
+   "kw": "嗨營業中",
+   "traffic": "200+",
+   "start": "2026-12-26T22:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrMpSPGJj7AepQwiu6oC-DquEK1eZjti0BQATM4Ei5glbvlRrNbwud0G5r8Rc",
+   "news": [
+    {
+     "t": "最後一集告別作！姚元浩台上當場崩潰哭了 「血汗內幕」全曝光",
+     "u": "https://tw.news.yahoo.com/%E6%9C%80%E5%BE%8C-%E9%9B%86%E5%91%8A%E5%88%A5%E4%BD%9C-%E5%A7%9A%E5%85%83%E6%B5%A9%E5%8F%B0%E4%B8%8A%E7%95%B6%E5%A0%B4%E5%B4%A9%E6%BD%B0%E5%93%AD%E4%BA%86-%E8%A1%80%E6%B1%97%E5%85%A7%E5%B9%95-%E5%85%A8%E6%9B%9D%E5%85%89-033200565.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "營業中第7季畫下句點 千人辦桌現場姚元浩淚崩",
+     "u": "https://www.epochtimes.com/b5/26/12/26/n14914345.htm",
+     "s": "大紀元"
+    },
+    {
+     "t": "《嗨！營業中》最終回祭千人辦桌 郭泓志「輝雷」上身號召粉絲鎖定",
+     "u": "https://news.ttv.com.tw/news/11512240003700W/amp",
+     "s": "台視新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "嗨營業中",
+   "q": "嗨營業中"
   },
   {
    "kw": "請告訴我文化大學校長王子奇請辭以及涉入性平案的最新調查進展",
@@ -633,156 +775,6 @@
    "cat": "sports",
    "label": "lakers vs 76ers",
    "q": "lakers vs 76ers"
-  },
-  {
-   "kw": "中時新聞網",
-   "traffic": "200+",
-   "start": "2026-12-26T06:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "莫德納標普500今年漲幅王- 全球財經- 工商時報",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTE5yMjlEVGw4M2J3YzFrRDRwMDNLY1BrMFRhU3cyb3VPSFFFaXE3a3pFSDFtR1N6dnB2QzBhMVNKanRkVzltdFc0aXgtZXctRDdtLWlSdjl6bHZtc3p6RHdrdnZnUGc1bjRpQnBCeTdXQWlEWUhibmJEWjVLSGxVZFZKWHFIOHF5RjdFNw?oc=5",
-     "s": "中時新聞網"
-    },
-    {
-     "t": "美新版《網路戰略》 強調進攻跨域整合- 軍事",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfajNQaUVIOWZDc1BqSHhFWkZmTjczc3ZfbmpFWFI1M2JITkhVMzhDMWFXbThhTmhYWkFic2xSSmtpb2RxWWpXd1E1enhZTmdnYXJiUC1jdVBuNUtQMkUtTEVQRHhxUThWN2o3N09B?oc=5",
-     "s": "中時新聞網"
-    },
-    {
-     "t": "東京通膨加速日銀料續升息- 全球財經- 工商時報",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0JxSERZOGJIZkp2MHNqM1V6WnZ0Yk5fellVemQwa2RyVjNWUDVqdnBycWQzVTRXakRBRk9aNzh2OGpFc1lRVDBKTW4tSEh5UnhraXl2Z0xFQUxFdjdzV0pkemlYaHJzNWdCWTluTHdFMkhxOHZlUEduckRETUtoeVMzVThmaEVIXzgwLQ?oc=5",
-     "s": "中時新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "中時新聞網",
-   "q": "中時新聞網",
-   "nt": "2026-12-26T07:02+08:00"
-  },
-  {
-   "kw": "老農津貼",
-   "traffic": "200+",
-   "start": "2026-12-26T05:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "政府年底發錢！國民年金、老農津貼等8大補助12/28起補發，領取資格、 金額一次看",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRRVdNOXNUeEFGcFA0REJZaGtXMGZGSWRrRzlqdEFtNGU2VnhodVZBMmFtTkpjcFk1MlBPVXhTOXl4YmlzZUdSbDBuLXFfdk02?oc=5",
-     "s": "風傳媒"
-    },
-    {
-     "t": "工商社論》從老農津貼調高 檢視追加預算編審流程",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrdWRZVWRGRFRpNEF6Y3drV0dOOWhwdE5OOVhuWmZaSVdaWmFsdHF3eXJZSklhSXNiaW9xWWNYQmpqTi1tYnJ3Vjg4c1YwMzl1RlRYQUNZOEVLUWZaVnU4SzBBVDd4ems?oc=5",
-     "s": "中時新聞網"
-    },
-    {
-     "t": "年底連4天給付入帳 老農津貼最高補領9,450元",
-     "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZFphRXlVbjNDd3dTQWV3NkdoNTR4SkhRUUd4bDBfZ05WRFdEck80bm1TZW5BUFVwZmg1TW4tajBIRk8yRzRiVUpXU2FUdktBajlZQ2VneHAxRU5lLWN4OTJvMXNGUmtDTzZwdHNubG5Od0tkWktibV9xdWJkdmlzWC04aDVuRTlySU1YSWs1b2xhcEVMc1BvTTczZ3ZtWERBamEtMkhiemRrUThpWW9EYW9oRnFCSWJsd1lueEMwanRJdEFBVzhJX19wOW1ZamVDWlg0UDhNWlNjNmJlV3JmeXkxZUtWb3lnbVpQeUlVQklqNUZLSUtrREdJSUdTUVdBa3ZsanJPUGNIUnJQNjBFQWN4eC1DSFFZZTdJ?oc=5",
-     "s": "LIFE 生活網"
-    }
-   ],
-   "cat": "",
-   "label": "老農津貼",
-   "q": "老農津貼",
-   "nt": "2026-12-26T07:02+08:00"
-  },
-  {
-   "kw": "桃園機場",
-   "traffic": "200+",
-   "start": "2026-12-26T05:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSDlJDYuskNfsOmZ3IAWGLXCIpPfU08pdOcgGI-14U8fLATgjSWoiZbCZ3YA",
-   "news": [
-    {
-     "t": "獨／行李束帶狂卡輸送帶 桃機籲不要用 旅行業巨頭：明年起全面停送",
-     "u": "https://udn.com/news/story/7266/9961826",
-     "s": "UDN"
-    },
-    {
-     "t": "桃機今年逾900起束帶卡轉盤旅行社將停送束帶- 生活",
-     "u": "https://news.cts.com.tw/cts/life/202612/202612253115935.html",
-     "s": "華視新聞網"
-    },
-    {
-     "t": "桃機行李轉盤卡異物破900起 可樂旅遊：明年起停發行李束帶",
-     "u": "https://tw.news.yahoo.com/%E6%A1%83%E6%A9%9F%E8%A1%8C%E6%9D%8E%E8%BD%89%E7%9B%A4%E5%8D%A1%E7%95%B0%E7%89%A9%E7%A0%B4900%E8%B5%B7-%E5%8F%AF%E6%A8%82%E6%97%85%E9%81%8A-%E6%98%8E%E5%B9%B4%E8%B5%B7%E5%81%9C%E7%99%BC%E8%A1%8C%E6%9D%8E%E6%9D%9F%E5%B8%B6-054900161.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "桃園機場",
-   "q": "桃園機場"
-  },
-  {
-   "kw": "nba直播",
-   "traffic": "200+",
-   "start": "2026-12-26T01:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfOsLckD96IB-AZHgcCBWzDBRcvw0OwuC06bcksVKPxtyoDLYrIcrVnA35dSQ",
-   "news": [
-    {
-     "t": "勇士vs太阳直播在线观看直播_无插件观看_高清流畅_24直播网",
-     "u": "https://m.igao7.com/index.php/answer/42529636.html",
-     "s": "爱搞机"
-    },
-    {
-     "t": "NBA直播_勇士现场免费在线观看_NBA勇士实时弹幕互动直播-2265安卓网",
-     "u": "https://www.meihua.info/index.php?/answer/L26729I6LKPU3-740.html",
-     "s": "梅花网"
-    },
-    {
-     "t": "克亚女联最新消息_克亚女联新闻资讯_克亚女联视频集锦-蜘蛛直播网",
-     "u": "https://m.igao7.com/index.php/tags/03322724.html",
-     "s": "爱搞机"
-    }
-   ],
-   "cat": "sports",
-   "label": "nba直播",
-   "q": "nba直播"
-  },
-  {
-   "kw": "王祖賢",
-   "traffic": "200+",
-   "start": "2026-12-25T22:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "59歲王祖賢曬93秒耶誕影片！人比楓紅美 每一幕都像電影劇照",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42YzdwRkhfRWZwZVhvTlRZYkNmdWwtbDdzTlBoZ3A3MWQ4TkVFaXBuZ3Q4M1p2a0NodVlGdWQ0TWlJOExOR3IyMy11U21SZGpjbl9yMnRSSmo3aXM?oc=5",
-     "s": "鏡週刊Mirror Media"
-    },
-    {
-     "t": "【昔因王祖賢離婚 70歲女星逆襲成億萬富豪】\n絕對是個狠人！！  （#豬頭皮）",
-     "u": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOZ1NPc2V1TmpKQnFQWEVVaEJxZ00wRG9fN0U1d3ZCMGNZUGxqZTVSSTNURDBrQWxvRFFFSWpHVE9nSzhhVWU1X0t0eW5RbE1CQ0tnVnJ5WTg1ZEpGdWRGbDNIUE4zX1M4R2FGc2RHY05KWGZMNmFkUWFZQTZZX1dlMFBQY0hkdW5wczhPZjZnejVUOGJOa0Vyck1ScU9vb2FlSGhuNzVUbWxDczI2eE53by0wWE9ybjdpamxaOFh3T0NFdVBtX0VMMjEycEY0ak1FRWVTUEtSOWNnQjlRbTZsUElBblJmUDNNd0FJVXFRN3FXRUlSTmxZcEFtVHI4WDlXWnJTbFgzcTV4ZlRKVDBiMkJiVVhKQVJqYXBEX1kyaGJMdUlzV21OVHA5RDU0cjQ1Rlc1ajJtS1dHYzItd29LMklsQTRDSG9GRGZpUUgxcjBLN1hfMDB5a245SmNGTV80OUR3am41ZENVbURfaUs0N0F6VzhuUjMxVE1KNWZwNTU1elZzNWRfN25wMk9iajlOMFYxTW9ldFZiSVAtTWE0V2FXZUZGaG8?oc=5",
-     "s": "Facebook"
-    },
-    {
-     "t": "王祖賢59歲曬93秒耶誕影片！紅楓前甩長髮像拍電影，網友喊：「小倩聖誕快樂！」",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1UjJVV2lYQkdEcXRvajJUZ0RoV0xpN28wWllXRGsyeUtadWMxX1B0d3BmUlBBdGdCVEttLWs2OVZld05vaTJGM2tUV0c?oc=5",
-     "s": "JUKSY 街星"
-    }
-   ],
-   "cat": "",
-   "label": "王祖賢",
-   "q": "王祖賢",
-   "nt": "2026-12-26T01:49+08:00"
-  },
-  {
-   "kw": "淡水火災",
-   "traffic": "200+",
-   "start": "2026-12-25T21:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "新北淡水住宅大樓地下室竄濃煙 男子嗆傷送醫",
-     "u": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdVZWeXlBQVV0M3VqMDQ5ZFpHR0NXaC1wR1ZNaW4zdDhKX2FONG9zZXRmOWZUcWRWM0dKbGIxaHByUThpSmE5cXl0UUhUVEF3d0UxWm9GQVp3Qm5Nb3doQnRwOHlMTlFWNVBpTlg0M1NpYS13M083VWZUNkxyaUo4TGVVYTRNZFcwOEFHdzVPX0ZQc0VaeGxvaWdNUUlHOHdRNmpKcVlwTEs2Q1pZZEtHVjQ1ODg5eXo5SWRzVWxBMTNIdDZmY1pVVXdTcnhWd0xWdEVzTW05eDBoalZRXzIwTWNabURBVnpOU2NlbGVLREtSX2VaanF5dmx2Ny14VlB3MUlHV1BnNGZPUldlMWxoVWU0Z2Fob1FubFNrUDlqVy13c3RkazNEckljdmhuTldEckhhWXNDUzE?oc=5",
-     "s": "LIFE 生活網"
-    }
-   ],
-   "cat": "",
-   "label": "淡水火災",
-   "q": "淡水火災",
-   "nt": "2026-12-26T01:49+08:00"
   }
  ],
  "history": {
@@ -803,6 +795,11 @@
     "traffic": "2000+"
    },
    {
+    "kw": "line 綁 定",
+    "label": "line 綁定",
+    "traffic": "2000+"
+   },
+   {
     "kw": "勇士 對 金塊",
     "label": "勇士 vs 金塊",
     "traffic": "1000+"
@@ -810,6 +807,16 @@
    {
     "kw": "狄 鶯",
     "label": "狄鶯",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
+    "label": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "台 88",
+    "label": "台 88",
     "traffic": "1000+"
    },
    {
@@ -858,33 +865,18 @@
     "traffic": "500+"
    },
    {
+    "kw": "賈永婕",
+    "label": "賈永婕",
+    "traffic": "500+"
+   },
+   {
+    "kw": "line tv",
+    "label": "line tv",
+    "traffic": "500+"
+   },
+   {
     "kw": "nba直播",
     "label": "nba直播",
-    "traffic": "200+"
-   },
-   {
-    "kw": "lakers vs 76ers",
-    "label": "lakers vs 76ers",
-    "traffic": "200+"
-   },
-   {
-    "kw": "中時新聞網",
-    "label": "中時新聞網",
-    "traffic": "200+"
-   },
-   {
-    "kw": "老農津貼",
-    "label": "老農津貼",
-    "traffic": "200+"
-   },
-   {
-    "kw": "桃園機場",
-    "label": "桃園機場",
-    "traffic": "200+"
-   },
-   {
-    "kw": "利息",
-    "label": "利息",
     "traffic": "200+"
    }
   ],
@@ -1502,6 +1494,38 @@
   ]
  },
  "daily": {
+  "2026-12-28": [
+   [
+    "賈永婕",
+    "500+",
+    "台鐵",
+    "10000+"
+   ],
+   [
+    "貴金屬",
+    "500+",
+    "尼克 vs 馬刺",
+    "2000+"
+   ],
+   [
+    "狄鶯",
+    "1000+",
+    "追撞",
+    "500+"
+   ],
+   [
+    "line 綁定",
+    "2000+",
+    "台 88",
+    "1000+"
+   ],
+   [
+    "勇士 vs 金塊",
+    "1000+",
+    "天菜",
+    "500+"
+   ]
+  ],
   "2026-12-27": [
    [
     "天菜",

@@ -17,6 +17,11 @@
     "traffic": "2000+"
    },
    {
+    "kw": "line 綁 定",
+    "label": "line 綁定",
+    "traffic": "2000+"
+   },
+   {
     "kw": "勇士 對 金塊",
     "label": "勇士 vs 金塊",
     "traffic": "1000+"
@@ -24,6 +29,16 @@
    {
     "kw": "狄 鶯",
     "label": "狄鶯",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
+    "label": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "台 88",
+    "label": "台 88",
     "traffic": "1000+"
    },
    {
@@ -72,33 +87,18 @@
     "traffic": "500+"
    },
    {
+    "kw": "賈永婕",
+    "label": "賈永婕",
+    "traffic": "500+"
+   },
+   {
+    "kw": "line tv",
+    "label": "line tv",
+    "traffic": "500+"
+   },
+   {
     "kw": "nba直播",
     "label": "nba直播",
-    "traffic": "200+"
-   },
-   {
-    "kw": "lakers vs 76ers",
-    "label": "lakers vs 76ers",
-    "traffic": "200+"
-   },
-   {
-    "kw": "中時新聞網",
-    "label": "中時新聞網",
-    "traffic": "200+"
-   },
-   {
-    "kw": "老農津貼",
-    "label": "老農津貼",
-    "traffic": "200+"
-   },
-   {
-    "kw": "桃園機場",
-    "label": "桃園機場",
-    "traffic": "200+"
-   },
-   {
-    "kw": "利息",
-    "label": "利息",
     "traffic": "200+"
    }
   ],
