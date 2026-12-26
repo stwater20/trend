@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-26 11:06",
- "updated_iso": "2026-12-26T11:06+08:00",
+ "updated": "2026-12-26 18:15",
+ "updated_iso": "2026-12-26T18:15+08:00",
  "items": [
+  {
+   "kw": "台鐵",
+   "traffic": "10000+",
+   "start": "2026-12-26T15:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6VXGM1DWvQap_Ib8v1_F6pqbFYOs3M2h4vprmGatNy37j1a2_CWJwToa5QKk",
+   "news": [
+    {
+     "t": "台鐵新自強號驚傳柳營站出軌撞月台 旅客改乘、東線單線雙向行車",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E9%A9%9A%E5%82%B3%E6%9F%B3%E7%87%9F%E7%AB%99%E5%87%BA%E8%BB%8C%E6%92%9E%E6%9C%88%E5%8F%B0-%E6%97%85%E5%AE%A2%E6%94%B9%E4%B9%98%E3%80%81%E6%9D%B1%E7%B7%9A%E5%96%AE%E7%B7%9A%E9%9B%99%E5%90%91%E8%A1%8C%E8%BB%8A-083104978.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台鐵新自強號台南柳營站出軌暫單線雙向行車| 生活",
+     "u": "https://www.cna.com.tw/news/ahel/202612260087.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "坐出軌車廂內！客拍下狂晃、驚悚瞬間　怒問台鐵：這麼明顯異常還不停？",
+     "u": "https://www.setn.com/news/1961974",
+     "s": "三立新聞"
+    }
+   ],
+   "cat": "",
+   "label": "台鐵",
+   "q": "台鐵"
+  },
   {
    "kw": "thời tiết",
    "traffic": "2000+",
@@ -134,47 +160,137 @@
    "q": "郭美珠"
   },
   {
-   "kw": "李㼈兒子李奕龍神似謝霆鋒爆紅,姊姊李紫嫣透露的弟弟最新近況與出道規劃是什麼?",
-   "traffic": "1000+",
-   "start": "2026-12-25T18:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtq5F-BT599xpd-X_sEntvCSM5ZOlOHkssRtrRt3d7_BdcGvyPI2lNSv1FhSc",
+   "kw": "追撞",
+   "traffic": "500+",
+   "start": "2026-12-26T17:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSff2kbUaOCT9rFmLlK7JqGh73csyctzkRkD-H1rGyUOTT2hHJxoeIv1HbF1lg",
    "news": [
     {
-     "t": "李㼈帥兒罕見露面「撞臉謝霆鋒」高顏值被狂讚一家四口久違同框- 股市爆料同學會",
-     "u": "https://www.cmoney.tw/forum/article/191978885",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "李㼈帥兒罕見露面「撞臉謝霆鋒」高顏值被狂讚一家四口久違同框- 股市爆料同學會",
-   "q": "李㼈帥兒罕見露面「撞臉謝霆鋒」高顏值被狂讚一家四口久違同框- 股市爆料同學會"
-  },
-  {
-   "kw": "鄭朝鐘",
-   "traffic": "1000+",
-   "start": "2026-12-25T18:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWHpOTQjoetIv8s0sRijnicIfc5TrhU_d_7fi6r5Ot1P6K44B9QKHIg-dHhMA",
-   "news": [
-    {
-     "t": "新竹縣第20屆縣長宣誓就任鄭朝方：未來4年以「竹北標準」推動「竹縣超進化」！ | 方詠騰 | 地方新聞",
-     "u": "https://www.storm.mg/article/11194484",
-     "s": "風傳媒"
-    },
-    {
-     "t": "鄭朝方留任一級主管 副縣長人選尚未掀牌",
-     "u": "https://tw.news.yahoo.com/%E9%84%AD%E6%9C%9D%E6%96%B9%E7%95%99%E4%BB%BB-%E7%B4%9A%E4%B8%BB%E7%AE%A1-%E5%89%AF%E7%B8%A3%E9%95%B7%E4%BA%BA%E9%81%B8%E5%B0%9A%E6%9C%AA%E6%8E%80%E7%89%8C-030304198.html",
+     "t": "快訊／「墾丁快線」嵌入砂石車全碎！釀1死9傷",
+     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%A2%BE%E4%B8%81%E5%BF%AB%E7%B7%9A-%E5%B5%8C%E5%85%A5%E7%A0%82%E7%9F%B3%E8%BB%8A%E5%85%A8%E7%A2%8E-%E9%87%801%E6%AD%BB9%E5%82%B7-091300948.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "新竹縣長交接！鄭朝方接印信坦言「壓力山大」承諾延續建設",
-     "u": "https://news.tvbs.com.tw/politics/4070499",
+     "t": "台88線3車連環撞！墾丁快線公車頭全毀 52歲司機OHCA",
+     "u": "https://udn.com/news/story/7320/9963715",
+     "s": "UDN"
+    },
+    {
+     "t": "台88線追撞！遊覽車撞爛 駕駛一度受困、8乘客受傷",
+     "u": "https://news.ebc.net.tw/news/society/587648",
+     "s": "東森新聞"
+    }
+   ],
+   "cat": "",
+   "label": "追撞",
+   "q": "追撞"
+  },
+  {
+   "kw": "中華民國交通部",
+   "traffic": "500+",
+   "start": "2026-12-26T17:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "【國防部突PO一串密碼 「ㄅㄊㄨㄍㄏ」 台灣人秒看懂：謝謝國軍】\n台灣人一定看得懂！  （#01J）",
+     "u": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOb3RsS0R6U1NWUGRaRGd5MzRUN1JLWGxIbnFYYUhqTVNFeFhuamxHNUlNZjh5dTM5R1RuVUF6cF85dnNoUW5zQlpBZEE3UWN2V3J4TTRvTkhiWU1tUWlQdmxINmd5RC1CVzBseklyU3ZqeU9ZSUJUNE9yU0R4MV9HV1BFM2xSWlMtYWFUR0Z6Q3FYRjJNbmhqVHhacXhZOExXZGEwTUZ1Ym11b2dXSG83MnJ3UXpMUnlEVGw4VzlKeVQtdDFkMDhCRDlBWHZldGZmdUJTN0pyLTQtWXM1Sy1EWDNwYTk4aXhHMTdKaVQ2Q2swbDNqazVHdFA0bkFQWWJLNExVVmJ5R2VvczRwSVEtb3FkN1NrZzQ1MmtJVDhhMmIzbVhXa2FfNFpUbHRma1FwaFRfRWtRLXdSdnVTZ1paYmtQT0hORXM2cXJ4WXhIM0JwRVJ5ZDNUdWwxTWE0MHpDYldFS2ZuaG56LVBrcjBJa1FfVmR4UzdPaThVeEFWdjNQYTAtWG5HSzRVRXVvMHpJMHF0NFJsMGxMenVmVXR1Y3AwcGk1dHNhckMzeHZGVG9kV1diaEZEYktRc0lzZGp2Y2hLSHlqNDJCelB5S08td1RfNXRieVVwQUs0V1dyYkYtZlNXX0RzeA?oc=5",
+     "s": "Facebook"
+    },
+    {
+     "t": "中國宣稱台灣東部海域執法 吳釗燮批擴張主義令人憤慨",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sRVpZeDZGUlptTVVzRFl2RWRRdERUbDY5Y0JnWEhUSmNoMUtUc1Y2TFVNbV96dEtVZmxvTllFMG9tR0R4QkVMTjZfSEN5ODBiV1hRRkFXTjhSN2Npank5QUVFV1Q0RmNWYnfSAW9BVV95cUxQTWtGc1BmNFkzcml1bElDSWRwRDAzU014d3czeUNOSjIxNlNfVGNnMGkwWk13ZGxndFFETGlDX3NfNTg3b0w1WjI1enRnZ3FRWTUySDFYQno3RnhPRkNpZ1NxclBjTUd6c3J6SE1abDg?oc=5",
+     "s": "自由時報"
+    },
+    {
+     "t": "中國宣稱對台灣東部海域執法 航港局：中國無管轄權 周邊船舶無須理會 | 自由電子報",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14dnNmb0NPZk16ajUyNzlTM2l0Y2ZMM0dDWG92alJYN2ZZZE1HbHpfQkVMTHZHZkI4blRGOWpDZmwxZl9hVEF1NVZlTEtlSUNoVE9TVHNB?oc=5",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "",
+   "label": "中華民國交通部",
+   "q": "中華民國交通部",
+   "nt": "2026-12-26T18:15+08:00"
+  },
+  {
+   "kw": "天菜",
+   "traffic": "500+",
+   "start": "2026-12-26T16:50+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTTp3KrLzqUHoTL0-J9RM1XCV0lbKKErmIPhpQ4KyGU8EjdsyPx-CD8V1hBWE",
+   "news": [
+    {
+     "t": "茶茶控遭包養8年拿2千萬！爆茶爸精神控制、黑道威脅 林智群律師一句話酸爆",
+     "u": "https://tw.news.yahoo.com/%E8%8C%B6%E8%8C%B6%E6%8E%A7%E9%81%AD%E5%8C%85%E9%A4%8A8%E5%B9%B4%E6%8B%BF2%E5%8D%83%E8%90%AC-%E7%88%86%E8%8C%B6%E7%88%B8%E7%B2%BE%E7%A5%9E%E6%8E%A7%E5%88%B6-%E9%BB%91%E9%81%93%E5%A8%81%E8%84%85-%E6%9E%97%E6%99%BA%E7%BE%A4%E5%BE%8B%E5%B8%AB-%E5%8F%A5%E8%A9%B1%E9%85%B8%E7%88%86-020600222.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "8年收2000萬！她自爆被金主「茶爸」包養 加碼點名一票女實況主",
+     "u": "https://news.tvbs.com.tw/entertainment/4070778",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "女主播自爆被2000萬包養控制8年　天菜小姐遭波及",
+     "u": "https://www.ettoday.net/news/20261226/3294950.htm",
+     "s": "ETtoday新聞雲"
+    }
+   ],
+   "cat": "",
+   "label": "天菜",
+   "q": "天菜"
+  },
+  {
+   "kw": "5g",
+   "traffic": "500+",
+   "start": "2026-12-26T15:10+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "「真5G」有必要急著升級？NCC喊完全不用急　點名2類用戶更有感",
+     "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WbDB2ektkeXBZVVZNdE12YTJYUWo1Qm54UTJGSml1aWpZUGJRYnYwcDVfeG1ZeHN5M2VKRTFQbWZwelVuSGlR0gFMQVVfeXFMTUNkdXdmV3ZOVjF6RWkyZVV3TTZLaTV4UXFTS3RVY0hRbWdVX3N0ZlJtZzZ3NC1Cb19ISXd5YTU2MGwyUUp6ZmVPSFpxbQ?oc=5",
+     "s": "自由電子報3C科技"
+    },
+    {
+     "t": "7千大電量手機realme C100 5G最低5千5有找！市場同級預算該買誰？12月價格動態與入手推薦",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzakNYMnZHZXB3ckpVMjh5eUpFQ2FKX0NJcDJLQkw5V3NacGRlcWJkTkZNSWR1U2taQjctMWF3Ml9SRHJuaUdfTzBqS3VuQjBHQnJ2ampXd24yMmh0ZG9tR3JOcno5U2tuZTViVg?oc=5",
+     "s": "SOGI 手機王"
+    },
+    {
+     "t": "OPPO A7 Pro 5G香港發售 三千有找配8,000mAh大電及IP69K防水",
+     "u": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZnRpNTFlQW80ZUtUelVfZUN6R18xR1BpdXJkNDAzZzEwVlgtQ3huNXFoRlpmaDBna3RTQTFHWUxqdGlJMnpITDZkR3VIQzNpNUhkazZCWXFVZDRQdmFFUzFqbUtKZXdia1d6N21OWTFtR1JTS19uV2NXZzFld2ZqR2hyYzJtOGdsWlQtd2tZVlJYS1JvUmZYejNqY28xWUJjOURLZEpla0hEclBUTzZrdXRCYmktXzM5aDI4cGFyQ0w0WVNTM1BuZlNUdE9DUXhCTXJzY2pkWHVkUWFZM1o1cm15RDRUdHJkQUtHQlZrbExBZ1RQa3RrazlIUzNVdmdkU0o1NWRtT19STGdWMUZlaFFmTi13eVFPd05uck1Vd094VUVnal9VSnJKemhJSmtVQXZ4TzNEMDg5QTF0aDdEYTMxbw?oc=5",
+     "s": "香港01"
+    }
+   ],
+   "cat": "",
+   "label": "5g",
+   "q": "5g",
+   "nt": "2026-12-26T18:15+08:00"
+  },
+  {
+   "kw": "00406a",
+   "traffic": "500+",
+   "start": "2026-12-26T15:10+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "00406A破發到只剩6.02元、受益人飆破49萬人還能買嗎？理財達人拿「2難兄難弟」對比：有這1優勢太強",
+     "u": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPb2JpOWdQcEJJMjJIT2p6bFhvTDBSRUZldGFjZGctWnZYamNkaUotbFQySjhnZE1HWXRiczZvM01rZlhJUlJJUW5vWUQ4dUJHY0RxTnpKV1BqVzA3UmZnT1ZyZVN3MDMzLTlJYU1wUXZLaERncFZfU3BHZlEzR19JdmZSZlB0VTlIQkFMa0VYQzVBRm5HTWJscnB1M3FnMkotYzlLMUk1bXhwNmpfUHhURUduTG5FU2ZCU09qNzJITzhsS0liSUtBeV9DWmtYWkF2c3lrRjlnMm5jcEZfUXhsRnlIN2Rvd3VHeGZ0UTlwVzlmaEd5S0E3WWdJX01McWxnbHA5Z2kxekRONmdFdW03VFgtNmZVNGRfSnFUeTdwN3FQWmdFbWJaVmJSYURVWDYyeTdSZndvRmtVMV94V2x0bzdpNU5DVWYybmEycnR5bEIyTDB2dDVJVlF5SUtzaGdCWjk3TEpadFZ6Zk1QN1FjUVd0RDEyd0YydG1HRk9qNDQzM1plODZUbWJmN3ZrVGFKY3VvdjlzX0hSdlp5N3NzaUlZamJBdGt5?oc=5",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "00406A可以買嗎？",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IYjhtcFd4dmM4YTJuLVFyX0FVTGR1UXhFcmNWUmRiUV9TZEYyOHlmSXpKYmFpZlNiRkxKemthRm4wYWFmaFlEM0ktVXZPcmlrcHd4bUpsSzFlWjI4SUHSAWNBVV95cUxNZ25udC1xLWFKeFU0WExFUEFHWmtIS2ZlM09KVTZRLTdSV09kSTIxZXhKanU4N0l6bWVoN2JFR1BkZEJxTndaWUNpMXZDWlRtTXk0S3JBU2NRblRoVjlrT0cwSDA?oc=5",
+     "s": "vocus.cc"
+    },
+    {
+     "t": "00406A最新進出名單！增大聯大、鴻海 連9日大砍嘉基",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZNHFid0RjSW1KUEN0QXN6eG9EQVJNRkttZm9JRnVVLUdmODVxQjd1bjBKOC1IZU44Wk83VkZOakMtaXR6UVFtd1BuX0V2LWs?oc=5",
      "s": "TVBS新聞"
     }
    ],
    "cat": "",
-   "label": "鄭朝鐘",
-   "q": "鄭朝鐘"
+   "label": "00406a",
+   "q": "00406a",
+   "nt": "2026-12-26T18:15+08:00"
   },
   {
    "kw": "徐永明",
@@ -306,6 +422,87 @@
    "cat": "",
    "label": "储蓄",
    "q": "储蓄"
+  },
+  {
+   "kw": "請告訴我文化大學校長王子奇請辭以及涉入性平案的最新調查進展",
+   "traffic": "200+",
+   "start": "2026-12-26T18:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "飯碗不保？文大校長涉違反性平、校外兼職 董事會坦言「家門不幸」",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mUXpFeUVmV3kxbktCcXllclhzUlNKMWVtWC1sbDZ3bWRCdzV2bGJseTlPaWZtemJRYkpjMnBWVjdGN0JjOGN1Ylp4aXNObU9H0gFWQVVfeXFMTWFkdTdmazBzODlWdXFtY2ZvalNhbjZkTXk4RGxtLVFPaUI3Zm1zeGNTZnVmWGYzcVQzUG9HZ2kxSENMNWI5NnR3a1AwME9xYVRnMlc2ZWc?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "文大校長王子奇又出事？掛性平會主委涉性平案！董事長認「家門不幸」 | 社群中心 | 風生活",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fbHZzd1dKdGU0OHJqOTg4MHROaTI0ZlpDd3VSWlZHdHNtanpuYjBWUUdLVUZPbDE2UjVaYzdlcjJlZXJIYWNDRlR0di1ZMzRU?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "文大校長涉性平案卻當性平會主委！董事長認：家門不幸",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fRDFNMXJsMzNZRXlkeXVYaHkyMkNZcndGT2JTaTFoWjAxcUwxRDhnVDV1TTgya3ZqQnpNampVN1lwa0E0enhLNWFKUXJFNnFidDNFVlBvbUJoaW0yd09LbHQ3ZUdrMXJ6Zjhqbnd3?oc=5",
+     "s": "中時新聞網"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "飯碗不保？文大校長涉違反性平、校外兼職 董事會坦言「家門不幸」",
+   "q": "飯碗不保？文大校長涉違反性平、校外兼職 董事會坦言「家門不幸」",
+   "nt": "2026-12-26T18:15+08:00"
+  },
+  {
+   "kw": "啟 碁 科技",
+   "traffic": "200+",
+   "start": "2026-12-26T16:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgu9n4wme0Coe_ntkZi9L2qoLbj5Qn6AHKw114NsuC4pKp9zrj5mIY4_2tXmE",
+   "news": [
+    {
+     "t": "網通股補漲行情來了？這檔本益比9倍 低軌衛星、資安題材加持 明年EPS拚10元",
+     "u": "https://money.udn.com/money/story/5607/9960614",
+     "s": "經濟日報"
+    },
+    {
+     "t": "鴻海、廣達回穩，中磊周漲四成，中華資安強攻，機器人上銀、和大強勢，下周盤勢重點",
+     "u": "https://www.wantgoo.com/blog/407988/post/840",
+     "s": "玩股網"
+    },
+    {
+     "t": "收盤速報／網通兩樣情智邦11月營收年增107%卻跌停、中磊連兩日攻漲停| 優分析",
+     "u": "https://today.line.me/tw/v3/article/j79WMEg",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "",
+   "label": "啟碁科技",
+   "q": "啟碁科技"
+  },
+  {
+   "kw": "陳美鳳",
+   "traffic": "200+",
+   "start": "2026-12-26T16:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "陳亞蘭臨時不演「長男的媳婦」！陳美鳳深夜11點接電話救火",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VclRwLU1MeklVSThuSng4YzVGSEtGakRmUVdmWUVic01xUU1QWVdMakFMeFBpMnZ5TjZaLVlEdHpFUkdYSXFZT2ZrMm9aOUwwc0JhLXI3WFJNUXdMNDZ30gFfQVVfeXFMTVVyVHAtTUx6SVVJOG5KeDhjNUZIS0ZqRGZRV2ZZRWJzTXFRTVBZV0xqQUx4UGkydnlONlotWUR0ekVSR1hJcVlPZmsyb1o5TDBzQmEtcjdYUk1Rd0w0Nnc?oc=5",
+     "s": "噓！星聞"
+    },
+    {
+     "t": "61歲「英國陳美鳳」全裸豁出去！核彈級身材全現形 僅靠「1隻襪子遮全身」尺度炸裂",
+     "u": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQZWxWOXpjdjJVdmUxNWlhbVpNdnlWM2ZTUzJJaXBwRVQ5SURSQWE2TU94SXZFSGFrNW1kMFVNN2VHQ3lwck5JMi14RGtnSm03Y01QbHlFNUtjaXB1dV9nR0M2T0RUc0RDWndaUnYwM3l2Szc4S01oTFMxOXZrV2NyY3ZzWVdYdExyYVlGMU9lT2tZbVhqVWdYNldIa1JNS3RNRC14ZjdpUGVTcXdMZll6NnVzMzcydG1QbTFkaUtydGs1RDFxWjRpYXROelJVcXBjbFlFU2FHSmNuV19QcVdzc0JVYUJUUDIzRmFuUXBsdHhFZXptRDdrRk1VcHdESm9KR0E5OHQ1ajBZaXNNVkx1LUM5bE8tWHBkR2pvWWNkMjFEMk95S0tEaFVkLVJiR2RDMHFtVEFldktoN2lzMVh5YlZwdVhkTXlYazdVOTVvRzRPbDQ0bXRz?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "MIRROR皇宣緣vs陳美鳳”翡翠至尊 只在MIRROR”新品發表會暨公益拍賣活動",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUS1DR1JYNUJFbV8wYVpCc2V5LVd5bkIyM3diOUNQZml1cW9TU3paRWNLVWJXTFk3R0tuN29pOENjeUlUeGRULTZDNGwxRlQ0SUE?oc=5",
+     "s": "蕃新聞"
+    }
+   ],
+   "cat": "",
+   "label": "陳美鳳",
+   "q": "陳美鳳",
+   "nt": "2026-12-26T18:15+08:00"
   },
   {
    "kw": "利息",
@@ -586,165 +783,15 @@
    "label": "淡水火災",
    "q": "淡水火災",
    "nt": "2026-12-26T01:49+08:00"
-  },
-  {
-   "kw": "請告訴我唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點。",
-   "traffic": "200+",
-   "start": "2026-12-25T18:20+08:00",
-   "pic": "",
-   "news": [],
-   "cat": "",
-   "ask": 1,
-   "label": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
-   "q": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
-   "nt": "2026-12-26T11:06+08:00"
-  },
-  {
-   "kw": "米津 玄 師 演唱 會",
-   "traffic": "200+",
-   "start": "2026-12-25T18:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf8I7IyJv3yuIbbzKletb4BcboIE-lseEWU06xjhDs18r_ggG1dWg2MECoYEs",
-   "news": [
-    {
-     "t": "2026 米津玄師演唱會攻略！12/26、12/27 台北大巨蛋入場時間、周邊、歌單、交通一次看",
-     "u": "https://applealmond.com/posts/336837",
-     "s": "蘋果仁"
-    },
-    {
-     "t": "米津玄師、Mr.Children、朴珍榮、藝聲、NMIXX⋯本周演唱會快報！時間地點、入場須知速看｜本周想見你12/25~12/27",
-     "u": "https://tw.news.yahoo.com/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E3%80%81mrchildren%E3%80%81%E6%9C%B4%E7%8F%8D%E6%A6%AE%E3%80%81%E8%97%9D%E8%81%B2%E3%80%81nmixx%E2%8B%AF%E6%9C%AC%E5%91%A8%E6%BC%94%E5%94%B1%E6%9C%83%E5%BF%AB%E5%A0%B1%EF%BC%81%E6%99%82%E9%96%93%E5%9C%B0%E9%BB%9E%E3%80%81%E5%85%A5%E5%A0%B4%E9%A0%88%E7%9F%A5%E9%80%9F%E7%9C%8B%EF%BD%9C%E6%9C%AC%E5%91%A8%E6%83%B3%E8%A6%8B%E4%BD%A012251227-022606090.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "米津玄師大巨蛋演唱會週末開唱！實名制超嚴不符合「這規定」不能進，入場時間、周邊販售、捷運補貼一次看",
-     "u": "https://www.cosmopolitan.com/tw/entertainment/celebrity-gossip/a74776733/kenshi-yonezu-taipei-dome-2026/",
-     "s": "Cosmopolitan"
-    }
-   ],
-   "cat": "",
-   "label": "米津玄師演唱會",
-   "q": "米津玄師演唱會"
-  },
-  {
-   "kw": "晚餐",
-   "traffic": "200+",
-   "start": "2026-12-25T17:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY1IPYg0IwYSYgrUXjcadZzBQgYV91Ils2134X7UV55FLex_QhW-iNTThVoRo",
-   "news": [
-    {
-     "t": "薑母鴨、燒酒雞、羊肉爐酒精會蒸發吃下肚不多？醫曝真相：揮發比例沒有你以為的多",
-     "u": "https://health.tvbs.com.tw/medical/368342",
-     "s": "TVBS 健康2.0"
-    },
-    {
-     "t": "薑母鴨一餐恐破千卡　營養師揭5大熱量陷阱",
-     "u": "https://health.ettoday.net/news/3293430",
-     "s": "ETtoday健康雲"
-    },
-    {
-     "t": "天冷吃薑母鴨「熱量、鈉含量都爆表」！營養師示警6族群要小心",
-     "u": "https://tw.news.yahoo.com/%E5%A4%A9%E5%86%B7%E5%90%83%E8%96%91%E6%AF%8D%E9%B4%A8-%E7%86%B1%E9%87%8F-%E9%88%89%E5%90%AB%E9%87%8F%E9%83%BD%E7%88%86%E8%A1%A8-%E7%87%9F%E9%A4%8A%E5%B8%AB%E7%A4%BA%E8%AD%A66%E6%97%8F%E7%BE%A4%E8%A6%81%E5%B0%8F%E5%BF%83-104600926.html",
-     "s": "Yahoo新聞"
-    }
-   ],
-   "cat": "",
-   "label": "晚餐",
-   "q": "晚餐"
-  },
-  {
-   "kw": "請告訴我林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱的最新消息",
-   "traffic": "200+",
-   "start": "2026-12-25T17:40+08:00",
-   "pic": "",
-   "news": [],
-   "cat": "",
-   "ask": 1,
-   "label": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
-   "q": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
-   "nt": "2026-12-26T11:06+08:00"
-  },
-  {
-   "kw": "賈里德·麥凱恩",
-   "traffic": "100+",
-   "start": "2026-12-26T10:50+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_u_ma0aw9wuECqjL4hQZ2V_la4HC94yDfdXYAhe_dWBVIVMYiJU5RSRJGYyY",
-   "news": [
-    {
-     "t": "Jared McCain Emerges as Thunder Second Scoring Option",
-     "u": "https://cwibc.co.id/en/jared-mccain-thunder-scoring-option",
-     "s": "cwibc.co.id"
-    },
-    {
-     "t": "Jared McCain drops 22 points Wednesday",
-     "u": "https://www.fantasypros.com/nba/news/628887/jared-mccain-drops-22-points-wednesday.php",
-     "s": "FantasyPros"
-    },
-    {
-     "t": "Jared McCain chips in 22 points against Pelicans",
-     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/jared-mccain-chips-in-22-points-against-pelicans",
-     "s": "NBC Sports"
-    }
-   ],
-   "cat": "",
-   "label": "賈里德·麥凱恩",
-   "q": "賈里德·麥凱恩"
-  },
-  {
-   "kw": "timberwolves vs thunder",
-   "traffic": "100+",
-   "start": "2026-12-26T10:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGPZ4y8FRIMzp1udu3gjIdoPoet3lw4yzBg6xPzyna5dFXTRvbknfp3T1VUz8",
-   "news": [
-    {
-     "t": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026",
-     "u": "https://sports.yahoo.com/nba/articles/watch-thunder-vs-timberwolves-free-210000048.html",
-     "s": "Yahoo Sports"
-    },
-    {
-     "t": "Wolves Host OKC in First Home Christmas Game | Daily Howl",
-     "u": "https://twolvesblog.com/daily-howl-2026-12-25/",
-     "s": "twolvesblog.com"
-    },
-    {
-     "t": "NBA: Oklahoma City Thunder at Minnesota Timberwolves",
-     "u": "https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE4Nzg",
-     "s": "Reuters Connect"
-    }
-   ],
-   "cat": "sports",
-   "ask": 1,
-   "label": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026",
-   "q": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026"
-  },
-  {
-   "kw": "經濟 衰退",
-   "traffic": "100+",
-   "start": "2026-12-26T06:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjMXlJip9JgQyCuBsqI-jE8t3PyAf-84Vr_AFvHguv9KxX5lJP0lpcdLuuW0c",
-   "news": [
-    {
-     "t": "2027年若爆發經濟衰退怎辦？股神巴菲特「這句話」一定要聽",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5683200",
-     "s": "自由財經"
-    },
-    {
-     "t": "巴菲特的最後篇章：意外、接班與最後一次選股",
-     "u": "https://www.businessinsider.tw/article/11361",
-     "s": "Business Insider Taiwan"
-    },
-    {
-     "t": "股神巴菲特Warren Buffett「方舟名言」藏致富心法！2027年衰退未定，美股曾花920個交易日回血！",
-     "u": "https://www.juksy.com/article/160855",
-     "s": "JUKSY 街星"
-    }
-   ],
-   "cat": "",
-   "label": "經濟衰退",
-   "q": "經濟衰退"
   }
  ],
  "history": {
   "2026-12-26": [
+   {
+    "kw": "台鐵",
+    "label": "台鐵",
+    "traffic": "10000+"
+   },
    {
     "kw": "尼克 對 馬刺",
     "label": "尼克 vs 馬刺",
@@ -786,6 +833,31 @@
     "traffic": "500+"
    },
    {
+    "kw": "追撞",
+    "label": "追撞",
+    "traffic": "500+"
+   },
+   {
+    "kw": "中華民國交通部",
+    "label": "中華民國交通部",
+    "traffic": "500+"
+   },
+   {
+    "kw": "天菜",
+    "label": "天菜",
+    "traffic": "500+"
+   },
+   {
+    "kw": "5g",
+    "label": "5g",
+    "traffic": "500+"
+   },
+   {
+    "kw": "00406a",
+    "label": "00406a",
+    "traffic": "500+"
+   },
+   {
     "kw": "nba直播",
     "label": "nba直播",
     "traffic": "200+"
@@ -814,36 +886,6 @@
     "kw": "利息",
     "label": "利息",
     "traffic": "200+"
-   },
-   {
-    "kw": "pgy",
-    "label": "pgy",
-    "traffic": "200+"
-   },
-   {
-    "kw": "丹特·迪文森佐",
-    "label": "丹特·迪文森佐",
-    "traffic": "200+"
-   },
-   {
-    "kw": "林昀儒",
-    "label": "林昀儒",
-    "traffic": "200+"
-   },
-   {
-    "kw": "陶晶瑩",
-    "label": "陶晶瑩",
-    "traffic": "100+"
-   },
-   {
-    "kw": "蘆洲火災",
-    "label": "蘆洲火災",
-    "traffic": "100+"
-   },
-   {
-    "kw": "經濟 衰退",
-    "label": "經濟衰退",
-    "traffic": "100+"
    }
   ],
   "2026-12-25": [
@@ -1462,34 +1504,34 @@
  "daily": {
   "2026-12-27": [
    [
-    "中時新聞網",
-    "200+",
+    "天菜",
+    "500+",
+    "台鐵",
+    "10000+"
+   ],
+   [
+    "勇士 vs 金塊",
+    "1000+",
+    "nba直播",
+    "200+"
+   ],
+   [
+    "貴金屬",
+    "500+",
     "尼克 vs 馬刺",
     "2000+"
    ],
    [
-    "蘆洲火災",
-    "100+",
-    "貴金屬",
+    "老農津貼",
+    "200+",
+    "追撞",
     "500+"
    ],
    [
-    "狄鶯",
-    "1000+",
-    "桃園機場",
-    "200+"
-   ],
-   [
-    "老農津貼",
+    "利息",
     "200+",
     "徐永明",
     "500+"
-   ],
-   [
-    "nba直播",
-    "200+",
-    "陶晶瑩",
-    "100+"
    ]
   ],
   "2026-12-26": [
@@ -1622,6 +1664,7 @@
   ]
  },
  "cards": [
+  "2026-12-27",
   "2026-12-26",
   "2026-12-25",
   "2026-12-24",
