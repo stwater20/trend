@@ -415,7 +415,23 @@
    "traffic": "500+",
    "start": "2026-12-26T22:30+08:00",
    "cat": "",
-   "news": []
+   "news": [
+    {
+     "t": "《朝日町夜女王》永野芽郁旋風來臺 搓湯圓寵粉 | 青年日報",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KNHlXcWExbVQtTE43aVR4UlZ0QWJpaEN0Wnh0ekI2OFpuREJtUGVnSFZ1Z1pOUTdrZHhldFg1SWNOLUUwbnN1SWNHQVZ3Y1A5SFFaMnBR?oc=5",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "永野芽郁寵台粉 中文致謝喊乾杯",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUXM4RnJxU1QyaGNqMkJ6dDFjaDE0ZEpPVDZsMW14Yk1ydU54eW5GTTk0bnNVbmxPdGhLSXBWOUcyRHFpTF9QV0dKNk5PREhuc01z0gFYQVVfeXFMTndjM1dLQ21mR2FWZlBNTllXU1dUUGxVUUM5T1dXVWExcnlKdS0tMGdOR0J1c2hSbzdnUkgwMzl0Ri03dHFJaW9hOVZDaGl4WFZQaUpxNl9nNQ?oc=5",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "LINE TV 2026年度追劇報告 日劇觀看成長2.2倍動畫佔時長33%",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91UkF5enhFTFJnb1kwV0Rua2RxODQtQVFTajJjTU9vWHFJTnRaTGY2cDNXNzNWTkNxSXlacDN1Z1p1MmozMjdVektlNTEydmZpemc?oc=5",
+     "s": "Zeek玩家誌"
+    }
+   ]
   },
   {
    "kw": "賈永婕",
@@ -999,5 +1015,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T04:57+08:00"
+ "updated": "2026-12-27T08:55+08:00"
 }

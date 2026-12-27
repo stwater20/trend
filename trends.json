@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 04:57",
- "updated_iso": "2026-12-27T04:57+08:00",
+ "updated": "2026-12-27 08:55",
+ "updated_iso": "2026-12-27T08:55+08:00",
  "items": [
   {
    "kw": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
@@ -56,6 +56,32 @@
    "q": "台鐵"
   },
   {
+   "kw": "生肖",
+   "traffic": "2000+",
+   "start": "2026-12-27T07:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOSpeXF63K3yvmuF1AxYBTb_T-MqU8NQJJPLWQSrU8JPX7HhVPG7J6EBi5Ce8",
+   "news": [
+    {
+     "t": "迎向2027！專家點名3生肖最旺 屬蛇愛情財運大豐收",
+     "u": "https://news.ebc.net.tw/news/living/587699",
+     "s": "東森新聞"
+    },
+    {
+     "t": "獨家／2027丁未羊年！3生肖大旺、4生肖犯太歲 命理師曝輕鬆改運5招",
+     "u": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-2027%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4-3%E7%94%9F%E8%82%96%E5%A4%A7%E6%97%BA-4%E7%94%9F%E8%82%96%E7%8A%AF%E5%A4%AA%E6%AD%B2-%E5%91%BD%E7%90%86%E5%B8%AB%E6%9B%9D%E8%BC%95%E9%AC%86%E6%94%B9%E9%81%8B5%E6%8B%9B-121500993.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "迎接2027好運！命理師曝跨年3大開運法催財、求桃花、保健康一次看| 星座命理| 生活",
+     "u": "https://udn.com/news/story/7268/9963086",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "label": "生肖",
+   "q": "生肖"
+  },
+  {
    "kw": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
    "traffic": "2000+",
    "start": "2026-12-26T23:30+08:00",
@@ -109,30 +135,30 @@
    "q": "line 綁定"
   },
   {
-   "kw": "thời tiết",
-   "traffic": "2000+",
-   "start": "2026-12-26T06:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST3kZYQ2LpHeIccf9jai0bcXlgz6qagEIZmS1JSDjXwWHH_e7Z9Vc53kqe-vo",
+   "kw": "金融",
+   "traffic": "1000+",
+   "start": "2026-12-27T06:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsRq9tFLy3oPjPoFBjo3v_y7AsVfUrAy2et4SkmIeEa9MSwAZlPjAtTjJ2yOs",
    "news": [
     {
-     "t": "Không khí lạnh mạnh bao trùm, miền Bắc rét đỉnh điểm khi nào?",
-     "u": "https://vietnamnet.vn/khong-khi-lanh-manh-bao-trum-mien-bac-ret-sau-dinh-diem-khi-nao-2582458.html",
-     "s": "Báo VietNamNet"
+     "t": "央行货币政策委员会，最新发声！",
+     "u": "https://finance.eastmoney.com/a/202612263965149933.html",
+     "s": "东方财富"
     },
     {
-     "t": "Miền Bắc khả năng đón không khí lạnh dịp Tết Dương lịch 2027",
-     "u": "https://tuoitre.vn/mien-bac-kha-nang-don-khong-khi-lanh-dip-tet-duong-lich-2027-100261225173844121.htm",
-     "s": "Báo Tuổi Trẻ"
+     "t": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
+     "u": "https://m.sohu.com/a/1120253861_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
     },
     {
-     "t": "Miền núi phía Bắc rét chỉ còn 3 độ C, có thể xuất hiện mưa tuyết",
-     "u": "https://congdoanvietnam.vn/thoi-su/mien-nui-phia-bac-ret-chi-con-3-do-c-co-the-xuat-hien-mua-tuyet-50807.tld",
-     "s": "Tổng Liên Đoàn Lao Động Việt Nam"
+     "t": "央行：完善资本市场稳市机制 提供充足流动性保障",
+     "u": "https://finance.caixin.com/2026-12-25/102519107.html",
+     "s": "财新"
     }
    ],
    "cat": "",
-   "label": "thời tiết",
-   "q": "thời tiết"
+   "label": "金融",
+   "q": "金融"
   },
   {
    "kw": "台 88",
@@ -214,6 +240,33 @@
    "q": "狄鶯"
   },
   {
+   "kw": "群 創 光電",
+   "traffic": "500+",
+   "start": "2026-12-27T06:30+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "群創(3481) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wN2tIZDh6aWN0ZFBkZnNERTJvZ1IzNmRZcGdDLTd0TjZhdUxhS0dwSEVLT0FZSFA5SzRFTmlmdllJY3pkdnc3VjVkcllibVhmSmJv?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "面板雙虎卡位光通訊 群創報捷 傳躋身輝達、Google 關鍵元件代工夥伴",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sQVdlVGs4ZEM0S2RBN3E0OXNCWS1LUnM3T1o4NGM4UzZuaEM0ektrYlpISTR0emFEdng4Y1lMMkdQWDBEWnRWNno0bGxUU3E5UFdqWjJWT3I1Z9IBX0FVX3lxTE1Mc19ITndKeDVjczk1LUdfdzVtdjRyN1FoQnJOVlltbkJvdUdkWExoV0FIazNrQWQwSjlaV3d3eVJPUER6YTR1c3FoRjBsUDBCY1RKNG5rTDRRc0lRMXRn?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "整理包／瘋搶 CPO 商機！從光學鏡頭、面板到封測廠 大立光、群創、友達、力成進度到哪、誰跑最快？一次看",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Jc2plVklWRjFmOUVFbnVid1NmTmttWjBvZ0xWNUQ2X25jY1hOdXRDcy0zOVlyeHd1WlNFNjd6ZHNVQXUyd3RGSlpkUTUtaHJkQmUzYmlpNXpkOWZt?oc=5",
+     "s": "經濟日報"
+    }
+   ],
+   "cat": "",
+   "label": "群創光電",
+   "q": "群創光電",
+   "nt": "2026-12-27T08:55+08:00"
+  },
+  {
    "kw": "巫師 對 拓荒者",
    "traffic": "500+",
    "start": "2026-12-27T01:40+08:00",
@@ -270,11 +323,27 @@
    "traffic": "500+",
    "start": "2026-12-26T22:30+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "《朝日町夜女王》永野芽郁旋風來臺 搓湯圓寵粉 | 青年日報",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KNHlXcWExbVQtTE43aVR4UlZ0QWJpaEN0Wnh0ekI2OFpuREJtUGVnSFZ1Z1pOUTdrZHhldFg1SWNOLUUwbnN1SWNHQVZ3Y1A5SFFaMnBR?oc=5",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "永野芽郁寵台粉 中文致謝喊乾杯",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUXM4RnJxU1QyaGNqMkJ6dDFjaDE0ZEpPVDZsMW14Yk1ydU54eW5GTTk0bnNVbmxPdGhLSXBWOUcyRHFpTF9QV0dKNk5PREhuc01z0gFYQVVfeXFMTndjM1dLQ21mR2FWZlBNTllXU1dUUGxVUUM5T1dXVWExcnlKdS0tMGdOR0J1c2hSbzdnUkgwMzl0Ri03dHFJaW9hOVZDaGl4WFZQaUpxNl9nNQ?oc=5",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "LINE TV 2026年度追劇報告 日劇觀看成長2.2倍動畫佔時長33%",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91UkF5enhFTFJnb1kwV0Rua2RxODQtQVFTajJjTU9vWHFJTnRaTGY2cDNXNzNWTkNxSXlacDN1Z1p1MmozMjdVektlNTEydmZpemc?oc=5",
+     "s": "Zeek玩家誌"
+    }
+   ],
    "cat": "",
    "label": "line tv",
    "q": "line tv",
-   "nt": "2026-12-27T00:30+08:00"
+   "nt": "2026-12-27T08:55+08:00"
   },
   {
    "kw": "追撞",
@@ -463,56 +532,83 @@
    "nt": "2026-12-26T11:06+08:00"
   },
   {
-   "kw": "weather",
-   "traffic": "500+",
-   "start": "2026-12-26T06:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMH7tgI0ulUwT27ng6E6A8GNHtvieF9FHIIeflfez71gxuet1DtrqYv2QF0U0",
+   "kw": "籃網 對 鵜鶘",
+   "traffic": "200+",
+   "start": "2026-12-27T07:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiQ-tNa4_FouhP4d6IE0Kk0nm3c1wpCq3eQMoOqBXE-dxBvOkbWfsK6SAzRcY",
    "news": [
     {
-     "t": "Denver weather: Front Range sunshine and mountain snow this weekend",
-     "u": "https://kdvr.com/weather/weather-forecast/denver-weather-front-range-sunshine-and-mountain-snow-this-weekend/",
-     "s": "KDVR"
+     "t": "Nets vs. Pelicans: Trey Murphy III, Jordan Poole face former team for first time",
+     "u": "https://www.netsdaily.com/nets-game-previews/118148/nets-pelicans-preview-trey-murphy-michael-porter-trade",
+     "s": "NetsDaily"
     },
     {
-     "t": "W-SR High School Band participate in Drake Honor Band",
-     "u": "https://www.communitynewspapergroup.com/waverly_newspapers/news/local/w-sr-high-school-band-participate-in-drake-honor-band/article_53c94623-18c9-46c8-accd-2c198a6f632c.html",
-     "s": "Community Newspaper Group"
+     "t": "LIVE DISCUSSION: Brooklyn Nets vs. New Orleans Pelicans, 6 p.m. ET",
+     "u": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-223000388.html",
+     "s": "Yahoo Sports"
     },
     {
-     "t": "Wausau weather for Christmas Day and Saturday",
-     "u": "https://wausaupilotandreview.com/2026/12/25/wausau-weather-for-christmas-day-and-saturday/",
-     "s": "Wausau Pilot & Review"
+     "t": "Pelicans vs Nets Prediction, Pick, NBA Odds for Saturday, December 26",
+     "u": "https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-brooklyn-nets-prediction-pick-nba-odds-for-saturday-december-26",
+     "s": "Action Network"
     }
    ],
-   "cat": "",
-   "label": "weather",
-   "q": "weather"
+   "cat": "sports",
+   "label": "籃網 vs 鵜鶘",
+   "q": "籃網 vs 鵜鶘"
   },
   {
-   "kw": "สภาพอากาศ",
-   "traffic": "500+",
-   "start": "2026-12-26T06:20+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb5dedX_YXEmM8S7KE7c20FV-AQpZ04v1EQBFpLSZUMZ0a-wKthVnYCJL_-WI",
+   "kw": "每股盈餘",
+   "traffic": "200+",
+   "start": "2026-12-27T07:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuZllyM7Yp4W7dsjACBHUD1thvj3B7gXc2Kz1o1JHctG-CSyRkYkNxqChvyxA",
    "news": [
     {
-     "t": "พยากรณ์อากาศ วันที่ 25 ธันวาคม 2569 กรุงเทพและปริมณฑล มีหมอกบางในตอนเช้า และอุณหภูมิจะสูงขึ้นเล็กน้อย",
-     "u": "https://today.line.me/th/v3/article/MLGv6oD?referral=Newscentral",
-     "s": "LINE TODAY"
+     "t": "中鋼129萬股東有救了！2月盤價穩漲？金控投顧1次評：曝最新EPS、目標價- 上市櫃",
+     "u": "https://wantrich.chinatimes.com/news/20261227900002-420101",
+     "s": "旺得富理財網"
     },
     {
-     "t": "ด่วน! กรมอุตุฯ ประกาศฉบับที่ 4 \"อีสาน\" ลดหนัก 4-8 องศาฯ \"เหนือ-กลาง-กทม.-ตะวันออก\" ลดลง 3-6 องศาฯ ยอดดอยหนาวจัดต่ำสุด 2-14 องศาฯ",
-     "u": "https://www.nationtv.tv/news/current-issue/378988063",
-     "s": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง"
+     "t": "中鋼股價跌回24年前！達人形容129萬人得「慢性病」 散戶最慘下場曝光- 證券",
+     "u": "https://www.ctee.com.tw/news/20261223700673-430201",
+     "s": "工商時報"
     },
     {
-     "t": "หนาวรับสิ้นปี! มวลอากาศเย็นแผ่ปกคลุม อีสานลด 2-4 องศาฯ กทม.ลมแรงฝุ่นลด",
-     "u": "https://www.komchadluek.net/news/weather/627334",
-     "s": "komchadluek"
+     "t": "受鋼鐵銷售毛利提升！中鋼115年11月稅前淨利增至新台幣8.81億元| 地方",
+     "u": "https://www.nownews.com/news/6903782",
+     "s": "NOWnews今日新聞"
     }
    ],
    "cat": "",
-   "label": "สภาพอากาศ",
-   "q": "สภาพอากาศ"
+   "label": "每股盈餘",
+   "q": "每股盈餘"
+  },
+  {
+   "kw": "張凌赫",
+   "traffic": "200+",
+   "start": "2026-12-27T06:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "張凌赫、田曦薇「腳尖摩挲」偷情感滿滿！粉絲嚇呆：太大膽了吧 | 戲劇 | 娛樂",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwMWVKUTJ4azl3eFJIMHBmdXdodF9rRVkwZEJEeDM0aVNYMjhZWDhEU0dlVGx4NGhDb0IzbVpka3dzWDN1U0pVSzdKbG4?oc=5",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "張凌赫、田曦薇「腳尖摩挲」畫面曝偷情感滿滿！《逐玉》CP粉暴動| 影視",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VeVBqVDc5cUtrNTMxYTdfOG5QZ3BNX2dhTWVKMnlqeFFGOU8zb0E5eWdSeGdZM1l3TGh5aVRJMzd6dUNrRzdrUEdEZHl2elZPY0h4eXdBbFhLM210Znc?oc=5",
+     "s": "太報 TaiSounds"
+    },
+    {
+     "t": "《逐玉》CP粉暴動！張凌赫、田曦薇桌下「腳尖摩挲」畫面衝熱搜",
+     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56dEFSZUxLeDA3amgydS1BWjVrMXU4UkVtTEJPbGg2MEVId01Vb1lZaUZJWEZhTUNzbUxQYmdGRlU0QVFYcG9tV01n0gFfQVVfeXFMT1F1NGFpUng2SXh1MTJCT1FWd2hTYkk2SnFGZ2lQQlV2VTJHbU9SSkpwZTREWjJxYlFqN2lKTVBjZzY4VXNjVkZLaXpXTmtfSjJNLVh6akdpOXBodHpaNVU?oc=5",
+     "s": "娛樂星聞"
+    }
+   ],
+   "cat": "",
+   "label": "張凌赫",
+   "q": "張凌赫",
+   "nt": "2026-12-27T08:55+08:00"
   },
   {
    "kw": "地震",
@@ -695,86 +791,6 @@
    "cat": "",
    "label": "lng",
    "q": "lng"
-  },
-  {
-   "kw": "嗨營業中",
-   "traffic": "200+",
-   "start": "2026-12-26T22:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrMpSPGJj7AepQwiu6oC-DquEK1eZjti0BQATM4Ei5glbvlRrNbwud0G5r8Rc",
-   "news": [
-    {
-     "t": "最後一集告別作！姚元浩台上當場崩潰哭了 「血汗內幕」全曝光",
-     "u": "https://tw.news.yahoo.com/%E6%9C%80%E5%BE%8C-%E9%9B%86%E5%91%8A%E5%88%A5%E4%BD%9C-%E5%A7%9A%E5%85%83%E6%B5%A9%E5%8F%B0%E4%B8%8A%E7%95%B6%E5%A0%B4%E5%B4%A9%E6%BD%B0%E5%93%AD%E4%BA%86-%E8%A1%80%E6%B1%97%E5%85%A7%E5%B9%95-%E5%85%A8%E6%9B%9D%E5%85%89-033200565.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "營業中第7季畫下句點 千人辦桌現場姚元浩淚崩",
-     "u": "https://www.epochtimes.com/b5/26/12/26/n14914345.htm",
-     "s": "大紀元"
-    },
-    {
-     "t": "《嗨！營業中》最終回祭千人辦桌 郭泓志「輝雷」上身號召粉絲鎖定",
-     "u": "https://news.ttv.com.tw/news/11512240003700W/amp",
-     "s": "台視新聞網"
-    }
-   ],
-   "cat": "",
-   "label": "嗨營業中",
-   "q": "嗨營業中"
-  },
-  {
-   "kw": "請告訴我文化大學校長王子奇請辭以及涉入性平案的最新調查進展",
-   "traffic": "200+",
-   "start": "2026-12-26T18:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "飯碗不保？文大校長涉違反性平、校外兼職 董事會坦言「家門不幸」",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mUXpFeUVmV3kxbktCcXllclhzUlNKMWVtWC1sbDZ3bWRCdzV2bGJseTlPaWZtemJRYkpjMnBWVjdGN0JjOGN1Ylp4aXNObU9H0gFWQVVfeXFMTWFkdTdmazBzODlWdXFtY2ZvalNhbjZkTXk4RGxtLVFPaUI3Zm1zeGNTZnVmWGYzcVQzUG9HZ2kxSENMNWI5NnR3a1AwME9xYVRnMlc2ZWc?oc=5",
-     "s": "UDN"
-    },
-    {
-     "t": "文大校長王子奇又出事？掛性平會主委涉性平案！董事長認「家門不幸」 | 社群中心 | 風生活",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fbHZzd1dKdGU0OHJqOTg4MHROaTI0ZlpDd3VSWlZHdHNtanpuYjBWUUdLVUZPbDE2UjVaYzdlcjJlZXJIYWNDRlR0di1ZMzRU?oc=5",
-     "s": "風傳媒"
-    },
-    {
-     "t": "文大校長涉性平案卻當性平會主委！董事長認：家門不幸",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fRDFNMXJsMzNZRXlkeXVYaHkyMkNZcndGT2JTaTFoWjAxcUwxRDhnVDV1TTgya3ZqQnpNampVN1lwa0E0enhLNWFKUXJFNnFidDNFVlBvbUJoaW0yd09LbHQ3ZUdrMXJ6Zjhqbnd3?oc=5",
-     "s": "中時新聞網"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "飯碗不保？文大校長涉違反性平、校外兼職 董事會坦言「家門不幸」",
-   "q": "飯碗不保？文大校長涉違反性平、校外兼職 董事會坦言「家門不幸」",
-   "nt": "2026-12-26T18:15+08:00"
-  },
-  {
-   "kw": "啟 碁 科技",
-   "traffic": "200+",
-   "start": "2026-12-26T16:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgu9n4wme0Coe_ntkZi9L2qoLbj5Qn6AHKw114NsuC4pKp9zrj5mIY4_2tXmE",
-   "news": [
-    {
-     "t": "網通股補漲行情來了？這檔本益比9倍 低軌衛星、資安題材加持 明年EPS拚10元",
-     "u": "https://money.udn.com/money/story/5607/9960614",
-     "s": "經濟日報"
-    },
-    {
-     "t": "鴻海、廣達回穩，中磊周漲四成，中華資安強攻，機器人上銀、和大強勢，下周盤勢重點",
-     "u": "https://www.wantgoo.com/blog/407988/post/840",
-     "s": "玩股網"
-    },
-    {
-     "t": "收盤速報／網通兩樣情智邦11月營收年增107%卻跌停、中磊連兩日攻漲停| 優分析",
-     "u": "https://today.line.me/tw/v3/article/j79WMEg",
-     "s": "LINE TODAY"
-    }
-   ],
-   "cat": "",
-   "label": "啟碁科技",
-   "q": "啟碁科技"
   }
  ],
  "history": {
@@ -785,8 +801,23 @@
     "traffic": "100000+"
    },
    {
+    "kw": "生肖",
+    "label": "生肖",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "金融",
+    "label": "金融",
+    "traffic": "1000+"
+   },
+   {
     "kw": "巫師 對 拓荒者",
     "label": "巫師 vs 拓荒者",
+    "traffic": "500+"
+   },
+   {
+    "kw": "群 創 光電",
+    "label": "群創光電",
     "traffic": "500+"
    },
    {
@@ -802,6 +833,21 @@
    {
     "kw": "赫爾城 對 利物浦",
     "label": "赫爾城 vs 利物浦",
+    "traffic": "200+"
+   },
+   {
+    "kw": "籃網 對 鵜鶘",
+    "label": "籃網 vs 鵜鶘",
+    "traffic": "200+"
+   },
+   {
+    "kw": "每股盈餘",
+    "label": "每股盈餘",
+    "traffic": "200+"
+   },
+   {
+    "kw": "張凌赫",
+    "label": "張凌赫",
     "traffic": "200+"
    }
   ],
@@ -1421,34 +1467,34 @@
  "daily": {
   "2026-12-28": [
    [
-    "徐永明",
-    "500+",
-    "台鐵",
-    "10000+"
-   ],
-   [
-    "狄鶯",
-    "1000+",
-    "赫爾城 vs 利物浦",
-    "200+"
-   ],
-   [
-    "天菜",
+    "賈永婕",
     "500+",
     "尼克 vs 馬刺",
     "2000+"
    ],
    [
-    "地震",
+    "中華民國交通部",
+    "500+",
+    "nba直播",
+    "200+"
+   ],
+   [
+    "籃網 vs 鵜鶘",
     "200+",
     "追撞",
     "500+"
    ],
    [
-    "nba直播",
-    "200+",
-    "貴金屬",
-    "500+"
+    "巫師 vs 拓荒者",
+    "500+",
+    "每股盈餘",
+    "200+"
+   ],
+   [
+    "生肖",
+    "2000+",
+    "台 88",
+    "1000+"
    ]
   ],
   "2026-12-27": [

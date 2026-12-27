@@ -26,6 +26,54 @@
    "ask": 1
   },
   {
+   "kw": "生肖",
+   "label": "生肖",
+   "traffic": "2000+",
+   "start": "2026-12-27T07:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "迎向2027！專家點名3生肖最旺 屬蛇愛情財運大豐收",
+     "u": "https://news.ebc.net.tw/news/living/587699",
+     "s": "東森新聞"
+    },
+    {
+     "t": "獨家／2027丁未羊年！3生肖大旺、4生肖犯太歲 命理師曝輕鬆改運5招",
+     "u": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-2027%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4-3%E7%94%9F%E8%82%96%E5%A4%A7%E6%97%BA-4%E7%94%9F%E8%82%96%E7%8A%AF%E5%A4%AA%E6%AD%B2-%E5%91%BD%E7%90%86%E5%B8%AB%E6%9B%9D%E8%BC%95%E9%AC%86%E6%94%B9%E9%81%8B5%E6%8B%9B-121500993.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "迎接2027好運！命理師曝跨年3大開運法催財、求桃花、保健康一次看| 星座命理| 生活",
+     "u": "https://udn.com/news/story/7268/9963086",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
+   "kw": "金融",
+   "label": "金融",
+   "traffic": "1000+",
+   "start": "2026-12-27T06:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "央行货币政策委员会，最新发声！",
+     "u": "https://finance.eastmoney.com/a/202612263965149933.html",
+     "s": "东方财富"
+    },
+    {
+     "t": "央行货币政策四季度例会：综合运用政策利率，存款准备金率保持流动性充裕",
+     "u": "https://m.sohu.com/a/1120253861_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
+    },
+    {
+     "t": "央行：完善资本市场稳市机制 提供充足流动性保障",
+     "u": "https://finance.caixin.com/2026-12-25/102519107.html",
+     "s": "财新"
+    }
+   ]
+  },
+  {
    "kw": "巫師 對 拓荒者",
    "label": "巫師 vs 拓荒者",
    "traffic": "500+",
@@ -46,6 +94,30 @@
      "t": "Preview: Wizards host Trail Blazers on Saturday",
      "u": "https://www.bulletsforever.com/washington-wizards-preview/75036/washington-wizards-portland-trail-blazers-nba-game-preview",
      "s": "Bullets Forever"
+    }
+   ]
+  },
+  {
+   "kw": "群 創 光電",
+   "label": "群創光電",
+   "traffic": "500+",
+   "start": "2026-12-27T06:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "群創(3481) 個股概覽 | 個股 - 股市",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wN2tIZDh6aWN0ZFBkZnNERTJvZ1IzNmRZcGdDLTd0TjZhdUxhS0dwSEVLT0FZSFA5SzRFTmlmdllJY3pkdnc3VjVkcllibVhmSmJv?oc=5",
+     "s": "CMoney"
+    },
+    {
+     "t": "面板雙虎卡位光通訊 群創報捷 傳躋身輝達、Google 關鍵元件代工夥伴",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sQVdlVGs4ZEM0S2RBN3E0OXNCWS1LUnM3T1o4NGM4UzZuaEM0ektrYlpISTR0emFEdng4Y1lMMkdQWDBEWnRWNno0bGxUU3E5UFdqWjJWT3I1Z9IBX0FVX3lxTE1Mc19ITndKeDVjczk1LUdfdzVtdjRyN1FoQnJOVlltbkJvdUdkWExoV0FIazNrQWQwSjlaV3d3eVJPUER6YTR1c3FoRjBsUDBCY1RKNG5rTDRRc0lRMXRn?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "整理包／瘋搶 CPO 商機！從光學鏡頭、面板到封測廠 大立光、群創、友達、力成進度到哪、誰跑最快？一次看",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Jc2plVklWRjFmOUVFbnVid1NmTmttWjBvZ0xWNUQ2X25jY1hOdXRDcy0zOVlyeHd1WlNFNjd6ZHNVQXUyd3RGSlpkUTUtaHJkQmUzYmlpNXpkOWZt?oc=5",
+     "s": "經濟日報"
     }
    ]
   },
@@ -120,7 +192,79 @@
      "s": "LINE TODAY"
     }
    ]
+  },
+  {
+   "kw": "張凌赫",
+   "label": "張凌赫",
+   "traffic": "200+",
+   "start": "2026-12-27T06:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "張凌赫、田曦薇「腳尖摩挲」偷情感滿滿！粉絲嚇呆：太大膽了吧 | 戲劇 | 娛樂",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwMWVKUTJ4azl3eFJIMHBmdXdodF9rRVkwZEJEeDM0aVNYMjhZWDhEU0dlVGx4NGhDb0IzbVpka3dzWDN1U0pVSzdKbG4?oc=5",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "張凌赫、田曦薇「腳尖摩挲」畫面曝偷情感滿滿！《逐玉》CP粉暴動| 影視",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VeVBqVDc5cUtrNTMxYTdfOG5QZ3BNX2dhTWVKMnlqeFFGOU8zb0E5eWdSeGdZM1l3TGh5aVRJMzd6dUNrRzdrUEdEZHl2elZPY0h4eXdBbFhLM210Znc?oc=5",
+     "s": "太報 TaiSounds"
+    },
+    {
+     "t": "《逐玉》CP粉暴動！張凌赫、田曦薇桌下「腳尖摩挲」畫面衝熱搜",
+     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56dEFSZUxLeDA3amgydS1BWjVrMXU4UkVtTEJPbGg2MEVId01Vb1lZaUZJWEZhTUNzbUxQYmdGRlU0QVFYcG9tV01n0gFfQVVfeXFMT1F1NGFpUng2SXh1MTJCT1FWd2hTYkk2SnFGZ2lQQlV2VTJHbU9SSkpwZTREWjJxYlFqN2lKTVBjZzY4VXNjVkZLaXpXTmtfSjJNLVh6akdpOXBodHpaNVU?oc=5",
+     "s": "娛樂星聞"
+    }
+   ]
+  },
+  {
+   "kw": "每股盈餘",
+   "label": "每股盈餘",
+   "traffic": "200+",
+   "start": "2026-12-27T07:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "中鋼129萬股東有救了！2月盤價穩漲？金控投顧1次評：曝最新EPS、目標價- 上市櫃",
+     "u": "https://wantrich.chinatimes.com/news/20261227900002-420101",
+     "s": "旺得富理財網"
+    },
+    {
+     "t": "中鋼股價跌回24年前！達人形容129萬人得「慢性病」 散戶最慘下場曝光- 證券",
+     "u": "https://www.ctee.com.tw/news/20261223700673-430201",
+     "s": "工商時報"
+    },
+    {
+     "t": "受鋼鐵銷售毛利提升！中鋼115年11月稅前淨利增至新台幣8.81億元| 地方",
+     "u": "https://www.nownews.com/news/6903782",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "籃網 對 鵜鶘",
+   "label": "籃網 vs 鵜鶘",
+   "traffic": "200+",
+   "start": "2026-12-27T07:20+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Nets vs. Pelicans: Trey Murphy III, Jordan Poole face former team for first time",
+     "u": "https://www.netsdaily.com/nets-game-previews/118148/nets-pelicans-preview-trey-murphy-michael-porter-trade",
+     "s": "NetsDaily"
+    },
+    {
+     "t": "LIVE DISCUSSION: Brooklyn Nets vs. New Orleans Pelicans, 6 p.m. ET",
+     "u": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-223000388.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Pelicans vs Nets Prediction, Pick, NBA Odds for Saturday, December 26",
+     "u": "https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-brooklyn-nets-prediction-pick-nba-odds-for-saturday-december-26",
+     "s": "Action Network"
+    }
+   ]
   }
  ],
- "updated": "2026-12-27T04:57+08:00"
+ "updated": "2026-12-27T08:55+08:00"
 }
