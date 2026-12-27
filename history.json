@@ -1,5 +1,42 @@
 {
  "days": {
+  "2026-12-28": [
+   {
+    "kw": "曼聯 對 諾丁漢森林",
+    "label": "曼聯 vs 諾丁漢森林",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "man utd vs nottingham forest",
+    "label": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+    "traffic": "500+"
+   },
+   {
+    "kw": "toyz",
+    "label": "toyz",
+    "traffic": "500+"
+   },
+   {
+    "kw": "水晶宮 對 兵工廠",
+    "label": "水晶宮 vs 兵工廠",
+    "traffic": "200+"
+   },
+   {
+    "kw": "曼聯",
+    "label": "曼聯",
+    "traffic": "200+"
+   },
+   {
+    "kw": "man utd đấu với nottm forest",
+    "label": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
+    "traffic": "200+"
+   },
+   {
+    "kw": "แมนยู พบ ฟอเรสต์",
+    "label": "แมนยู พบ ฟอเรสต์",
+    "traffic": "200+"
+   }
+  ],
   "2026-12-27": [
    {
     "kw": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
@@ -14,6 +51,11 @@
    {
     "kw": "weather tomorrow",
     "label": "weather tomorrow",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "渣打 銀行",
+    "label": "渣打銀行",
     "traffic": "2000+"
    },
    {
@@ -94,11 +136,6 @@
    {
     "kw": "狄鶯",
     "label": "狄鶯",
-    "traffic": "200+"
-   },
-   {
-    "kw": "pchome online新闻",
-    "label": "pchome online新闻",
     "traffic": "200+"
    }
   ],
@@ -609,108 +646,6 @@
    {
     "kw": "諾曼·鮑威爾",
     "label": "諾曼·鮑威爾",
-    "traffic": "200+"
-   }
-  ],
-  "2026-12-21": [
-   {
-    "kw": "交通部中央氣象署",
-    "label": "交通部中央氣象署",
-    "traffic": "100000+"
-   },
-   {
-    "kw": "交通部中央氣象局",
-    "label": "交通部中央氣象局",
-    "traffic": "10000+"
-   },
-   {
-    "kw": "楊麒令",
-    "label": "楊麒令",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "長者",
-    "label": "長者",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "星 宇 航空",
-    "label": "星宇航空",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "arsenal vs man utd",
-    "label": "arsenal vs man utd",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "兵工廠 對 曼聯",
-    "label": "兵工廠 vs 曼聯",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "輝達",
-    "label": "輝達",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "退休",
-    "label": "退休",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "美国",
-    "label": "美国",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "英超",
-    "label": "英超",
-    "traffic": "500+"
-   },
-   {
-    "kw": "arsenal đấu với man utd",
-    "label": "Arsenal 3-2 Man United: Pháo thủ có 3 điểm",
-    "traffic": "500+"
-   },
-   {
-    "kw": "暫停交易",
-    "label": "暫停交易",
-    "traffic": "500+"
-   },
-   {
-    "kw": "銅 箔",
-    "label": "銅箔",
-    "traffic": "500+"
-   },
-   {
-    "kw": "三星 galaxy z 系列",
-    "label": "三星 galaxy z 系列",
-    "traffic": "500+"
-   },
-   {
-    "kw": "張麗善",
-    "label": "張麗善",
-    "traffic": "200+"
-   },
-   {
-    "kw": "曼聯",
-    "label": "曼聯",
-    "traffic": "200+"
-   },
-   {
-    "kw": "อาร์เซนอล พบ แมนยู",
-    "label": "อาร์เซนอล พบ แมนยู",
-    "traffic": "200+"
-   },
-   {
-    "kw": "熱火 對 國王",
-    "label": "熱火 vs 國王",
-    "traffic": "200+"
-   },
-   {
-    "kw": "klasemen deportivo vs real madrid",
-    "label": "klasemen deportivo vs real madrid",
     "traffic": "200+"
    }
   ]
