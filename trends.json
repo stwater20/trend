@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 15:21",
- "updated_iso": "2026-12-27T15:21+08:00",
+ "updated": "2026-12-27 23:26",
+ "updated_iso": "2026-12-27T23:26+08:00",
  "items": [
   {
    "kw": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
@@ -30,30 +30,30 @@
    "q": "體感溫度剩3度！寒流急凍19縣市「高雄也有感」 元旦再迎冷氣團"
   },
   {
-   "kw": "台鐵",
-   "traffic": "10000+",
-   "start": "2026-12-26T15:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6VXGM1DWvQap_Ib8v1_F6pqbFYOs3M2h4vprmGatNy37j1a2_CWJwToa5QKk",
+   "kw": "weather tomorrow",
+   "traffic": "2000+",
+   "start": "2026-12-27T20:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdujBzKoFKDzfsvFI7fjEDy_uVl4Vbyacclfxc04BKnS1e04tOZCCDyAPq1ac",
    "news": [
     {
-     "t": "台鐵新自強號驚傳柳營站出軌撞月台 旅客改乘、東線單線雙向行車",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E9%A9%9A%E5%82%B3%E6%9F%B3%E7%87%9F%E7%AB%99%E5%87%BA%E8%BB%8C%E6%92%9E%E6%9C%88%E5%8F%B0-%E6%97%85%E5%AE%A2%E6%94%B9%E4%B9%98%E3%80%81%E6%9D%B1%E7%B7%9A%E5%96%AE%E7%B7%9A%E9%9B%99%E5%90%91%E8%A1%8C%E8%BB%8A-083104978.html",
-     "s": "Yahoo新聞"
+     "t": "Weather report for Cairns",
+     "u": "https://www.cairnspost.com.au/news/cairns/hyperlocal/heres-what-you-can-expect-with-todays-cairns-weather/news-story/f3a178539c9300e550d62e9da38cc3d0",
+     "s": "The Cairns Post"
     },
     {
-     "t": "台鐵新自強號台南柳營站出軌暫單線雙向行車| 生活",
-     "u": "https://www.cna.com.tw/news/ahel/202612260087.aspx",
-     "s": "中央社 CNA"
+     "t": "Weather report for Cairns",
+     "u": "https://www.cairnspost.com.au/news/cairns/hyperlocal/heres-what-you-can-expect-with-todays-cairns-weather/news-story/6a14b19ff98355b46214fa6a8562fce8",
+     "s": "The Cairns Post"
     },
     {
-     "t": "坐出軌車廂內！客拍下狂晃、驚悚瞬間　怒問台鐵：這麼明顯異常還不停？",
-     "u": "https://www.setn.com/news/1961974",
-     "s": "三立新聞"
+     "t": "Weather report for Cairns",
+     "u": "https://www.cairnspost.com.au/news/cairns/hyperlocal/heres-what-you-can-expect-with-todays-cairns-weather/news-story/9f43fdfec15ec2be6d4386fb4eb3fcf2",
+     "s": "The Cairns Post"
     }
    ],
    "cat": "",
-   "label": "台鐵",
-   "q": "台鐵"
+   "label": "weather tomorrow",
+   "q": "weather tomorrow"
   },
   {
    "kw": "生肖",
@@ -109,32 +109,6 @@
    "q": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對"
   },
   {
-   "kw": "line 綁 定",
-   "traffic": "2000+",
-   "start": "2026-12-26T22:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgDQV_YPJ12u1WTvsnPtdfvf-30zlwnVE1EDvvl0fhrZpC_HFukFKOlSSqKNI",
-   "news": [
-    {
-     "t": "LINE不能用了！官方宣布1/1起「帳號直接刪除」無法傳訊息打電話，1 類人服務全面終止",
-     "u": "https://www.storm.mg/lifestyle/11194152",
-     "s": "風傳媒"
-    },
-    {
-     "t": "LINE 下週「砍帳號」！3 步驟快確認　小心貼圖、聊天記錄全消失",
-     "u": "https://www.ettoday.net/news/20261226/3293615.htm",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "Threads跳「安全警告」是真的，iPhone快更新！LINE「帳號驗證」要填身分證字號是假的！",
-     "u": "https://www.juksy.com/article/160701",
-     "s": "JUKSY 街星"
-    }
-   ],
-   "cat": "",
-   "label": "line 綁定",
-   "q": "line 綁定"
-  },
-  {
    "kw": "金融",
    "traffic": "1000+",
    "start": "2026-12-27T06:50+08:00",
@@ -161,30 +135,84 @@
    "q": "金融"
   },
   {
-   "kw": "台 88",
-   "traffic": "1000+",
-   "start": "2026-12-26T22:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrtS8A-ITL_sXQo-es_MvFcyGlPNX7RUXbbljzd29Y9VShBDmeSXISuJ80wxM",
+   "kw": "科芬特里城 對 切爾西",
+   "traffic": "500+",
+   "start": "2026-12-27T21:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRP34DuypTfLjOoDkr1_5jLfLoG-2SUaXNU-SDm2tw-FYc-pr_WqF0l0x3xWl0",
    "news": [
     {
-     "t": "台88線遊覽車追撞砂石車！駕駛重傷不治、8乘客受傷",
-     "u": "https://news.ebc.net.tw/news/society/587648",
-     "s": "東森新聞"
+     "t": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
+     "u": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+     "s": "BBC"
     },
     {
-     "t": "「墾丁快線」嵌入砂石車全碎！釀1死9傷",
-     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%A2%BE%E4%B8%81%E5%BF%AB%E7%B7%9A-%E5%B5%8C%E5%85%A5%E7%A0%82%E7%9F%B3%E8%BB%8A%E5%85%A8%E7%A2%8E-%E9%87%801%E6%AD%BB9%E5%82%B7-091300948.html",
-     "s": "Yahoo新聞"
+     "t": "Coventry City v Chelsea: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live?page=with:block-6b3128b18f0850f334e6655f",
+     "s": "The Guardian"
     },
     {
-     "t": "台灣好行遊覽車交通事故　司機送醫不治8乘客輕傷",
-     "u": "https://news.ltn.com.tw/news/society/breakingnews/5684634",
-     "s": "自由時報"
+     "t": "Coventry vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "u": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "s": "Sky Sports"
+    }
+   ],
+   "cat": "sports",
+   "label": "科芬特里城 vs 切爾西",
+   "q": "科芬特里城 vs 切爾西"
+  },
+  {
+   "kw": "儲蓄",
+   "traffic": "500+",
+   "start": "2026-12-27T21:20+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "韓國金融監督院警告終身壽險遭當儲蓄商品賣，壽險申訴上半年達9827件",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PZmtkLUlzaHNQRlJ6ZDh2dUJHNENpWVBVdWl4SmVWVHFvQzEwaGtOVjBkaWVkYmZjRkwwOXhqWE4weU1IbVN6dEttZ0E1VVBfWG5lQ3RoUUpRWDdFV21aNEJoc1p2MUtBS1ZRY0g5M2ZDVTZjUVpIX1dB?oc=5",
+     "s": "BigGo 財經"
+    },
+    {
+     "t": "美儲蓄帳戶2026年利息僅37美元 報酬率仍跑贏比特幣與黃金",
+     "u": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQYTIxWDBGenctcW5FSUNPWlR4SGd6b3pIV0Q3MklVS1k0b1U1cmhzNHkxWG54SUxzZDJWbW44YWVLWlB6UkVzbWw0NHgwVXBabDhJc0tzcHlWSHBtSDhRWkIySkdUNXZWQkpMSloteUl3YmxWZ3poT2JXQmptakFhek53blNNVUliV0V4NHZQenowNmVIbHVEeEpkUkpwQUl2WGJFNVFYaC1iVUJkX3gxd2xmY3lFcWlGdWR4REZfUk5XcUNHT01SX1ZCQTQ1UFVzWUNTeG9scW9jVnZrdk15ODV3T2lEM1NNTmR5bDB0RWJOcDdiWHhTaERfcWRvTUcza0U2YS00Ti1Qa3ZtUTh4VWVIeExQNW1LSE11QllvOWMtc2ZrelZSVjJBUnRDeG43OVRwbi1SYWlpb1I2WHVSNF9RQ09JT3NQaWRaRnRXOGd1TUVKOXFyUWU3SFZqQS12SjBOWDV1MTVkcDY1VkNUUl9zTkw2Ri1mSS00OFF2aw?oc=5",
+     "s": "商傳媒 - SUN MEDIA"
+    },
+    {
+     "t": "加密貨幣儲蓄：5 種自動化方式，從每週 50 美元 DCA 開始",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vR2gtd3YwYmlLZkVXSVk3anpWNnNQa0hFVTFGay1GbGs2MjlfN2lJVkYtZ1BWOUM2NjJ5amh2eU1mV0FPcFlHRW44WldWUkpjN2NaaXNRSEtxRVR0NW15NFBCc3Vtby1LRjJR?oc=5",
+     "s": "FinanceFeeds"
     }
    ],
    "cat": "",
-   "label": "台 88",
-   "q": "台 88"
+   "label": "儲蓄",
+   "q": "儲蓄",
+   "nt": "2026-12-27T23:26+08:00"
+  },
+  {
+   "kw": "渣打銀行",
+   "traffic": "500+",
+   "start": "2026-12-27T21:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "台灣1銀行重大新制！明年收帳戶管理費「最高每月1000元」， 一般存戶也受影響",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55MUpKWnRfMEJUc1B6eTNsNThDTFFKU181cjhOMkVsU3l5TG9EZnNJaG1sQUdSbS1yN1oyUGxjRlQ1dXBkZ2JWbV9QdENtM3Nt?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "AI將攻陷銀行系統？全球金融業拉響安全警報巴倫投資| 科技",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90cjc3ZjlGUFJnVE5mVmpJV1RURC1RNDJ6MTJpQkVsZy0yTWZqUlRQM1dxeFNOVmJvRVNMUnZDeGMwQUhjbDVrMg?oc=5",
+     "s": "鉅亨號"
+    },
+    {
+     "t": "港灣新聞網/ 「自己的錢為什麼不能領？」銀行行員忍受責難堅持查證前鎮警銀聯防守住1,120萬元",
+     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBieUo0LXA0UDNpblBQV3JQekRLanRJdE9va1NoTENZYmdqdlN2Q2N6dkx5ZF95WkFiTHBpU2k0QkF2cDk1d0E?oc=5",
+     "s": "台灣新聞雲報"
+    }
+   ],
+   "cat": "",
+   "label": "渣打銀行",
+   "q": "渣打銀行",
+   "nt": "2026-12-27T23:26+08:00"
   },
   {
    "kw": "警察",
@@ -292,136 +320,136 @@
    "q": "巫師 vs 拓荒者"
   },
   {
-   "kw": "賈永婕",
-   "traffic": "500+",
-   "start": "2026-12-26T22:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpXYVgksufYIpGH6fFK_0EbVJJlaXXX2z7XLK8JPzKeHhBEJwqgX1UN8ooo00",
+   "kw": "coventry city vs chelsea",
+   "traffic": "200+",
+   "start": "2026-12-27T22:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLy5TCKMK2xdcX2SvcEIOOXMDULi7NpPKJxRu8yieoDXe8ClqHfI3DobyfH70",
    "news": [
     {
-     "t": "拖累101遭抵制？網友勸改去新光三越「曬34萬帳單」賈永婕回應了",
-     "u": "https://tw.news.yahoo.com/%E6%8B%96%E7%B4%AF101%E9%81%AD%E6%8A%B5%E5%88%B6-%E7%B6%B2%E5%8F%8B%E5%8B%B8%E6%94%B9%E5%8E%BB%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A-%E6%9B%AC34%E8%90%AC%E5%B8%B3%E5%96%AE-%E8%B3%88%E6%B0%B8%E5%A9%95%E5%9B%9E%E6%87%89%E4%BA%86-135042292.html",
-     "s": "Yahoo新聞"
+     "t": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+     "u": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo",
+     "s": "BBC"
     },
     {
-     "t": "「富貴人家狗的屎尿都不臭？」 賈永婕親上火線反擊",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5681986",
-     "s": "自由娛樂"
+     "t": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+     "u": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+     "s": "The Guardian"
     },
     {
-     "t": "【重磅快評】從總監到賈董 莫忘世上苦人多",
-     "u": "https://udn.com/news/story/11091/9956476",
-     "s": "UDN"
+     "t": "Licensable picture: Premier League - Coventry City v Chelsea",
+     "u": "https://www.reutersconnect.com/item/premier-league-coventry-city-v-chelsea/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1IxMjdHMFg",
+     "s": "Reuters Connect"
     }
    ],
-   "cat": "",
-   "label": "賈永婕",
-   "q": "賈永婕"
+   "cat": "sports",
+   "ask": 1,
+   "label": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+   "q": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?"
   },
   {
-   "kw": "line tv",
-   "traffic": "500+",
-   "start": "2026-12-26T22:30+08:00",
+   "kw": "科技執法",
+   "traffic": "200+",
+   "start": "2026-12-27T21:50+08:00",
    "pic": "",
    "news": [
     {
-     "t": "《朝日町夜女王》永野芽郁旋風來臺 搓湯圓寵粉 | 青年日報",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KNHlXcWExbVQtTE43aVR4UlZ0QWJpaEN0Wnh0ekI2OFpuREJtUGVnSFZ1Z1pOUTdrZHhldFg1SWNOLUUwbnN1SWNHQVZ3Y1A5SFFaMnBR?oc=5",
-     "s": "LINE TODAY"
+     "t": "科技執法4度拍下基隆騎士！直行道切左彎待轉區照罰！",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGZ25vVE9oTV82a3VLMWxhTU5pcVh3UlVQeXVjZ1VEUzlTSWJGbkxoX0VtSWhId0phWVp0cjdXUm9SMFhFQkp1T29saHA?oc=5",
+     "s": "JUKSY 街星"
     },
     {
-     "t": "永野芽郁寵台粉 中文致謝喊乾杯",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUXM4RnJxU1QyaGNqMkJ6dDFjaDE0ZEpPVDZsMW14Yk1ydU54eW5GTTk0bnNVbmxPdGhLSXBWOUcyRHFpTF9QV0dKNk5PREhuc01z0gFYQVVfeXFMTndjM1dLQ21mR2FWZlBNTllXU1dUUGxVUUM5T1dXVWExcnlKdS0tMGdOR0J1c2hSbzdnUkgwMzl0Ri03dHFJaW9hOVZDaGl4WFZQaUpxNl9nNQ?oc=5",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "LINE TV 2026年度追劇報告 日劇觀看成長2.2倍動畫佔時長33%",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91UkF5enhFTFJnb1kwV0Rua2RxODQtQVFTajJjTU9vWHFJTnRaTGY2cDNXNzNWTkNxSXlacDN1Z1p1MmozMjdVektlNTEydmZpemc?oc=5",
-     "s": "Zeek玩家誌"
-    }
-   ],
-   "cat": "",
-   "label": "line tv",
-   "q": "line tv",
-   "nt": "2026-12-27T08:55+08:00"
-  },
-  {
-   "kw": "追撞",
-   "traffic": "500+",
-   "start": "2026-12-26T17:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSff2kbUaOCT9rFmLlK7JqGh73csyctzkRkD-H1rGyUOTT2hHJxoeIv1HbF1lg",
-   "news": [
-    {
-     "t": "快訊／「墾丁快線」嵌入砂石車全碎！釀1死9傷",
-     "u": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%A2%BE%E4%B8%81%E5%BF%AB%E7%B7%9A-%E5%B5%8C%E5%85%A5%E7%A0%82%E7%9F%B3%E8%BB%8A%E5%85%A8%E7%A2%8E-%E9%87%801%E6%AD%BB9%E5%82%B7-091300948.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "台88線3車連環撞！墾丁快線公車頭全毀 52歲司機OHCA",
-     "u": "https://udn.com/news/story/7320/9963715",
+     "t": "習慣從直行車道過停止線再切入左彎待轉區 科技執法採證 連收4張罰單",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xUXh6clU5cFN4el9zeEl2WE40ZUZKMkZCVDFQb2h5dGlRZWhxTkhhNF9JdjhJdWJIbjRWU3NuMVEyQ2g4bE94R1lkT2RwcjRw0gFWQVVfeXFMUEhYbS11eGhvMHljRno1XzBvUFA5UUx6U2UteEtmNGpSMF9tMWJzMlZ1UmpsREVWeXQ1cGRrV0FxU0VwUE8wbk5lcWcwaXRiYTdfVm5XRUE?oc=5",
      "s": "UDN"
     },
     {
-     "t": "台88線追撞！遊覽車撞爛 駕駛一度受困、8乘客受傷",
-     "u": "https://news.ebc.net.tw/news/society/587648",
-     "s": "東森新聞"
+     "t": "科技執法再增9處 明年3/18啟用",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kSHhpWHBiTS1WVTNVd0NCQ1lmTVpvV3JQUUw0azhUQWpWM2ItRFFubm9mVWUxdUpfWXFMQlJwcVZiblh3UDUtdW1oMnJPNThrMVE?oc=5",
+     "s": "中華新聞雲／中華日報"
     }
    ],
    "cat": "",
-   "label": "追撞",
-   "q": "追撞"
+   "label": "科技執法",
+   "q": "科技執法",
+   "nt": "2026-12-27T23:26+08:00"
   },
   {
-   "kw": "中華民國交通部",
-   "traffic": "500+",
-   "start": "2026-12-26T17:00+08:00",
-   "pic": "",
+   "kw": "李善均",
+   "traffic": "200+",
+   "start": "2026-12-27T21:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQN5kydYmo60lNvkjlDRcxINvDtVWcrUEPxY_bpuj7Zenxg_U_L5wC_Uxn8Ak",
    "news": [
     {
-     "t": "【國防部突PO一串密碼 「ㄅㄊㄨㄍㄏ」 台灣人秒看懂：謝謝國軍】\n台灣人一定看得懂！  （#01J）",
-     "u": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOb3RsS0R6U1NWUGRaRGd5MzRUN1JLWGxIbnFYYUhqTVNFeFhuamxHNUlNZjh5dTM5R1RuVUF6cF85dnNoUW5zQlpBZEE3UWN2V3J4TTRvTkhiWU1tUWlQdmxINmd5RC1CVzBseklyU3ZqeU9ZSUJUNE9yU0R4MV9HV1BFM2xSWlMtYWFUR0Z6Q3FYRjJNbmhqVHhacXhZOExXZGEwTUZ1Ym11b2dXSG83MnJ3UXpMUnlEVGw4VzlKeVQtdDFkMDhCRDlBWHZldGZmdUJTN0pyLTQtWXM1Sy1EWDNwYTk4aXhHMTdKaVQ2Q2swbDNqazVHdFA0bkFQWWJLNExVVmJ5R2VvczRwSVEtb3FkN1NrZzQ1MmtJVDhhMmIzbVhXa2FfNFpUbHRma1FwaFRfRWtRLXdSdnVTZ1paYmtQT0hORXM2cXJ4WXhIM0JwRVJ5ZDNUdWwxTWE0MHpDYldFS2ZuaG56LVBrcjBJa1FfVmR4UzdPaThVeEFWdjNQYTAtWG5HSzRVRXVvMHpJMHF0NFJsMGxMenVmVXR1Y3AwcGk1dHNhckMzeHZGVG9kV1diaEZEYktRc0lzZGp2Y2hLSHlqNDJCelB5S08td1RfNXRieVVwQUs0V1dyYkYtZlNXX0RzeA?oc=5",
-     "s": "Facebook"
-    },
-    {
-     "t": "中國宣稱台灣東部海域執法 吳釗燮批擴張主義令人憤慨",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sRVpZeDZGUlptTVVzRFl2RWRRdERUbDY5Y0JnWEhUSmNoMUtUc1Y2TFVNbV96dEtVZmxvTllFMG9tR0R4QkVMTjZfSEN5ODBiV1hRRkFXTjhSN2Npank5QUVFV1Q0RmNWYnfSAW9BVV95cUxQTWtGc1BmNFkzcml1bElDSWRwRDAzU014d3czeUNOSjIxNlNfVGNnMGkwWk13ZGxndFFETGlDX3NfNTg3b0w1WjI1enRnZ3FRWTUySDFYQno3RnhPRkNpZ1NxclBjTUd6c3J6SE1abDg?oc=5",
-     "s": "自由時報"
-    },
-    {
-     "t": "中國宣稱對台灣東部海域執法 航港局：中國無管轄權 周邊船舶無須理會 | 自由電子報",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14dnNmb0NPZk16ajUyNzlTM2l0Y2ZMM0dDWG92alJYN2ZZZE1HbHpfQkVMTHZHZkI4blRGOWpDZmwxZl9hVEF1NVZlTEtlSUNoVE9TVHNB?oc=5",
-     "s": "LINE TODAY"
-    }
-   ],
-   "cat": "",
-   "label": "中華民國交通部",
-   "q": "中華民國交通部",
-   "nt": "2026-12-26T18:15+08:00"
-  },
-  {
-   "kw": "天菜",
-   "traffic": "500+",
-   "start": "2026-12-26T16:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTTp3KrLzqUHoTL0-J9RM1XCV0lbKKErmIPhpQ4KyGU8EjdsyPx-CD8V1hBWE",
-   "news": [
-    {
-     "t": "茶茶控遭包養8年拿2千萬！爆茶爸精神控制、黑道威脅 林智群律師一句話酸爆",
-     "u": "https://tw.news.yahoo.com/%E8%8C%B6%E8%8C%B6%E6%8E%A7%E9%81%AD%E5%8C%85%E9%A4%8A8%E5%B9%B4%E6%8B%BF2%E5%8D%83%E8%90%AC-%E7%88%86%E8%8C%B6%E7%88%B8%E7%B2%BE%E7%A5%9E%E6%8E%A7%E5%88%B6-%E9%BB%91%E9%81%93%E5%A8%81%E8%84%85-%E6%9E%97%E6%99%BA%E7%BE%A4%E5%BE%8B%E5%B8%AB-%E5%8F%A5%E8%A9%B1%E9%85%B8%E7%88%86-020600222.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "8年收2000萬！她自爆被金主「茶爸」包養 加碼點名一票女實況主",
-     "u": "https://news.tvbs.com.tw/entertainment/4070778",
+     "t": "李善均逝世3週年…他驚爆「最後通話內容」！ 悲喊：怎麼走到這一步",
+     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4070862",
      "s": "TVBS新聞"
     },
     {
-     "t": "女主播自爆被2000萬包養控制8年　天菜小姐遭波及",
-     "u": "https://www.ettoday.net/news/20261226/3294950.htm",
-     "s": "ETtoday新聞雲"
+     "t": "與李善均最後通話內容藏洋蔥　他親曝兩人約定網全哭了",
+     "u": "https://www.setn.com/news/1961914",
+     "s": "三立新聞"
+    },
+    {
+     "t": "李善均3年前「輕生前一晚」打給他　金珉才淚曝通話：我們怎麼分開了",
+     "u": "https://star.ettoday.net/news/3295038",
+     "s": "ETtoday星光雲| ETtoday新聞雲"
     }
    ],
    "cat": "",
-   "label": "天菜",
-   "q": "天菜"
+   "label": "李善均",
+   "q": "李善均"
+  },
+  {
+   "kw": "張衛健演唱會",
+   "traffic": "200+",
+   "start": "2026-12-27T21:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQTgyxjnTZv91fFALRX2HyCweIVbTlUTsnScppfi1PdBeqKURd7inNi3zDwVE",
+   "news": [
+    {
+     "t": "直擊／米津玄師狂讚「台灣超商1物」！許願日本跟進 驚喊：都不會破",
+     "u": "https://tw.news.yahoo.com/%E7%9B%B4%E6%93%8A-%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E7%8B%82%E8%AE%9A-%E5%8F%B0%E7%81%A3%E8%B6%85%E5%95%861%E7%89%A9-%E8%A8%B1%E9%A1%98%E6%97%A5%E6%9C%AC%E8%B7%9F%E9%80%B2-%E9%A9%9A%E5%96%8A-124700202.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "米津玄師世巡台北站圓滿落幕 鯊魚車隨著〈IRIS OUT〉驚喜現身",
+     "u": "https://gnn.gamer.com.tw/detail.php?sn=317499",
+     "s": "GNN 新聞網"
+    },
+    {
+     "t": "米津玄師連2日登台北大巨蛋 「半自畫像」秀真實自己",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1059944",
+     "s": "Rti 中央廣播電臺"
+    }
+   ],
+   "cat": "",
+   "label": "張衛健演唱會",
+   "q": "張衛健演唱會"
+  },
+  {
+   "kw": "首爾",
+   "traffic": "200+",
+   "start": "2026-12-27T21:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBoaKGHuIKILmImuvw18Xh4tqqf4hXjYxob13pMsV3rLFZmFiG3KAjM5UPz-E",
+   "news": [
+    {
+     "t": "遊韓注意！首爾恐發布大雪警報 政府啟動緊急應變措施",
+     "u": "https://news.ebc.net.tw/news/world/587783",
+     "s": "東森新聞"
+    },
+    {
+     "t": "南韓迎來入冬以來最強寒流 首爾體感溫度跌破零下20度 濟州島空中交通受重創",
+     "u": "https://www.fountmedia.io/article/458600",
+     "s": "放言Fount Media"
+    },
+    {
+     "t": "韓迎暴雪 首爾體感零下20℃",
+     "u": "https://orientaldaily.on.cc/content/%E5%85%A9%E5%B2%B8%E5%9C%8B%E9%9A%9B/odn-20261227-1227_00180_028/%E9%9F%93%E8%BF%8E%E6%9A%B4%E9%9B%AA--%E9%A6%96%E7%88%BE%E9%AB%94%E6%84%9F%E9%9B%B6%E4%B8%8B20%E2%84%83",
+     "s": "東方日報"
+    }
+   ],
+   "cat": "",
+   "label": "首爾",
+   "q": "首爾"
   },
   {
    "kw": "李慶然",
@@ -484,7 +512,7 @@
    "cat": "",
    "label": "pchome online新闻",
    "q": "pchome online新闻",
-   "nt": "2026-12-27T15:21+08:00"
+   "nt": "2026-12-27T23:26+08:00"
   },
   {
    "kw": "謝伊·吉爾傑斯-亞歷山大",
@@ -543,12 +571,28 @@
    "traffic": "200+",
    "start": "2026-12-27T13:20+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節：消保官稱事前未告知不得單方取消",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVGNqUWVCY2FGZXRYV2NfZ2c3UUVZZ2FDWlM2V01BS0h4VC1RcEUzZEUxSWxiWV9iWmlCZkdvcGRNZlpXRFBXQnlFTm85R0ZxS3c?oc=5",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節：消保官稱事前未告知不得單方取消",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwdlpIQlFubFhjRVV4d0ZPY21lcHVfMzhYSnVBRG5wbEFURU1XbXQxbk5fTjQzR2ZqRTZHX2dFTTE4WjR6VGtlOTBNT2x0c3M?oc=5",
+     "s": "品傳媒"
+    },
+    {
+     "t": "Retroid Pocket Flip 3 預購 12 月 28 日開跑 起價 279 美元",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrY05nVjc4WGoxY3JYd1pGZ3lvUDNTYWQ1eVdlTEFCOTBHdklsR3NKc1h6NF90VC1vUnVfN3B3UHJoMUFPMGxtVzZKQ2tPM3c?oc=5",
+     "s": "品傳媒"
+    }
+   ],
    "cat": "",
    "ask": 1,
-   "label": "關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
-   "q": "關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
-   "nt": "2026-12-27T15:21+08:00"
+   "label": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節：消保官稱事前未告知不得單方取消",
+   "q": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節：消保官稱事前未告知不得單方取消",
+   "nt": "2026-12-27T23:26+08:00"
   },
   {
    "kw": "籃網 對 鵜鶘",
@@ -732,32 +776,6 @@
    "cat": "",
    "label": "2026",
    "q": "2026"
-  },
-  {
-   "kw": "熱刺 對 伯恩茅斯",
-   "traffic": "200+",
-   "start": "2026-12-26T23:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO1svKnBrx6Tm8MYLVIMrA5W6jWwUBxkHSH8MHPINPMfH7x_uNsiLGGuAJqgg",
-   "news": [
-    {
-     "t": "足球運彩分析》12/27 熱刺與伯恩茅斯同時陷入低潮 誰能擺脫進球荒成關鍵",
-     "u": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1227-%E7%86%B1%E5%88%BA%E8%88%87%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF%E5%90%8C%E6%99%82%E9%99%B7%E5%85%A5%E4%BD%8E%E6%BD%AE-%E8%AA%B0%E8%83%BD%E6%93%BA%E8%84%AB%E9%80%B2%E7%90%83%E8%8D%92%E6%88%90%E9%97%9C%E9%8D%B5-094419559.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "迪薩比搞唔掂 熱刺想提前退還梅迪歷",
-     "u": "https://football.on.cc/%E8%B6%B3%E7%90%83%E5%BF%AB%E8%A8%8A/bkn-20261219220036538-1219_00882_001/%E8%BF%AA%E8%96%A9%E6%AF%94%E6%90%9E%E5%94%94%E6%8E%82-%E7%86%B1%E5%88%BA%E6%83%B3%E6%8F%90%E5%89%8D%E9%80%80%E9%82%84%E6%A2%85%E8%BF%AA%E6%AD%B7",
-     "s": "波經"
-    },
-    {
-     "t": "破門助熱刺領先，麥迪遜製造入球效率僅次於簡尼",
-     "u": "https://m.dongqiudi.com/hk/article/6785629.html",
-     "s": "懂球帝"
-    }
-   ],
-   "cat": "sports",
-   "label": "熱刺 vs 伯恩茅斯",
-   "q": "熱刺 vs 伯恩茅斯"
   }
  ],
  "history": {
@@ -770,6 +788,11 @@
    {
     "kw": "生肖",
     "label": "生肖",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "weather tomorrow",
+    "label": "weather tomorrow",
     "traffic": "2000+"
    },
    {
@@ -795,6 +818,21 @@
    {
     "kw": "蔣得勇",
     "label": "蔣得勇",
+    "traffic": "500+"
+   },
+   {
+    "kw": "科芬特里城 對 切爾西",
+    "label": "科芬特里城 vs 切爾西",
+    "traffic": "500+"
+   },
+   {
+    "kw": "儲蓄",
+    "label": "儲蓄",
+    "traffic": "500+"
+   },
+   {
+    "kw": "渣打銀行",
+    "label": "渣打銀行",
     "traffic": "500+"
    },
    {
@@ -840,21 +878,6 @@
    {
     "kw": "pchome online新闻",
     "label": "pchome online新闻",
-    "traffic": "200+"
-   },
-   {
-    "kw": "謝伊·吉爾傑斯-亞歷山大",
-    "label": "謝伊·吉爾傑斯-亞歷山大",
-    "traffic": "200+"
-   },
-   {
-    "kw": "太平山國家森林遊樂區",
-    "label": "太平山國家森林遊樂區",
-    "traffic": "200+"
-   },
-   {
-    "kw": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
-    "label": "關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
     "traffic": "200+"
    }
   ],
@@ -1474,34 +1497,34 @@
  "daily": {
   "2026-12-28": [
    [
-    "生肖",
-    "2000+",
-    "張凌赫",
-    "200+"
-   ],
-   [
-    "太平山國家森林遊樂區",
+    "李慶然",
     "200+",
-    "金融",
-    "1000+"
-   ],
-   [
-    "地震",
-    "200+",
-    "警察",
+    "科芬特里城 vs 切爾西",
     "500+"
    ],
    [
-    "狄鶯",
+    "赫爾城 vs 利物浦",
     "200+",
     "巫師 vs 拓荒者",
     "500+"
    ],
    [
-    "群創光電",
+    "蔣得勇",
+    "500+",
+    "狄鶯",
+    "200+"
+   ],
+   [
+    "警察",
     "500+",
     "籃網 vs 鵜鶘",
     "200+"
+   ],
+   [
+    "每股盈餘",
+    "200+",
+    "渣打銀行",
+    "500+"
    ]
   ],
   "2026-12-27": [
@@ -1666,6 +1689,7 @@
   ]
  },
  "cards": [
+  "2026-12-28",
   "2026-12-27",
   "2026-12-26",
   "2026-12-25",
