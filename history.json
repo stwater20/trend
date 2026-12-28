@@ -2,6 +2,16 @@
  "days": {
   "2026-12-28": [
    {
+    "kw": "美國打古巴",
+    "label": "美國打古巴",
+    "traffic": "20000+"
+   },
+   {
+    "kw": "cuba",
+    "label": "cuba",
+    "traffic": "2000+"
+   },
+   {
     "kw": "曼聯 對 諾丁漢森林",
     "label": "曼聯 vs 諾丁漢森林",
     "traffic": "1000+"
@@ -32,6 +42,11 @@
     "traffic": "1000+"
    },
    {
+    "kw": "兒少成長津貼",
+    "label": "兒少成長津貼",
+    "traffic": "1000+"
+   },
+   {
     "kw": "man utd vs nottingham forest",
     "label": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
     "traffic": "500+"
@@ -39,6 +54,11 @@
    {
     "kw": "toyz",
     "label": "toyz",
+    "traffic": "500+"
+   },
+   {
+    "kw": "快閃記憶體",
+    "label": "快閃記憶體",
     "traffic": "500+"
    },
    {
@@ -69,6 +89,16 @@
    {
     "kw": "活塞 對 拓荒者",
     "label": "活塞 vs 拓荒者",
+    "traffic": "200+"
+   },
+   {
+    "kw": "綜藝玩很大",
+    "label": "綜藝玩很大",
+    "traffic": "200+"
+   },
+   {
+    "kw": "asml",
+    "label": "asml",
     "traffic": "200+"
    }
   ],
