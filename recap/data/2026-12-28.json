@@ -25,6 +25,79 @@
    ]
   },
   {
+   "kw": "馬刺 對 老鷹",
+   "label": "馬刺 vs 老鷹",
+   "traffic": "1000+",
+   "start": "2026-12-28T07:30+08:00",
+   "cat": "sports",
+   "news": []
+  },
+  {
+   "kw": "請告訴我實況主茶茶爆料遭金主包養8年,以及波及天菜小姐與金主現身toyz直播的最新消息。",
+   "label": "實況主茶茶爆料遭金主包養8年,以及波及天菜小姐與金主現身toyz直播",
+   "traffic": "1000+",
+   "start": "2026-12-28T08:00+08:00",
+   "cat": "",
+   "news": [],
+   "ask": 1
+  },
+  {
+   "kw": "辭職",
+   "label": "辭職",
+   "traffic": "1000+",
+   "start": "2026-12-28T08:00+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "勇士 對 灰狼",
+   "label": "勇士 vs 灰狼",
+   "traffic": "1000+",
+   "start": "2026-12-28T08:40+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA》灰狼作客勇士！聖誕大戰都在主場吞敗 急需重新找回勝利節奏",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E4%BD%9C%E5%AE%A2%E5%8B%87%E5%A3%AB-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E9%83%BD%E5%9C%A8%E4%B8%BB%E5%A0%B4%E5%90%9E%E6%95%97-%E6%80%A5%E9%9C%80%E9%87%8D%E6%96%B0%E6%89%BE%E5%9B%9E%E5%8B%9D%E5%88%A9%E7%AF%80%E5%A5%8F-094855602.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "不老詹皇率七六人踢館快艇 今日賽事預告與轉播",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5685087",
+     "s": "自由體育"
+    },
+    {
+     "t": "NBA 文字直播 黃蜂 和 熱火 在 2026-12-28 的 play by play",
+     "u": "https://tw-nba.udn.com/nba/play_by_play/014c89dd-e3f1-4f6f-a272-549b58bddcd1",
+     "s": "udn NBA"
+    }
+   ]
+  },
+  {
+   "kw": "日本股市",
+   "label": "日本股市",
+   "traffic": "1000+",
+   "start": "2026-12-28T08:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "晶片股領跌！日股一度失守6萬點　韓股挫1.5%",
+     "u": "https://finance.ettoday.net/news/3295659",
+     "s": "ETtoday財經雲"
+    },
+    {
+     "t": "韓國股市兩樣情 KOSPI全年漲24%對比KOSDAQ崩跌20%",
+     "u": "https://news.pchome.com.tw/finance/sunmedia/20261226/index-79824201143322329003.html",
+     "s": "PChome Online 新聞"
+    },
+    {
+     "t": "NBIS 24小時下跌10.4%",
+     "u": "https://news.cnyes.com/news/id/6701416",
+     "s": "鉅亨網"
+    }
+   ]
+  },
+  {
    "kw": "toyz",
    "label": "toyz",
    "traffic": "500+",
@@ -169,7 +242,39 @@
      "s": "懂球帝"
     }
    ]
+  },
+  {
+   "kw": "活塞 對 拓荒者",
+   "label": "活塞 vs 拓荒者",
+   "traffic": "200+",
+   "start": "2026-12-28T08:10+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "Discuss Trail Blazers vs. Pistons Here!",
+     "u": "https://www.blazersedge.com/trail-blazers-discussion-game-threads/120333/discuss-trail-blazers-vs-pistons-here",
+     "s": "Blazer's Edge"
+    },
+    {
+     "t": "Trail Blazers vs Pistons Prediction, Pick, NBA Odds for Sunday, December 27",
+     "u": "https://www.actionnetwork.com/nba/portland-trail-blazers-vs-detroit-pistons-prediction-pick-odds-nba-sunday-december-27",
+     "s": "Action Network"
+    },
+    {
+     "t": "Pistons vs Trail Blazers preview: Detroit’s depth will be tested again",
+     "u": "https://www.detroitbadboys.com/detroit-pistons-game-day/51831/pistons-vs-trail-blazers-preview-detroits-depth-will-be-tested-again",
+     "s": "Detroit Bad Boys"
+    }
+   ]
+  },
+  {
+   "kw": "籃籃",
+   "label": "籃籃",
+   "traffic": "200+",
+   "start": "2026-12-28T08:20+08:00",
+   "cat": "",
+   "news": []
   }
  ],
- "updated": "2026-12-28T04:44+08:00"
+ "updated": "2026-12-28T09:19+08:00"
 }
