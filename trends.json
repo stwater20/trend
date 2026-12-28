@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 17:55",
- "updated_iso": "2026-12-28T17:55+08:00",
+ "updated": "2026-12-29 04:53",
+ "updated_iso": "2026-12-29T04:53+08:00",
  "items": [
   {
    "kw": "美國打古巴",
@@ -29,6 +29,32 @@
    "q": "美國打古巴"
   },
   {
+   "kw": "寒流",
+   "traffic": "5000+",
+   "start": "2026-12-29T00:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHb9p36RyKBCfI50e5LYmCPrBBoVI68nMGV1v1QJupbcRw63ApIjMN89UAplM",
+   "news": [
+    {
+     "t": "寒流來襲氣溫驟降！衛生局籲做好保暖措施，守護心血管健康",
+     "u": "https://www.taichung.gov.tw/8868/8872/9962/3438488",
+     "s": "臺中市政府全球資訊網"
+    },
+    {
+     "t": "天氣太冷？非創傷OHCA單日57人 5天累計285人送醫",
+     "u": "https://news.ebc.net.tw/news/living/587884",
+     "s": "東森新聞"
+    },
+    {
+     "t": "冷空氣發威 醫示警三高族群與長輩留意溫差｜20261227 公視午間新聞 ｜ 公視新聞 PNN",
+     "u": "https://news.pts.org.tw/video/24363",
+     "s": "公視新聞"
+    }
+   ],
+   "cat": "",
+   "label": "寒流",
+   "q": "寒流"
+  },
+  {
    "kw": "cuba",
    "traffic": "2000+",
    "start": "2026-12-28T15:20+08:00",
@@ -53,59 +79,6 @@
    "cat": "",
    "label": "cuba",
    "q": "cuba"
-  },
-  {
-   "kw": "渣打 銀行",
-   "traffic": "2000+",
-   "start": "2026-12-27T23:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "台灣1銀行重大新制！明年收帳戶管理費「最高每月1000元」， 一般存戶也受影響",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55MUpKWnRfMEJUc1B6eTNsNThDTFFKU181cjhOMkVsU3l5TG9EZnNJaG1sQUdSbS1yN1oyUGxjRlQ1dXBkZ2JWbV9QdENtM3Nt?oc=5",
-     "s": "風傳媒"
-    },
-    {
-     "t": "AI基建及雲企 信用風險惹憂",
-     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ2xPQVAxNmFUbkcwLXo4WkpGRUN0RHVEMHA2T0lDYkp6Y21JcTNnbkxPT0ZOQzAwenpRTWFObWhyenZPanhpVk9DWVNxbGVCa2NPM2tMbGpRcU9YbVg0MkRDZjBrUXEyY3BOMW1xRTBBem1EQVQxTXNNRnpBbXo5WjVCLTNHVjc4TWhnUFJPR0lTOTJianVUZjRYTWNZRnA2S0Z6cEJ0ZmFYYzNoUElIMy1NZjl2TktEcjNZcmdXdm4wSWtHdFBwLXoxMVlWZEE2eGIycERkM0d6dGRjODVMaW5RSjdZVDYtWEExTW5QZw?oc=5",
-     "s": "信報網站"
-    },
-    {
-     "t": "AI將攻陷銀行系統？全球金融業拉響安全警報巴倫投資| 科技",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90cjc3ZjlGUFJnVE5mVmpJV1RURC1RNDJ6MTJpQkVsZy0yTWZqUlRQM1dxeFNOVmJvRVNMUnZDeGMwQUhjbDVrMg?oc=5",
-     "s": "鉅亨號"
-    }
-   ],
-   "cat": "",
-   "label": "渣打銀行",
-   "q": "渣打銀行",
-   "nt": "2026-12-28T04:44+08:00"
-  },
-  {
-   "kw": "weather tomorrow",
-   "traffic": "2000+",
-   "start": "2026-12-27T20:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdujBzKoFKDzfsvFI7fjEDy_uVl4Vbyacclfxc04BKnS1e04tOZCCDyAPq1ac",
-   "news": [
-    {
-     "t": "Weather report for Cairns",
-     "u": "https://www.cairnspost.com.au/news/cairns/hyperlocal/heres-what-you-can-expect-with-todays-cairns-weather/news-story/f3a178539c9300e550d62e9da38cc3d0",
-     "s": "The Cairns Post"
-    },
-    {
-     "t": "Weather report for Cairns",
-     "u": "https://www.cairnspost.com.au/news/cairns/hyperlocal/heres-what-you-can-expect-with-todays-cairns-weather/news-story/6a14b19ff98355b46214fa6a8562fce8",
-     "s": "The Cairns Post"
-    },
-    {
-     "t": "Weather report for Cairns",
-     "u": "https://www.cairnspost.com.au/news/cairns/hyperlocal/heres-what-you-can-expect-with-todays-cairns-weather/news-story/9f43fdfec15ec2be6d4386fb4eb3fcf2",
-     "s": "The Cairns Post"
-    }
-   ],
-   "cat": "",
-   "label": "weather tomorrow",
-   "q": "weather tomorrow"
   },
   {
    "kw": "兒少成長津貼",
@@ -259,30 +232,30 @@
    "nt": "2026-12-28T17:55+08:00"
   },
   {
-   "kw": "曼聯 對 諾丁漢森林",
-   "traffic": "1000+",
-   "start": "2026-12-28T00:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFnuqQHXsvGjzKrWaSQp7NtvhifwOd0NQg-qtG7Saxs8fkZbB-VM5dZCsM608",
+   "kw": "世界 經濟",
+   "traffic": "500+",
+   "start": "2026-12-28T23:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz5V9AWaXS12JyCDiHLCvSPQvASZhy37Zpr_UFHEfSfXO5Lm1he71rd0db7aU",
    "news": [
     {
-     "t": "足球運彩分析》12/28 曼聯傷兵滿營仍在降級區掙扎 森林Delap狀態火燙",
-     "u": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1228-%E6%9B%BC%E8%81%AF%E5%82%B7%E5%85%B5%E6%BB%BF%E7%87%9F%E4%BB%8D%E5%9C%A8%E9%99%8D%E7%B4%9A%E5%8D%80%E6%8E%99%E6%89%8E-%E6%A3%AE%E6%9E%97delap%E7%8B%80%E6%85%8B%E7%81%AB%E7%87%99-082540715.html",
-     "s": "Yahoo運動"
+     "t": "台灣世界排名預估滑落51位 世界經濟成長最強前3名曝",
+     "u": "https://ec.ltn.com.tw/article/breakingnews/5686247",
+     "s": "自由財經"
     },
     {
-     "t": "足球智庫／曼聯2勝對手都是升班馬 森林5連不敗拼受讓 | Go Goal 勁球網",
-     "u": "https://today.line.me/tw/v3/article/PGYpNor",
-     "s": "LINE TODAY"
+     "t": "解碼《經濟學人》2027年封面（上） 誰掌握世界的大腦？",
+     "u": "https://money.udn.com/money/story/122337/9966231",
+     "s": "經濟日報"
     },
     {
-     "t": "英超｜曼聯6主力傷缺殘陣迎戰森林 迪歷特利辛度無緣復出 普捷天奴護級添隱憂",
-     "u": "https://www.stheadline.com/football-news/3652294/%E6%9B%BC%E8%81%AF%E5%B0%8D%E8%AB%BE%E5%AE%9A%E5%92%B8%E6%A3%AE%E6%9E%97now621%E5%8F%B0%E6%B7%B1%E5%A4%9C030%E7%9B%B4%E6%92%AD%E7%B4%85%E9%AD%946%E5%90%8D%E4%B8%BB%E5%B0%87%E9%AB%98%E6%8E%9B%E5%85%8D%E6%88%B0%E7%89%8C-%E4%BB%8A%E6%99%9A%E6%AE%98%E9%99%A3%E4%B8%BB%E5%A0%B4%E8%BF%8E%E6%88%B0%E6%A3%AE%E6%9E%97",
-     "s": "星島頭條"
+     "t": "2027年台灣與美國仍是全球經濟兩大亮點 仍需慎防中國經濟持續低迷對周邊國家衝擊",
+     "u": "https://www.mnews.tw/story/20261228nm002",
+     "s": "鏡新聞"
     }
    ],
-   "cat": "sports",
-   "label": "曼聯 vs 諾丁漢森林",
-   "q": "曼聯 vs 諾丁漢森林"
+   "cat": "",
+   "label": "世界經濟",
+   "q": "世界經濟"
   },
   {
    "kw": "快閃記憶體",
@@ -311,138 +284,108 @@
    "q": "快閃記憶體"
   },
   {
-   "kw": "man utd vs nottingham forest",
-   "traffic": "500+",
-   "start": "2026-12-28T00:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQje8g8RtL4E-EwQSPh89n4zUQBbKur0T7_75supdW4y7NNFQo4TPtJHfcN3o8",
+   "kw": "東港七王爺線上求籤",
+   "traffic": "200+",
+   "start": "2026-12-28T23:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTWzcuCn5Nau0YwIGYmmkTITjugwr1DiLGShXdMAsutCvzUGeHYnoRlURmhCU",
    "news": [
     {
-     "t": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-     "u": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
-     "s": "BBC"
+     "t": "台灣宮廟「線上求籤」跨海爆紅 陸網揭神奇經歷：準到不敢再測",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E5%AE%AE%E5%BB%9F-%E7%B7%9A%E4%B8%8A%E6%B1%82%E7%B1%A4-%E8%B7%A8%E6%B5%B7%E7%88%86%E7%B4%85-%E9%99%B8%E7%B6%B2%E6%8F%AD%E7%A5%9E%E5%A5%87%E7%B6%93%E6%AD%B7-%E6%BA%96%E5%88%B0%E4%B8%8D%E6%95%A2%E5%86%8D%E6%B8%AC-125221992.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "Manchester United 2-0 Nottingham Forest: Premier League – as it happened",
-     "u": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-     "s": "The Guardian"
+     "t": "台灣七王爺線上求籤紅到海外！中國、馬來西亞網友也在求，驚呼籤詩：神準應驗",
+     "u": "https://supertaste.tvbs.com.tw/hot/363138",
+     "s": "食尚玩家"
     },
     {
-     "t": "Maguire: Man Utd fans are always with us through the tough times",
-     "u": "https://sports.yahoo.com/soccer/articles/maguire-man-utd-fans-always-193300054.html",
-     "s": "Yahoo Sports"
-    }
-   ],
-   "cat": "sports",
-   "ask": 1,
-   "label": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-   "q": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory"
-  },
-  {
-   "kw": "toyz",
-   "traffic": "500+",
-   "start": "2026-12-28T00:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "有錢任性！Toyz開直播談包養…茶爸現身「抖內逾60萬台幣」",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZWY2ajVJaFA1a3BkRzBOYTBRdkFodUt1Z2drOGM4aWxQUXVXTW8zeHRxRUdQWWJ2VGN1VjdsczlKMFptRFdMV2VObzB0NThzUXF5ODJtRHdwLVl6aGfSAUtBVV95cUxNaTViUUlmanlqUWR6RDlvYUZ2d0tLWGlDWWdBRWlpRlQxd0JRNXJWdURsWlFEdDVfcjFYSFFBQnFLQ0FYcDF6TXQzSms?oc=5",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "酒後失言核彈！Toyz直播認了和這女網紅「以前就是炮友」 女友篠崎泫衝出摀嘴急喊：怎麼辦",
-     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41SVBPZ3hrZVRLeEdDdDh6MXd6N0QxOF9DamlUX1pJTm9wd0dQT3pxS1FHREp5ZXlnc2dBRm44S2RZdlZOcXEycjlvR3AyRmFUZEdlZ0w3cw?oc=5",
-     "s": "Basketball top5"
-    },
-    {
-     "t": "【殺人、賣毒全死！館長列「統一2大好處」點名Toyz：最好的見證】\n（#大表哥）",
-     "u": "https://news.google.com/rss/articles/CBMikANBVV95cUxNQ3VqY3hjYk9BanBaamkwYkdBV0tHTFVBaEl2NHhmU1lvMlB4cGV5OHBZVFRJalVzcDFHZ0Q3R25kUDl1TTllQktxNk91ZlZHV1c4NGIzeVVmRk12RmJXOGJhX1BubmhqSWdib01xYkJjejZtcjQ3SkM5c0hZQ1ZTc2wzUW85TVhLaVE2ejNPUDRZSTFHeHlmejZjb01ZRUNDbnFaOEhYNlhveDUxSUg3X2dXYmpPNDF2bFJjQVZUdWo3LThwUHFiQWFzUW1rMmVfSWRlN3FHb01Udk9xeXAxLTNoOFlqSzFnS0FWYXQxdnBac0ZPcmVGaWtTOVplNXc0OEIzdEpCS0V1NTJya1NUcUxMY08zbUFRbGF6a2ZVdlB3a2lhNlYzNzhNZkRRMHVmdmZvam9Hc0c0aVZtUy1PQWlQUjRRX0hKcm1FamRZRVc4MnlJZDFBSEVzRVFabUlzR3JzYUJ6S01HYTZsWWo4MDdaRTMwZzZRMTEtdWh1LVkxTVF4Z0JUVkw3eWpsLUZD?oc=5",
-     "s": "Facebook"
+     "t": "影／東港七王爺線上求籤紅遍全球…網站曾一度塞爆 國外信徒跨海還願",
+     "u": "https://udn.com/news/story/7327/9967073",
+     "s": "UDN"
     }
    ],
    "cat": "",
-   "label": "toyz",
-   "q": "toyz",
-   "nt": "2026-12-28T04:44+08:00"
+   "label": "東港七王爺線上求籤",
+   "q": "東港七王爺線上求籤"
   },
   {
-   "kw": "科芬特里城 對 切爾西",
-   "traffic": "500+",
-   "start": "2026-12-27T21:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRP34DuypTfLjOoDkr1_5jLfLoG-2SUaXNU-SDm2tw-FYc-pr_WqF0l0x3xWl0",
+   "kw": "蘋果",
+   "traffic": "200+",
+   "start": "2026-12-28T22:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzxRVBtjtZ04TYcPYZiO4pDG4h09Z2jwDrCUhyW-2qciBJr0IU7cTLHhDfj5E",
    "news": [
     {
-     "t": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
-     "u": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-     "s": "BBC"
+     "t": "Apple Watch Series 12 deal: Save 18% on the 46mm model",
+     "u": "https://mashable.com/tech/dec-28-apple-watch-series-12-deal",
+     "s": "Mashable"
     },
     {
-     "t": "Coventry City v Chelsea: Premier League – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live?page=with:block-6b3128b18f0850f334e6655f",
-     "s": "The Guardian"
+     "t": "Apple Watch Series 12 Without the Apple Store Price Tag, Here’s How to Save $100",
+     "u": "https://gizmodo.com/apple-watch-series-12-without-the-apple-store-price-tag-heres-how-to-save-100-2000856820",
+     "s": "Gizmodo"
     },
     {
-     "t": "Coventry vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "u": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-     "s": "Sky Sports"
-    }
-   ],
-   "cat": "sports",
-   "label": "科芬特里城 vs 切爾西",
-   "q": "科芬特里城 vs 切爾西"
-  },
-  {
-   "kw": "儲蓄",
-   "traffic": "500+",
-   "start": "2026-12-27T21:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "韓國金融監督院警告終身壽險遭當儲蓄商品賣，壽險申訴上半年達9827件",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PZmtkLUlzaHNQRlJ6ZDh2dUJHNENpWVBVdWl4SmVWVHFvQzEwaGtOVjBkaWVkYmZjRkwwOXhqWE4weU1IbVN6dEttZ0E1VVBfWG5lQ3RoUUpRWDdFV21aNEJoc1p2MUtBS1ZRY0g5M2ZDVTZjUVpIX1dB?oc=5",
-     "s": "BigGo 財經"
-    },
-    {
-     "t": "美儲蓄帳戶2026年利息僅37美元 報酬率仍跑贏比特幣與黃金",
-     "u": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQYTIxWDBGenctcW5FSUNPWlR4SGd6b3pIV0Q3MklVS1k0b1U1cmhzNHkxWG54SUxzZDJWbW44YWVLWlB6UkVzbWw0NHgwVXBabDhJc0tzcHlWSHBtSDhRWkIySkdUNXZWQkpMSloteUl3YmxWZ3poT2JXQmptakFhek53blNNVUliV0V4NHZQenowNmVIbHVEeEpkUkpwQUl2WGJFNVFYaC1iVUJkX3gxd2xmY3lFcWlGdWR4REZfUk5XcUNHT01SX1ZCQTQ1UFVzWUNTeG9scW9jVnZrdk15ODV3T2lEM1NNTmR5bDB0RWJOcDdiWHhTaERfcWRvTUcza0U2YS00Ti1Qa3ZtUTh4VWVIeExQNW1LSE11QllvOWMtc2ZrelZSVjJBUnRDeG43OVRwbi1SYWlpb1I2WHVSNF9RQ09JT3NQaWRaRnRXOGd1TUVKOXFyUWU3SFZqQS12SjBOWDV1MTVkcDY1VkNUUl9zTkw2Ri1mSS00OFF2aw?oc=5",
-     "s": "商傳媒 - SUN MEDIA"
-    },
-    {
-     "t": "加密貨幣儲蓄：5 種自動化方式，從每週 50 美元 DCA 開始",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vR2gtd3YwYmlLZkVXSVk3anpWNnNQa0hFVTFGay1GbGs2MjlfN2lJVkYtZ1BWOUM2NjJ5amh2eU1mV0FPcFlHRW44WldWUkpjN2NaaXNRSEtxRVR0NW15NFBCc3Vtby1LRjJR?oc=5",
-     "s": "FinanceFeeds"
+     "t": "Apple Watch models drop to as low as $199 with year-end deals",
+     "u": "https://appleinsider.com/articles/26/12/28/apple-watch-year-end-deals-start-at-199-with-savings-of-up-to-100",
+     "s": "AppleInsider"
     }
    ],
    "cat": "",
-   "label": "儲蓄",
-   "q": "儲蓄",
-   "nt": "2026-12-27T23:26+08:00"
+   "label": "蘋果",
+   "q": "蘋果"
   },
   {
-   "kw": "渣打銀行",
-   "traffic": "500+",
-   "start": "2026-12-27T21:00+08:00",
-   "pic": "",
+   "kw": "台南跨年",
+   "traffic": "200+",
+   "start": "2026-12-28T22:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNjztA-ub3DBJQB_YCeOiFQTAOE-fTxa2mA6GECXPnPxGYHwrfb2OJxanyBv0",
    "news": [
     {
-     "t": "台灣1銀行重大新制！明年收帳戶管理費「最高每月1000元」， 一般存戶也受影響",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55MUpKWnRfMEJUc1B6eTNsNThDTFFKU181cjhOMkVsU3l5TG9EZnNJaG1sQUdSbS1yN1oyUGxjRlQ1dXBkZ2JWbV9QdENtM3Nt?oc=5",
-     "s": "風傳媒"
+     "t": "玉澤演走訪台南景點「連墓仔埔都拍下」 網笑：我阿祖登上男神IG",
+     "u": "https://tw.news.yahoo.com/%E7%8E%89%E6%BE%A4%E6%BC%94%E8%B5%B0%E8%A8%AA%E5%8F%B0%E5%8D%97%E6%99%AF%E9%BB%9E-%E9%80%A3%E5%A2%93%E4%BB%94%E5%9F%94%E9%83%BD%E6%8B%8D%E4%B8%8B-%E7%B6%B2%E7%AC%91-%E6%88%91%E9%98%BF%E7%A5%96%E7%99%BB%E4%B8%8A%E7%94%B7%E7%A5%9Eig-061700289.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "AI將攻陷銀行系統？全球金融業拉響安全警報巴倫投資| 科技",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90cjc3ZjlGUFJnVE5mVmpJV1RURC1RNDJ6MTJpQkVsZy0yTWZqUlRQM1dxeFNOVmJvRVNMUnZDeGMwQUhjbDVrMg?oc=5",
-     "s": "鉅亨號"
+     "t": "2027台南好Young跨年演唱會｜頌樂、玖壹壹卡司、直播轉播與交通攻略",
+     "u": "https://news.tvbs.com.tw/entertainment/4068793",
+     "s": "TVBS新聞"
     },
     {
-     "t": "港灣新聞網/ 「自己的錢為什麼不能領？」銀行行員忍受責難堅持查證前鎮警銀聯防守住1,120萬元",
-     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBieUo0LXA0UDNpblBQV3JQekRLanRJdE9va1NoTENZYmdqdlN2Q2N6dkx5ZF95WkFiTHBpU2k0QkF2cDk1d0E?oc=5",
-     "s": "台灣新聞雲報"
+     "t": "台南跨年14組卡司曝光！頌樂、玖壹壹免費開唱！",
+     "u": "https://www.juksy.com/article/161491",
+     "s": "JUKSY 街星"
     }
    ],
    "cat": "",
-   "label": "渣打銀行",
-   "q": "渣打銀行",
-   "nt": "2026-12-27T23:26+08:00"
+   "label": "台南跨年",
+   "q": "台南跨年"
+  },
+  {
+   "kw": "癌症",
+   "traffic": "200+",
+   "start": "2026-12-28T21:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMvkl-YZh1ZAJyaPvOaZNo721phecWhSMDhqGpdqvhoONJYL2XuKxcLn0c99c",
+   "news": [
+    {
+     "t": "不易得癌症者都在吃「這4種食物」！醫曝死亡風險全降低了",
+     "u": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%93%E5%BE%97%E7%99%8C%E7%97%87%E8%80%85%E9%83%BD%E5%9C%A8%E5%90%83-%E9%80%994%E7%A8%AE%E9%A3%9F%E7%89%A9-%E9%86%AB%E6%9B%9D%E6%AD%BB%E4%BA%A1%E9%A2%A8%E9%9A%AA%E5%85%A8%E9%99%8D%E4%BD%8E%E4%BA%86-164800346.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "逾9萬人研究！常吃1類魚「肝癌風險降36％」、醫再揭吃核桃好處",
+     "u": "https://health.setn.com/news/1962291",
+     "s": "三立新聞"
+    },
+    {
+     "t": "健康網》防癌不必迷信昂貴食材！醫揭4類食物 核桃、鮭魚入列",
+     "u": "https://health.ltn.com.tw/article/breakingnews/5685125",
+     "s": "自由健康網"
+    }
+   ],
+   "cat": "",
+   "label": "癌症",
+   "q": "癌症"
   },
   {
    "kw": "綜藝玩很大",
@@ -576,218 +519,126 @@
    "q": "活塞 vs 拓荒者"
   },
   {
-   "kw": "水晶宮 對 兵工廠",
-   "traffic": "200+",
-   "start": "2026-12-28T03:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHh1rS_SpxNJVW9R-dFmz1J6Wqy_SE5ycE38-LOPMT6fUZAOaw5NhcVJMjDic",
-   "news": [
-    {
-     "t": "足球運彩分析》12/28 兵工廠力拚拉開榜首距離 水晶宮多場不敗仍陷降級區",
-     "u": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1228-%E5%85%B5%E5%B7%A5%E5%BB%A0%E5%8A%9B%E6%8B%9A%E6%8B%89%E9%96%8B%E6%A6%9C%E9%A6%96%E8%B7%9D%E9%9B%A2-%E6%B0%B4%E6%99%B6%E5%AE%AE%E5%A4%9A%E5%A0%B4%E4%B8%8D%E6%95%97%E4%BB%8D%E9%99%B7%E9%99%8D%E7%B4%9A%E5%8D%80-092621347.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "倫敦打吡！水晶宮靠守細盤袋住「仙」",
-     "u": "https://football.on.cc/%E8%B6%B3%E7%90%83%E5%BF%AB%E8%A8%8A/bkn-20261227180236604-1227_00882_001/%E5%80%AB%E6%95%A6%E6%89%93%E5%90%A1%EF%BC%81%E6%B0%B4%E6%99%B6%E5%AE%AE%E9%9D%A0%E5%AE%88%E7%B4%B0%E7%9B%A4%E8%A2%8B%E4%BD%8F%E3%80%8C%E4%BB%99%E3%80%8D",
-     "s": "波經"
-    },
-    {
-     "t": "阿森納vs水晶宮直播_阿森納對水晶宮比賽直播線上看與交鋒戰績",
-     "u": "https://m.dongqiudi.com/tw/zhibo/duizhen/50000513-50000532",
-     "s": "懂球帝"
-    }
-   ],
-   "cat": "sports",
-   "label": "水晶宮 vs 兵工廠",
-   "q": "水晶宮 vs 兵工廠"
-  },
-  {
-   "kw": "曼聯",
-   "traffic": "200+",
-   "start": "2026-12-28T02:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwwk2OdQwS3HQKP-K9ESAKa8T4wdr9YantfN2G3Kk7NG5ZEkCwyy0-U5rfliI",
-   "news": [
-    {
-     "t": "[流言板]波切蒂诺：不能被一场胜利就冲昏头脑，曼联还得继续努力",
-     "u": "https://m.hupu.com/bbs/644973419.html",
-     "s": "虎扑体育网"
-    },
-    {
-     "t": "8场仅1胜！曼联高层不满波帅表现 未来2场成保级关键",
-     "u": "https://m.sohu.com/a/1120030502_548711?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "搜狐网"
-    },
-    {
-     "t": "拜仁有意拉师傅？波帅：他对我们很重要，目前不讨论冬窗离队可能",
-     "u": "https://news.zhibo8.com/zuqiu/2026-12-28/6b316b519bcc1native.htm",
-     "s": "直播吧"
-    }
-   ],
-   "cat": "",
-   "label": "曼聯",
-   "q": "曼聯"
-  },
-  {
-   "kw": "man utd đấu với nottm forest",
-   "traffic": "200+",
-   "start": "2026-12-28T00:50+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT96g5Yon-MwIqyKStwMg8JHpYNn50eCOj63nU68eYMCZL1JiHFuDGhUVOioWg",
-   "news": [
-    {
-     "t": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
-     "u": "https://m.dongqiudi.com/vi/news/533398",
-     "s": "懂球帝"
-    },
-    {
-     "t": "Cunha lỡ trận MU gặp Nottingham Forest vì chấn thương và ốm",
-     "u": "https://yeuthethao.net.vn/cunha-lo-tran-mu-gap-nottingham-forest-vi-chan-thuong-va-om-d907837.html",
-     "s": "yeuthethao.net.vn"
-    },
-    {
-     "t": "Rashford phá lời nguyền kéo dài 756 ngày tại MU",
-     "u": "https://thethao247.vn/426-rashford-pha-loi-nguyen-keo-dai-756-ngay-tai-mu-c2-d453606.html",
-     "s": "Thể Thao 247"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
-   "q": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm"
-  },
-  {
-   "kw": "แมนยู พบ ฟอเรสต์",
-   "traffic": "200+",
-   "start": "2026-12-28T00:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNku9jpWprvAOQbAHylVRcBmhm6kUCjDGo1wwNxjgzT1Ghc3rpq22RvbFkHOs",
-   "news": [
-    {
-     "t": "หนีบ๊วยสำเร็จ แมนยู เปิดบ้านอัด ฟอเรสต์ - ทะยานขึ้นอันดับ 17 ตาราง พรีเมียร์ลีก | Khaosod",
-     "u": "https://today.line.me/th/v3/article/60meDqB",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "Pochettino ยืนยัน Lisandro Martinez และ Matthijs de Ligt พลาดเกมแมนฯ ยูไนเต็ดพบ Nottingham Forest",
-     "u": "https://m.dongqiudi.com/th/news/524437",
-     "s": "懂球帝"
-    },
-    {
-     "t": "สำลักความสุข! โปเช็ตติโน่ ปลื้มฟอร์มแมนยู, ชม แรชฟอร์ด แข้งคนสำคัญ",
-     "u": "https://www.siamsport.co.th/football-international/premierleague/113790/",
-     "s": "Siamsport"
-    }
-   ],
-   "cat": "",
-   "label": "แมนยู พบ ฟอเรสต์",
-   "q": "แมนยู พบ ฟอเรสต์"
-  },
-  {
-   "kw": "coventry city vs chelsea",
-   "traffic": "200+",
-   "start": "2026-12-27T22:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLy5TCKMK2xdcX2SvcEIOOXMDULi7NpPKJxRu8yieoDXe8ClqHfI3DobyfH70",
-   "news": [
-    {
-     "t": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-     "u": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo",
-     "s": "BBC"
-    },
-    {
-     "t": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-     "u": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-     "s": "The Guardian"
-    },
-    {
-     "t": "Licensable picture: Premier League - Coventry City v Chelsea",
-     "u": "https://www.reutersconnect.com/item/premier-league-coventry-city-v-chelsea/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1IxMjdHMFg",
-     "s": "Reuters Connect"
-    }
-   ],
-   "cat": "sports",
-   "ask": 1,
-   "label": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-   "q": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?"
-  },
-  {
-   "kw": "科技執法",
-   "traffic": "200+",
-   "start": "2026-12-27T21:50+08:00",
+   "kw": "普 發 一 萬 何時 領",
+   "traffic": "100+",
+   "start": "2026-12-29T04:40+08:00",
    "pic": "",
    "news": [
     {
-     "t": "科技執法4度拍下基隆騎士！直行道切左彎待轉區照罰！",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGZ25vVE9oTV82a3VLMWxhTU5pcVh3UlVQeXVjZ1VEUzlTSWJGbkxoX0VtSWhId0phWVp0cjdXUm9SMFhFQkp1T29saHA?oc=5",
-     "s": "JUKSY 街星"
+     "t": "別亂點「2027普發一萬」連結！「2027普發現金一萬」何時發、誰能領、5種領取方式與登記時間",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXVNUkNCdzMzeldVWWFiSXJCWmplQ056dVk0aHQ4azZCWlU0NmpKdmI3eFVRNlI1OGx0NlU3VzNSazdxR0ZBejQ0cXZ6bi1INjVqSmtzZnNwTkZyOXhCblRPcjRadGxnV0d6VVJvbExQOHFBd2xfVDRDaDloVElwbTQ4XzcyMDdlY3Br?oc=5",
+     "s": "Cosmopolitan"
     },
     {
-     "t": "習慣從直行車道過停止線再切入左彎待轉區 科技執法採證 連收4張罰單",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xUXh6clU5cFN4el9zeEl2WE40ZUZKMkZCVDFQb2h5dGlRZWhxTkhhNF9JdjhJdWJIbjRWU3NuMVEyQ2g4bE94R1lkT2RwcjRw0gFWQVVfeXFMUEhYbS11eGhvMHljRno1XzBvUFA5UUx6U2UteEtmNGpSMF9tMWJzMlZ1UmpsREVWeXQ1cGRrV0FxU0VwUE8wbk5lcWcwaXRiYTdfVm5XRUE?oc=5",
-     "s": "UDN"
+     "t": "全國普發一萬來了！行政院宣布入帳時間「ATM郵局領現時程曝」，6地區每人最高再領20000元",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzZ29CalpfOHhDd3Z3MGdYeWRYTEhydEVlUmdJSzFOa3FFTEl3TXVHSDAwWk8xMVExZDZEc3ZWWlNfUUF3RmJkbGgzM3F6SlJU?oc=5",
+     "s": "風傳媒"
     },
     {
-     "t": "科技執法再增9處 明年3/18啟用",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kSHhpWHBiTS1WVTNVd0NCQ1lmTVpvV3JQUUw0azhUQWpWM2ItRFFubm9mVWUxdUpfWXFMQlJwcVZiblh3UDUtdW1oMnJPNThrMVE?oc=5",
-     "s": "中華新聞雲／中華日報"
+     "t": "2026普發一萬最後領取！每人加碼3600元紅包12/31截止：逾期充公 | 生活消費 | 生活",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xV05Jc1ljbjVIRU96UHFoQ25wcng3a0xfVUptNEV1ZGpfODRQblJrY2xVR0Z4dGpLRjcwcW8xUXE3blpuSFFXaWx5bkc?oc=5",
+     "s": "NOWnews今日新聞"
     }
    ],
    "cat": "",
-   "label": "科技執法",
-   "q": "科技執法",
-   "nt": "2026-12-27T23:26+08:00"
+   "label": "普發一萬何時領",
+   "q": "普發一萬何時領",
+   "nt": "2026-12-29T04:53+08:00"
   },
   {
-   "kw": "李善均",
-   "traffic": "200+",
-   "start": "2026-12-27T21:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQN5kydYmo60lNvkjlDRcxINvDtVWcrUEPxY_bpuj7Zenxg_U_L5wC_Uxn8Ak",
+   "kw": "請告訴我台南2.8億汽車旅館引發網友揪團購及屋主停售的最新消息",
+   "traffic": "100+",
+   "start": "2026-12-29T01:30+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "李善均逝世3週年…他驚爆「最後通話內容」！ 悲喊：怎麼走到這一步",
-     "u": "https://news.tvbs.com.tw/entertainment/jk-pop/4070862",
-     "s": "TVBS新聞"
-    },
-    {
-     "t": "與李善均最後通話內容藏洋蔥　他親曝兩人約定網全哭了",
-     "u": "https://www.setn.com/news/1961914",
-     "s": "三立新聞"
-    },
-    {
-     "t": "李善均3年前「輕生前一晚」打給他　金珉才淚曝通話：我們怎麼分開了",
-     "u": "https://star.ettoday.net/news/3295038",
-     "s": "ETtoday星光雲| ETtoday新聞雲"
+     "t": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
+     "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNaUIxMlNSWElTV2JYMXpaLU5fT2RPUHM1ZlAybi1QSHJUUlBmTHN2YnQ3YjBfd3ZacktabWtVczFLZ2NsTUNZWVl0UlhSTldhWDlzSWZ4X3VxcWhJNjBCTDE0RjZwQ1czeXFtUkdlLWxGZURKUWZjTFlUWF9vNlAzUzF0LUotb3N6U2d4LWJ5eXNJN3RZSDQ2alJuNFAwYVFXSmotRU8tb1hzek0wZHBjUTlsM0U2cU5xa191SHY0MUdWdkR6RDNQb3p3RWFxTThGRUhQMks4eG9rUTNBLUlFMWNwSXljY1lhelZuZmN6RmRUMWZ4LUlKZ3dGNlhTbVdKUEluREpuekRhY0d0enJNZEQ5OTVTVlVFZzQ1VngxRFo1dGp6NXdNMW9BWFFaSmFhdzM3Wk1hTWpoZXdGYk9j?oc=5",
+     "s": "LIFE 生活網"
     }
    ],
    "cat": "",
-   "label": "李善均",
-   "q": "李善均"
+   "ask": 1,
+   "label": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
+   "q": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
+   "nt": "2026-12-29T04:53+08:00"
   },
   {
-   "kw": "張衛健演唱會",
-   "traffic": "200+",
-   "start": "2026-12-27T21:20+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQTgyxjnTZv91fFALRX2HyCweIVbTlUTsnScppfi1PdBeqKURd7inNi3zDwVE",
+   "kw": "黑名單",
+   "traffic": "100+",
+   "start": "2026-12-29T01:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyBSi6bOxcIVHbvqmBpYMMgaVKDo6sqwtC5Q0DzZL-mf3sH6w8IfVl6r4aeHU",
    "news": [
     {
-     "t": "直擊／米津玄師狂讚「台灣超商1物」！許願日本跟進 驚喊：都不會破",
-     "u": "https://tw.news.yahoo.com/%E7%9B%B4%E6%93%8A-%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E7%8B%82%E8%AE%9A-%E5%8F%B0%E7%81%A3%E8%B6%85%E5%95%861%E7%89%A9-%E8%A8%B1%E9%A1%98%E6%97%A5%E6%9C%AC%E8%B7%9F%E9%80%B2-%E9%A9%9A%E5%96%8A-124700202.html",
+     "t": "自由開講》晶片流向中國 管制落在台灣",
+     "u": "https://talk.ltn.com.tw/article/breakingnews/5684024",
+     "s": "自由評論網"
+    },
+    {
+     "t": "美國再將十家台灣企業列入黑名單，企業如何自保？",
+     "u": "https://www.ctee.com.tw/news/20261228701376-431202",
+     "s": "工商時報"
+    },
+    {
+     "t": "美國AI算力管制衝擊矽光子？汎銓柳紀綸預告12月業績亮眼、才是起點，看好明後年營運| 魏鑫陽 | 財經",
+     "u": "https://www.storm.mg/article/11195306",
+     "s": "風傳媒"
+    }
+   ],
+   "cat": "",
+   "label": "黑名單",
+   "q": "黑名單"
+  },
+  {
+   "kw": "法官",
+   "traffic": "100+",
+   "start": "2026-12-28T23:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR73oGd-HBq3YnO7YDiqCABqoRA9Y-WdYSz9LZbCIcrnzKwx3p7mG4nPW7by8",
+   "news": [
+    {
+     "t": "殺警案逆轉無期！議員逼問支持死刑？陳亭妃反應曝光",
+     "u": "https://tw.news.yahoo.com/%E6%AE%BA%E8%AD%A6%E6%A1%88%E9%80%86%E8%BD%89%E7%84%A1%E6%9C%9F-%E8%AD%B0%E5%93%A1%E9%80%BC%E5%95%8F%E6%94%AF%E6%8C%81%E6%AD%BB%E5%88%91-%E9%99%B3%E4%BA%AD%E5%A6%83%E5%8F%8D%E6%87%89%E6%9B%9D%E5%85%89-072907323.html",
      "s": "Yahoo新聞"
     },
     {
-     "t": "米津玄師世巡台北站圓滿落幕 鯊魚車隨著〈IRIS OUT〉驚喜現身",
-     "u": "https://gnn.gamer.com.tw/detail.php?sn=317499",
-     "s": "GNN 新聞網"
+     "t": "自由開講》「可教化」憑什麼左右量刑？",
+     "u": "https://talk.ltn.com.tw/article/breakingnews/5685094",
+     "s": "自由評論網"
     },
     {
-     "t": "米津玄師連2日登台北大巨蛋 「半自畫像」秀真實自己",
-     "u": "https://www.rti.org.tw/news?uid=3&pid=1059944",
-     "s": "Rti 中央廣播電臺"
+     "t": "觀點投書：被害員警討不到公道，誰還記得中選會否決的「反廢死公投」？ | 黃映溓 | 評論",
+     "u": "https://www.storm.mg/article/11194221",
+     "s": "風傳媒"
     }
    ],
    "cat": "",
-   "label": "張衛健演唱會",
-   "q": "張衛健演唱會"
+   "label": "法官",
+   "q": "法官"
   }
  ],
  "history": {
+  "2026-12-29": [
+   {
+    "kw": "寒流",
+    "label": "寒流",
+    "traffic": "5000+"
+   },
+   {
+    "kw": "普 發 一 萬 何時 領",
+    "label": "普發一萬何時領",
+    "traffic": "100+"
+   },
+   {
+    "kw": "請告訴我台南2.8億汽車旅館引發網友揪團購及屋主停售的最新消息",
+    "label": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
+    "traffic": "100+"
+   },
+   {
+    "kw": "黑名單",
+    "label": "黑名單",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-28": [
    {
     "kw": "美國打古巴",
@@ -850,6 +701,11 @@
     "traffic": "500+"
    },
    {
+    "kw": "世界 經濟",
+    "label": "世界經濟",
+    "traffic": "500+"
+   },
+   {
     "kw": "水晶宮 對 兵工廠",
     "label": "水晶宮 vs 兵工廠",
     "traffic": "200+"
@@ -882,11 +738,6 @@
    {
     "kw": "綜藝玩很大",
     "label": "綜藝玩很大",
-    "traffic": "200+"
-   },
-   {
-    "kw": "asml",
-    "label": "asml",
     "traffic": "200+"
    }
   ],
@@ -1399,111 +1250,41 @@
     "label": "coach",
     "traffic": "200+"
    }
-  ],
-  "2026-12-22": [
-   {
-    "kw": "標普500指數",
-    "label": "標普500指數",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "美國",
-    "label": "美國",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "金價",
-    "label": "金價",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "台 股",
-    "label": "台股",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "智邦",
-    "label": "智邦",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "告訴我nike終止與杜蘭特終身合約的原因,以及詹姆斯撤資協商的最新進展。",
-    "label": "Nike宣布與杜蘭特即刻解除終身合約 投資「FBL聯賽」違反規定 | NBA | 運動",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "揮汗有禮抽獎",
-    "label": "揮汗有禮抽獎",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "2027",
-    "label": "大成鋼 2027",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "股市",
-    "label": "股市",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "光 通訊",
-    "label": "光通訊",
-    "traffic": "500+"
-   },
-   {
-    "kw": "彩票",
-    "label": "彩票",
-    "traffic": "500+"
-   },
-   {
-    "kw": "快艇 對 金塊",
-    "label": "快艇 vs 金塊",
-    "traffic": "500+"
-   },
-   {
-    "kw": "高雄阿蓮3.16億威力彩得主的最新領獎與背景消息",
-    "label": "獨家》高雄阿蓮3.16億威力彩得主現身！百元電腦選號已兌獎",
-    "traffic": "500+"
-   },
-   {
-    "kw": "etf 不配 息",
-    "label": "etf 不配息",
-    "traffic": "500+"
-   },
-   {
-    "kw": "溫度",
-    "label": "溫度",
-    "traffic": "200+"
-   },
-   {
-    "kw": "chelsea vs aston villa",
-    "label": "chelsea vs aston villa",
-    "traffic": "200+"
-   },
-   {
-    "kw": "เชลซี พบ แอสตันวิลลา",
-    "label": "เชลซี พบ แอสตันวิลลา",
-    "traffic": "200+"
-   },
-   {
-    "kw": "今周刊",
-    "label": "今周刊",
-    "traffic": "200+"
-   },
-   {
-    "kw": "台光電",
-    "label": "台光電",
-    "traffic": "200+"
-   },
-   {
-    "kw": "諾曼·鮑威爾",
-    "label": "諾曼·鮑威爾",
-    "traffic": "200+"
-   }
   ]
  },
  "daily": {
+  "2026-12-30": [
+   [
+    "日本股市",
+    "1000+",
+    "活塞 vs 拓荒者",
+    "200+"
+   ],
+   [
+    "世界經濟",
+    "500+",
+    "普發一萬何時領",
+    "100+"
+   ],
+   [
+    "兒少成長津貼",
+    "1000+",
+    "籃籃",
+    "200+"
+   ],
+   [
+    "綜藝玩很大",
+    "200+",
+    "勇士 vs 灰狼",
+    "1000+"
+   ],
+   [
+    "水晶宮 vs 兵工廠",
+    "200+",
+    "黑名單",
+    "100+"
+   ]
+  ],
   "2026-12-29": [
    [
     "綜藝玩很大",
@@ -1730,6 +1511,7 @@
   ]
  },
  "cards": [
+  "2026-12-29",
   "2026-12-28",
   "2026-12-27",
   "2026-12-26",
