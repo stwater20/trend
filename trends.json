@@ -1,32 +1,58 @@
 {
- "updated": "2026-12-29 20:45",
- "updated_iso": "2026-12-29T20:45+08:00",
+ "updated": "2026-12-30 04:50",
+ "updated_iso": "2026-12-30T04:50+08:00",
  "items": [
   {
-   "kw": "寒流",
-   "traffic": "5000+",
-   "start": "2026-12-29T00:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHb9p36RyKBCfI50e5LYmCPrBBoVI68nMGV1v1QJupbcRw63ApIjMN89UAplM",
+   "kw": "勇士",
+   "traffic": "10000+",
+   "start": "2026-12-30T02:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsoj67uD8HQ6gQAjN4NQ7LapzhsmUWdbmfUFiq6MR_b4k5gwrGoFSAT593KwQ",
    "news": [
     {
-     "t": "寒流來襲氣溫驟降！衛生局籲做好保暖措施，守護心血管健康",
-     "u": "https://www.taichung.gov.tw/8868/8872/9962/3438488",
-     "s": "臺中市政府全球資訊網"
+     "t": "分析／勇士輸球卻非毫無收穫 威廉斯被找到使用說明書創歷史效率 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6904554",
+     "s": "NOWnews今日新聞"
     },
     {
-     "t": "天氣太冷？非創傷OHCA單日57人 5天累計285人送醫",
-     "u": "https://news.ebc.net.tw/news/living/587884",
-     "s": "東森新聞"
+     "t": "NBA／撞到隊友格林傷退 柯瑞右膝骨挫傷列逐日觀察勇士鬆一口氣",
+     "u": "https://udn.com/news/story/7002/9967715",
+     "s": "UDN"
     },
     {
-     "t": "冷空氣發威 醫示警三高族群與長輩留意溫差｜20261227 公視午間新聞 ｜ 公視新聞 PNN",
-     "u": "https://news.pts.org.tw/video/24363",
-     "s": "公視新聞"
+     "t": "他能在鳳凰城重新升起嗎？當 Booker 熄火之際，Dejounte Murray 用最熟悉的中距離接管比賽！ - NBA - 籃球",
+     "u": "https://www.sportsv.net/articles/130019",
+     "s": "運動視界Sports Vision"
     }
    ],
    "cat": "",
-   "label": "寒流",
-   "q": "寒流"
+   "label": "勇士",
+   "q": "勇士"
+  },
+  {
+   "kw": "anthony davis",
+   "traffic": "1000+",
+   "start": "2026-12-30T02:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBZtNFrWxpMdoXbMc9wGZ-jCLb8hI-YULltqpsiTboRlQl9vr5H5HtEFdrAmE",
+   "news": [
+    {
+     "t": "NBA trade grades: Davis to Warriors, Green to Wizards",
+     "u": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+     "s": "ESPN"
+    },
+    {
+     "t": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
+     "u": "https://abc7news.com/post/anthony-davis-draymond-green-blockbuster-trade-shocks-sports-world/20205201/",
+     "s": "ABC7 Bay Area"
+    },
+    {
+     "t": "Yaxel Lendeborg admits ‘heartbreak’ after Warriors deal Draymond Green",
+     "u": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-admits-heartbreak-warriors-195304006.html",
+     "s": "Yahoo Sports"
+    }
+   ],
+   "cat": "",
+   "label": "anthony davis",
+   "q": "anthony davis"
   },
   {
    "kw": "台灣跨年夜天氣預報與低壓系統對日本影響的最新消息",
@@ -82,6 +108,58 @@
    "ask": 1,
    "label": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌",
    "q": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌"
+  },
+  {
+   "kw": "李多慧",
+   "traffic": "500+",
+   "start": "2026-12-30T03:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLF-n_YSd9willcz_d4JSu7GDQMuPKurHslixWWpzmOY16USveTDtKlOKRzJw",
+   "news": [
+    {
+     "t": "中職／味全龍小龍女公布4人離隊包括權喜原 球團：與經紀公司討論結果",
+     "u": "https://udn.com/news/story/7001/9968555",
+     "s": "UDN"
+    },
+    {
+     "t": "離開小龍女後首度發聲！「魚丸」權喜原87字告別球迷：真的很愛你們",
+     "u": "https://tw.sports.yahoo.com/news/%E9%9B%A2%E9%96%8B%E5%B0%8F%E9%BE%8D%E5%A5%B3%E5%BE%8C%E9%A6%96%E5%BA%A6%E7%99%BC%E8%81%B2-%E9%AD%9A%E4%B8%B8-%E6%AC%8A%E5%96%9C%E5%8E%9F87%E5%AD%97%E5%91%8A%E5%88%A5%E7%90%83%E8%BF%B7-%E7%9C%9F%E7%9A%84%E5%BE%88%E6%84%9B%E4%BD%A0%E5%80%91-082020266.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "宜芳離開台灣赴日！官方發出畢業文　她籲：不要把網路文字當作武器",
+     "u": "https://star.setn.com/news/1963490",
+     "s": "娛樂星聞"
+    }
+   ],
+   "cat": "",
+   "label": "李多慧",
+   "q": "李多慧"
+  },
+  {
+   "kw": "ad",
+   "traffic": "500+",
+   "start": "2026-12-30T02:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhzbNH8E23B5l9NPjBjOy7laxWM3ApLacR_wnL4IUz1irNApSYkme4Ee99Isg",
+   "news": [
+    {
+     "t": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+     "u": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+     "s": "404 Media"
+    },
+    {
+     "t": "You'll Get a Weird Churning Sensation in Your Stomach When You See These AI-Generated Videos of Influencers",
+     "u": "https://futurism.com/artificial-intelligence/ai-marketing-clone-videos",
+     "s": "Futurism"
+    },
+    {
+     "t": "Different Faces, Same Scripts: AI-Generated Ads Raise Questions About Online Authenticity",
+     "u": "https://www.ibtimes.co.uk/ai-generated-influencers-online-authenticity-1840064",
+     "s": "International Business Times UK"
+    }
+   ],
+   "cat": "",
+   "label": "ad",
+   "q": "ad"
   },
   {
    "kw": "大學",
@@ -163,30 +241,135 @@
    "nt": "2026-12-29T11:45+08:00"
   },
   {
-   "kw": "世界 經濟",
-   "traffic": "500+",
-   "start": "2026-12-28T23:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz5V9AWaXS12JyCDiHLCvSPQvASZhy37Zpr_UFHEfSfXO5Lm1he71rd0db7aU",
+   "kw": "英超",
+   "traffic": "200+",
+   "start": "2026-12-30T03:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-Rd1SjN_9XPL91YTuhNqTGquAp6F-M2DyfAq9HLhFTSzcjCkxqJ5YXpbtoKk",
    "news": [
     {
-     "t": "台灣世界排名預估滑落51位 世界經濟成長最強前3名曝",
-     "u": "https://ec.ltn.com.tw/article/breakingnews/5686247",
-     "s": "自由財經"
+     "t": "[流言板]半场：热刺1-1布莱顿，马尔穆什闪击，科斯图拉斯扳平",
+     "u": "https://m.hupu.com/bbs/645017243.html",
+     "s": "虎扑体育网"
     },
     {
-     "t": "解碼《經濟學人》2027年封面（上） 誰掌握世界的大腦？",
-     "u": "https://money.udn.com/money/story/122337/9966231",
-     "s": "經濟日報"
+     "t": "德泽尔比的两难选择：在麦迪逊与布莱顿防线之间的博弈",
+     "u": "https://m.sohu.com/a/1121434943_121894857?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
     },
     {
-     "t": "2027年台灣與美國仍是全球經濟兩大亮點 仍需慎防中國經濟持續低迷對周邊國家衝擊",
-     "u": "https://www.mnews.tw/story/20261228nm002",
-     "s": "鏡新聞"
+     "t": "今日英超一鱼三吃场次！看热刺vs布莱顿",
+     "u": "https://www.nowscore.com/news/1317328.htm",
+     "s": "捷报比分网"
+    }
+   ],
+   "cat": "sports",
+   "label": "英超",
+   "q": "英超"
+  },
+  {
+   "kw": "勇士交易",
+   "traffic": "200+",
+   "start": "2026-12-30T03:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkyl0A898kfKZMyT2DheMkA9C8tlj4NRR5LOsRv-UadAvpvgiRHe_jb4SrcTo",
+   "news": [
+    {
+     "t": "NBA》震撼交易！勇士送走4冠功臣格林 3將加首輪籤換回AD",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E9%9C%87%E6%92%BC%E4%BA%A4%E6%98%93-%E5%8B%87%E5%A3%AB%E9%80%81%E8%B5%B04%E5%86%A0%E5%8A%9F%E8%87%A3%E6%A0%BC%E6%9E%97-3%E5%B0%87%E5%8A%A0%E9%A6%96%E8%BC%AA%E7%B1%A4%E6%8F%9B%E5%9B%9Ead-184600419.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "重磅交易降臨灣區 Anthony Davis加盟金州勇士 - NBA - 籃球",
+     "u": "https://www.sportsv.net/articles/130024",
+     "s": "運動視界Sports Vision"
+    },
+    {
+     "t": "勇士搶戴維斯誰會被犧牲？ ESPN提出巴特勒、格林兩大交易包裹 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6904390",
+     "s": "NOWnews今日新聞"
     }
    ],
    "cat": "",
-   "label": "世界經濟",
-   "q": "世界經濟"
+   "label": "勇士交易",
+   "q": "勇士交易"
+  },
+  {
+   "kw": "請告訴我美股開盤走勢,以及晶片管制與空襲古巴對台積電adr和費城半導體指數的影響。",
+   "traffic": "200+",
+   "start": "2026-12-30T03:10+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNijHYEZ02TaAl-Yd90mQRvpxBZMHv-2D4B_WdMfXxBEeZhuGhKKfCc29dDCE",
+   "news": [
+    {
+     "t": "【Follow法人】外資買盤回來了！今買超224億元 連4日加碼近600億元",
+     "u": "https://tw.stock.yahoo.com/news/%E3%80%90follow%E6%B3%95%E4%BA%BA%E3%80%91%E5%A4%96%E8%B3%87%E8%B2%B7%E7%9B%A4%E5%9B%9E%E4%BE%86%E4%BA%86%EF%BC%81%E4%BB%8A%E8%B2%B7%E8%B6%85224%E5%84%84%E5%85%83-%E9%80%A34%E6%97%A5%E5%8A%A0%E7%A2%BC%E8%BF%91600%E5%84%84%E5%85%83-070348384.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "台股暖身元月行情挑戰黃仁勳防線 樂觀情境攻44,525點",
+     "u": "https://udn.com/vote2026/story/7251/9969642",
+     "s": "UDN"
+    },
+    {
+     "t": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
+     "u": "https://www.cna.com.tw/news/afe/202612290142.aspx",
+     "s": "中央社 CNA"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "【Follow法人】外資買盤回來了！今買超224億元 連4日加碼近600億元",
+   "q": "【Follow法人】外資買盤回來了！今買超224億元 連4日加碼近600億元"
+  },
+  {
+   "kw": "台灣大哥大",
+   "traffic": "200+",
+   "start": "2026-12-30T02:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_dqj8WGB-j_ty2pgL8uGk95zekh8P-DZ4jjJYo5OEkGe34OjOUcNDOYZnK6g",
+   "news": [
+    {
+     "t": "網羅所有關鍵賽事！台灣大MyVideo TV頻道數擴增至逾50個 愛爾達、緯來體育PLUS加入",
+     "u": "https://corp.taiwanmobile.com/press-release/news/press_20261229_540407.html",
+     "s": "台灣大哥大"
+    },
+    {
+     "t": "有線電視剪線潮難逆轉 台灣大結盟愛爾達、緯來擴OTT版圖",
+     "u": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779638_7637E1DU2DLI7A956G3FH",
+     "s": "DIGITIMES"
+    },
+    {
+     "t": "剪線潮未停！台灣大搶攻OTT TV，林之晨揭寬頻EBITDA貢獻已超越第四台、目標攜手全台系統商| 魏鑫陽 | 財經",
+     "u": "https://www.storm.mg/article/11195744",
+     "s": "風傳媒"
+    }
+   ],
+   "cat": "",
+   "label": "台灣大哥大",
+   "q": "台灣大哥大"
+  },
+  {
+   "kw": "地震",
+   "traffic": "200+",
+   "start": "2026-12-30T01:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNY8YsxkK5Quy3XmSlYd0WESvfVqB2ydGK4q9bKc_utVOgcVPp5AJUZyp57gY",
+   "news": [
+    {
+     "t": "台北士林區發生規模3.1地震 最大震度1級",
+     "u": "https://udn.com/news/story/7266/9965560",
+     "s": "UDN"
+    },
+    {
+     "t": "台北士林區發生規模3.1地震 最大震度1級",
+     "u": "https://www.cmoney.tw/forum/article/192515108",
+     "s": "CMoney"
+    },
+    {
+     "t": "凌晨0時09分台灣東部海域規模3.7淺層地震 有感搖晃宜蘭頭城2級",
+     "u": "https://udn.com/news/story/7266/9969765",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "label": "地震",
+   "q": "地震"
   },
   {
    "kw": "沈伯洋",
@@ -475,108 +658,31 @@
    "q": "suns vs warriors"
   },
   {
-   "kw": "東港七王爺線上求籤",
-   "traffic": "200+",
-   "start": "2026-12-28T23:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTWzcuCn5Nau0YwIGYmmkTITjugwr1DiLGShXdMAsutCvzUGeHYnoRlURmhCU",
+   "kw": "陳靖可",
+   "traffic": "100+",
+   "start": "2026-12-30T00:50+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "台灣宮廟「線上求籤」跨海爆紅 陸網揭神奇經歷：準到不敢再測",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E5%AE%AE%E5%BB%9F-%E7%B7%9A%E4%B8%8A%E6%B1%82%E7%B1%A4-%E8%B7%A8%E6%B5%B7%E7%88%86%E7%B4%85-%E9%99%B8%E7%B6%B2%E6%8F%AD%E7%A5%9E%E5%A5%87%E7%B6%93%E6%AD%B7-%E6%BA%96%E5%88%B0%E4%B8%8D%E6%95%A2%E5%86%8D%E6%B8%AC-125221992.html",
-     "s": "Yahoo新聞"
+     "t": "《紫色大麗花》陳靖可搭檔賈靜雯再爆紅！8個故事認識年下男：曾赴好萊塢與《阿凡達》同期特訓，與孫千傳緋聞",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81UGZERnRieU13am5TeVNILWU0d0xBZnpwRW4xWURqelBJS0xpTHBPRzJyNGJjSXJTcUlZRG9jSUdQUDVpb2FMUENxNHNnS3lpYlk0MExLYWt6TmU0SWp2YU9sSFRDS2c5bzE1Vnd5bXpBZmlEWDZ5aExwXzI?oc=5",
+     "s": "ELLE"
     },
     {
-     "t": "台灣七王爺線上求籤紅到海外！中國、馬來西亞網友也在求，驚呼籤詩：神準應驗",
-     "u": "https://supertaste.tvbs.com.tw/hot/363138",
-     "s": "食尚玩家"
+     "t": "《紫色大麗花》男主角陳靖可186公分年下男戲裡戲外穿搭風格一次看，只穿背心也讓人淪陷",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLRmRMWXlobjE5RFFhcnN6WFc5TzMyd2tfT0ozMmhIMDB4UEZMMVI0ZC1EZDJFU01PS2FXUURKbzVjNjdkSjlyYTF2bUhOcjJZQ2sxZlJwODlkWEJ6VWc?oc=5",
+     "s": "Marie Claire 美麗佳人"
     },
     {
-     "t": "影／東港七王爺線上求籤紅遍全球…網站曾一度塞爆 國外信徒跨海還願",
-     "u": "https://udn.com/news/story/7327/9967073",
-     "s": "UDN"
+     "t": "《紫色大麗花》賈靜雯熱戀陳靖可被栽贓是婚內出軌 她使出「這3招」大反擊超痛快全網叫好",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RlY1YVVvdy1fM1ZKTkQxWkdJdmRJZ3p1M0liYU9fS2NyMjFiQTk2eElkTFp3MTczaHpYelNpSmtoMnI0RlNJMXRRcTlxdWpmdXNacTg1dy1wZWRtVlRybWVJNDJqVVpwVEE?oc=5",
+     "s": "上報Up Media"
     }
    ],
    "cat": "",
-   "label": "東港七王爺線上求籤",
-   "q": "東港七王爺線上求籤"
-  },
-  {
-   "kw": "蘋果",
-   "traffic": "200+",
-   "start": "2026-12-28T22:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzxRVBtjtZ04TYcPYZiO4pDG4h09Z2jwDrCUhyW-2qciBJr0IU7cTLHhDfj5E",
-   "news": [
-    {
-     "t": "Apple Watch Series 12 deal: Save 18% on the 46mm model",
-     "u": "https://mashable.com/tech/dec-28-apple-watch-series-12-deal",
-     "s": "Mashable"
-    },
-    {
-     "t": "Apple Watch Series 12 Without the Apple Store Price Tag, Here’s How to Save $100",
-     "u": "https://gizmodo.com/apple-watch-series-12-without-the-apple-store-price-tag-heres-how-to-save-100-2000856820",
-     "s": "Gizmodo"
-    },
-    {
-     "t": "Apple Watch models drop to as low as $199 with year-end deals",
-     "u": "https://appleinsider.com/articles/26/12/28/apple-watch-year-end-deals-start-at-199-with-savings-of-up-to-100",
-     "s": "AppleInsider"
-    }
-   ],
-   "cat": "",
-   "label": "蘋果",
-   "q": "蘋果"
-  },
-  {
-   "kw": "台南跨年",
-   "traffic": "200+",
-   "start": "2026-12-28T22:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNjztA-ub3DBJQB_YCeOiFQTAOE-fTxa2mA6GECXPnPxGYHwrfb2OJxanyBv0",
-   "news": [
-    {
-     "t": "玉澤演走訪台南景點「連墓仔埔都拍下」 網笑：我阿祖登上男神IG",
-     "u": "https://tw.news.yahoo.com/%E7%8E%89%E6%BE%A4%E6%BC%94%E8%B5%B0%E8%A8%AA%E5%8F%B0%E5%8D%97%E6%99%AF%E9%BB%9E-%E9%80%A3%E5%A2%93%E4%BB%94%E5%9F%94%E9%83%BD%E6%8B%8D%E4%B8%8B-%E7%B6%B2%E7%AC%91-%E6%88%91%E9%98%BF%E7%A5%96%E7%99%BB%E4%B8%8A%E7%94%B7%E7%A5%9Eig-061700289.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "2027台南好Young跨年演唱會｜頌樂、玖壹壹卡司、直播轉播與交通攻略",
-     "u": "https://news.tvbs.com.tw/entertainment/4068793",
-     "s": "TVBS新聞"
-    },
-    {
-     "t": "台南跨年14組卡司曝光！頌樂、玖壹壹免費開唱！",
-     "u": "https://www.juksy.com/article/161491",
-     "s": "JUKSY 街星"
-    }
-   ],
-   "cat": "",
-   "label": "台南跨年",
-   "q": "台南跨年"
-  },
-  {
-   "kw": "癌症",
-   "traffic": "200+",
-   "start": "2026-12-28T21:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMvkl-YZh1ZAJyaPvOaZNo721phecWhSMDhqGpdqvhoONJYL2XuKxcLn0c99c",
-   "news": [
-    {
-     "t": "不易得癌症者都在吃「這4種食物」！醫曝死亡風險全降低了",
-     "u": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%93%E5%BE%97%E7%99%8C%E7%97%87%E8%80%85%E9%83%BD%E5%9C%A8%E5%90%83-%E9%80%994%E7%A8%AE%E9%A3%9F%E7%89%A9-%E9%86%AB%E6%9B%9D%E6%AD%BB%E4%BA%A1%E9%A2%A8%E9%9A%AA%E5%85%A8%E9%99%8D%E4%BD%8E%E4%BA%86-164800346.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "逾9萬人研究！常吃1類魚「肝癌風險降36％」、醫再揭吃核桃好處",
-     "u": "https://health.setn.com/news/1962291",
-     "s": "三立新聞"
-    },
-    {
-     "t": "健康網》防癌不必迷信昂貴食材！醫揭4類食物 核桃、鮭魚入列",
-     "u": "https://health.ltn.com.tw/article/breakingnews/5685125",
-     "s": "自由健康網"
-    }
-   ],
-   "cat": "",
-   "label": "癌症",
-   "q": "癌症"
+   "label": "陳靖可",
+   "q": "陳靖可",
+   "nt": "2026-12-30T04:50+08:00"
   },
   {
    "kw": "資料 洩露",
@@ -682,106 +788,61 @@
    "cat": "",
    "label": "克萊·湯普森",
    "q": "克萊·湯普森"
-  },
-  {
-   "kw": "普 發 一 萬 何時 領",
-   "traffic": "100+",
-   "start": "2026-12-29T04:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "別亂點「2027普發一萬」連結！「2027普發現金一萬」何時發、誰能領、5種領取方式與登記時間",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXVNUkNCdzMzeldVWWFiSXJCWmplQ056dVk0aHQ4azZCWlU0NmpKdmI3eFVRNlI1OGx0NlU3VzNSazdxR0ZBejQ0cXZ6bi1INjVqSmtzZnNwTkZyOXhCblRPcjRadGxnV0d6VVJvbExQOHFBd2xfVDRDaDloVElwbTQ4XzcyMDdlY3Br?oc=5",
-     "s": "Cosmopolitan"
-    },
-    {
-     "t": "全國普發一萬來了！行政院宣布入帳時間「ATM郵局領現時程曝」，6地區每人最高再領20000元",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzZ29CalpfOHhDd3Z3MGdYeWRYTEhydEVlUmdJSzFOa3FFTEl3TXVHSDAwWk8xMVExZDZEc3ZWWlNfUUF3RmJkbGgzM3F6SlJU?oc=5",
-     "s": "風傳媒"
-    },
-    {
-     "t": "2026普發一萬最後領取！每人加碼3600元紅包12/31截止：逾期充公 | 生活消費 | 生活",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xV05Jc1ljbjVIRU96UHFoQ25wcng3a0xfVUptNEV1ZGpfODRQblJrY2xVR0Z4dGpLRjcwcW8xUXE3blpuSFFXaWx5bkc?oc=5",
-     "s": "NOWnews今日新聞"
-    }
-   ],
-   "cat": "",
-   "label": "普發一萬何時領",
-   "q": "普發一萬何時領",
-   "nt": "2026-12-29T04:53+08:00"
-  },
-  {
-   "kw": "請告訴我台南2.8億汽車旅館引發網友揪團購及屋主停售的最新消息",
-   "traffic": "100+",
-   "start": "2026-12-29T01:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
-     "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNaUIxMlNSWElTV2JYMXpaLU5fT2RPUHM1ZlAybi1QSHJUUlBmTHN2YnQ3YjBfd3ZacktabWtVczFLZ2NsTUNZWVl0UlhSTldhWDlzSWZ4X3VxcWhJNjBCTDE0RjZwQ1czeXFtUkdlLWxGZURKUWZjTFlUWF9vNlAzUzF0LUotb3N6U2d4LWJ5eXNJN3RZSDQ2alJuNFAwYVFXSmotRU8tb1hzek0wZHBjUTlsM0U2cU5xa191SHY0MUdWdkR6RDNQb3p3RWFxTThGRUhQMks4eG9rUTNBLUlFMWNwSXljY1lhelZuZmN6RmRUMWZ4LUlKZ3dGNlhTbVdKUEluREpuekRhY0d0enJNZEQ5OTVTVlVFZzQ1VngxRFo1dGp6NXdNMW9BWFFaSmFhdzM3Wk1hTWpoZXdGYk9j?oc=5",
-     "s": "LIFE 生活網"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
-   "q": "新營2.8億汽旅要賣！ 民眾號召揪團500萬買套房引熱議",
-   "nt": "2026-12-29T04:53+08:00"
-  },
-  {
-   "kw": "黑名單",
-   "traffic": "100+",
-   "start": "2026-12-29T01:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyBSi6bOxcIVHbvqmBpYMMgaVKDo6sqwtC5Q0DzZL-mf3sH6w8IfVl6r4aeHU",
-   "news": [
-    {
-     "t": "自由開講》晶片流向中國 管制落在台灣",
-     "u": "https://talk.ltn.com.tw/article/breakingnews/5684024",
-     "s": "自由評論網"
-    },
-    {
-     "t": "美國再將十家台灣企業列入黑名單，企業如何自保？",
-     "u": "https://www.ctee.com.tw/news/20261228701376-431202",
-     "s": "工商時報"
-    },
-    {
-     "t": "美國AI算力管制衝擊矽光子？汎銓柳紀綸預告12月業績亮眼、才是起點，看好明後年營運| 魏鑫陽 | 財經",
-     "u": "https://www.storm.mg/article/11195306",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "黑名單",
-   "q": "黑名單"
-  },
-  {
-   "kw": "法官",
-   "traffic": "100+",
-   "start": "2026-12-28T23:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR73oGd-HBq3YnO7YDiqCABqoRA9Y-WdYSz9LZbCIcrnzKwx3p7mG4nPW7by8",
-   "news": [
-    {
-     "t": "殺警案逆轉無期！議員逼問支持死刑？陳亭妃反應曝光",
-     "u": "https://tw.news.yahoo.com/%E6%AE%BA%E8%AD%A6%E6%A1%88%E9%80%86%E8%BD%89%E7%84%A1%E6%9C%9F-%E8%AD%B0%E5%93%A1%E9%80%BC%E5%95%8F%E6%94%AF%E6%8C%81%E6%AD%BB%E5%88%91-%E9%99%B3%E4%BA%AD%E5%A6%83%E5%8F%8D%E6%87%89%E6%9B%9D%E5%85%89-072907323.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "自由開講》「可教化」憑什麼左右量刑？",
-     "u": "https://talk.ltn.com.tw/article/breakingnews/5685094",
-     "s": "自由評論網"
-    },
-    {
-     "t": "觀點投書：被害員警討不到公道，誰還記得中選會否決的「反廢死公投」？ | 黃映溓 | 評論",
-     "u": "https://www.storm.mg/article/11194221",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "法官",
-   "q": "法官"
   }
  ],
  "history": {
+  "2026-12-30": [
+   {
+    "kw": "勇士",
+    "label": "勇士",
+    "traffic": "10000+"
+   },
+   {
+    "kw": "anthony davis",
+    "label": "anthony davis",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "李多慧",
+    "label": "李多慧",
+    "traffic": "500+"
+   },
+   {
+    "kw": "ad",
+    "label": "ad",
+    "traffic": "500+"
+   },
+   {
+    "kw": "英超",
+    "label": "英超",
+    "traffic": "200+"
+   },
+   {
+    "kw": "勇士交易",
+    "label": "勇士交易",
+    "traffic": "200+"
+   },
+   {
+    "kw": "請告訴我美股開盤走勢,以及晶片管制與空襲古巴對台積電adr和費城半導體指數的影響。",
+    "label": "【Follow法人】外資買盤回來了！今買超224億元 連4日加碼近600億元",
+    "traffic": "200+"
+   },
+   {
+    "kw": "台灣大哥大",
+    "label": "台灣大哥大",
+    "traffic": "200+"
+   },
+   {
+    "kw": "地震",
+    "label": "地震",
+    "traffic": "200+"
+   },
+   {
+    "kw": "陳靖可",
+    "label": "陳靖可",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-29": [
    {
     "kw": "寒流",
@@ -1393,111 +1454,41 @@
     "label": "許原龍",
     "traffic": "200+"
    }
-  ],
-  "2026-12-23": [
-   {
-    "kw": "丹佛金塊",
-    "label": "丹佛金塊",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "美國限制對中國出口先進ai晶片如何影響美股與半導體股最新走勢?",
-    "label": "史上最嚴晶片法案有望擋下？外媒揭川普「還有這招」",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "金融危機",
-    "label": "金融危機",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "0056 配 息",
-    "label": "0056 配息",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "請告訴我朱海君在nono入獄後首度露面出席除夕特別節目記者會的最新消息與現場狀況。",
-    "label": "朱海君久違露面憔悴臉頰凹陷！NONO入獄後首現身 康康曝私下互動：不去觸碰她的傷痛",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "章家瑄",
-    "label": "章家瑄",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "南 電",
-    "label": "南電",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "報酬 率",
-    "label": "報酬率",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "klasemen persib bandung vs bhayangkara fc",
-    "label": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "垃圾",
-    "label": "垃圾",
-    "traffic": "500+"
-   },
-   {
-    "kw": "普發一萬",
-    "label": "普發一萬",
-    "traffic": "500+"
-   },
-   {
-    "kw": "海峽兩岸關係協會",
-    "label": "海峽兩岸關係協會",
-    "traffic": "500+"
-   },
-   {
-    "kw": "中華資安",
-    "label": "中華資安",
-    "traffic": "500+"
-   },
-   {
-    "kw": "基金",
-    "label": "基金",
-    "traffic": "500+"
-   },
-   {
-    "kw": "韓國綜合股價指數",
-    "label": "韓國綜合股價指數",
-    "traffic": "500+"
-   },
-   {
-    "kw": "中國製造",
-    "label": "中國製造",
-    "traffic": "500+"
-   },
-   {
-    "kw": "金宣虎",
-    "label": "金宣虎",
-    "traffic": "500+"
-   },
-   {
-    "kw": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
-    "label": "新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節",
-    "traffic": "500+"
-   },
-   {
-    "kw": "x",
-    "label": "x",
-    "traffic": "200+"
-   },
-   {
-    "kw": "coach",
-    "label": "coach",
-    "traffic": "200+"
-   }
   ]
  },
  "daily": {
+  "2026-12-31": [
+   [
+    "漫畫家",
+    "200+",
+    "勇士",
+    "10000+"
+   ],
+   [
+    "寒流",
+    "5000+",
+    "陳靖可",
+    "100+"
+   ],
+   [
+    "免費貼圖",
+    "200+",
+    "大學",
+    "500+"
+   ],
+   [
+    "公職人員",
+    "200+",
+    "李多慧",
+    "500+"
+   ],
+   [
+    "黑名單",
+    "100+",
+    "沈伯洋",
+    "200+"
+   ]
+  ],
   "2026-12-30": [
    [
     "寒流",
@@ -1721,38 +1712,6 @@
     "韓國綜合股價指數",
     "500+"
    ]
-  ],
-  "2026-12-23": [
-   [
-    "標普500指數",
-    "2000+",
-    "今周刊",
-    "200+"
-   ],
-   [
-    "大成鋼 2027",
-    "1000+",
-    "溫度",
-    "200+"
-   ],
-   [
-    "金價",
-    "2000+",
-    "彩票",
-    "500+"
-   ],
-   [
-    "股市爆料同學會",
-    "200+",
-    "光通訊",
-    "500+"
-   ],
-   [
-    "諾曼·鮑威爾",
-    "200+",
-    "快艇 vs 金塊",
-    "500+"
-   ]
   ]
  },
  "cards": [
@@ -1762,7 +1721,6 @@
   "2026-12-27",
   "2026-12-26",
   "2026-12-25",
-  "2026-12-24",
-  "2026-12-23"
+  "2026-12-24"
  ]
 }
