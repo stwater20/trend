@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 04:53",
- "updated_iso": "2026-12-29T04:53+08:00",
+ "updated": "2026-12-29 11:45",
+ "updated_iso": "2026-12-29T11:45+08:00",
  "items": [
   {
    "kw": "美國打古巴",
@@ -81,6 +81,33 @@
    "q": "cuba"
   },
   {
+   "kw": "請告訴我最新113年十大癌症登記報告的詳細數據與排名變化",
+   "traffic": "1000+",
+   "start": "2026-12-29T11:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQn7_Bp4F-_JdOzZNDkwZ0tVp4GbW5U9wbEDrsxs1ILidFqHrSHCwqxvL6MKXk",
+   "news": [
+    {
+     "t": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌",
+     "u": "https://udn.com/news/story/7266/9967784",
+     "s": "UDN"
+    },
+    {
+     "t": "「肺癌」連4年居十大癌症榜首　一年逾2萬人罹病",
+     "u": "https://health.ettoday.net/news/3296292",
+     "s": "ETtoday健康雲"
+    },
+    {
+     "t": "攝護腺癌新發人數超越肝癌居第四 明年上半年試辦公費篩檢",
+     "u": "https://www.rti.org.tw/news?uid=3&pid=1060226",
+     "s": "Rti 中央廣播電臺"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌",
+   "q": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌"
+  },
+  {
    "kw": "兒少成長津貼",
    "traffic": "1000+",
    "start": "2026-12-28T15:30+08:00",
@@ -108,128 +135,57 @@
    "nt": "2026-12-28T17:55+08:00"
   },
   {
-   "kw": "勇士 對 灰狼",
-   "traffic": "1000+",
-   "start": "2026-12-28T08:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEy4q9TJLrLPNn8qIecl8lCKrSOENVnehyhitBxDoxeEOtJvsqqKoTm-9iSTs",
+   "kw": "金塊 對 灰狼",
+   "traffic": "500+",
+   "start": "2026-12-29T10:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNKzYnB2RqGSmP9oTfJHsdSAJAaqH6z6kT_arp8ipyrNwSt50nogx_D02a8Ms",
    "news": [
     {
-     "t": "NBA》灰狼作客勇士！聖誕大戰都在主場吞敗 急需重新找回勝利節奏",
-     "u": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E4%BD%9C%E5%AE%A2%E5%8B%87%E5%A3%AB-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E9%83%BD%E5%9C%A8%E4%B8%BB%E5%A0%B4%E5%90%9E%E6%95%97-%E6%80%A5%E9%9C%80%E9%87%8D%E6%96%B0%E6%89%BE%E5%9B%9E%E5%8B%9D%E5%88%A9%E7%AF%80%E5%A5%8F-094855602.html",
+     "t": "NBA》灰狼Kuminga右肩扭傷 可能缺陣3至4週",
+     "u": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BCkuminga%E5%8F%B3%E8%82%A9%E6%89%AD%E5%82%B7-%E5%8F%AF%E8%83%BD%E7%BC%BA%E9%99%A33%E8%87%B34%E9%80%B1-003015260.html",
      "s": "Yahoo運動"
     },
     {
-     "t": "不老詹皇率七六人踢館快艇 今日賽事預告與轉播",
-     "u": "https://sports.ltn.com.tw/news/breakingnews/5685087",
+     "t": "NBA》在灰狼兌現天賦！前勇士大物遭遇嚴重傷勢 缺陣時間曝光",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5686433",
      "s": "自由體育"
     },
     {
-     "t": "NBA 文字直播 黃蜂 和 熱火 在 2026-12-28 的 play by play",
-     "u": "https://tw-nba.udn.com/nba/play_by_play/014c89dd-e3f1-4f6f-a272-549b58bddcd1",
-     "s": "udn NBA"
+     "t": "NBA／重返勇士主場卻傷退庫明加傳將缺陣3到4周灰狼戰力拉警報| NBA | 運動",
+     "u": "https://udn.com/news/story/7002/9967579",
+     "s": "UDN"
     }
    ],
    "cat": "sports",
-   "label": "勇士 vs 灰狼",
-   "q": "勇士 vs 灰狼"
+   "label": "金塊 vs 灰狼",
+   "q": "金塊 vs 灰狼"
   },
   {
-   "kw": "日本股市",
-   "traffic": "1000+",
-   "start": "2026-12-28T08:40+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj28Xr-1c4j6whHjRnaf1nLwQ3NRx-SkUUcM3j2uUyEtGjDnXu54prOEVQxBo",
-   "news": [
-    {
-     "t": "晶片股領跌！日股一度失守6萬點　韓股挫1.5%",
-     "u": "https://finance.ettoday.net/news/3295659",
-     "s": "ETtoday財經雲"
-    },
-    {
-     "t": "韓國股市兩樣情 KOSPI全年漲24%對比KOSDAQ崩跌20%",
-     "u": "https://news.pchome.com.tw/finance/sunmedia/20261226/index-79824201143322329003.html",
-     "s": "PChome Online 新聞"
-    },
-    {
-     "t": "NBIS 24小時下跌10.4%",
-     "u": "https://news.cnyes.com/news/id/6701416",
-     "s": "鉅亨網"
-    }
-   ],
-   "cat": "",
-   "label": "日本股市",
-   "q": "日本股市"
-  },
-  {
-   "kw": "請告訴我實況主茶茶爆料遭金主包養8年,以及波及天菜小姐與金主現身toyz直播的最新消息。",
-   "traffic": "1000+",
-   "start": "2026-12-28T08:00+08:00",
+   "kw": "教 保 員 調 薪",
+   "traffic": "500+",
+   "start": "2026-12-29T10:40+08:00",
    "pic": "",
    "news": [
     {
-     "t": "茶茶爆包養名單「遭嗆提告」！急發聲明認錯了",
-     "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYTFORXpFbktKNnBHWFR4QUtOdUxTTkJGdV9zWVJQM3NCUGZxTEJzbTJ5MU53VDM1dWp3U0pOOFl1SHhtc1lnckM2VklaTDVVdWkzQUZ3aUk5eHNNY2NGZlV0X2U4cXp3M1l6dnpiVDFQQ04wZ05tbXZ0cW5QVG43bVNWekY5bWthR3FIa1R4VFhGNkJDT2hsZm1sSktyckdFTm1QUFNMRG5LNnVVOW5JUy1aaWxyOXhTVDNlUlFmWUJ0cnc4MnZJcE9aRnJDUkhpR3Y4OVRRdzZ4cW9Ob2lLY2d2UU1wUjRhdGhaWndFUnBzN0E1c3RaVktjLXF6RWdYNnprbFRWZmZ2Z1ZFNktoTHhUd2NhcnYtU0NhcmRNeHlIZ2N3TnZaRkZlcFZGZw?oc=5",
+     "t": "公幼教保員薪資反超教師 全教總揭制度漏洞：學術研究加給12年就封頂",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvc1V0elJmTjJQejI3bEliTWZ5ZkU3SzRKcHBSbmlIQjFHeU5RWkg4YkVwcW5kcjNTTmJKcUo1M2RQQlR2VWxZT0xwcFAxaHl40gFWQVVfeXFMT0hHbERlVkdTS084a1BuMXRUMkljSXB1aWtZWXpVQXdDOHI5ZjNxQzRoS2FtM0tTSzhXVVFLTmxER1ZPSElwcDRXX25sYlZvcjV1ZzFZZmc?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "教保員調薪薪資表現倒掛 台前產、全教總促教育部說明檢討",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5QjlTaXJqeE83MmlPdGtROC1wWk9PUG1SVjdYZVpBUHVnRVVxamIyZmFrVEpnc0RYS09IMVlGMWUwSzQxblM5TUQ0aHBMbVU?oc=5",
+     "s": "品傳媒"
+    },
+    {
+     "t": "教保員調薪「反超正式教師」 全教總籲：檢討薪資制度",
+     "u": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPUzJXRGZIQ2toQ0VJSGx5NGRaMEFDME1hSGlQR2p3LXBwTlRnT0ZkY2ZTR3c5aWpra3ZkbWx2amxkWV8yT2tBMzkzR2lGZjB0YXlYNjQtOThqY3dVWVM5eTJGUzFLMktGbFE5RWt6ckdMT2dmRHBiSF9DV1U1dmlUa3pza05XRWx4YlpNNG5aREZTLWhHVEtwRTZKLXJia0JDckRubHFjcHNkaFdoQXFoVWc4SHdYZzZtOVNDVk52OHhxZHVXa2JKVTdXQ09TUkFzTTZoTktjSnlPN3Y0VGZvbXFydXBTRGsyRjN4YWR6WGV5LU42TGRUOS1DNlZyVGljNWM5ZFU2eEJTcjF6aXlGdjdOaTBQbUVWZmxtZ3BQNXNDV2ZfajBZQWRRRElycmVYSkdCOHp1QUJYUnRBTmM3TnhNY2lrVG1QTkRBckpIcHllMEU?oc=5",
      "s": "Yahoo新聞"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "茶茶爆包養名單「遭嗆提告」！急發聲明認錯了",
-   "q": "茶茶爆包養名單「遭嗆提告」！急發聲明認錯了",
-   "nt": "2026-12-28T17:55+08:00"
-  },
-  {
-   "kw": "辭職",
-   "traffic": "1000+",
-   "start": "2026-12-28T08:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "南網科技(688248.SH)：董事付一丁辭職",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00VXhuWU9KQmdXT1V2enl3NnJRVDNKaXRGaDM5YmtYVWVyMnFLRlZJU3dFd255UURaYk9USElNSG9JSDZGQ1FoSnE1VGMwVTE3RjloTGlSWVNtSDVBeUN5LTkzUE55Wjdsd0E?oc=5",
-     "s": "TradingView"
-    },
-    {
-     "t": "簡訊：文部科學相關芳弘向高市表達辭職意向",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13Q05OdjFCUWtGTVNRUm1oTjRtTkxObm5HOUJoRUdIR1FrTmI4WkpwQ0ZIU2I5ZGUxanZnZ1c3N0dkc2FFaWEwXzYzVlJ4aVpyNWp6RFVqcHo?oc=5",
-     "s": "共同網"
-    },
-    {
-     "t": "辭職僅一個多月 江西原副省長任珠峰被查",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOQkxoN1JkRElCQnp2eUFZNXN3dTZNaDRlZHlJTGY4ZXI5YWhGTkU1UFNMbVFjdmYyLUd0QklUamVpTHNDUk55bGhUNjhERVJHOVZrSmRFWVFqRVR2eF85YtIBZkFVX3lxTE1MZnAzQ0Zka3RsWjBNRDRUN21PazFRMEhfcmFOYlRWS2xXQ0M0ZV81a3RYQW9BSERyTDFfOXhfT2d3b01TbXJXOFE3SUJMMDUxOExiRlM2dFI4UmFNYjg2eGpZbXpfUQ?oc=5",
-     "s": "新唐人電視台"
-    }
-   ],
-   "cat": "",
-   "label": "辭職",
-   "q": "辭職",
-   "nt": "2026-12-28T17:55+08:00"
-  },
-  {
-   "kw": "馬刺 對 老鷹",
-   "traffic": "1000+",
-   "start": "2026-12-28T07:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "亞特蘭大 老鷹 96 - 聖安東尼奧 馬刺 132：最終比分、結果、賽事回顧、統計資料表、統計資料",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWEzZENNQ083RmdMY09RblBaT2Q4UTUydmtfMmZTd0FfVXhYa3ZVNDB4Y2tZYXZ4Z1FqNmRCZFk1dGhQTnRtQkVOdmt2eUNHc29VVVhqcF90Z1FRdGRNOG1oaXNZdHduX09PR2hwQllwaHduOWM3d05PMnZsdWtHbw?oc=5",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "NBA／「斑馬」休兵無礙 馬刺36分狂宰老鷹奪5連勝",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yQ2ZwS2hJV3NjZkVFXzR4VDFiRzNFdnpLcjR2TTBKWFRJeW1MRDBxSVdRT1l2bkxZc0ZSR01BNE5mUkROMVk1cFRaTzE3cjBs0gFWQVVfeXFMTjFPYlBKZmVWNmx2T25vNmt0VHhXLUNPRnNZLUV6TEp5VGlVYTNDbzh0cGJzV29DSzdCdFhvM1d2U1c5WXZZTWtqVVB4Qm5PYzEtZDdhNlE?oc=5",
-     "s": "聯合新聞網"
-    },
-    {
-     "t": "【老鷹 vs 馬刺】NBA 直播 LIVE 線上看，12/28 美國職籃線上轉播",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01RHllTV9aT0lEclZWZjRaczlsUzUwQjd2MEN6SWZkcUhtM3BhQUtFTkk2bnhES25RX2RPTHJMLWoxRjZwMnFrX0l0Rlk?oc=5",
-     "s": "蘋果仁"
-    }
-   ],
-   "cat": "sports",
-   "label": "馬刺 vs 老鷹",
-   "q": "馬刺 vs 老鷹",
-   "nt": "2026-12-28T17:55+08:00"
+   "label": "教保員調薪",
+   "q": "教保員調薪",
+   "nt": "2026-12-29T11:45+08:00"
   },
   {
    "kw": "世界 經濟",
@@ -282,6 +238,105 @@
    "cat": "",
    "label": "快閃記憶體",
    "q": "快閃記憶體"
+  },
+  {
+   "kw": "劉方慈",
+   "traffic": "200+",
+   "start": "2026-12-29T11:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSfklHJ1w5ewlk_964koWizV7j7bryhdtIHMYqFweo1igwH6rpeHQ8nH7M0Ag",
+   "news": [
+    {
+     "t": "主播劉方慈遭腸病毒凌遲皮掉光：腫得像豬頭 「20片指甲全脫落」1年才長回",
+     "u": "https://tw.news.yahoo.com/%E4%B8%BB%E6%92%AD%E5%8A%89%E6%96%B9%E6%85%88%E9%81%AD%E8%85%B8%E7%97%85%E6%AF%92%E5%87%8C%E9%81%B2%E7%9A%AE%E6%8E%89%E5%85%89-%E8%85%AB%E5%BE%97%E5%83%8F%E8%B1%AC%E9%A0%AD-20%E7%89%87%E6%8C%87%E7%94%B2%E5%85%A8%E8%84%AB%E8%90%BD-1%E5%B9%B4%E6%89%8D%E9%95%B7%E5%9B%9E-015223732.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "美女主播劉芳慈驚曝「腸病毒地獄」！ 20片指甲一年才長出　醫嚇：最嚴重案例",
+     "u": "https://star.ettoday.net/news/3296248",
+     "s": "ETtoday星光雲| ETtoday新聞雲"
+    },
+    {
+     "t": "劉方慈感染腸病毒　自曝「遭凌遲2週」！驚悚病況曝光",
+     "u": "https://star.setn.com/news/1963261",
+     "s": "娛樂星聞"
+    }
+   ],
+   "cat": "",
+   "label": "劉方慈",
+   "q": "劉方慈"
+  },
+  {
+   "kw": "年金改革",
+   "traffic": "200+",
+   "start": "2026-12-29T11:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSolo1JbX2SDhi-o7umb7lu75wepLT-VSZwTNy8_SCdmJbDpcVlWt8gWMWZQ4E",
+   "news": [
+    {
+     "t": "劉邦繡觀點：年金改革之後，誰來為國家做事？ | 劉邦繡 | 評論",
+     "u": "https://www.storm.mg/article/11193348",
+     "s": "風傳媒"
+    },
+    {
+     "t": "自由開講》年金改革之後，誰還願意走進教室？",
+     "u": "https://talk.ltn.com.tw/article/breakingnews/5683556",
+     "s": "自由評論網"
+    }
+   ],
+   "cat": "",
+   "label": "年金改革",
+   "q": "年金改革"
+  },
+  {
+   "kw": "漫畫 家",
+   "traffic": "200+",
+   "start": "2026-12-29T11:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNB-VmCorI0yWlHlI7paRIXM9pT3zCZAw4Iry-cal5rV76TzQCFMFgdAeT5sU",
+   "news": [
+    {
+     "t": "以為粉絲信全被編輯部丟掉！日本漫畫家發文引眾怒 隔天道歉：是我誤會了",
+     "u": "https://tw.news.yahoo.com/%E4%BB%A5%E7%82%BA%E7%B2%89%E7%B5%B2%E4%BF%A1%E5%85%A8%E8%A2%AB%E7%B7%A8%E8%BC%AF%E9%83%A8%E4%B8%9F%E6%8E%89%EF%BC%81%E6%97%A5%E6%9C%AC%E6%BC%AB%E7%95%AB%E5%AE%B6%E7%99%BC%E6%96%87%E5%BC%95%E7%9C%BE%E6%80%92-%E9%9A%94%E5%A4%A9%E9%81%93%E6%AD%89%EF%BC%9A%E6%98%AF%E6%88%91%E8%AA%A4%E6%9C%83%E4%BA%86-093449176.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "《少女漫畫家宮部りな》出道以來從沒收到粉絲來信 疑似全被出版社丟棄引爆網友怒火",
+     "u": "https://news.gamme.com.tw/1775588",
+     "s": "宅宅新聞"
+    },
+    {
+     "t": "控訴編輯部「丟粉絲信」一天後大逆轉！漫畫家發文道歉：是我誤會了",
+     "u": "https://tw.news.yahoo.com/%E6%8E%A7%E8%A8%B4%E7%B7%A8%E8%BC%AF%E9%83%A8%E3%80%8C%E4%B8%9F%E7%B2%89%E7%B5%B2%E4%BF%A1%E3%80%8D%E4%B8%80%E5%A4%A9%E5%BE%8C%E5%A4%A7%E9%80%86%E8%BD%89%EF%BC%81%E6%BC%AB%E7%95%AB%E5%AE%B6%E7%99%BC%E6%96%87%E9%81%93%E6%AD%89%EF%BC%9A%E6%98%AF%E6%88%91%E8%AA%A4%E6%9C%83%E4%BA%86-100458803.html",
+     "s": "Yahoo新聞"
+    }
+   ],
+   "cat": "",
+   "label": "漫畫家",
+   "q": "漫畫家"
+  },
+  {
+   "kw": "suns vs warriors",
+   "traffic": "200+",
+   "start": "2026-12-29T10:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH7U0Kd3hAla2tpkKiCg7F3N48KBKPKXOSN_t7rVU9UxM5Qg0Mc30HdsA31so",
+   "news": [
+    {
+     "t": "Game Thread: Phoenix Suns host Golden State Warriors",
+     "u": "https://sports.yahoo.com/nba/articles/game-thread-phoenix-suns-host-010000843.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Phoenix Suns vs Golden State Warriors. Live updates, NBA analysis",
+     "u": "https://sports.yahoo.com/nba/articles/phoenix-suns-vs-golden-state-014329122.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "12/28/2026 Suns vs Warriors Game Preview",
+     "u": "https://suns.com/news/12-28-2026-suns-vs-warriors-game-preview",
+     "s": "NBA.com"
+    }
+   ],
+   "cat": "sports",
+   "label": "suns vs warriors",
+   "q": "suns vs warriors"
   },
   {
    "kw": "東港七王爺線上求籤",
@@ -466,57 +521,82 @@
    "q": "日經平均指數"
   },
   {
-   "kw": "籃籃",
-   "traffic": "200+",
-   "start": "2026-12-28T08:20+08:00",
-   "pic": "",
+   "kw": "佩頓·普里查德",
+   "traffic": "100+",
+   "start": "2026-12-29T11:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC26mi5euN4PFI8_WZZuEiCej2gfOzzy48el3HpH67ptleEok68OOdJooa_WY",
    "news": [
     {
-     "t": "籃籃合體6大啦啦隊女神！韓籍「鄰家姊姊」亮相 嗨跳〈戀愛條件〉熱舞掀高潮",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xYkdaRWZtYlY1bHZvRmZ4U1c4eVlWNUd1eUx3WXBlS1pKeGZ0M0h4X1dwYjZpS3d1cE9wT3N5bW1tZHNhVms0amVoUGRNTFV3QkRR?oc=5",
-     "s": "鏡報"
+     "t": "这不又成乔大将军了！乔治半场9中5&三分5中3砍13分5板3助3断！",
+     "u": "https://sports.sina.cn/nba/other/2026-12-29/detail-inkfuexm4845068.d.html?vt=4",
+     "s": "Sina Sports"
     },
     {
-     "t": "籃籃集結6啦啦隊女神！ 韓籍「鄰家姊姊」露面了　性感熱舞嗨翻新北",
-     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fVkZmcXAyM3c3Z2kySTlGaXZudERNMHZ4ZTBaTmc4OHJyY0pRQmpYYkVrWEJPM0IwbjZzT05BNEhsSmJISDBTb1RB0gFfQVVfeXFMT05jaGN0LURBTmM1Ylo1Vno4dGtUWUhkUGZEZVJqQ3h4aGRmaE9wdjFHN1Rfb183eGctd2o3UGwtdzFrUEhHRDFiZ2t3TmtHZGItcWlIN2xuaTh4QzV2LVU?oc=5",
-     "s": "娛樂星聞"
+     "t": "[流言板]Smith：米罗拼得要命，在篮板上把骑士打得毫无还手之力",
+     "u": "https://m.hupu.com/bbs/644999910",
+     "s": "虎扑"
     },
     {
-     "t": "【車勢星聞】《2027民視第一發發發》胡瓜、陳美鳳、白冰冰、陽帆同台率百位藝人齊慶賀",
-     "u": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPLTRHYlhYVmVoZjZ2cFpSUW5mbUFobTkxMDl0T0NUa2I0Nm94RU1NWU0xS24tMTdmLVFUcEFzc1BiR1lzbUhzMm94aEtDU0NBUTNjU0ZMdUdZUEp4TlRXQmVJYkp1WHEtaDVtR19QOTYybmNUMmNqc0VmeTNtZklHanN2QTFndERwNmUtQ28zeXpPV3BfOEVYTlR4QnJneE03SDNFaTJQMklrampCUDYyTEVLdC0tTFowOU1uU2JWOFlMUVdib3o2dVI0T3dUdHJWMjVPWGVFZW5hSGF1VnVtUjJuWUV1S1V2a05ISElZVkJwV2k5YUxRUkVhSzd6eGFYbnRtdzhJcXU4TmxwX29xYWp4d3c2el9ocUxIZGlfaVZpTFAyR0dBNDQwMjdnRS10dUhMMFFwakM0Q01aYlUzalA3TUFmT0lRMHp3MFctUUxqQzdrUFY0Qmk2REFhSEJpU1VYdWlqT1MxYXlHTTQ4TFhWaWppdjJwN0o4dU9aT2hDc1RpRTJZV1RDbkJna2NZLVUta3hZTEN5Z0N3WEpiMjc4ZkVLUjhIRTdUcF9WNS1DdjV5bTZjMk5PaXpBZjhTU25UcjRNWGlEbGVMdHdoOVR0YUhhVktvNFhJRmpOYUNyZkJ5ZGlIQS1fb1kyR09qdW9mVmJ2UEt5WDBjQnRiUktfeVJEbVZSb2NjNW1RcUFHeHd5MkZrOTdSUGo5bkZxV0NIbWdYZ3Vwdw?oc=5",
-     "s": "CARTURE 車勢文化"
+     "t": "骑士携四连胜客战凯尔特人，泰森等五人缺阵",
+     "u": "https://m.dongqiudi.com/article/6791582.html",
+     "s": "懂球帝"
     }
    ],
    "cat": "",
-   "label": "籃籃",
-   "q": "籃籃",
-   "nt": "2026-12-28T17:55+08:00"
+   "label": "佩頓·普里查德",
+   "q": "佩頓·普里查德"
   },
   {
-   "kw": "活塞 對 拓荒者",
-   "traffic": "200+",
-   "start": "2026-12-28T08:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSVD2m_sQS69ZM-GkYDjW2-dutWEzcztMBzIH188MeR1nvh7VFvBSUdmSDTd4",
+   "kw": "大谷翔平",
+   "traffic": "100+",
+   "start": "2026-12-29T11:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaOTO8yxt3WRe6olePxNevN8R041ODymYSLFGi48eKsO2Z5YIIgNn3RYA7DhQ",
    "news": [
     {
-     "t": "Discuss Trail Blazers vs. Pistons Here!",
-     "u": "https://www.blazersedge.com/trail-blazers-discussion-game-threads/120333/discuss-trail-blazers-vs-pistons-here",
-     "s": "Blazer's Edge"
+     "t": "大谷翔平の“使い捨て発言”は「彼の言葉で一番辛辣だった」 米番組で元MLB捕手が説いた選手の価値「自分が使い捨てだと早く気付くほど…」（CoCoKARAnext）",
+     "u": "https://news.yahoo.co.jp/articles/0d4eaa67ba84fa9d9689fc753c1648631affab97",
+     "s": "Yahoo!ニュース"
     },
     {
-     "t": "Trail Blazers vs Pistons Prediction, Pick, NBA Odds for Sunday, December 27",
-     "u": "https://www.actionnetwork.com/nba/portland-trail-blazers-vs-detroit-pistons-prediction-pick-odds-nba-sunday-december-27",
-     "s": "Action Network"
+     "t": "ドジャースOBのアトリー氏が大谷翔平を語る「彼のような選手が再び出てくることは永久にない」",
+     "u": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-bb-tp2-261229-202612290000439",
+     "s": "ｄメニューニュース"
     },
     {
-     "t": "Pistons vs Trail Blazers preview: Detroit’s depth will be tested again",
-     "u": "https://www.detroitbadboys.com/detroit-pistons-game-day/51831/pistons-vs-trail-blazers-preview-detroits-depth-will-be-tested-again",
-     "s": "Detroit Bad Boys"
+     "t": "「ショウヘイは正直だった」元MLB名手が大谷翔平の“使い捨て”発言に意見 米番組で語ったシビアな球界の現実「選手は使い捨てか？ そうだ」 (2026年12月28日掲載)",
+     "u": "https://news.livedoor.com/topics/detail/33169718/",
+     "s": "ライブドアニュース"
     }
    ],
-   "cat": "sports",
-   "label": "活塞 vs 拓荒者",
-   "q": "活塞 vs 拓荒者"
+   "cat": "",
+   "label": "大谷翔平",
+   "q": "大谷翔平"
+  },
+  {
+   "kw": "克萊·湯普森",
+   "traffic": "100+",
+   "start": "2026-12-29T11:10+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg7HzVR8jeR_421_6wDFKuwT6JDs0Fy-Usam5apujyeQDBo_j5i-cnmwNI9_Q",
+   "news": [
+    {
+     "t": "[流言板]戈贝尔后场篮板升至NBA历史第21位，超越乔丹",
+     "u": "https://m.hupu.com/bbs/644978929",
+     "s": "虎扑体育网"
+    },
+    {
+     "t": "[流言板]克莱-汤普森总得分升至NBA历史第91位，超越巴里-豪厄尔",
+     "u": "https://voice.hupu.com/bbs/644975280",
+     "s": "虎扑"
+    },
+    {
+     "t": "[流言板]戈贝尔前场篮板升至NBA历史第26位，超越加内特",
+     "u": "https://voice.hupu.com/bbs/644927788",
+     "s": "虎扑"
+    }
+   ],
+   "cat": "",
+   "label": "克萊·湯普森",
+   "q": "克萊·湯普森"
   },
   {
    "kw": "普 發 一 萬 何時 領",
@@ -624,6 +704,41 @@
     "traffic": "5000+"
    },
    {
+    "kw": "請告訴我最新113年十大癌症登記報告的詳細數據與排名變化",
+    "label": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "金塊 對 灰狼",
+    "label": "金塊 vs 灰狼",
+    "traffic": "500+"
+   },
+   {
+    "kw": "教 保 員 調 薪",
+    "label": "教保員調薪",
+    "traffic": "500+"
+   },
+   {
+    "kw": "劉方慈",
+    "label": "劉方慈",
+    "traffic": "200+"
+   },
+   {
+    "kw": "年金改革",
+    "label": "年金改革",
+    "traffic": "200+"
+   },
+   {
+    "kw": "漫畫 家",
+    "label": "漫畫家",
+    "traffic": "200+"
+   },
+   {
+    "kw": "suns vs warriors",
+    "label": "suns vs warriors",
+    "traffic": "200+"
+   },
+   {
     "kw": "普 發 一 萬 何時 領",
     "label": "普發一萬何時領",
     "traffic": "100+"
@@ -636,6 +751,21 @@
    {
     "kw": "黑名單",
     "label": "黑名單",
+    "traffic": "100+"
+   },
+   {
+    "kw": "佩頓·普里查德",
+    "label": "佩頓·普里查德",
+    "traffic": "100+"
+   },
+   {
+    "kw": "大谷翔平",
+    "label": "大谷翔平",
+    "traffic": "100+"
+   },
+   {
+    "kw": "克萊·湯普森",
+    "label": "克萊·湯普森",
     "traffic": "100+"
    }
   ],
@@ -1255,34 +1385,34 @@
  "daily": {
   "2026-12-30": [
    [
-    "日本股市",
-    "1000+",
+    "美國打古巴",
+    "20000+",
     "活塞 vs 拓荒者",
     "200+"
    ],
    [
-    "世界經濟",
-    "500+",
-    "普發一萬何時領",
-    "100+"
-   ],
-   [
-    "兒少成長津貼",
-    "1000+",
-    "籃籃",
-    "200+"
-   ],
-   [
-    "綜藝玩很大",
+    "劉方慈",
     "200+",
-    "勇士 vs 灰狼",
+    "日本股市",
     "1000+"
    ],
    [
     "水晶宮 vs 兵工廠",
     "200+",
+    "世界經濟",
+    "500+"
+   ],
+   [
+    "籃籃",
+    "200+",
     "黑名單",
     "100+"
+   ],
+   [
+    "金塊 vs 灰狼",
+    "500+",
+    "勇士 vs 灰狼",
+    "1000+"
    ]
   ],
   "2026-12-29": [
