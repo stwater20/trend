@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-30 17:29",
- "updated_iso": "2026-12-30T17:29+08:00",
+ "updated": "2026-12-31 01:44",
+ "updated_iso": "2026-12-31T01:44+08:00",
  "items": [
+  {
+   "kw": "跨年夜",
+   "traffic": "10000+",
+   "start": "2026-12-31T00:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF8OoOq2hU9dsoegc1ynXeA4-kjZIuFeXTck6MkoE6NqEHExPVleMX4k-G3GM",
+   "news": [
+    {
+     "t": "跨年夜變天！ 看曙光往中南部跑…兩波冷空氣襲台 中間只有一天空檔",
+     "u": "https://udn.com/news/story/7266/9971465",
+     "s": "udn"
+    },
+    {
+     "t": "明天天氣多雲到晴 跨年夜冷空氣南下 元旦起連2波冷氣團低溫下探12℃",
+     "u": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%A4%9A%E9%9B%B2%E5%88%B0%E6%99%B4-%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%86%B7%E7%A9%BA%E6%B0%A3%E5%8D%97%E4%B8%8B-%E5%85%83%E6%97%A6%E8%B5%B7%E9%80%A32%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A212%E2%84%83-112235934.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "【一週天氣】跨年夜變天「明晚雨區擴大」 下週更強冷空氣低溫7°C",
+     "u": "https://www.upmedia.mg/tw/focus/comprehensive/278151",
+     "s": "上報Up Media"
+    }
+   ],
+   "cat": "",
+   "label": "跨年夜",
+   "q": "跨年夜"
+  },
   {
    "kw": "勇士",
    "traffic": "10000+",
@@ -29,16 +55,59 @@
    "q": "勇士"
   },
   {
+   "kw": "川 普",
+   "traffic": "2000+",
+   "start": "2026-12-31T00:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "川普稱台灣太遠「無能為力」 分析師：中國奪台 美AI努力全泡湯",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Sk42TmRKQk1xZGk0Wm5IR0RXSnY4QVlzSG9Id2RUVWZLYVYwd2hTZ0JZVzJfOC1sUFEtNWQtSHRFdzRWdUJyOUtDbWM1d2lSN0xJcnFhTnFBb1lSZXk00gFkQVVfeXFMT0VtYkVCTXhHRGJXVEJUSGlFMF9nVXhrT2p2S3R2VXBISUh4MEZuWGlyR2l2cGdTRWJ0Z01ReEtXWWtyekJiQkpXaUxMb3pseERSUEpuUkhiLTRPWmJhaGp5LU1aNw?oc=5",
+     "s": "自由財經"
+    },
+    {
+     "t": "川普對古巴發動精準攻擊 雙方緊張情勢升級脈絡一次看",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrRXZ4Zzd0U2c2Vy1Nem1kbzNYckhnb3NKbDBMMHhDN1d2Rm1yWFpGX3pUSFJ0SmJMNnlTQ08tSmtPT1JfYjNvWHFQdHl6NkU?oc=5",
+     "s": "公視新聞"
+    },
+    {
+     "t": "北京若攻台！ 川普「1原因」認了：美軍無能為力",
+     "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSEhieFFSNXhKMkM5c2FaQl9LYTNvd2V4S1h4eWtRc1VsUkF0RFR6X3NhLUhPbFFFbmJJdjNqZ0tyc0pKT1VhZjNEOVBIZnZtejhrd1B4M2FFMEd4anJzU214eGV2OW80M3ZzSmNlc1NaY0FoeTVid1Rob1NCRjhaTVhwR0pIR29ES2Uyd1gzOEd3UVlfWl9odlVqX3F0djNWbGhQcTZ0YkEtTnhBY1VvdzlNYzQ0bURoMUtsWngySy1od0xXbzJXcGJzMkh4SGcyOC1Ib2NxNTBrb0lFOGFYbFlnTDdhdUJ6OVFLanZORENtUUoyYmpMNjhmYjFPZFkzUkRTeElHTXZzRTZGbHg5QVU0dk4wOXVBRm5mcjlFM0dMdkIxOXBKT2NxZExodw?oc=5",
+     "s": "Yahoo股市"
+    }
+   ],
+   "cat": "",
+   "label": "川普",
+   "q": "川普",
+   "nt": "2026-12-31T01:44+08:00"
+  },
+  {
    "kw": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析",
    "traffic": "2000+",
    "start": "2026-12-30T16:10+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析：台積電貢獻逾9成漲點",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnQ2dOVUJZTzRmam5WSS1pT0JEaWlVSXRyd2lxeFQ5Tzl2SzY2c0JFYnFKaEt4NHdMUm5wbldaLS1nWGJSR253NGtaTVoxQ0E?oc=5",
+     "s": "品傳媒"
+    },
+    {
+     "t": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析：台積電貢獻逾9成漲點",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04eFRXdGc0NXFXcWZKLXgxVXNkWEN1OVRNTTVPNUxIWlRkcmZPOUlXbk5ybC1CU2pSQldReXlIYXNJT3p5dW1fcjJMYm04aExzMXc?oc=5",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "木柵鐵觀音特等獎每斤3萬元！熟客兩三通電話搶訂一空 張家20斤全數售罄",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WUk9QcjV6Si0yM1M4a2EwdTdUaXViUktyWmpEaEFUZnV2RGZKNHM1ODMzYV96TE5jUFF4MUJmV1pqbHFMXzFPMDZKdmdtT2s?oc=5",
+     "s": "品傳媒"
+    }
+   ],
    "cat": "",
    "ask": 1,
-   "label": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析",
-   "q": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析",
-   "nt": "2026-12-30T17:29+08:00"
+   "label": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析：台積電貢獻逾9成漲點",
+   "q": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析：台積電貢獻逾9成漲點",
+   "nt": "2026-12-31T01:44+08:00"
   },
   {
    "kw": "0 18 歲 成長 津貼",
@@ -125,23 +194,55 @@
    "traffic": "1000+",
    "start": "2026-12-30T16:50+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "宜蘭羊年紅包亮相 「搖搖羊」寓意搖來好運 銅板價限量發售",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQekt1UkFXTFFVWjUzTFlQaEcyd0NFOGpPekF0Z1h2Z3l0d0RZU3U4ck1NbWJ0SFRxQllncHc5T2I4X2J6VEVlZmRrQlN1aUdf0gFWQVVfeXFMTU11NE51aGthMVE5SzVKc0RXTHhyRGp0azVaOGhLVDFuSWItUkM3U3diQ2FYdkVDVmQ1M0d2MXBkbU9VTndjTzFwT0Y0alYzM0xkZWNsUVE?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "政府發小紅包明天12/31最後一天！每人500元「全國符合資格都可領」，3 步驟領法一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FNlRFNGNzYlh0RDFjVHhyLUVMYjNuanhLX2NyRmt3S3A5ZWo5djNlTVRBX19RQjhLS3lIZWVWLV9HdkdMVU13TWM3TWNkVC1F?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "獨家／送禮添喜氣！0.1克純金紅包、1克發財金夯 | EBC 東森新聞",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MN2pXMXZ4Nl9FWjM1Y1lwZlM4NEJPN0RkdVp6ZXZ0S05FdFFIQUxsUW1SOHRGU1FGd09oWnpNaFZPNjF6UGtSaXE4UExNZVhleUhJU0FR?oc=5",
+     "s": "LINE TODAY"
+    }
+   ],
    "cat": "",
    "label": "紅包",
    "q": "紅包",
-   "nt": "2026-12-30T17:29+08:00"
+   "nt": "2026-12-31T01:44+08:00"
   },
   {
    "kw": "請告訴我關於紐約時報報導黃仁勳婚外情、新加坡女商人黃樂及megaspeed公司輝達伺服器交易與遭起訴的最新消息。",
    "traffic": "1000+",
    "start": "2026-12-30T15:40+08:00",
    "pic": "",
-   "news": [],
+   "news": [
+    {
+     "t": "紐時揭黃仁勳與黃樂婚外情內幕！橫跨兩大洲5城市 會面後就有晶片交易",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qeE5fOGxrelJWY01TV1laZWY5THA3T3Y3MkFzN05lY19qWXZOWk4wVGJxYURaaGNpS1VWV0pwbkZpM3E5RXJQdU4zQk5vOW9pQzZXajNxUV9wUdIBX0FVX3lxTE1FQjVGbko1Z3RUZlhxdEEwUjRLRDRzaWg3ZVExME9naHJNcXRRMXo0dlNNVlR6SFpwNFF1UDZTWllDeEx3aGhjaGc1Xzg0aEcwS01SOEJCQWpnYTl1ZzNN?oc=5",
+     "s": "經濟日報"
+    },
+    {
+     "t": "黃樂黃仁勳婚外情橫跨5城市　認識沒多久270億大單到手",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GNzlhNm02YXdMZ3pBYnpXeDlNa2FqRE9ZMWFQT2sybGNPczFVakl0VTNDRHhEM3lwUDN6UXFrSnItRFlfSjU2SXVaeWZhZU5qRU5TQy1XTmhWMlRuSkHSAUtBVV95cUxQWnh3OUs3d3VMMktHNDhmS01KZVJkamJ0NEFBRmh5MzVPX0hqUEFES2ZsZW96TkE4ZVh1anNtZjBDVnlwd1lhX3VlOXc?oc=5",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "黃樂搭上黃仁勳拓展AI晶片輸中管道紐時披露2年半交易內幕| 全球財經| 全球",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50MFVCN2dDc3doNThxTU0xZl9wblpNcEhxUFhtV01NNUlrdERHVHRUbGJIRlRtT2RVTGd3LURQWlRCd3RMTVVZZ3hHZGNJWHp2?oc=5",
+     "s": "udn"
+    }
+   ],
    "cat": "",
    "ask": 1,
-   "label": "關於紐約時報報導黃仁勳婚外情、新加坡女商人黃樂及megaspeed公司輝達伺服器交易與遭起訴",
-   "q": "關於紐約時報報導黃仁勳婚外情、新加坡女商人黃樂及megaspeed公司輝達伺服器交易與遭起訴",
-   "nt": "2026-12-30T17:29+08:00"
+   "label": "紐時揭黃仁勳與黃樂婚外情內幕！橫跨兩大洲5城市 會面後就有晶片交易",
+   "q": "紐時揭黃仁勳與黃樂婚外情內幕！橫跨兩大洲5城市 會面後就有晶片交易",
+   "nt": "2026-12-31T01:44+08:00"
   },
   {
    "kw": "anthony davis",
@@ -170,32 +271,31 @@
    "q": "anthony davis"
   },
   {
-   "kw": "台灣跨年夜天氣預報與低壓系統對日本影響的最新消息",
-   "traffic": "1000+",
-   "start": "2026-12-29T19:30+08:00",
+   "kw": "長榮航空",
+   "traffic": "500+",
+   "start": "2026-12-31T00:20+08:00",
    "pic": "",
    "news": [
     {
-     "t": "請告訴我關於「台灣坊主」低壓的最新動態以及對台灣跨年天氣的影響？30日低壓生成、元旦冷氣團南下",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51Y21hbzJiTlpEZUNKaEpaZEdyM2luUHRUZkxMbGxpaDR1VVQxS2RXampIMklXOURHMGdCUFFnZVJEZkFmbmVJTUdMdEZwRFk?oc=5",
-     "s": "品傳媒"
+     "t": "台灣最賺錢航空公司是這1間！今年狂賺2409億，旅客讚：飛機餐好吃座位大、 坐長途很舒適",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVzZ1RzVkc0JTSExEa3FLblI4a2t6Nkc3UFFSWmlMaGpIdjFTcElrM3B0MHhRX3NnOXBmc1M2UURCQlBBa1pJcExVRkwtNUM5?oc=5",
+     "s": "風傳媒"
     },
     {
-     "t": "請告訴我關於「台灣坊主」低壓的最新動態以及對台灣跨年天氣的影響？30日低壓生成、元旦冷氣團南下",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vUDlVY0NhQ1h1MTJWWEN4Zjh0a19Ib2hDNUpIY08wX2JPT0ZaMlhFVjZEOGFKMzlyWHVDV09kcHZVeFlrb3c1LUQ0YlJ4U3hwNHc?oc=5",
-     "s": "蕃新聞"
+     "t": "長榮海運吳光輝將交棒！曾用3組數字算清紅海危機，他如何讓投資人看懂航運業？",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTW83WFlEV1lPMi1yNTU5TnVaemV2MmNoZW9aSmVLN3BFbVRJRklORGt0a2JDbWZnVmoyUzlOWVk3MDFaU3Q1c0NlMDlwTmp3bWR4Um9DSGZGMzI4VEw2cFh2bzRrY1NBWTFNQ0lsMGNrR1NyVHdrNHhCQnBFTE9ZUldDMVBMWFF2eFlNUw?oc=5",
+     "s": "數位時代"
     },
     {
-     "t": "「台灣坊主」將現蹤！鄭明典曝對台日影響",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91RjluZ0dYSXFWOXUwYVNrTEFHdV9UQmd0NGRYcDBPdDNocUVnUjUwVGZzTUgzdW5FVjNsZjJla1A1Rk5wQVgxRGNSTWdXN3NxN1lXc1c5M2R2TnlxMHc?oc=5",
-     "s": "鏡週刊Mirror Media"
+     "t": "討論牆 | 長榮航空：盡力協助旅客後續安排",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EVVd4RWMtMmlaYloyVHVxMHlvekc5Y1ppbThBVEd6NVdkaUpCM2k4UXRmQmFpeC1GYzV2Nlp1dm4xM0FHZnZocy14aDdpQ0RtYl85VU1KaXZZeEMycURwYWlXVQ?oc=5",
+     "s": "LINE TODAY"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "請告訴我關於「台灣坊主」低壓的最新動態以及對台灣跨年天氣的影響？30日低壓生成、元旦冷氣團南下",
-   "q": "請告訴我關於「台灣坊主」低壓的最新動態以及對台灣跨年天氣的影響？30日低壓生成、元旦冷氣團南下",
-   "nt": "2026-12-29T20:45+08:00"
+   "label": "長榮航空",
+   "q": "長榮航空",
+   "nt": "2026-12-31T01:44+08:00"
   },
   {
    "kw": "電腦病毒",
@@ -329,30 +429,56 @@
    "q": "ad"
   },
   {
-   "kw": "大學",
-   "traffic": "500+",
-   "start": "2026-12-29T19:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrFHJhaPrjzXBfYwUAAN6hOUKWK2ZNmG4RAb2pe_e37VGaE4X84UFt7hwfMY",
+   "kw": "new year's eve",
+   "traffic": "200+",
+   "start": "2026-12-31T00:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyAGxSdDWC7QTFkyQijFaUs1y2LwK4o_8QIdhvXfYuCawEjB4d0L9NnXBGESE",
    "news": [
     {
-     "t": "公立大專校院40所碩博班註冊掛蛋 校方：考生程度不達標、專業不符",
-     "u": "https://udn.com/news/story/6928/9969119",
-     "s": "udn"
+     "t": "New Year's Eve 2026: Where to celebrate, watch fireworks",
+     "u": "https://www.tampabay28.com/news/region-hillsborough/new-years-eve-2026-where-to-celebrate-watch-fireworks-across-tampa-bay",
+     "s": "Tampa Bay 28"
     },
     {
-     "t": "少子女化衝擊公私立學校招生 全台63個碩博班註冊率掛零",
-     "u": "https://news.pts.org.tw/article/842240",
-     "s": "公視新聞"
+     "t": "Things to do around Tampa & Wesley Chapel: Dec. 31-Jan. 6",
+     "u": "https://www.tampabaybeacons.com/2026/12/29/things-to-do-around-tampa-wesley-chapel-dec-31-jan-6/",
+     "s": "www.tampabaybeacons.com"
     },
     {
-     "t": "佛光大學學士班註冊率達95.7% 創近10年新高",
-     "u": "https://www.cna.com.tw/postwrite/chi/454285",
-     "s": "中央社 CNA"
+     "t": "St. Pete Pier New Year's Eve 2026 Events Guide",
+     "u": "https://hoodline.com/2026/12/st-pete-pier-plans-free-nye-bash-with-double-fireworks-21-masquerade/",
+     "s": "Hoodline"
     }
    ],
    "cat": "",
-   "label": "大學",
-   "q": "大學"
+   "label": "new year's eve",
+   "q": "new year's eve"
+  },
+  {
+   "kw": "裴偉",
+   "traffic": "200+",
+   "start": "2026-12-30T23:00+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_jGLjOWlxBpZ0J2O9ADKP4npoxm6JAQYLig78Eknfn5jLnKN80X87h4oZAwc",
+   "news": [
+    {
+     "t": "蔡英文、蔡康永罕見合體！小英親喊「康永」 雙蔡同框了",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5688384",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "裴偉與蔡康永對談台灣小吃細說記憶、人情和地方味| 文化",
+     "u": "https://www.cna.com.tw/news/acul/202612300322.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "直擊／蔡康永選後首度現身！驚喜同框蔡英文 握手互動全被拍 | 綜藝 | 娛樂",
+     "u": "https://www.nownews.com/news/6904960",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "",
+   "label": "裴偉",
+   "q": "裴偉"
   },
   {
    "kw": "江大成",
@@ -566,194 +692,146 @@
    "q": "台灣大哥大"
   },
   {
-   "kw": "地震",
-   "traffic": "200+",
-   "start": "2026-12-30T01:00+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNY8YsxkK5Quy3XmSlYd0WESvfVqB2ydGK4q9bKc_utVOgcVPp5AJUZyp57gY",
+   "kw": "夢時代跨年",
+   "traffic": "100+",
+   "start": "2026-12-31T00:10+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "台北士林區發生規模3.1地震 最大震度1級",
-     "u": "https://udn.com/news/story/7266/9965560",
-     "s": "UDN"
-    },
-    {
-     "t": "台北士林區發生規模3.1地震 最大震度1級",
-     "u": "https://www.cmoney.tw/forum/article/192515108",
-     "s": "CMoney"
-    },
-    {
-     "t": "凌晨0時09分台灣東部海域規模3.7淺層地震 有感搖晃宜蘭頭城2級",
-     "u": "https://udn.com/news/story/7266/9969765",
-     "s": "UDN"
-    }
-   ],
-   "cat": "",
-   "label": "地震",
-   "q": "地震"
-  },
-  {
-   "kw": "沈伯洋",
-   "traffic": "200+",
-   "start": "2026-12-29T20:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHlGjdg4nhTQTMnD-xXzpzwZozsRv7EBDpSLE_XJDunst1c8ozBrK4hhm7ClE",
-   "news": [
-    {
-     "t": "《一琪晚餐》沈伯洋今晚直播再現抖內海？ 台中補選刺客劉方慈大驚喜？",
-     "u": "https://tw.news.yahoo.com/%E7%90%AA%E6%99%9A%E9%A4%90-%E6%B2%88%E4%BC%AF%E6%B4%8B%E4%BB%8A%E6%99%9A%E7%9B%B4%E6%92%AD%E5%86%8D%E7%8F%BE%E6%8A%96%E5%85%A7%E6%B5%B7-%E5%8F%B0%E4%B8%AD%E8%A3%9C%E9%81%B8%E5%88%BA%E5%AE%A2%E5%8A%89%E6%96%B9%E6%85%88%E5%A4%A7%E9%A9%9A%E5%96%9C-083211428.html",
+     "t": "高雄跨年晚會登場 夢時代、義大交管一次看",
+     "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOY0poMnJ5SnlpaFBMY1BZRGJKd2cxMjB6RXVVQmdBNUhHYW5Nb3dlRkJZT0NzZTFVMXl3SmZ6VjBaa2xMVGxzZ0Zrd1FoYXJOdGlNOFFSWnhhME9iQ1dmOFBZUEhfTjRVSDNzYTd0a1pGdEtyX1VSUU1NNnZPaWhES1lhZmJLREMtZ3hGYTdUdlV5clZacHE4S3pha2EzRFc0cUgxT2tCcDJEcnVtdGdyenJSbmpKS3JyTHM4LWpTYVJUOVdlb3RCbE9weV94R0E1cGc3bDNZYW9wSExrYkNpY3FCc0NiN1BxLUREN2pNbjU3YzYwVGl4N1N1LURlb25iQTVDN1drQkhuVlpQRzR3eUZQLUROb0V1LU1rR3pETXI4MW8?oc=5",
      "s": "Yahoo新聞"
     },
     {
-     "t": "沈伯洋明晚節目回歸直播 他猜：可能與紡織或吃的有關！ | 民視新聞網",
-     "u": "https://today.line.me/tw/v3/article/9mw9MpK",
-     "s": "LINE TODAY"
+     "t": "2027高雄跨年煙火「紫金輝映」致敬BTS、BIGBANG！施放時間、觀賞地點、卡司懶人包",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10RjkxQ2Z5ZUVqRS1XQ25ZVkU3MENvNXI3YTlGR1dpRTVUMjR3c1E0NkVESjF5WFZNRWRNYmVTRHNnVFBqS0k5dWFrMVJrYjFOZUF4SHFwNGl5SGR0OVp5c1kxZkJPRmdHcWVSQXozRzZ3Tjc4RWZz?oc=5",
+     "s": "ELLE"
     },
     {
-     "t": "【台語新聞】再戰北市長？ 預告「2030見」 沈團隊：指直播時間- 政治",
-     "u": "https://news.cts.com.tw/cts/politics/202612/202612233115089.html",
-     "s": "華視新聞網"
+     "t": "2027高雄跨年煙火攻略》致敬BTS、BIGBANG限定主題！亞灣花火、義大999秒煙火觀賞點/直播/ 演唱會交通一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15WlFGTTU5NUpUXzBzRjMyUFBRVHpjOGRQdGtlTW1VNzdJZmlMck51V2FwdlFJT201cTctZlpWeUROYVBtUFRQbUM1Z0dGNTFW?oc=5",
+     "s": "風傳媒"
     }
    ],
    "cat": "",
-   "label": "沈伯洋",
-   "q": "沈伯洋"
+   "label": "夢時代跨年",
+   "q": "夢時代跨年",
+   "nt": "2026-12-31T01:44+08:00"
   },
   {
-   "kw": "呂秋遠",
-   "traffic": "200+",
-   "start": "2026-12-29T20:20+08:00",
+   "kw": "孫怡",
+   "traffic": "100+",
+   "start": "2026-12-31T00:00+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQPrOFrPJyuS9Ub83KDX2f2qw_jd4MK6bvCShBXMebXHzLseF4wnwb7y5btCE",
+   "news": [
+    {
+     "t": "《浪姐7》孫怡遭爆介入吳宜澤感情！否認當小三曬對話：把我們當傻子",
+     "u": "https://tw.news.yahoo.com/%E3%80%8A%E6%B5%AA%E5%A7%907%E3%80%8B%E5%AD%AB%E6%80%A1%E9%81%AD%E7%88%86%E4%BB%8B%E5%85%A5%E5%90%B3%E5%AE%9C%E6%BE%A4%E6%84%9F%E6%83%85%EF%BC%81%E5%90%A6%E8%AA%8D%E7%95%B6%E5%B0%8F%E4%B8%89%E6%9B%AC%E5%B0%8D%E8%A9%B1%EF%BC%9A%E6%8A%8A%E6%88%91%E5%80%91%E7%95%B6%E5%82%BB%E5%AD%90-160000090.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "《羋月傳》女星被爆知三當三認「有好感」曬對話截圖自清- 娛樂",
+     "u": "https://www.chinatimes.com/realtimenews/20261230004942-260404",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "孫怡曬截圖駁當小三！　打臉小10歲冠軍新歡：把我們幾個當傻子",
+     "u": "https://star.ettoday.net/news/3297406",
+     "s": "ETtoday星光雲| ETtoday新聞雲"
+    }
+   ],
+   "cat": "",
+   "label": "孫怡",
+   "q": "孫怡"
+  },
+  {
+   "kw": "紅白歌合戰",
+   "traffic": "100+",
+   "start": "2026-12-30T23:50+08:00",
    "pic": "",
    "news": [
     {
-     "t": "懷孕歧視！呂秋遠被控逼女律師墮胎、離職 二審今改判賠30萬元",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxVEk2TkFfWENsR1ZJd2NtM05CanhFb21CVUR4blZxZWhnZXdxUkdBUTlkY0xVYkE3S0FDMmdQMGVhX2JmZU9Ta3pDWm5BZlRX0gFWQVVfeXFMTTU3MVFNU3FLbmlhTDRDX0swTVpBVXBsUkhCRHg4X19nc3lReFZ4SEJGRFgyM080TV9tX3JaWE1BRnpIYlhtOFhnWml6eXJIUC1TNzFoRHc?oc=5",
-     "s": "UDN"
+     "t": "2026紅白歌合戰直播線上看！77回名單、順序懶人包：&TEAM、Ado都來了",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnczeDFUd09GRTY3ZEJ5cjVYNTktWkRNVXREXzdKcFBKbUdQeUlRZGVxVEFiLTVsZk1kMTE1Q2hQRUF5UVFUanY1VDRrUnpibnZhT2JQeUJMVFdfbEpqbEF1NENIeWktQzZTUE5HOFdXWEdHY2NQcFlPelJIc2JndngwUEktampFTHQ0VWhTOThwWHNUS1JrU3RmQQ?oc=5",
+     "s": "Harper's BAZAAR"
     },
     {
-     "t": "懷呂秋遠孩子遭逼「墮胎離職2選1」！林沄蓁怒求償　二審判決曝光",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEbTdvYWJfRmFXN0lkR2FuX1JjbkcyUnR2Vjd6Ym1HUzVhLWE3ZHY0NXlMNHFiRERjWk1wU3FRYlpEbGh2UkY0NVlpNVY3S1lpTV8wSXVINkFjQjd4V2fSAUtBVV95cUxOWlF6Y1Z5QlFmMGJfSUNvMXRDRWxDcnNCRUtxc1VpTFZVRWxZWTA3UVpqek0wM3FfMWZ5UDE5YWZVQUR6andyVWpMVkE?oc=5",
-     "s": "ETtoday新聞雲"
+     "t": "2026 第 77 屆日本紅白歌合戰 （ 紅白歌合戦 ）名單、演出曲序看這裡",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80ZHdEZW9IeDJWX3UxZXZCNmxhVldGeWxZV1pGYng2dFRONVpKWTZKSHFGXzlKdFhNV205VWJaZ0NSZTV3SnhsUWlLRXR0SlV5dG5LNTdlQWszRnc?oc=5",
+     "s": "MeMeOn 迷迷音"
     },
     {
-     "t": "呂秋遠人設崩壞！逼有孕女律師離職 「懷孕歧視」判賠30萬確定",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBETmd3UEZQWlBPNEFlRldIdWlzXy1LWHlhNk9QcnZuMDN3aVk2cEx4UktLZnZIQVhaVmV1MTRKSmhsalZHUHBqa0lUc1h3Q0puYjRnRXEtT3JsUjRJNnREV1BjNTNzV2pnWlB3aXVvOA?oc=5",
-     "s": "知新聞"
+     "t": "第77回NHK紅白12月31日登場 台灣時間晚間6時20分開唱 ILLIT、&TEAM王奕翔何時上場",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE03QUdiaFJjLUdaR0JaNEJ1NE9mSTJaT3dVdThMcURWc0JZajlCc05LUVFkNlB4dGd4R1UwZnlfUVhOdGxydUE0aElWcUtEN2czYkV5RlY4djl4ZjZBQnRWdWJZSmpoZUh0c3NGWTRYSlNWelkwSGpXd2N6VGw0V1BlclVvc3ZuZWtOaGEyS05BTVQxRGdoTnJUSHd0cmhITXRBclBWLVhrYjByUnc?oc=5",
+     "s": "報新聞 Mega News"
     }
    ],
    "cat": "",
-   "label": "呂秋遠",
-   "q": "呂秋遠",
-   "nt": "2026-12-29T20:45+08:00"
+   "label": "紅白歌合戰",
+   "q": "紅白歌合戰",
+   "nt": "2026-12-31T01:44+08:00"
   },
   {
-   "kw": "公職人員",
-   "traffic": "200+",
-   "start": "2026-12-29T20:20+08:00",
+   "kw": "黃偉哲",
+   "traffic": "100+",
+   "start": "2026-12-30T22:10+08:00",
    "pic": "",
    "news": [
     {
-     "t": "涉幽靈人口灌票遭搜索 樹林女里長訊後5萬元交保",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvSXExMFZBVnYzVENmLS14YXUxV2JmQW1RY2dFOWppa3VFa3F6Q0NfRENtdjMxN2cwT0U3RkthcEFxTUdKYnJiSmV1UmRua3BSdHlTdzQ1MzR4bFRNYnJ6ZHRTLUZmQnJY0gFuQVVfeXFMTlZJQXllSzhSSkk2TG9MNVlSZHA0bHBnRDdTa0lJV3JwTkpJY0ZRN0VmR0wxZFRPQzhKUzg4Ykx2TWo0djAxZ2lCZFc2T3V6QWYyVHZ5akdVd1Rha2g3NVFmTk1jenVzMHJVaTd3ZEE?oc=5",
-     "s": "自由時報"
+     "t": "台南三大市場推出春節年菜 黃偉哲代表市府捐贈36組年菜送暖弱勢家庭",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05YkJhdlVDUFJKaWJTaW5OcFVQUVZWX2t0RVI0blRxTFFlTGh6QkpDSVZMa3RzM1VuMEY3ai1RN3VrQkx3VGNRR1ExYWREZDBlTWRmaEhxbFllWEpGUi1Bc1dtUWs4RW1FVTk2bmJn?oc=5",
+     "s": "臺南市政府全球資訊網"
     },
     {
-     "t": "第38屆傳藝金曲獎元旦起報名 首增音樂類評審團獎 | 中央廣播電臺",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TM2JJa19qZGR2bDJUUW50RUdPLWpLX1FRM1RhcGhjYzV1djNySE9FczQyd0VzZ0Z2XzY4UFJieHJFQjVBOWh0WlNCVzk4bVZxeS1kZS1R?oc=5",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "美國公職人員交易禁令：誰來監督能創造財富的權力？｜李頴彰",
-     "u": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOck9RazA4LWNMTTA1UEZYNUVwWFcwMF95YlRiNHlKUElKT1dId3l2V2pQYW0ySDV5S1luNm1kcFl6Q25IRUR1ZUgxa21vSWJTUG5VcWJsNUdoc01WMUxtUWJEU2VnRnowYWNaR1N6M3JlQkwtY09FeERMdy1yOFJfVGN2OXJZS002MHEzUGZLY0ppWlgtZFJZTkdWeDV0NDdJYjhpRWFndjJWenhHX3BIYjN6Rm1WbVNaOXEyaElpV1JXTzFIa0xTeXdITmxaQ015TjkzdGVJdHlORTdkWXlhbGp0UDFBeGVmOFA4cWZFNkRDSHBMamNRamdnZHpHNlQzYm1QOEJmV3A0cHVfOFJhZDFjckZ1c3hlbFlSbzEyd1Yta0NaZnVEcDc2emVKUHoyREFhaVpuSm9KV1pELTJjR0xjWU94d1U4RmVsWkROeGVrUklzS25NVDlkNFRDRXh4eWFWVmpkaDIxQXYyUkN4T3ZPbTFJZWdjNXNSQ3I1X3F1Zjh4MGVfdWVXMUpZY0E?oc=5",
-     "s": "香港01"
-    }
-   ],
-   "cat": "",
-   "label": "公職人員",
-   "q": "公職人員",
-   "nt": "2026-12-29T20:45+08:00"
-  },
-  {
-   "kw": "現金殖利率",
-   "traffic": "200+",
-   "start": "2026-12-29T19:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "0056、00878、00919...2027年配息實力誰最強？這檔不靠價差，殖利率就有6.54％！月領3萬、5萬「安全本金」這樣抓",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzBtakRmd2xqTTUtNEo4M1pUNkViTndoSWxFd1Y4TWktY2NERUtyMW5GWmdlajQwblAwUDR6U1ZuRVc3YW53eGZvN1N0LTJCT0dDS3JqZF9PZDZkbW5FYk8tX3ZQUFZFTjJzUTJyRnlQdnFLbUozTzJ4ZFVIOFpvbw?oc=5",
-     "s": "今周刊"
-    },
-    {
-     "t": "00929 換股 16 進 16 出！台積電重返、鴻海、聯電剔除，12 月配息 0.38 元與成分股一次看",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtVXhBNlM5czB4WFprMTN4TmRoSnFhcXlaZzFpLUhQVmtfeXZQYUZfakFBV2RDZVBOclZxM2xEaDdYdXhsS1hvQ0dQUDRaVGVZX2lJblNoWmp3M2ZBdnhESA?oc=5",
-     "s": "經理人"
-    },
-    {
-     "t": "金融股越跌越香？國泰金、富邦金配息看7元！回檔反成送分題「5檔穩健＋3檔爆發」高息名單曝光",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUnVmZVQtWTdtNktJSmxaTTlyY2FkLWdoM1JJZEx0c3hON21IT0hfVkFWbVcza3BhcE9PSUVmT1lxTWVMalQ0aDRNQUxJaURZNzdnMDI2aWJRNXJMcTlmQXJvNy1xbEZzYlE?oc=5",
-     "s": "旺得富理財網"
-    }
-   ],
-   "cat": "",
-   "label": "現金殖利率",
-   "q": "現金殖利率",
-   "nt": "2026-12-29T20:45+08:00"
-  },
-  {
-   "kw": "三星galaxy系列",
-   "traffic": "200+",
-   "start": "2026-12-29T19:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS834OaN3LvjELEXsqdx1MYQYq_9LhG7Sp4NhrBW0keluuHMPn2PaPOCN19lgo",
-   "news": [
-    {
-     "t": "三星Galaxy Unpacked 2027傳2月登場！S27 Ultra顏色與S27跑分曝光",
-     "u": "https://www.sogi.com.tw/articles/samsung-galaxy-s27-ultra/6270433",
-     "s": "SOGI 手機王"
-    },
-    {
-     "t": "三星新晶片Exynos 2700改採並排封裝 散熱大升級 - 頭條新聞 - 新聞",
-     "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ef7721d0-9cfd-4720-8ebf-20d6718dba44",
-     "s": "MoneyDJ理財網"
-    },
-    {
-     "t": "三星Galaxy S27 Ultra配色曝光！傳推香草粉、覆盆莓紅更吸睛",
-     "u": "https://tech.udn.com/tech/story/123151/9968584?list_ch2_index",
-     "s": "udn科技玩家"
-    }
-   ],
-   "cat": "",
-   "label": "三星galaxy系列",
-   "q": "三星galaxy系列"
-  },
-  {
-   "kw": "請告訴我國民黨徵詢殉職警二姊凃怡婷參選台南立委補選的最新消息",
-   "traffic": "200+",
-   "start": "2026-12-29T19:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "國民黨台南立委補選徵詢「凃二姊」碰壁 殉職警家屬凃怡婷婉拒參選 | Newtalk",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JVWJoVXo5QV9ZVmUxcjh6OHVSVHNKZFJPaVpkb01MREpzVEJrN2FPbXdwMXotUUlJNGtxQlNoZl93REktSkpZRTRWMDFoUjJuVkFORnVqVmE0d2cyak9EU3d6TTNUSkVkYzlOdnNrUHNtXzNQdGc?oc=5",
-     "s": "LINE TODAY"
-    },
-    {
-     "t": "國民黨台南立委補選徵詢「凃二姊」碰壁 殉職警家屬凃怡婷婉拒參選",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91SVowdS1lRHVXWUZ5OEVHakkzUTNhZ3FPblA5U0ZNbXJ4RzRJT2RROWRlTDhxU2NXeks0dVg3TDE0UFJfNGFhcmg1MUc3RnhrY294b1R0b3BhMlk?oc=5",
+     "t": "黃偉哲卸任忙賺通告費！搭高鐵自由座北上 四叉貓笑虧「搶飯碗」",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MDJCVTZGTnpFTGs3QXpTYjNZckNJWU5ndTBYS1pNTDRWdmo0NlEtUHlMYnUwSnpmUlFVSjRnQTVqeTY4UEQ5MzhUWUhVSDZLMFFTV2pmcHpvT1U?oc=5",
      "s": "Newtalk新聞"
     },
     {
-     "t": "謝龍介證實徵詢凃二姊出戰立委補選 本人吐真實心聲",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pcUNnbHBpc05QRDJRYnpzeEJOTU9vRG9QQlRKWk9BbXBPbnA4Q3FqY3lvdk1tTzFyMXZwT0J1dFgwQWNmcW15WmZ3b1FZMjdaZ0VoRl9UbnIxaHRaYlZPeG9DV3BwRlhkOGJPUWVB?oc=5",
-     "s": "中時新聞網"
+     "t": "黃偉哲才卸任 四叉貓爆料：爭搶電視通告費",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LY2w5RWd2aWxYTS1aN0tOLW5OZjI1SUVleGFJTDc1dXN6czFIall1cXB1ck9tVXhmeng5RTRmU2JFUEtqeTJ3X3F3d1UybjJ3VWdYc1RXMGp3NjYz0gFiQVVfeXFMT0NRNm5FaU9xQjFOLXRpSU1KZngtUEdBaGR4Wlo0YkY5VUhJa2EwQ2FhVTFVRkFHSThkVEtnWDk4QXplWjNETXUxeWwwSkp6bmpRLVdBZHVseFdOZXlDMGVxY3c?oc=5",
+     "s": "自由娛樂"
     }
    ],
    "cat": "",
-   "ask": 1,
-   "label": "國民黨台南立委補選徵詢「凃二姊」碰壁 殉職警家屬凃怡婷婉拒參選 | Newtalk",
-   "q": "國民黨台南立委補選徵詢「凃二姊」碰壁 殉職警家屬凃怡婷婉拒參選 | Newtalk",
-   "nt": "2026-12-29T20:45+08:00"
+   "label": "黃偉哲",
+   "q": "黃偉哲",
+   "nt": "2026-12-31T01:44+08:00"
   }
  ],
  "history": {
+  "2026-12-31": [
+   {
+    "kw": "跨年夜",
+    "label": "跨年夜",
+    "traffic": "10000+"
+   },
+   {
+    "kw": "川 普",
+    "label": "川普",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "長榮航空",
+    "label": "長榮航空",
+    "traffic": "500+"
+   },
+   {
+    "kw": "new year's eve",
+    "label": "new year's eve",
+    "traffic": "200+"
+   },
+   {
+    "kw": "夢時代跨年",
+    "label": "夢時代跨年",
+    "traffic": "100+"
+   },
+   {
+    "kw": "孫怡",
+    "label": "孫怡",
+    "traffic": "100+"
+   }
+  ],
   "2026-12-30": [
    {
     "kw": "勇士",
@@ -1365,111 +1443,41 @@
     "label": "王祖賢",
     "traffic": "200+"
    }
-  ],
-  "2026-12-24": [
-   {
-    "kw": "紅包",
-    "label": "紅包",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "軍 公教",
-    "label": "軍公教",
-    "traffic": "5000+"
-   },
-   {
-    "kw": "川普",
-    "label": "川普",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "台股重返38,000點與三大法人最新買賣超動向",
-    "label": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "技嘉",
-    "label": "技嘉",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "韓國",
-    "label": "韓國",
-    "traffic": "500+"
-   },
-   {
-    "kw": "al nassr",
-    "label": "al nassr",
-    "traffic": "500+"
-   },
-   {
-    "kw": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
-    "label": "昔日活躍接通告卻淪洗碗工！她感嘆：別把眼前風光當成永遠保障",
-    "traffic": "500+"
-   },
-   {
-    "kw": "湖人 對 金塊",
-    "label": "湖人 vs 金塊",
-    "traffic": "500+"
-   },
-   {
-    "kw": "請告訴我衛福部盤點71項單日手術解套舊保單理賠以及金管會預計明年推動新制的最新消息",
-    "label": "1日手術不住院 商保也能理賠",
-    "traffic": "500+"
-   },
-   {
-    "kw": "胡瓜與承影傳播針對《下面一位》分潤與解約爭議的最新回應",
-    "label": "承影傳播怒斥胡瓜說謊！反擊200萬分帳爭議「雙方尚未正式解約」",
-    "traffic": "500+"
-   },
-   {
-    "kw": "鄭朝方",
-    "label": "鄭朝方",
-    "traffic": "500+"
-   },
-   {
-    "kw": "退休",
-    "label": "退休",
-    "traffic": "200+"
-   },
-   {
-    "kw": "迷客夏",
-    "label": "迷客夏",
-    "traffic": "200+"
-   },
-   {
-    "kw": "南亞科",
-    "label": "南亞科",
-    "traffic": "200+"
-   },
-   {
-    "kw": "鵜鶘 對 雷霆",
-    "label": "鵜鶘 vs 雷霆",
-    "traffic": "200+"
-   },
-   {
-    "kw": "灰熊 對 暴龍",
-    "label": "灰熊 vs 暴龍",
-    "traffic": "200+"
-   },
-   {
-    "kw": "吳淡如",
-    "label": "吳淡如",
-    "traffic": "200+"
-   },
-   {
-    "kw": "中磊",
-    "label": "中磊",
-    "traffic": "200+"
-   },
-   {
-    "kw": "許原龍",
-    "label": "許原龍",
-    "traffic": "200+"
-   }
   ]
  },
  "daily": {
+  "2027-01-01": [
+   [
+    "勇士",
+    "10000+",
+    "長榮航空",
+    "500+"
+   ],
+   [
+    "跨年夜",
+    "10000+",
+    "李多慧",
+    "500+"
+   ],
+   [
+    "劉品薇",
+    "500+",
+    "川普",
+    "2000+"
+   ],
+   [
+    "台灣大哥大",
+    "200+",
+    "電腦病毒",
+    "500+"
+   ],
+   [
+    "戰鬥機",
+    "200+",
+    "孫怡",
+    "100+"
+   ]
+  ],
   "2026-12-31": [
    [
     "勇士",
@@ -1693,47 +1701,15 @@
     "南亞科",
     "200+"
    ]
-  ],
-  "2026-12-24": [
-   [
-    "鄭浩均",
-    "200+",
-    "報酬率",
-    "1000+"
-   ],
-   [
-    "金融危機",
-    "2000+",
-    "海峽兩岸關係協會",
-    "500+"
-   ],
-   [
-    "雷霆 vs 活塞",
-    "200+",
-    "中國製造",
-    "500+"
-   ],
-   [
-    "南電",
-    "1000+",
-    "普發一萬",
-    "500+"
-   ],
-   [
-    "章家瑄",
-    "1000+",
-    "韓國綜合股價指數",
-    "500+"
-   ]
   ]
  },
  "cards": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
   "2026-12-26",
-  "2026-12-25",
-  "2026-12-24"
+  "2026-12-25"
  ]
 }
