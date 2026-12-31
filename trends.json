@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 07:44",
- "updated_iso": "2026-12-31T07:44+08:00",
+ "updated": "2026-12-31 14:45",
+ "updated_iso": "2026-12-31T14:45+08:00",
  "items": [
   {
    "kw": "跨年夜",
@@ -27,6 +27,49 @@
    "cat": "",
    "label": "跨年夜",
    "q": "跨年夜"
+  },
+  {
+   "kw": "2026年台股封關表現及個股漲跌分化的最新分析",
+   "traffic": "2000+",
+   "start": "2026-12-31T13:40+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnUg0E8ln4Dz8CmXmtnC5vwyIHW2dMZds1treqpBfz2IM4bg7AFAeBf0_1LLI",
+   "news": [
+    {
+     "t": "台股2026年最後交易週 法人：留意兩大訊號",
+     "u": "https://pchome.megatime.com.tw/news/cat1/20261227/79833860863846207003.html",
+     "s": "PChome Online 股市"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "台股2026年最後交易週 法人：留意兩大訊號",
+   "q": "台股2026年最後交易週 法人：留意兩大訊號"
+  },
+  {
+   "kw": "成長 津貼",
+   "traffic": "2000+",
+   "start": "2026-12-31T13:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsp7M2ttiSXD9Iff1wXfRoA26oSB5yoBv9sPjN124C1SISQPGzlyBNpgIpPm4",
+   "news": [
+    {
+     "t": "「0至18歲每月5000元津貼」上路 1/4起「依身分證」分流申請",
+     "u": "https://news.ttv.com.tw/news/11512310001100W",
+     "s": "台視新聞網"
+    },
+    {
+     "t": "每月5千成長津貼將上路！1／4開放申請 但撥款還要等等",
+     "u": "https://tw.stock.yahoo.com/news/%E6%AF%8F%E6%9C%885%E5%8D%83%E6%88%90%E9%95%B7%E6%B4%A5%E8%B2%BC%E5%B0%87%E4%B8%8A%E8%B7%AF-1-4%E9%96%8B%E6%94%BE%E7%94%B3%E8%AB%8B-%E4%BD%86%E6%92%A5%E6%AC%BE%E9%82%84%E8%A6%81%E7%AD%89%E7%AD%89-061712074.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "政府要發大紅包了！2027起全國每人「每月5000元現金」符合條件自動入帳， 成長津貼發放金額方式",
+     "u": "https://www.storm.mg/lifestyle/11196112",
+     "s": "風傳媒"
+    }
+   ],
+   "cat": "",
+   "label": "成長津貼",
+   "q": "成長津貼"
   },
   {
    "kw": "川 普",
@@ -82,59 +125,6 @@
    "label": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析：台積電貢獻逾9成漲點",
    "q": "台股今天早盤重挫後逆轉大漲301點重返3萬9且成交量創今年次低的詳細原因與盤勢分析：台積電貢獻逾9成漲點",
    "nt": "2026-12-31T01:44+08:00"
-  },
-  {
-   "kw": "0 18 歲 成長 津貼",
-   "traffic": "2000+",
-   "start": "2026-12-30T09:00+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg4zTOEzGi0CaEra6qm0oQd2RgnlrPSyNtccHaCrnvzYRFi4n5QTQhGNObeMA",
-   "news": [
-    {
-     "t": "兒少成長津貼「每月5000元」元旦申請！0至18歲資格、領取方式曝 | 生活消費 | 生活",
-     "u": "https://www.nownews.com/news/6904416",
-     "s": "NOWnews今日新聞"
-    },
-    {
-     "t": "卓揆掛保證！農曆年前可領一萬 國會審查完畢即發成長津貼5千",
-     "u": "https://tw.stock.yahoo.com/news/%E5%8D%93%E6%8F%86%E6%8E%9B%E4%BF%9D%E8%AD%89-%E8%BE%B2%E6%9B%86%E5%B9%B4%E5%89%8D%E5%8F%AF%E9%A0%98-%E8%90%AC-%E5%9C%8B%E6%9C%83%E5%AF%A9%E6%9F%A5%E5%AE%8C%E7%95%A2%E5%8D%B3%E7%99%BC%E6%88%90%E9%95%B7%E6%B4%A5%E8%B2%BC5%E5%8D%83-031308481.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "整理包／2027年13項新制！0至18歲成長津貼每月5千 領普發1萬、產假延長",
-     "u": "https://udn.com/news/story/7266/9968132",
-     "s": "UDN"
-    }
-   ],
-   "cat": "",
-   "label": "0 18 歲成長津貼",
-   "q": "0 18 歲成長津貼"
-  },
-  {
-   "kw": "跨年與元旦連假的台灣最新天氣預報及冷氣團影響",
-   "traffic": "2000+",
-   "start": "2026-12-30T08:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "跨年與元旦連假的台灣最新天氣預報及冷氣團影響：元旦起台南以北探11度",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zdTktNmV1VHBNZzFHbHR6MDhzZGlpdEtpbWxLVUI3Y1BFTDB2LU01Yi0tRG9DWXNjQk9WMUxtdjlBSGh6clkxMVZRdC1XNVU?oc=5",
-     "s": "品傳媒"
-    },
-    {
-     "t": "跨年、元旦天氣急轉彎！白天25度到元旦剩16度，哪天最冷、哪裡會下雨？全台一週預報",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2RqUkpyOFQ5Q2VFTzl5QmJuckZaaUVFSFJxU0Mxdk5DT3R6QTFKTTJPYTVibGVTZTBXcGV6bjFBTHVpX2VJUXBoQzRLUnBQZXVhUy1JZXFlcmVKWFdyTHBWZTBWbUZMQmhCVnRJaG9Ma0tISTczNzZUNS1wWk40bkVFcUloZHFh?oc=5",
-     "s": "數位時代"
-    },
-    {
-     "t": "2027跨年天氣》跨年會下雨嗎？全台22縣市、元旦天氣一次看",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM1E2OFdDb3kwVmxtUmk3MmJqcEdZU0xNYWlmdjhMWEtxVUtXaFJwbGxwaEx0NllwektDdmlkTU1BZFQxakJQVTF2UWd3V1QtMjgwQ096dmRROF9hN3V4MVlB?oc=5",
-     "s": "商周"
-    }
-   ],
-   "cat": "",
-   "label": "跨年與元旦連假的台灣最新天氣預報及冷氣團影響",
-   "q": "跨年與元旦連假的台灣最新天氣預報及冷氣團影響",
-   "nt": "2026-12-30T09:54+08:00"
   },
   {
    "kw": "輝 達",
@@ -246,6 +236,70 @@
    "nt": "2026-12-31T01:44+08:00"
   },
   {
+   "kw": "台達電",
+   "traffic": "500+",
+   "start": "2026-12-31T14:20+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "stock",
+   "label": "台達電",
+   "q": "台達電",
+   "nt": "2026-12-31T14:45+08:00"
+  },
+  {
+   "kw": "預算",
+   "traffic": "500+",
+   "start": "2026-12-31T13:40+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "2027三大變數襲來！政治干預、政府停擺與預算緊縮夾擊 美經濟數據還能信嗎？",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mUzhRN0dsZEYzcGN4WktNYVhVYkdoMjRtMmozRzBqdVBKU3ZWWkxkR3RvZW91NGljRm9DMmdaSzhtQUF0blVnanBIc1F0eFk?oc=5",
+     "s": "鉅亨網"
+    },
+    {
+     "t": "明天新年！2027總預算尚未審完 民進黨籲：照顧人民不只普發現金",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jVkxzalBaSGE4b2RkNk1hUUxtOUwxTjh0WC1xWVctbUJUN3BJVzluTkcwSFd0dEh1SC1QVTkyd0FRUGJFcjZUREwtSGpBaGU20gFWQVVfeXFMTk9KQkFpSmNUc3FKVm91MmNoY3VxNjhhcmlNUk1WT0xTVnFNam9yMEo4WTZhVEl1ZERYQlZIN3c3T3BycWlWWHFkeFA2UmFiVVRLVHRFSnc?oc=5",
+     "s": "UDN"
+    },
+    {
+     "t": "聯大通過2027年度聯合國常規預算- 國際",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTHNKcWU1aWpsVmFrcmwwUUtmb08zTzJUOWRvS1gzcDVGMzFQTktIUVdKUlFQRzVxakVXU3BSUXZBZzJ5N01ya2dIdC14TE44Y2ZabEZTN3QzVUlRWFVjMHA5OGEtZnQ0VEpvVUZzcXlZb3RVbXhz?oc=5",
+     "s": "香港文匯報"
+    }
+   ],
+   "cat": "",
+   "label": "預算",
+   "q": "預算",
+   "nt": "2026-12-31T14:45+08:00"
+  },
+  {
+   "kw": "布蘭登·威廉斯",
+   "traffic": "500+",
+   "start": "2026-12-31T13:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEf-ZcAB5zaL_MwrGu-DbxQLR97N2QWRDuL9cNjiCH4ZuiILelGt0YFsbbEmU",
+   "news": [
+    {
+     "t": "[流言板]布克本赛季12月份10次30+分，追平个人生涯最多纪录",
+     "u": "https://m.hupu.com/bbs/645052533",
+     "s": "虎扑体育网"
+    },
+    {
+     "t": "勇士逆转未果，近九战七负连跌至西部第十一！未来七连主场寄希望于库里复出",
+     "u": "https://m.sohu.com/a/1122009514_121672186?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+     "s": "搜狐网"
+    },
+    {
+     "t": "布克：抓痕显眼只因我皮肤白 穆雷今天表现就是我们所期待的水准",
+     "u": "https://www.qie.tv/news/detail/20260397221701",
+     "s": "企鹅体育"
+    }
+   ],
+   "cat": "",
+   "label": "布蘭登·威廉斯",
+   "q": "布蘭登·威廉斯"
+  },
+  {
    "kw": "長榮航空",
    "traffic": "500+",
    "start": "2026-12-31T00:20+08:00",
@@ -325,31 +379,84 @@
    "q": "劉品薇"
   },
   {
-   "kw": "中華資安",
-   "traffic": "500+",
-   "start": "2026-12-30T09:30+08:00",
+   "kw": "演員吳子霏宣布已婚的最新消息,她與園藝設計師男友alex登記結婚的細節是什麼?",
+   "traffic": "200+",
+   "start": "2026-12-31T14:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfD0KYyR_OXnf1SvTPty9ZJ7OOGPyXyrSmy6xKGXDjPS9c4A6_ybma8lsaRQg",
+   "news": [
+    {
+     "t": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光",
+     "u": "https://tw.news.yahoo.com/33%E6%AD%B2%E5%90%B3%E5%AD%90%E9%9C%8F%E6%9B%AC%E5%A9%9A%E6%88%92%E5%AE%A3%E5%B8%83%E7%B5%90%E5%A9%9A-%E4%BD%8E%E8%AA%BF%E7%95%B6%E4%BA%BA%E5%A6%BB%E8%BF%91%E5%8D%8A%E5%B9%B4-%E6%B5%AA%E6%BC%AB%E6%B1%82%E5%A9%9A%E9%81%8E%E7%A8%8B%E6%9B%9D%E5%85%89-043700694.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "吳子霏跨年前夕宣布成人妻！秘婚5個月「套牢園藝師男友」 曬婚戒報喜",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5688907",
+     "s": "自由娛樂"
+    },
+    {
+     "t": "吳子霏2026最後一天宣布嫁了！秘婚4個月深情告白圈外尪：此生有幸",
+     "u": "https://stars.udn.com/star/story/10089/9972834",
+     "s": "噓！星聞"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光",
+   "q": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光"
+  },
+  {
+   "kw": "3481",
+   "traffic": "200+",
+   "start": "2026-12-31T14:30+08:00",
    "pic": "",
    "news": [
     {
-     "t": "中華資安、安碁資訊攜手炸百億！台股10檔「裝臉綠」突飆漲停一次看 資安股過半成主戰場",
-     "u": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQQTFESXl5Rm9EcFJiMU9HYzFmckZMNTNham1zMmxMVGVqT1NUMHByRURneWs0X0dDcEJsamlTM0xtczRlZ2hVckxKYjdfcVlRbkx2QlJuYlNlQ0U5YTNfQ2h0UXdsVnVtUjl4REtUWEtzd1ZWZW81N0ZvaTRhdmhMb1pBUGVNdklMRnQ1bGJILVNJdzNKS2JJeS1JU1BCZTVVNkhQQnI1VGJWQTczZXktcVBDWmFXbWNhM1ZXODhyNHBQMlh0SFU1S1E2RWpHRDFLUHJ0X2czZnRCQTJrU09XRFlnRUk0aWRQVHNGckZDcVNJdmdXNTh0R3ZlVFNUbmp1eExRR25mQ19xYndwSk5wWi1BM25hNnU0N2hUZ2dLbkRlN05OaHIwbm0wb09kblJVSU5wWi1PM1QtYTM5b1Zka1VHaFp1VEpqeHF6N1llZ0FYNTZmUE9BRXhrLTAxOEdiLVotMmVMQy1YcFNHWmVKS3loS0V3Mmc?oc=5",
-     "s": "Yahoo股市"
+     "t": "「人類真愚蠢」 Meta AI負責人道歉了",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMeVZFOVhOd3h0blZUR24tVHBvWFhBeEEwYjdfRkJuc002bVR5aW9ZZ2hzSW1hbHlaOWJ4WWdKWm9RUGV1RXotaWtlR2lRSklhWUdXdEYtakw?oc=5",
+     "s": "CMoney"
     },
     {
-     "t": "盤中速報 - 中華資安(7765)股價拉至漲停，漲停價777.0元，成交824張",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FcXhjNnlqV18teWJtZm1MRVFWMTNhV2RvaXhWNUNvN1lrUkY0b0s5UkJzQlhESU1lcWpoVEowN21vZ0hFX0xsOTUyTQ?oc=5",
-     "s": "鉅亨網"
+     "t": "Yahoo 公布兩大股市榜單！揭 2026 年度「十大熱門台股榜」、「五大熱門 ETF 榜」",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTE4xOGFQdDh6RzlSUkNNTV9XUFI0N0t4Ni1iQ3BPMXo1NEJIRTk5cFZITk52V2p4bm02RzJjTTF3V3p3X3hNUkFJQU1aU0Jvc0E?oc=5",
+     "s": "中華新聞雲／中華日報"
     },
     {
-     "t": "2027 資安概念股有哪些？AI 駭客攻擊頻傳、台灣資安商機爆發，中華資安、零壹等 6 大受惠股一次看｜產業熱話",
-     "u": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQQnljVXFRV0RBUHFfMEwtamR1am42OXRNOWYwSlYtc0M2eXVpVXk3MFBBZy1PQWk3UXVsYVNGbHYxX0pUYy1tTnhLbUtjUVhGNjFvUl9MUnRJTGdLTHhSZWx3N0RPVWk4ci1iSFNvWHVDTGpDTWs1NWNLZVdYbk5teXZiYWE3R3ktYkRpQ0VmNHBvQmRYVVltYnA5NE9vLVF0cUREbDh4X3JNX1BfMWtFTmtTZnNac2g4REx1dWJRa3VjbWZXZmV3ODZrTXdaUWVIUXhSeTRPR0V3M2RMSFpMOG1KeXIwNzh5RGdGcW9GbUl4eTBSUTRaVmhIVkc1QTZXN3RSRWNtUjhMaU1ObnFrZEktZkE4TWY3NjVqRVA0OUg5NnFUNG1YSVdDYnZOV2htdHFaS2pGWG9talo4T0FyZGV0V1pSM1RnY0FxZHNfOFpFaWtfU3hEZjhScTRZejV6ZnhDZFFlOTJpamRzRkJHcGRmZUh6ejR4RFFxS0xLaExaZ2J3bEJBUlV1eTB3TVRjVDZzTnFSVVdxQ0wtNm9sM0I0RkZlM1FjZVZ3VTlnWjM4ellJNnVYNTN4QzYyWXRvT19CRU1LS1pXaENSTUIyeXhORm5NTTdDWXE4cTlKN3VueG9DSDRiSElCblJTX0QyMkotd1gwX3Y5TG5QY0dVTXpHbFpyMkFVd0I5c1puWXl1UC1OMzdxb2ZkeXhCczZVV2tIVFk4T1VqbGNjQnRvTXBYLVZlMmVOZkh4STJGS0hlYWxpWDFwWVdSZmhnTG9LY0licmxib0hjM09BR1laVUtCZGFpTXBod1BfWnhvX3ZWZw?oc=5",
-     "s": "永豐金證券"
+     "t": "3481群創｜量縮整理、站穩控盤均價",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjQ21mS1VhRWhvcFhkbmt6Yk96RXVHcWVhanpjRjZVbndDZWtGakNzMS1RYmNxazZlU2ktcUN6enRFNjBjazRqVk9VaVdWT3lkd0xOc21Kc0U?oc=5",
+     "s": "CMoney"
     }
    ],
    "cat": "stock",
-   "label": "中華資安",
-   "q": "中華資安",
-   "nt": "2026-12-30T09:54+08:00"
+   "label": "群創 3481",
+   "q": "3481",
+   "nt": "2026-12-31T14:45+08:00"
+  },
+  {
+   "kw": "2026",
+   "traffic": "200+",
+   "start": "2026-12-31T14:10+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOG6JArIAgEprEbIw32GWswda85cgRoaaegr56_to4WXzME5O6fept-zpXP6Q",
+   "news": [
+    {
+     "t": "Iran Update, December 30, 2026",
+     "u": "https://understandingwar.org/research/middle-east/iran-update-december-30-2026/",
+     "s": "Institute for the Study of War"
+    },
+    {
+     "t": "Four uprisings, one unresolved revolution: The lessons of Iran’s month of Dey |",
+     "u": "https://english.mojahedin.org/article/four-uprisings-one-unresolved-revolution-the-lessons-of-irans-month-of-dey/",
+     "s": "mojahedin.org"
+    },
+    {
+     "t": "Today in the Iranian Cybersphere: December 24, 2026",
+     "u": "https://iranwire.com/en/news/162001-today-in-the-iranian-cybersphere-december-24-2026/",
+     "s": "IranWire"
+    }
+   ],
+   "cat": "",
+   "label": "2026",
+   "q": "2026"
   },
   {
    "kw": "ลำดับของ แมนยู พบ ซันเดอร์แลนด์",
@@ -415,7 +522,7 @@
    "ask": 1,
    "label": "klasemen manchester united f.c. vs sunderland",
    "q": "klasemen manchester united f.c. vs sunderland",
-   "nt": "2026-12-31T07:44+08:00"
+   "nt": "2026-12-31T14:45+08:00"
   },
   {
    "kw": "thứ hạng của man utd gặp sunderland",
@@ -602,191 +709,57 @@
    "q": "柯莉絲汀"
   },
   {
-   "kw": "戰鬥機",
-   "traffic": "200+",
-   "start": "2026-12-30T09:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT8fztNsIt7qdji61AcO-i5vqufhEZPt8F4sAxE4qcmDwpgQ4Oic4IWQ8Uu3g",
-   "news": [
-    {
-     "t": "俄軍接收一批新型蘇-35S多用途戰鬥機",
-     "u": "https://www.crntt.com/zh-hk/articles/210000000001857",
-     "s": "中國評論新聞"
-    },
-    {
-     "t": "台灣空軍2架駐美F-16戰機土桑機場碰撞 機體受損、人員均安",
-     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%A9%BA%E8%BB%8D2%E6%9E%B6%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E5%9C%9F%E6%A1%91%E6%A9%9F%E5%A0%B4%E7%A2%B0%E6%92%9E-%E6%A9%9F%E9%AB%94%E5%8F%97%E6%90%8D%E3%80%81%E4%BA%BA%E5%93%A1%E5%9D%87%E5%AE%89-003537210.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "空軍證實：兩架駐美F-16碰撞機體受損 肇因美方調查中",
-     "u": "https://udn.com/news/story/10930/9969991",
-     "s": "UDN"
-    }
-   ],
-   "cat": "",
-   "label": "戰鬥機",
-   "q": "戰鬥機"
-  },
-  {
-   "kw": "新自強號出軌初判廢水箱脫落,交通部設立專案小組與緊急通話鈕無聲的最新調查進展為何",
-   "traffic": "200+",
-   "start": "2026-12-30T09:10+08:00",
+   "kw": "2883",
+   "traffic": "100+",
+   "start": "2026-12-31T14:10+08:00",
    "pic": "",
    "news": [
     {
-     "t": "新自強號出軌初判廢水箱脫落,交通部設立專案小組與緊急通話鈕無聲的最新調查進展為何：運安會續查",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxsdTRkZGFVME5xV2ppQTVnUEFHb2JfYWdad043RlIyX2Y2WnhhS0hVeHZCdUF2bGl2bmNPQVMyVnRNMzdQUnEzZmlVZjQ?oc=5",
-     "s": "品傳媒"
+     "t": "13家金控前11月純益6907億元創同期新高！凱基金漲近七成奪冠-財經焦點情報站",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUREM2FtMWxIMml5OVFGc0pHSzdDc042NnJqUks0VW1paHZQaWFFQ3ZhcXBKV1g2cXB2Z2JmcHoxeTM4RGpkSWFwdl82Qzd2ZWd2MnhrZUVQenQ1ZzNSOTEwaXVobE0tR3RxaTA1ZU9CSTBFUEF0WWtQS3FLeDVvcGZn?oc=5",
+     "s": "CMoney投資網誌"
     },
     {
-     "t": "社群送iPhone、媽祖結緣品是陷阱 165公布逾2300筆涉詐廣告 假賣貨便誘騙實名認證",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSkRPNzEwVlFhZHJyc3YyNWxIOHJ0SjdKWk9CS1FKXzEtal9MaDJJTWZhaUsyT1NhaGpBSk9ORnFXTFhGcXh6STE3VDdxeXM?oc=5",
-     "s": "品傳媒"
+     "t": "投信近3日買超個股",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIWHpORUJnZ1pZSFl4OWxkQ2lXNkZQVVB2V1kzVE1PWmVOSXppVjg3SlpYS2RITEl1MFdubDlUWldlcDR5eVpJVWlpTS0zdlE3ZnZCeTN3TXU2c1dwbGJxaXdRZEY?oc=5",
+     "s": "TradingView"
     },
     {
-     "t": "165公布假投資網站清單 口袋臻選遭通報12次居冠 多個平台換網址捲土重來",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWXpSdVlHSGQwYjlaamM1MzNhTHVaUHBlenNhVkFFb1BCci12T1h2alRVWGJXNVZuQ0FOTXRoMVYyVEZjUWxCR3B1VWRCYjQ?oc=5",
-     "s": "品傳媒"
+     "t": "〈台股盤前要聞〉凱基金廢止現增案、台股封關倒數外資連四買",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16T1pjYlFOYXNkUGlMXzNud3RjbC1WZ2hKdnFQTGhEaUE1TjZXWjAzMnlpWHp2QmY5WkpPWWE2b3JrbGR0OHZnQmZZVEdUSlgzbnJ2TzNOaW8?oc=5",
+     "s": "CMoney"
     }
    ],
-   "cat": "",
-   "ask": 1,
-   "label": "新自強號出軌初判廢水箱脫落,交通部設立專案小組與緊急通話鈕無聲的最新調查進展為何：運安會續查",
-   "q": "新自強號出軌初判廢水箱脫落,交通部設立專案小組與緊急通話鈕無聲的最新調查進展為何：運安會續查",
-   "nt": "2026-12-30T09:54+08:00"
+   "cat": "stock",
+   "label": "凱基金 2883",
+   "q": "2883",
+   "nt": "2026-12-31T14:45+08:00"
   },
   {
-   "kw": "長榮海運",
+   "kw": "tiền",
    "traffic": "100+",
-   "start": "2026-12-31T07:20+08:00",
-   "pic": "",
+   "start": "2026-12-31T14:00+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0ScvzotXt-5aY00nZKQYv5IxGiSe237V0fbb_iO7ooyuIONzuNk0zwZ2cTAw",
    "news": [
     {
-     "t": "長榮海運吳光輝將交棒！曾用3組數字算清紅海危機，他如何讓投資人看懂航運業？",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTW83WFlEV1lPMi1yNTU5TnVaemV2MmNoZW9aSmVLN3BFbVRJRklORGt0a2JDbWZnVmoyUzlOWVk3MDFaU3Q1c0NlMDlwTmp3bWR4Um9DSGZGMzI4VEw2cFh2bzRrY1NBWTFNQ0lsMGNrR1NyVHdrNHhCQnBFTE9ZUldDMVBMWFF2eFlNUw?oc=5",
-     "s": "數位時代"
+     "t": "Ngành ngân hàng trong 2026: Dòng vốn, công nghệ và bước tiến hội nhập",
+     "u": "https://taichinhdoanhnghiep.net.vn/nganh-ngan-hang-trong-2026-dong-von-cong-nghe-va-buoc-tien-hoi-nhap-d72378.html",
+     "s": "Tạp chí Tài chính Doanh nghiệp"
     },
     {
-     "t": "長榮海運(2603)總經理換人！43年老將林文貴接棒 吳光輝退休卸任，明年2/1生效",
-     "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxQNHB0RlRXTFBYS1dqQkNTaFZRampNdkpjckhRVnoyM200U2h3dEkyUkVncFBXbHY1VEIydzJiM1gtTEpKNThsTUlOSi1VZnJvazVONEF0cXBrR2NFTTY1QlNmTWFiemw2QW5DSE1RWFNHaDFCQk9XekdzN0lvTi1vNUxVWjdzNVpsUnRiMjB1WG1sTDJyU2tpWnRrbGlCUW1JWFZxMHV2Rzl0X2FrZzkzYUFycXBEakJ0VjdjVmFXX3ZWVGQ2blBSZ1VnOE1vVno2bTg3RmplZm1KX1B3bVBZUlpvWXU5WTZDV0JmUzFZZDBDOUNlN214RGUxRTNoa1NKUHMwVWo2aTV3LVNUVnA4WVE3aERyNXY3QlFIVzBHSHdCM1RpLU4wT1pFZzgxUUg0MFptbnRGckhCQjhOTzgyaU5JSVI2LVplVzhFMTM4S3VTVUdaYUFwOVVfR0Z1WkQwdjduUGxOWlVwb0VNWUpkTjNZSFR4LXozeEFSNDlJa3o?oc=5",
-     "s": "Yahoo新聞"
+     "t": "Tín dụng tăng mạnh, lợi nhuận ngân hàng chịu sức ép",
+     "u": "https://thuongtruong.com.vn/news/tin-dung-tang-manh-loi-nhuan-ngan-hang-chiu-suc-ep-174058.html",
+     "s": "Tạp chí Thương trường"
     },
     {
-     "t": "《航運股》長榮海運總座 林文貴2027年2月1日接任",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNanZxZi1LaTA1RktVejdkQmdLUlhtVGlld2hQcmk3UmF5dldzRkRwZVRFRE9HVm9QSzI4VkQtNGllZUlRTnNUU1pVU2RzV3VUNU5Vb1QxeERhZDM0UXpEQlFYTXdMQ1c2SFRQdVZSLUVlN1NBSk1zLVFDcTlQeEFIT1hud0FBZXla?oc=5",
-     "s": "富聯網"
+     "t": "10 dấu mốc, sự kiện nổi bật của ngành ngân hàng năm 2026",
+     "u": "https://diendandoanhnghiep.vn/10-dau-moc-su-kien-noi-bat-cua-nganh-ngan-hang-nam-2026-10189735.html",
+     "s": "Tạp chí Diễn đàn Doanh nghiệp"
     }
    ],
    "cat": "",
-   "label": "長榮海運",
-   "q": "長榮海運",
-   "nt": "2026-12-31T07:44+08:00"
-  },
-  {
-   "kw": "標普500指數",
-   "traffic": "100+",
-   "start": "2026-12-31T06:40+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzcy3p3SvtSkUkAxjSQMmUEukT0opkw2G1OsWqni8yIVdsaSt983GZZ9zm2oM",
-   "news": [
-    {
-     "t": "道瓊、標普500指數出現「死亡交叉」2025年4月來首見",
-     "u": "https://m.cnyes.com/news/id/6708519",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "標普500連跌三個月後12月走揚 避開85年罕見歷史紀錄",
-     "u": "https://tw.stock.yahoo.com/news/%E6%A8%99%E6%99%AE500%E9%80%A3%E8%B7%8C%E4%B8%89%E5%80%8B%E6%9C%88%E5%BE%8C12%E6%9C%88%E8%B5%B0%E6%8F%9A-%E9%81%BF%E9%96%8B85%E5%B9%B4%E7%BD%95%E8%A6%8B%E6%AD%B7%E5%8F%B2%E7%B4%80%E9%8C%84-090706486.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "中國大陸報復之憂壓制美股 標普500指數形成「死亡交叉」 | 美股動態 | 國際",
-     "u": "https://money.udn.com/money/story/123398/9969983/",
-     "s": "經濟日報"
-    }
-   ],
-   "cat": "",
-   "label": "標普500指數",
-   "q": "標普500指數"
-  },
-  {
-   "kw": "夢時代跨年",
-   "traffic": "100+",
-   "start": "2026-12-31T00:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "高雄跨年晚會登場 夢時代、義大交管一次看",
-     "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOY0poMnJ5SnlpaFBMY1BZRGJKd2cxMjB6RXVVQmdBNUhHYW5Nb3dlRkJZT0NzZTFVMXl3SmZ6VjBaa2xMVGxzZ0Zrd1FoYXJOdGlNOFFSWnhhME9iQ1dmOFBZUEhfTjRVSDNzYTd0a1pGdEtyX1VSUU1NNnZPaWhES1lhZmJLREMtZ3hGYTdUdlV5clZacHE4S3pha2EzRFc0cUgxT2tCcDJEcnVtdGdyenJSbmpKS3JyTHM4LWpTYVJUOVdlb3RCbE9weV94R0E1cGc3bDNZYW9wSExrYkNpY3FCc0NiN1BxLUREN2pNbjU3YzYwVGl4N1N1LURlb25iQTVDN1drQkhuVlpQRzR3eUZQLUROb0V1LU1rR3pETXI4MW8?oc=5",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "2027高雄跨年煙火「紫金輝映」致敬BTS、BIGBANG！施放時間、觀賞地點、卡司懶人包",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10RjkxQ2Z5ZUVqRS1XQ25ZVkU3MENvNXI3YTlGR1dpRTVUMjR3c1E0NkVESjF5WFZNRWRNYmVTRHNnVFBqS0k5dWFrMVJrYjFOZUF4SHFwNGl5SGR0OVp5c1kxZkJPRmdHcWVSQXozRzZ3Tjc4RWZz?oc=5",
-     "s": "ELLE"
-    },
-    {
-     "t": "2027高雄跨年煙火攻略》致敬BTS、BIGBANG限定主題！亞灣花火、義大999秒煙火觀賞點/直播/ 演唱會交通一次看",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15WlFGTTU5NUpUXzBzRjMyUFBRVHpjOGRQdGtlTW1VNzdJZmlMck51V2FwdlFJT201cTctZlpWeUROYVBtUFRQbUM1Z0dGNTFW?oc=5",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "夢時代跨年",
-   "q": "夢時代跨年",
-   "nt": "2026-12-31T01:44+08:00"
-  },
-  {
-   "kw": "孫怡",
-   "traffic": "100+",
-   "start": "2026-12-31T00:00+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQPrOFrPJyuS9Ub83KDX2f2qw_jd4MK6bvCShBXMebXHzLseF4wnwb7y5btCE",
-   "news": [
-    {
-     "t": "《浪姐7》孫怡遭爆介入吳宜澤感情！否認當小三曬對話：把我們當傻子",
-     "u": "https://tw.news.yahoo.com/%E3%80%8A%E6%B5%AA%E5%A7%907%E3%80%8B%E5%AD%AB%E6%80%A1%E9%81%AD%E7%88%86%E4%BB%8B%E5%85%A5%E5%90%B3%E5%AE%9C%E6%BE%A4%E6%84%9F%E6%83%85%EF%BC%81%E5%90%A6%E8%AA%8D%E7%95%B6%E5%B0%8F%E4%B8%89%E6%9B%AC%E5%B0%8D%E8%A9%B1%EF%BC%9A%E6%8A%8A%E6%88%91%E5%80%91%E7%95%B6%E5%82%BB%E5%AD%90-160000090.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "《羋月傳》女星被爆知三當三認「有好感」曬對話截圖自清- 娛樂",
-     "u": "https://www.chinatimes.com/realtimenews/20261230004942-260404",
-     "s": "中時新聞網"
-    },
-    {
-     "t": "孫怡曬截圖駁當小三！　打臉小10歲冠軍新歡：把我們幾個當傻子",
-     "u": "https://star.ettoday.net/news/3297406",
-     "s": "ETtoday星光雲| ETtoday新聞雲"
-    }
-   ],
-   "cat": "",
-   "label": "孫怡",
-   "q": "孫怡"
-  },
-  {
-   "kw": "紅白歌合戰",
-   "traffic": "100+",
-   "start": "2026-12-30T23:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "2026紅白歌合戰直播線上看！77回名單、順序懶人包：&TEAM、Ado都來了",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnczeDFUd09GRTY3ZEJ5cjVYNTktWkRNVXREXzdKcFBKbUdQeUlRZGVxVEFiLTVsZk1kMTE1Q2hQRUF5UVFUanY1VDRrUnpibnZhT2JQeUJMVFdfbEpqbEF1NENIeWktQzZTUE5HOFdXWEdHY2NQcFlPelJIc2JndngwUEktampFTHQ0VWhTOThwWHNUS1JrU3RmQQ?oc=5",
-     "s": "Harper's BAZAAR"
-    },
-    {
-     "t": "2026 第 77 屆日本紅白歌合戰 （ 紅白歌合戦 ）名單、演出曲序看這裡",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80ZHdEZW9IeDJWX3UxZXZCNmxhVldGeWxZV1pGYng2dFRONVpKWTZKSHFGXzlKdFhNV205VWJaZ0NSZTV3SnhsUWlLRXR0SlV5dG5LNTdlQWszRnc?oc=5",
-     "s": "MeMeOn 迷迷音"
-    },
-    {
-     "t": "第77回NHK紅白12月31日登場 台灣時間晚間6時20分開唱 ILLIT、&TEAM王奕翔何時上場",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE03QUdiaFJjLUdaR0JaNEJ1NE9mSTJaT3dVdThMcURWc0JZajlCc05LUVFkNlB4dGd4R1UwZnlfUVhOdGxydUE0aElWcUtEN2czYkV5RlY4djl4ZjZBQnRWdWJZSmpoZUh0c3NGWTRYSlNWelkwSGpXd2N6VGw0V1BlclVvc3ZuZWtOaGEyS05BTVQxRGdoTnJUSHd0cmhITXRBclBWLVhrYjByUnc?oc=5",
-     "s": "報新聞 Mega News"
-    }
-   ],
-   "cat": "",
-   "label": "紅白歌合戰",
-   "q": "紅白歌合戰",
-   "nt": "2026-12-31T01:44+08:00"
+   "label": "tiền",
+   "q": "tiền"
   }
  ],
  "history": {
@@ -802,6 +775,16 @@
     "traffic": "2000+"
    },
    {
+    "kw": "2026年台股封關表現及個股漲跌分化的最新分析",
+    "label": "台股2026年最後交易週 法人：留意兩大訊號",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "成長 津貼",
+    "label": "成長津貼",
+    "traffic": "2000+"
+   },
+   {
     "kw": "輝 達",
     "label": "輝達",
     "traffic": "1000+"
@@ -809,6 +792,21 @@
    {
     "kw": "長榮航空",
     "label": "長榮航空",
+    "traffic": "500+"
+   },
+   {
+    "kw": "台達電",
+    "label": "台達電",
+    "traffic": "500+"
+   },
+   {
+    "kw": "預算",
+    "label": "預算",
+    "traffic": "500+"
+   },
+   {
+    "kw": "布蘭登·威廉斯",
+    "label": "布蘭登·威廉斯",
     "traffic": "500+"
    },
    {
@@ -847,23 +845,23 @@
     "traffic": "200+"
    },
    {
+    "kw": "演員吳子霏宣布已婚的最新消息,她與園藝設計師男友alex登記結婚的細節是什麼?",
+    "label": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光",
+    "traffic": "200+"
+   },
+   {
+    "kw": "3481",
+    "label": "群創 3481",
+    "traffic": "200+"
+   },
+   {
+    "kw": "2026",
+    "label": "2026",
+    "traffic": "200+"
+   },
+   {
     "kw": "夢時代跨年",
     "label": "夢時代跨年",
-    "traffic": "100+"
-   },
-   {
-    "kw": "孫怡",
-    "label": "孫怡",
-    "traffic": "100+"
-   },
-   {
-    "kw": "長榮海運",
-    "label": "長榮海運",
-    "traffic": "100+"
-   },
-   {
-    "kw": "標普500指數",
-    "label": "標普500指數",
     "traffic": "100+"
    }
   ],
@@ -1483,34 +1481,34 @@
  "daily": {
   "2027-01-01": [
    [
-    "地震",
-    "200+",
-    "勇士",
-    "10000+"
-   ],
-   [
     "跨年夜",
     "10000+",
-    "英超",
-    "200+"
-   ],
-   [
-    "輝達",
-    "1000+",
-    "孫怡",
-    "100+"
-   ],
-   [
-    "電腦病毒",
-    "500+",
     "證券",
     "200+"
    ],
    [
-    "標普500指數",
-    "100+",
-    "0 18 歲每月 5000",
+    "川普",
+    "2000+",
+    "布蘭登·威廉斯",
+    "500+"
+   ],
+   [
+    "長榮航空",
+    "500+",
+    "空氣品質",
     "200+"
+   ],
+   [
+    "群創 3481",
+    "200+",
+    "夢時代跨年",
+    "100+"
+   ],
+   [
+    "輝達",
+    "1000+",
+    "台達電",
+    "500+"
    ]
   ],
   "2026-12-31": [
