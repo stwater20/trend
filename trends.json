@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-31 23:25",
- "updated_iso": "2026-12-31T23:25+08:00",
+ "updated": "2027-01-01 05:55",
+ "updated_iso": "2027-01-01T05:55+08:00",
  "items": [
-  {
-   "kw": "跨年夜",
-   "traffic": "10000+",
-   "start": "2026-12-31T00:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF8OoOq2hU9dsoegc1ynXeA4-kjZIuFeXTck6MkoE6NqEHExPVleMX4k-G3GM",
-   "news": [
-    {
-     "t": "跨年夜變天！ 看曙光往中南部跑…兩波冷空氣襲台 中間只有一天空檔",
-     "u": "https://udn.com/news/story/7266/9971465",
-     "s": "udn"
-    },
-    {
-     "t": "明天天氣多雲到晴 跨年夜冷空氣南下 元旦起連2波冷氣團低溫下探12℃",
-     "u": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%A4%9A%E9%9B%B2%E5%88%B0%E6%99%B4-%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%86%B7%E7%A9%BA%E6%B0%A3%E5%8D%97%E4%B8%8B-%E5%85%83%E6%97%A6%E8%B5%B7%E9%80%A32%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A212%E2%84%83-112235934.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "【一週天氣】跨年夜變天「明晚雨區擴大」 下週更強冷空氣低溫7°C",
-     "u": "https://www.upmedia.mg/tw/focus/comprehensive/278151",
-     "s": "上報Up Media"
-    }
-   ],
-   "cat": "",
-   "label": "跨年夜",
-   "q": "跨年夜"
-  },
   {
    "kw": "安心亞",
    "traffic": "5000+",
@@ -53,6 +27,32 @@
    "cat": "",
    "label": "安心亞",
    "q": "安心亞"
+  },
+  {
+   "kw": "黃蜂 對 馬刺",
+   "traffic": "2000+",
+   "start": "2027-01-01T01:10+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTgSczfKZOfETmYKr05pZnczeCJV6k25oS8FUu_1b6uWld_n89bo6BYic83Y0",
+   "news": [
+    {
+     "t": "台灣運彩AI分析》美國職籃夏洛特黃蜂vs聖安東尼奧馬刺AI預測：馬刺6連勝來襲！客隊勝率75.4%",
+     "u": "https://tw.sports.yahoo.com/news/%E5%8F%B0%E7%81%A3%E9%81%8B%E5%BD%A9ai%E5%88%86%E6%9E%90-%E7%BE%8E%E5%9C%8B%E8%81%B7%E7%B1%83%E5%A4%8F%E6%B4%9B%E7%89%B9%E9%BB%83%E8%9C%82vs%E8%81%96%E5%AE%89%E6%9D%B1%E5%B0%BC%E5%A5%A7%E9%A6%AC%E5%88%BA-ai%E9%A0%90%E6%B8%AC-%E9%A6%AC%E5%88%BA6%E9%80%A3%E5%8B%9D%E4%BE%86%E8%A5%B2-%E5%AE%A2%E9%9A%8A%E5%8B%9D%E7%8E%8775-071231153.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "0101NBA台灣運彩預測：馬刺拚7連勝，湖人讓12.5分能追嗎？",
+     "u": "https://n.yam.com/Article/20261231550829",
+     "s": "蕃新聞"
+    },
+    {
+     "t": "NBA火熱對決！馬刺6連勝強碰黃蜂5連勝 雙方近十戰狂掃九勝 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/KwvPR0G",
+     "s": "LINE TODAY"
+    }
+   ],
+   "cat": "sports",
+   "label": "黃蜂 vs 馬刺",
+   "q": "黃蜂 vs 馬刺"
   },
   {
    "kw": "李雅英",
@@ -124,31 +124,30 @@
    "q": "成長津貼"
   },
   {
-   "kw": "川 普",
-   "traffic": "2000+",
-   "start": "2026-12-31T00:00+08:00",
+   "kw": "new year's day",
+   "traffic": "1000+",
+   "start": "2027-01-01T00:30+08:00",
    "pic": "",
    "news": [
     {
-     "t": "川普稱台灣太遠「無能為力」 分析師：中國奪台 美AI努力全泡湯",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Sk42TmRKQk1xZGk0Wm5IR0RXSnY4QVlzSG9Id2RUVWZLYVYwd2hTZ0JZVzJfOC1sUFEtNWQtSHRFdzRWdUJyOUtDbWM1d2lSN0xJcnFhTnFBb1lSZXk00gFkQVVfeXFMT0VtYkVCTXhHRGJXVEJUSGlFMF9nVXhrT2p2S3R2VXBISUh4MEZuWGlyR2l2cGdTRWJ0Z01ReEtXWWtyekJiQkpXaUxMb3pseERSUEpuUkhiLTRPWmJhaGp5LU1aNw?oc=5",
-     "s": "自由財經"
+     "t": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more",
+     "u": "https://shopping.yahoo.com/general/articles/stores-open-day-2027-store-110441567.html",
+     "s": "Yahoo"
     },
     {
-     "t": "川普對古巴發動精準攻擊 雙方緊張情勢升級脈絡一次看",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrRXZ4Zzd0U2c2Vy1Nem1kbzNYckhnb3NKbDBMMHhDN1d2Rm1yWFpGX3pUSFJ0SmJMNnlTQ08tSmtPT1JfYjNvWHFQdHl6NkU?oc=5",
-     "s": "公視新聞"
+     "t": "Three US grocery store chains to close for New Year’s Day",
+     "u": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html",
+     "s": "The Independent"
     },
     {
-     "t": "北京若攻台！ 川普「1原因」認了：美軍無能為力",
-     "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSEhieFFSNXhKMkM5c2FaQl9LYTNvd2V4S1h4eWtRc1VsUkF0RFR6X3NhLUhPbFFFbmJJdjNqZ0tyc0pKT1VhZjNEOVBIZnZtejhrd1B4M2FFMEd4anJzU214eGV2OW80M3ZzSmNlc1NaY0FoeTVid1Rob1NCRjhaTVhwR0pIR29ES2Uyd1gzOEd3UVlfWl9odlVqX3F0djNWbGhQcTZ0YkEtTnhBY1VvdzlNYzQ0bURoMUtsWngySy1od0xXbzJXcGJzMkh4SGcyOC1Ib2NxNTBrb0lFOGFYbFlnTDdhdUJ6OVFLanZORENtUUoyYmpMNjhmYjFPZFkzUkRTeElHTXZzRTZGbHg5QVU0dk4wOXVBRm5mcjlFM0dMdkIxOXBKT2NxZExodw?oc=5",
-     "s": "Yahoo股市"
+     "t": "Is Costco open on New Year’s Day 2027? Store hours for Jan. 1 & more",
+     "u": "https://www.nj.com/news/2026/12/is-costco-open-on-new-years-day-2027-store-hours-for-jan-1-more.html",
+     "s": "NJ.com"
     }
    ],
    "cat": "",
-   "label": "川普",
-   "q": "川普",
-   "nt": "2026-12-31T01:44+08:00"
+   "label": "new year's day",
+   "q": "new year's day"
   },
   {
    "kw": "戀愛的條件",
@@ -202,6 +201,43 @@
    "label": "輝達",
    "q": "輝達",
    "nt": "2026-12-31T07:44+08:00"
+  },
+  {
+   "kw": "grok",
+   "traffic": "500+",
+   "start": "2027-01-01T05:20+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI",
+   "news": [
+    {
+     "t": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+     "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "s": "The New York Times"
+    },
+    {
+     "t": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+     "u": "https://finance.yahoo.com/technology/ai/articles/spcx-ant-stocks-spotlight-futurum-041704369.html",
+     "s": "Yahoo Finance"
+    },
+    {
+     "t": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
+     "u": "https://www.barrons.com/articles/spacex-stock-anthropic-claude-grok-ai-3da96430",
+     "s": "Barron's"
+    }
+   ],
+   "cat": "",
+   "label": "grok",
+   "q": "grok"
+  },
+  {
+   "kw": "d社元旦情侶",
+   "traffic": "500+",
+   "start": "2027-01-01T01:10+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "label": "d社元旦情侶",
+   "q": "d社元旦情侶",
+   "nt": "2027-01-01T05:55+08:00"
   },
   {
    "kw": "cdtv",
@@ -310,31 +346,108 @@
    "q": "布蘭登·威廉斯"
   },
   {
-   "kw": "長榮航空",
-   "traffic": "500+",
-   "start": "2026-12-31T00:20+08:00",
-   "pic": "",
+   "kw": "台中市政府",
+   "traffic": "200+",
+   "start": "2027-01-01T05:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY1lDVE4XmgddAWZzqgg11AUHUJscMKFW7xIvKo0cqxl0GuYs2kWTUo_OL41U",
    "news": [
     {
-     "t": "台灣最賺錢航空公司是這1間！今年狂賺2409億，旅客讚：飛機餐好吃座位大、 坐長途很舒適",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVzZ1RzVkc0JTSExEa3FLblI4a2t6Nkc3UFFSWmlMaGpIdjFTcElrM3B0MHhRX3NnOXBmc1M2UURCQlBBa1pJcExVRkwtNUM5?oc=5",
-     "s": "風傳媒"
+     "t": "「漾台中」掰了！中市府臉書粉專更名 網：現在才知道有",
+     "u": "https://news.tvbs.com.tw/life/4073078",
+     "s": "TVBS新聞"
     },
     {
-     "t": "長榮海運吳光輝將交棒！曾用3組數字算清紅海危機，他如何讓投資人看懂航運業？",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTW83WFlEV1lPMi1yNTU5TnVaemV2MmNoZW9aSmVLN3BFbVRJRklORGt0a2JDbWZnVmoyUzlOWVk3MDFaU3Q1c0NlMDlwTmp3bWR4Um9DSGZGMzI4VEw2cFh2bzRrY1NBWTFNQ0lsMGNrR1NyVHdrNHhCQnBFTE9ZUldDMVBMWFF2eFlNUw?oc=5",
-     "s": "數位時代"
+     "t": "台中市府官方臉書粉專正名「台中市政府」前市府團隊封鎖市民引熱議",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5688756",
+     "s": "自由時報"
     },
     {
-     "t": "討論牆 | 長榮航空：盡力協助旅客後續安排",
-     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EVVd4RWMtMmlaYloyVHVxMHlvekc5Y1ppbThBVEd6NVdkaUpCM2k4UXRmQmFpeC1GYzV2Nlp1dm4xM0FHZnZocy14aDdpQ0RtYl85VU1KaXZZeEMycURwYWlXVQ?oc=5",
-     "s": "LINE TODAY"
+     "t": "市民敲碗成功！中市府臉書「漾台中」確定改名　一票網讚速度好快",
+     "u": "https://www.setn.com/news/1964227",
+     "s": "三立新聞"
     }
    ],
    "cat": "",
-   "label": "長榮航空",
-   "q": "長榮航空",
-   "nt": "2026-12-31T01:44+08:00"
+   "label": "台中市政府",
+   "q": "台中市政府"
+  },
+  {
+   "kw": "灰狼 對 金塊",
+   "traffic": "200+",
+   "start": "2027-01-01T04:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvvFOklbXxixVh8CGZIethx1KV0psSvgs78mOwfNY656Hjx56BXIailsedKlk",
+   "news": [
+    {
+     "t": "【緯來運動STUDIO LIVE】小丑難拖雷隊友灰狼大口咬定金塊｜綠衫軍強拉12連勝書僮率太陽西區前十2026.12.29",
+     "u": "https://tw.sports.yahoo.com/video/%E7%B7%AF%E4%BE%86%E9%81%8B%E5%8B%95-studio-live-%E5%B0%8F%E4%B8%91%E9%9B%A3%E6%8B%96%E9%9B%B7%E9%9A%8A%E5%8F%8B-%E7%81%B0%E7%8B%BC%E5%A4%A7%E5%8F%A3%E5%92%AC%E5%AE%9A%E9%87%91%E5%A1%8A-120009352.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA 文字直播 灰狼 和 金塊 在 2026-12-29 的 play by play",
+     "u": "https://tw-nba.udn.com/nba/play_by_play/370cb0c2-2302-47b5-a0fc-06ba9ab8ffe0",
+     "s": "udn NBA"
+    },
+    {
+     "t": "糗大！戈貝爾NBA生涯首記三分球「飛了」　右腳踩線慘遭沒收",
+     "u": "https://sports.ettoday.net/news/3296586",
+     "s": "ETtoday運動雲"
+    }
+   ],
+   "cat": "sports",
+   "label": "灰狼 vs 金塊",
+   "q": "灰狼 vs 金塊"
+  },
+  {
+   "kw": "hornets vs spurs",
+   "traffic": "200+",
+   "start": "2027-01-01T02:20+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCatdHd37CIuJ357sH8qU088XJ7h_QZ5pBXPyKU6H85DgzRePLa0bC9DMz3t0",
+   "news": [
+    {
+     "t": "Victor Wembanyama breaks Spurs franchise record in dominant win vs. Hornets",
+     "u": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-breaks-spurs-franchise-record-in-dominant-win-vs-hornets-203542022.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Hornets Lose Steam in Second Half, Can't Keep Pace With NBA-Best Spurs",
+     "u": "https://www.si.com/nba/hornets/onsi/hornets-lose-steam-in-second-half-can-t-keep-pace-with-nba-best-spurs",
+     "s": "Sports Illustrated"
+    },
+    {
+     "t": "San Antonio at Charlotte, Final Score: Spurs use second half surge to buzz the Hornets 115-93",
+     "u": "https://www.poundingtherock.com/game-recaps/113022/san-antonio-at-charlotte-final-score-spurs-use-second-half-surge-to-buzz-the-hornets-115-93",
+     "s": "Pounding The Rock"
+    }
+   ],
+   "cat": "sports",
+   "label": "hornets vs spurs",
+   "q": "hornets vs spurs"
+  },
+  {
+   "kw": "67",
+   "traffic": "200+",
+   "start": "2027-01-01T00:40+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThOJrh2GF6_rC0S-FcPNUtepQqqr2zlWQd98VR1ugeEMN_E5G19knF19tJp1c",
+   "news": [
+    {
+     "t": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+     "u": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+     "s": "ESPN"
+    },
+    {
+     "t": "Trump signs new aviation safety law after deadly DC plane crash",
+     "u": "https://www.yahoo.com/news/us/articles/trump-signs-aviation-safety-law-124544904.html",
+     "s": "Yahoo"
+    },
+    {
+     "t": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+     "u": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+     "s": "The Guardian"
+    }
+   ],
+   "cat": "",
+   "label": "67",
+   "q": "67"
   },
   {
    "kw": "李千娜",
@@ -559,7 +672,7 @@
    "ask": 1,
    "label": "klasemen manchester united f.c. vs sunderland",
    "q": "klasemen manchester united f.c. vs sunderland",
-   "nt": "2026-12-31T23:25+08:00"
+   "nt": "2027-01-01T05:55+08:00"
   },
   {
    "kw": "thứ hạng của man utd gặp sunderland",
@@ -640,141 +753,51 @@
    "label": "空氣品質",
    "q": "空氣品質",
    "nt": "2026-12-31T07:44+08:00"
-  },
-  {
-   "kw": "new year's eve",
-   "traffic": "200+",
-   "start": "2026-12-31T00:40+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyAGxSdDWC7QTFkyQijFaUs1y2LwK4o_8QIdhvXfYuCawEjB4d0L9NnXBGESE",
-   "news": [
-    {
-     "t": "New Year's Eve 2026: Where to celebrate, watch fireworks",
-     "u": "https://www.tampabay28.com/news/region-hillsborough/new-years-eve-2026-where-to-celebrate-watch-fireworks-across-tampa-bay",
-     "s": "Tampa Bay 28"
-    },
-    {
-     "t": "Things to do around Tampa & Wesley Chapel: Dec. 31-Jan. 6",
-     "u": "https://www.tampabaybeacons.com/2026/12/29/things-to-do-around-tampa-wesley-chapel-dec-31-jan-6/",
-     "s": "www.tampabaybeacons.com"
-    },
-    {
-     "t": "St. Pete Pier New Year's Eve 2026 Events Guide",
-     "u": "https://hoodline.com/2026/12/st-pete-pier-plans-free-nye-bash-with-double-fireworks-21-masquerade/",
-     "s": "Hoodline"
-    }
-   ],
-   "cat": "",
-   "label": "new year's eve",
-   "q": "new year's eve"
-  },
-  {
-   "kw": "周子瑜",
-   "traffic": "100+",
-   "start": "2026-12-31T22:30+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlJxpg9tKGPOIsBFCC92d0H7eRZSFvsOjibfzm6AMQjjiJQyaLWKBKLhKX54E",
-   "news": [
-    {
-     "t": "子瑜全套LV拍封面秀超狂資源！獲封「腹黑忙內」親揭反差特質超圈粉",
-     "u": "https://istyle.ltn.com.tw/article/42043",
-     "s": "自由時報"
-    },
-    {
-     "t": "封面人物｜周子瑜TZUYU時光顯色：「只要﻿願意嘗試，就有機會遇見不一樣的自己！希望能夠成為粉絲﻿引以為傲的偶像。」",
-     "u": "https://www.elle.com/tw/entertainment/cover-people/a74811600/tzuyu/",
-     "s": "ELLE"
-    },
-    {
-     "t": "周子瑜出道 11 年，她的蛻變代表了什麼？",
-     "u": "https://www.bella.tw/articles/aigc/answer/%E5%91%A8%E5%AD%90%E7%91%9C%E5%87%BA%E9%81%93-61262796",
-     "s": "Bella.tw儂儂"
-    }
-   ],
-   "cat": "",
-   "label": "周子瑜",
-   "q": "周子瑜"
-  },
-  {
-   "kw": "新竹縣政府",
-   "traffic": "100+",
-   "start": "2026-12-31T22:10+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShjueTyDIkN1-DopYcw2mZDBc4IB2T_7BBW8nsB9MlxgCfvgRZGmtJ8s_5Ahw",
-   "news": [
-    {
-     "t": "鄭朝方一上任秒改！網讚爆：新竹要起飛了",
-     "u": "https://tw.news.yahoo.com/%E9%84%AD%E6%9C%9D%E6%96%B9-%E4%B8%8A%E4%BB%BB%E7%A7%92%E6%94%B9-%E7%B6%B2%E8%AE%9A%E7%88%86-%E6%96%B0%E7%AB%B9%E8%A6%81%E8%B5%B7%E9%A3%9B%E4%BA%86-014657807.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "鄭朝方上任首改！ 竹縣府臉書新大頭貼 網對比狂讚：要起飛了",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5686829",
-     "s": "自由時報"
-    },
-    {
-     "t": "鄭朝方上任後第一改！網見「新竹縣政府大頭照」一對比讚翻：好看多了",
-     "u": "https://www.setn.com/news/1963125",
-     "s": "三立新聞"
-    }
-   ],
-   "cat": "",
-   "label": "新竹縣政府",
-   "q": "新竹縣政府"
-  },
-  {
-   "kw": "趣里",
-   "traffic": "100+",
-   "start": "2026-12-31T21:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "趣里、三山凌輝離婚了！男方曾捲不倫偷吃人妻 粉絲嘆：不意外 | 日韓 | 娛樂",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GNDZNWU11cmdnS3pnd25YbVB0ZjYxdzZrSmFoMmNSR1dYZ3hpZW0wSEtrc0txYzg5Z3BaU1l2OGZnYWE1elo4bklWbmg?oc=5",
-     "s": "NOWnews今日新聞"
-    },
-    {
-     "t": "奉子成婚僅1年4月！趣里、三山凌輝宣布離婚　男方偷吃寶塚女星",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mX0hiNWNNamlJMlpaSl90QnFyZXZfQTlubjZnUGhLZ3l0MDVTU2dzWWl3MC1qaGJhNC1McmUtcXFjOVhkZmhKbWpBUlA2QdIBTEFVX3lxTFBZaGhtMzMxM0k2RkhJeENFbmNJYVZreGR5eHp3Z2ducXQzb3NpdG9GUUQyT3BkbFlnYnlXcWgxUWh5WTc1RWcxckhJakg?oc=5",
-     "s": "ETtoday星光雲| ETtoday新聞雲"
-    },
-    {
-     "t": "昔閃婚生子今走上離婚路！趣里跨年發聲「讓大家操心了」 演員尪出軌音樂劇女神",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uSHMwbEhvZVg5YndGUE1ORGhsdE5BQTlTb0ZXT3lsOTZ2eTItVzhucEkwSzlLNG96LVFLeDc3WVVvTklSYlVGa293RGdxNi1NdXlOZ1N2aFozQdIBX0FVX3lxTE94N24xczFlMDBqU1hKbm1xN1RWVmRrNkZCM09UOHFvZUxURERYbUt5M1VaOGo1bThENVVoQTFRaFFBMUpvV2d6U05vak1KanZwcG1OM1pHTDF3T2FaMFNv?oc=5",
-     "s": "噓！星聞"
-    }
-   ],
-   "cat": "",
-   "label": "趣里",
-   "q": "趣里",
-   "nt": "2026-12-31T23:25+08:00"
-  },
-  {
-   "kw": "2883",
-   "traffic": "100+",
-   "start": "2026-12-31T14:10+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "13家金控前11月純益6907億元創同期新高！凱基金漲近七成奪冠-財經焦點情報站",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUREM2FtMWxIMml5OVFGc0pHSzdDc042NnJqUks0VW1paHZQaWFFQ3ZhcXBKV1g2cXB2Z2JmcHoxeTM4RGpkSWFwdl82Qzd2ZWd2MnhrZUVQenQ1ZzNSOTEwaXVobE0tR3RxaTA1ZU9CSTBFUEF0WWtQS3FLeDVvcGZn?oc=5",
-     "s": "CMoney投資網誌"
-    },
-    {
-     "t": "投信近3日買超個股",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIWHpORUJnZ1pZSFl4OWxkQ2lXNkZQVVB2V1kzVE1PWmVOSXppVjg3SlpYS2RITEl1MFdubDlUWldlcDR5eVpJVWlpTS0zdlE3ZnZCeTN3TXU2c1dwbGJxaXdRZEY?oc=5",
-     "s": "TradingView"
-    },
-    {
-     "t": "〈台股盤前要聞〉凱基金廢止現增案、台股封關倒數外資連四買",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16T1pjYlFOYXNkUGlMXzNud3RjbC1WZ2hKdnFQTGhEaUE1TjZXWjAzMnlpWHp2QmY5WkpPWWE2b3JrbGR0OHZnQmZZVEdUSlgzbnJ2TzNOaW8?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "stock",
-   "label": "凱基金 2883",
-   "q": "2883",
-   "nt": "2026-12-31T14:45+08:00"
   }
  ],
  "history": {
+  "2027-01-01": [
+   {
+    "kw": "黃蜂 對 馬刺",
+    "label": "黃蜂 vs 馬刺",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "new year's day",
+    "label": "new year's day",
+    "traffic": "1000+"
+   },
+   {
+    "kw": "grok",
+    "label": "grok",
+    "traffic": "500+"
+   },
+   {
+    "kw": "d社元旦情侶",
+    "label": "d社元旦情侶",
+    "traffic": "500+"
+   },
+   {
+    "kw": "台中市政府",
+    "label": "台中市政府",
+    "traffic": "200+"
+   },
+   {
+    "kw": "灰狼 對 金塊",
+    "label": "灰狼 vs 金塊",
+    "traffic": "200+"
+   },
+   {
+    "kw": "hornets vs spurs",
+    "label": "hornets vs spurs",
+    "traffic": "200+"
+   },
+   {
+    "kw": "67",
+    "label": "67",
+    "traffic": "200+"
+   }
+  ],
   "2026-12-31": [
    {
     "kw": "跨年夜",
@@ -1386,111 +1409,41 @@
     "label": "nba直播",
     "traffic": "200+"
    }
-  ],
-  "2026-12-25": [
-   {
-    "kw": "做多",
-    "label": "做多",
-    "traffic": "2000+"
-   },
-   {
-    "kw": "股災",
-    "label": "股災",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "消費 券",
-    "label": "消費券",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "李㼈兒子李奕龍神似謝霆鋒爆紅,姊姊李紫嫣透露的弟弟最新近況與出道規劃是什麼?",
-    "label": "李㼈帥兒罕見露面「撞臉謝霆鋒」高顏值被狂讚一家四口久違同框- 股市爆料同學會",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "鄭朝鐘",
-    "label": "鄭朝鐘",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "郭美珠",
-    "label": "郭美珠",
-    "traffic": "1000+"
-   },
-   {
-    "kw": "母親",
-    "label": "母親",
-    "traffic": "500+"
-   },
-   {
-    "kw": "彰化議長",
-    "label": "彰化議長",
-    "traffic": "500+"
-   },
-   {
-    "kw": "狄鶯",
-    "label": "狄鶯",
-    "traffic": "500+"
-   },
-   {
-    "kw": "储蓄",
-    "label": "储蓄",
-    "traffic": "500+"
-   },
-   {
-    "kw": "2027",
-    "label": "2027",
-    "traffic": "200+"
-   },
-   {
-    "kw": "台中市政府",
-    "label": "台中市政府",
-    "traffic": "200+"
-   },
-   {
-    "kw": "新光三越",
-    "label": "新光三越",
-    "traffic": "200+"
-   },
-   {
-    "kw": "nike",
-    "label": "nike",
-    "traffic": "200+"
-   },
-   {
-    "kw": "南港lalaport",
-    "label": "南港lalaport",
-    "traffic": "200+"
-   },
-   {
-    "kw": "請告訴我唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點。",
-    "label": "唐綺陽與白瑜解析2027年各星座運勢的最新預測,包含獅子座財運及雙魚座財務風險等重點",
-    "traffic": "200+"
-   },
-   {
-    "kw": "米津 玄 師 演唱 會",
-    "label": "米津玄師演唱會",
-    "traffic": "200+"
-   },
-   {
-    "kw": "晚餐",
-    "label": "晚餐",
-    "traffic": "200+"
-   },
-   {
-    "kw": "請告訴我林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱的最新消息",
-    "label": "林曉培走出低谷、還清債務以及籌備新音樂作品和登苗栗耶誕城開唱",
-    "traffic": "200+"
-   },
-   {
-    "kw": "王祖賢",
-    "label": "王祖賢",
-    "traffic": "200+"
-   }
   ]
  },
  "daily": {
+  "2027-01-02": [
+   [
+    "0 18 歲每月 5000",
+    "200+",
+    "安心亞",
+    "5000+"
+   ],
+   [
+    "戀愛的條件",
+    "1000+",
+    "灰狼 vs 金塊",
+    "200+"
+   ],
+   [
+    "輝達",
+    "1000+",
+    "證券",
+    "200+"
+   ],
+   [
+    "長榮航空",
+    "500+",
+    "成長津貼",
+    "2000+"
+   ],
+   [
+    "空氣品質",
+    "200+",
+    "預算",
+    "500+"
+   ]
+  ],
   "2027-01-01": [
    [
     "跨年夜",
@@ -1714,38 +1667,6 @@
     "台南市長",
     "100+"
    ]
-  ],
-  "2026-12-25": [
-   [
-    "灰熊 vs 暴龍",
-    "200+",
-    "紅包",
-    "5000+"
-   ],
-   [
-    "川普",
-    "2000+",
-    "中磊",
-    "200+"
-   ],
-   [
-    "吳淡如",
-    "200+",
-    "韓國",
-    "500+"
-   ],
-   [
-    "湖人 vs 金塊",
-    "500+",
-    "退休",
-    "200+"
-   ],
-   [
-    "1日手術不住院 商保也能理賠",
-    "500+",
-    "南亞科",
-    "200+"
-   ]
   ]
  },
  "cards": [
@@ -1755,7 +1676,6 @@
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
-  "2026-12-26",
-  "2026-12-25"
+  "2026-12-26"
  ]
 }
