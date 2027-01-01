@@ -12,6 +12,11 @@
     "traffic": "1000+"
    },
    {
+    "kw": "侯漢廷",
+    "label": "侯漢廷",
+    "traffic": "1000+"
+   },
+   {
     "kw": "grok",
     "label": "grok",
     "traffic": "500+"
@@ -19,6 +24,21 @@
    {
     "kw": "d社元旦情侶",
     "label": "d社元旦情侶",
+    "traffic": "500+"
+   },
+   {
+    "kw": "太陽 對 尼克",
+    "label": "太陽 vs 尼克",
+    "traffic": "500+"
+   },
+   {
+    "kw": "消费券",
+    "label": "消费券",
+    "traffic": "500+"
+   },
+   {
+    "kw": "雷霆 對 熱火",
+    "label": "雷霆 vs 熱火",
     "traffic": "500+"
    },
    {
@@ -39,6 +59,26 @@
    {
     "kw": "67",
     "label": "67",
+    "traffic": "200+"
+   },
+   {
+    "kw": "吳明鴻",
+    "label": "吳明鴻",
+    "traffic": "200+"
+   },
+   {
+    "kw": "合作金库商业银行",
+    "label": "合作金库商业银行",
+    "traffic": "200+"
+   },
+   {
+    "kw": "自由球員",
+    "label": "自由球員",
+    "traffic": "200+"
+   },
+   {
+    "kw": "kawasaki",
+    "label": "kawasaki",
     "traffic": "200+"
    }
   ],
