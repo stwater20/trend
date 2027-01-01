@@ -25,6 +25,56 @@
    ]
   },
   {
+   "kw": "強烈大陸冷氣團與下週冷空氣的最新天氣預報與低溫特報資訊",
+   "label": "強烈大陸冷氣團與下週冷空氣的最新天氣預報與低溫特報",
+   "traffic": "2000+",
+   "start": "2027-01-01T23:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "明天天氣「強烈大陸冷氣團」來襲！雙北等8縣市低溫特報 清晨低溫下探10℃",
+     "u": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxONC1oZ01yV09EM3pPcVpIZGF5OVg1MzVRMlpJblR1OVJDQ1RhM2hfUXR0OVE2ejdBdHljd0twa3JoWmNHQ2JPMjJjTmlGUDYyVVROcFFtMW5rMk9ZY0tWdTUybTlYM3A4a2dwNWYtbmwya1E2bUZGUDU3NjM1cElGaElVN3YxbDZaUHRQOFNlVHJuLUhfWlE3SGlLTWZrSk9kTkIzclVXNk5jc3UxdGI4YWN5cmhQV2MtMjl6T21peklHc2JTSUMxZlEwaWNISVhrbHl2a1RXZmNHUUdCRGZBSVRSOGJzalM1NlNZOW1KU2NUMXZyMjktYi1zU3VmQk9tcy1xcFZ0bkZpMDM0clJiaUdNYm1SbEJuNjdOdExrd3pHakYxLTlDM3kyV3JMRlRaUGY1WkRkY2dienE5SEF0eWk5Z3NUTEhPNmdWenA0T041S1dYa2JKQnJZZFJUUWxlUENzNFFOc2FIZmEzMjhOQkRUOGlqc3VCbEVXWFFfSWV3UmFwMUhpV2ZNZDR2a3NKcWIxcXRET2FnQXd0R1dDTXAtYlZxUDJzNWV1cF8ySjJsc0x2dTJxN09WTndZajlxM0RPSy1kSHhTS2JVeHlZWEtOUHNYal8z?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "明天的天氣／強烈冷氣團來了！氣溫跌破10度轉濕冷「最冷時段曝」， 何時回暖一次看",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSVUVFWVU4aDhWYVZ0X1AyZ0gyMmRUdERrZWR0WVRjemZ0d2QzeGo5OHdvSjREN3JpNUtFUjUzSXhQNndLVVcyVFJjaG9ETC1B?oc=5",
+     "s": "風傳媒"
+    },
+    {
+     "t": "升級強烈大陸冷氣團天氣寒冷 周末2天清晨低溫探10度以下",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fZDFRcTh4enhjODRyWkhySEd0a3JBN1R3SWpyakUtYWhYdVctTUxvV2NFTWRuNTQ1SndvWDVINkNDUnRXclhUWlpTc1JNLXRoSVYtU2taNkU?oc=5",
+     "s": "梅花新聞網"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "請告訴我嘉義市元旦夜發生規模3.3地震的最新情況與各地震度",
+   "label": "嘉義市元旦夜發生規模3.3地震的最新情況與各地震度",
+   "traffic": "2000+",
+   "start": "2027-01-01T23:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "嘉義元旦晚間突搖晃！規模3.3震央就在市區 民眾嚇一跳",
+     "u": "https://udn.com/news/story/7266/9975391",
+     "s": "udn"
+    },
+    {
+     "t": "快訊／嘉義晚間規模3.3極淺層地震！距市政府僅3.4公里",
+     "u": "https://news.ebc.net.tw/news/living/588733",
+     "s": "東森新聞"
+    },
+    {
+     "t": "轟！ 地鳴巨響後瞬間搖動 嘉義市晚間9：09規模3.3地震",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5689980",
+     "s": "自由時報"
+    }
+   ],
+   "ask": 1
+  },
+  {
    "kw": "new year's day",
    "label": "new year's day",
    "traffic": "1000+",
@@ -221,6 +271,54 @@
      "t": "20萬跨年人潮湧入! 信義區超商\"拆門.增收銀台\"備戰",
      "u": "https://tw.stock.yahoo.com/news/20%E8%90%AC%E8%B7%A8%E5%B9%B4%E4%BA%BA%E6%BD%AE%E6%B9%A7%E5%85%A5-%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%B6%85%E5%95%86-%E6%8B%86%E9%96%80-%E5%A2%9E%E6%94%B6%E9%8A%80%E5%8F%B0-%E5%82%99%E6%88%B0-102112284.html",
      "s": "Yahoo股市"
+    }
+   ]
+  },
+  {
+   "kw": "黃博多",
+   "label": "黃博多",
+   "traffic": "500+",
+   "start": "2027-01-01T22:10+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "中信兄弟》黃博多有望重返中職！ 所屬球團發出聲明",
+     "u": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E5%85%84%E5%BC%9F-%E9%BB%83%E5%8D%9A%E5%A4%9A%E6%9C%89%E6%9C%9B%E9%87%8D%E8%BF%94%E4%B8%AD%E8%81%B7-%E6%89%80%E5%B1%AC%E7%90%83%E5%9C%98%E7%99%BC%E5%87%BA%E8%81%B2%E6%98%8E-152939238.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "棒球》有望重返中職？ 前中信兄弟洋投黃博多傳與台灣球團簽約",
+     "u": "https://sports.ltn.com.tw/news/breakingnews/5690000",
+     "s": "自由體育"
+    },
+    {
+     "t": "黃博多回歸中信兄弟？墨聯球隊聲明洩端倪：已經跟某中職球隊簽約 | 棒球 | 運動",
+     "u": "https://www.nownews.com/news/6905447",
+     "s": "NOWnews今日新聞"
+    }
+   ]
+  },
+  {
+   "kw": "復仇者聯盟末日崛起",
+   "label": "復仇者聯盟末日崛起",
+   "traffic": "500+",
+   "start": "2027-01-01T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "《復仇者5》催票房又出新招！本週五起4DX 版推出全新「末日模式」加強末日博士魔法的放映效果",
+     "u": "https://www.toy-people.com/?p=118316",
+     "s": "玩具人 TOY PEOPLE"
+    },
+    {
+     "t": "【GQ 科普】《復仇者聯盟：末日崛起》關鍵處「鬥界」是什麼？會如何銜接到《秘密戰爭》？",
+     "u": "https://www.gq.com.tw/article/%E9%9B%BB%E5%BD%B1-%E6%BC%AB%E5%A8%81-%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F5%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7-%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD-%E6%BC%AB%E7%95%AB",
+     "s": "GQ Taiwan"
+    },
+    {
+     "t": "《復仇者聯盟》推4DX末日模式！1/1登場加碼熱浪、降雨、氣味！",
+     "u": "https://www.juksy.com/article/162522",
+     "s": "JUKSY 街星"
     }
    ]
   },
@@ -446,7 +544,23 @@
    "traffic": "200+",
    "start": "2027-01-01T17:40+08:00",
    "cat": "",
-   "news": [],
+   "news": [
+    {
+     "t": "世界棒球年終排名出爐！中華隊第2寶座拉警報 12強賽成關鍵",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96eVE1N0ppMzVsSjFGVEJ1N0pUZDNuNFdQcktYUFlfYnNjU29lTDFNTlFYRzFwWnVCM3JrT1VqTTlfSk5NYjJqckYwQ0ZxbTRnUlM0?oc=5",
+     "s": "中天新聞網"
+    },
+    {
+     "t": "棒球》WBSC公布2026年年終世界排名 台灣穩居第2、委內瑞拉雙冠大補積分居第3",
+     "u": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPQjFCRkZxWWlNSHdTRWY2aUdhUHR5WnM3ZXJoTUItMzUtTUh1enctNkp1Y3hnMldHcG1SVE80Q2xVTDlyTlpldFB6dUZ5TlVhbEF2dTl3SmUxNEp3dDYxa2FBWi0ta3d0bkt4NXZfRWdLVnl5MHVibTBtMk9sdHNrMlRTZFRDejdJRUxkRWtOSUI2eGtyMHlGTkk4Rk05c2h5amhyTWw3dENZRUZuZHJEcENueDVBU0tTTFJEU0NWUThKVnNxRmcxNkdrNTM2WEJEaFZJamc5cURVeTZUMVJoTHM0dXo4bGlFRVNxM2pKV1ZWZ2RsMGZ5NHZPZnREcHY2WVltX3JsTnhMcXppUDB4OXFjcXFGamtvckNOTXFxU1VMNDVibWJQXzJkN25MUkU5Z0tlb3BOUHZwS25rcG45Y3VlMkkzVzF3c21HVk41Z2RQTjhHOEFPRU5zYTg1OVZkd2ZTMnVXMDJlOUFCLVZHamRQWWU3X1ppUFRKU1BpZE1xczU1T1I2MnNWb21RTlF0Q1RGcFIwSDJxZjJyYk04RnZZS2JhZXdGV0RqNXVKUGVITVgwb1hac0htTHRvR0ZfM2h5cDVxM0luaUQ5RjQ3UE9vQQ?oc=5",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "棒球》WBSC 2026年終結算 台灣世界第2",
+     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5IaXduQ3c4QjFaYTBkZlNfQmt4UmFlUk1aWFFaMkQxQlV3WGljS0NrX2V3cndVQ2VzUVh5c2hPMEh4LXZESFE?oc=5",
+     "s": "TSNA體育新聞團隊"
+    }
+   ],
    "ask": 1
   },
   {
@@ -544,7 +658,79 @@
      "s": "東森新聞"
     }
    ]
+  },
+  {
+   "kw": "自助餐",
+   "label": "自助餐",
+   "traffic": "200+",
+   "start": "2027-01-01T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "自助餐優惠｜尖沙咀太子酒店SAVVY自助餐優惠！帝王蟹龍蝦晚餐HK$417起、年初二煙花觀賞台攻略",
+     "u": "https://hk.news.yahoo.com/%E8%87%AA%E5%8A%A9%E9%A4%90%E5%84%AA%E6%83%A0-%E5%B0%96%E6%B2%99%E5%92%80%E5%A4%AA%E5%AD%90%E9%85%92%E5%BA%97savvy%E8%87%AA%E5%8A%A9%E9%A4%90%E5%84%AA%E6%83%A0-%E5%B8%9D%E7%8E%8B%E8%9F%B9%E9%BE%8D%E8%9D%A6%E6%99%9A%E9%A4%90hk-417%E8%B5%B7-%E5%B9%B4%E5%88%9D%E4%BA%8C%E7%85%99%E8%8A%B1%E8%A7%80%E8%B3%9E%E5%8F%B0%E6%94%BB%E7%95%A5-162959156.html",
+     "s": "Yahoo"
+    },
+    {
+     "t": "「生活晴報 今期至HIT推介」",
+     "u": "https://skypost.hk/article/4248907/%E7%94%9F%E6%B4%BB%E6%99%B4%E5%A0%B1-%E4%BB%8A%E6%9C%9F%E8%87%B3HIT%E6%8E%A8%E4%BB%8B",
+     "s": "晴報 Sky Post"
+    },
+    {
+     "t": "北角海逸酒店 KITKAT 下午茶買一送一｜2 位 $333.6 連加一",
+     "u": "https://konggokhk.com/harbour-plaza-north-point-kitkat-afternoon-tea-buy-one-get-one-hong-kong/",
+     "s": "KONGGOK"
+    }
+   ]
+  },
+  {
+   "kw": "美麗佳人",
+   "label": "美麗佳人",
+   "traffic": "100+",
+   "start": "2027-01-01T22:20+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "河智苑48歲維持緊實身材！「懲罰肌肉」運動法公開 每天15分鐘只練1動作",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zTDdDblh4ZWJZZTg1U0t1WDJfMFFaNk5OQkNWQnh6N3BPSmJDWDdLcEtRZFY4ODRlTG5HNzMyeElWUE1GNmJ6YTl6LXpYNWoyZnc?oc=5",
+     "s": "ETtoday新聞雲"
+    },
+    {
+     "t": "Change Maker｜蘿倫Lauren：「美的定義就是，你自己喜歡就好。自己喜歡的風格，就是最美的風格。」",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbW9QM1NQTEZ6TnR4dHVpQlR1RjN1cGM4OVVtMUZMX050cE10MkJWQS00MFp1WHhXT1JrS2hOWjdxb3lhUkZ0dmtwMUxzY3VLN3pFaF83MllaQXFMLTBpdWRoMU9XWTQ?oc=5",
+     "s": "Marie Claire 美麗佳人"
+    },
+    {
+     "t": "42歲申敏兒坦言「以前的褲子穿不下」！公開體態管理祕訣：早餐先吃這2樣、愛喝「魔女湯」",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mVTdJSlRuejBUUTdQLVQ0YXJleXNwSE5kSF9sdHMzRFJJbm9TY1p6eERld2ZyM3VaSVdZOTFMVVhCSUYtOW9DdW5QeTB4RkN3WDNlRlZ0SFJxQdIBX0FVX3lxTE5QRE4zcFBEYlRLU0hBTDFYT0NXVWh3YVdaT01zbGxoWnVSNlZnaWNpYjFzNUdlaUhaZ2dTS1hQRmR6R0ExWHI3UzBfZE5IN0l3LWk1X2hGVnRXdUdyazlz?oc=5",
+     "s": "udnSTYLE"
+    }
+   ]
+  },
+  {
+   "kw": "中華人民共和國軍力報告",
+   "label": "中華人民共和國軍力報告",
+   "traffic": "100+",
+   "start": "2027-01-01T23:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "美國軍力報告揭中共野心！吳釗燮點名「豪豬法案」：台灣決心捍衛自由",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43dm1nTEZwR1QwMmdDbjJCWnBVRDRLd1pnUEFTUVJBZWd0UlNWUEZ2dHdvamZzSmxJU1F2SlFrM3hGNGU0RkNIMNIBTEFVX3lxTFB5SmZQUWRld1pZZ1NhMHNLNDEya25PVVZnTTlaZExfVXFGaDNxMExwaGxnM2JvX0k4NGNkR0VPMXFPcHNpTFFUaUhWc0I?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "中共擴張野心升溫 吳釗燮點名美豪豬法案",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtdDN4OHdPUGJjMm5oSmpnMVAybTlvQlRXTjdvLTJ2d3pBX1ZkWUZ3X3NrTlpHeW9JVnVnOG9JMFNtOVYtc2dWbWJYUzQyaW5zUEtQT3J5eXlQYkFQdGc?oc=5",
+     "s": "鏡週刊Mirror Media"
+    },
+    {
+     "t": "學者：中國擴張海上軍力 不僅針對台灣",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNTVBN1BKQzNYRmFZQ3NLMVN3V0JITklwZUFUV0t3NVB6ZUtRY1Y2b05QaXVWQ0pqbnhGcTQzVVh2WWVkTXNkZnRKc3pZaEFuRjIzMVZON1F0c1hXS1E0UdIBZkFVX3lxTE9fQ1FxbjlsUHQ0VUdlYkVVMjZid2ZtQm1kXzFtQ1NUcURLLTNxSU44cnViMlpHT2NEeG5JTlJiR0pXamVIekRkMWl6WXFvcUNUMFdJMU13OEtTNEFaLTd0bHJZYVJEZw?oc=5",
+     "s": "自由時報"
+    }
+   ]
   }
  ],
- "updated": "2027-01-01T19:22+08:00"
+ "updated": "2027-01-02T03:59+08:00"
 }
