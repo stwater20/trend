@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 10:50",
- "updated_iso": "2027-01-01T10:50+08:00",
+ "updated": "2027-01-01 19:22",
+ "updated_iso": "2027-01-01T19:22+08:00",
  "items": [
   {
    "kw": "安心亞",
@@ -81,49 +81,6 @@
    "q": "李雅英"
   },
   {
-   "kw": "2026年台股封關表現及個股漲跌分化的最新分析",
-   "traffic": "2000+",
-   "start": "2026-12-31T13:40+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnUg0E8ln4Dz8CmXmtnC5vwyIHW2dMZds1treqpBfz2IM4bg7AFAeBf0_1LLI",
-   "news": [
-    {
-     "t": "台股2026年最後交易週 法人：留意兩大訊號",
-     "u": "https://pchome.megatime.com.tw/news/cat1/20261227/79833860863846207003.html",
-     "s": "PChome Online 股市"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "台股2026年最後交易週 法人：留意兩大訊號",
-   "q": "台股2026年最後交易週 法人：留意兩大訊號"
-  },
-  {
-   "kw": "成長 津貼",
-   "traffic": "2000+",
-   "start": "2026-12-31T13:20+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsp7M2ttiSXD9Iff1wXfRoA26oSB5yoBv9sPjN124C1SISQPGzlyBNpgIpPm4",
-   "news": [
-    {
-     "t": "「0至18歲每月5000元津貼」上路 1/4起「依身分證」分流申請",
-     "u": "https://news.ttv.com.tw/news/11512310001100W",
-     "s": "台視新聞網"
-    },
-    {
-     "t": "每月5千成長津貼將上路！1／4開放申請 但撥款還要等等",
-     "u": "https://tw.stock.yahoo.com/news/%E6%AF%8F%E6%9C%885%E5%8D%83%E6%88%90%E9%95%B7%E6%B4%A5%E8%B2%BC%E5%B0%87%E4%B8%8A%E8%B7%AF-1-4%E9%96%8B%E6%94%BE%E7%94%B3%E8%AB%8B-%E4%BD%86%E6%92%A5%E6%AC%BE%E9%82%84%E8%A6%81%E7%AD%89%E7%AD%89-061712074.html",
-     "s": "Yahoo股市"
-    },
-    {
-     "t": "政府要發大紅包了！2027起全國每人「每月5000元現金」符合條件自動入帳， 成長津貼發放金額方式",
-     "u": "https://www.storm.mg/lifestyle/11196112",
-     "s": "風傳媒"
-    }
-   ],
-   "cat": "",
-   "label": "成長津貼",
-   "q": "成長津貼"
-  },
-  {
    "kw": "侯漢廷",
    "traffic": "1000+",
    "start": "2027-01-01T10:30+08:00",
@@ -200,6 +157,58 @@
    "cat": "",
    "label": "戀愛的條件",
    "q": "戀愛的條件"
+  },
+  {
+   "kw": "7 11 咖啡",
+   "traffic": "500+",
+   "start": "2027-01-01T18:30+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHP83iIt4K2ey4f2VojuP1Hhug9LVmZ22Y27YDxTCPRmvac3OdmCgwxftCADk",
+   "news": [
+    {
+     "t": "元旦7-11美式拿鐵買8送8！全家寄杯買30送30 美式買20送27限今天 | 生活消費 | 生活",
+     "u": "https://www.nownews.com/news/6905114",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "2027元旦咖啡優惠！7-11拿鐵買一送一、全家10點買30送30，星巴克送可麗露",
+     "u": "https://www.elle.com/tw/life/hot-news/g74826013/2027-newyears-sale-jan/",
+     "s": "ELLE"
+    },
+    {
+     "t": "20萬跨年人潮湧入! 信義區超商\"拆門.增收銀台\"備戰",
+     "u": "https://tw.stock.yahoo.com/news/20%E8%90%AC%E8%B7%A8%E5%B9%B4%E4%BA%BA%E6%BD%AE%E6%B9%A7%E5%85%A5-%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%B6%85%E5%95%86-%E6%8B%86%E9%96%80-%E5%A2%9E%E6%94%B6%E9%8A%80%E5%8F%B0-%E5%82%99%E6%88%B0-102112284.html",
+     "s": "Yahoo股市"
+    }
+   ],
+   "cat": "",
+   "label": "7 11 咖啡",
+   "q": "7 11 咖啡"
+  },
+  {
+   "kw": "夜市",
+   "traffic": "500+",
+   "start": "2027-01-01T17:30+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjrFvN3tGBBI6x71meKWynM-YHLyKCId2AooX_6-xTXcPlOcsc4Sesf1F2WY0",
+   "news": [
+    {
+     "t": "獨家／萬華梧州街夜市口 72歲翁遭車兩度輾斷骨",
+     "u": "https://news.ebc.net.tw/news/society/588688",
+     "s": "東森新聞"
+    },
+    {
+     "t": "獨家／兩條路串起3夜市 梧州街口無號誌一個月3撞 | EBC 東森新聞",
+     "u": "https://today.line.me/tw/v3/article/1Dz73B8",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "《貓咪大戰爭》攻佔寧夏夜市！集3格貼紙領獎，闖關只限5晚！",
+     "u": "https://www.juksy.com/article/162900",
+     "s": "JUKSY 街星"
+    }
+   ],
+   "cat": "",
+   "label": "夜市",
+   "q": "夜市"
   },
   {
    "kw": "太陽 對 尼克",
@@ -315,7 +324,7 @@
    "cat": "",
    "label": "d社元旦情侶",
    "q": "d社元旦情侶",
-   "nt": "2027-01-01T05:55+08:00"
+   "nt": "2027-01-01T19:22+08:00"
   },
   {
    "kw": "cdtv",
@@ -344,84 +353,146 @@
    "q": "cdtv"
   },
   {
-   "kw": "台達電",
-   "traffic": "500+",
-   "start": "2026-12-31T14:20+08:00",
-   "pic": "",
+   "kw": "臺北捷運",
+   "traffic": "200+",
+   "start": "2027-01-01T18:40+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2SgRWuOrWRe7Q8gsfzfopq8bnN24efoY53-mdjvyURTWFwJhERdrLzsgQlrI",
    "news": [
     {
-     "t": "曾列台灣前四大富豪！台達電創辦人鄭崇華辭世享耆壽92歲",
-     "u": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNUmVwLXhvbWh2SjRQNG1SdGc3VGpWYWxXZUtMdUVPeGxNdXZ1VUVVc3JqVkp1UDJfM0ZNTVRPSTlRWE1DQTc1ckRyaXJtWGxBbEhCVmlrYkZjS0pVMkgwbGZfbEFoTXc4d1Utd1FqRTFWajVKa1RzSWpXc01hWTBtSUQ5by1SVlh3ckxzNjdVSGQyVlpQUThkU0llajBwNFZlT0s5dXhJbFp2ME9VaDl2MmQ2QnFodFJBTU1MUFo3enRKRTc5aFo0QkxTemY4NUZlSnZwTU5JeWhJdWt2TXc0UW8ySUdrTGhoLXZ3ZV9vQkZJSGh5VVJaMHhLMkxJcVVvVXBKN0N3R0hjNHBEY2pUWEprazIxQjRVR1VzUS02WHBvbV9FRk1nNU5SZ05vbF9XeXJud2FUa3Zkcmk5WVBOYkhETGtlVmZZa2g4MlNxTXJ2QVJOaURyTXBrNGVWRTMyYVpTN3RVeWhzekN2VkhjM09PMVNhRkZobkk4MTJ3dzFSY3hSQVlmRnlR?oc=5",
-     "s": "Yahoo股市"
+     "t": "愛心卡限本人使用 違者須補票再付50倍違約金",
+     "u": "https://news.pts.org.tw/article/842633",
+     "s": "公視新聞"
     },
     {
-     "t": "台達電創辦人鄭崇華逝世 享耆壽92歲",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhQWU3bDI4THNZbHg1djdBTVRXQlc5S25OMENnUF85bnAxZGMxaGYwNFNrX2VST2MwSjBnSERmTS1ad1hmY1Q2S3JVOGdVUTF10gFWQVVfeXFMTVM1VVhWenEwTFN6Wnk2M3Q2MEp1QU91Q0lnV1NfMmtvU01tZndDR1Q0LWFxbUZyS29vZEUwckN4dzZFZEpYUkl0d0VZN2FTd3BBWVFJb3c?oc=5",
-     "s": "udn"
+     "t": "自爆家人狂用她愛心卡「點數不用完很浪費」 北捷報警提告詐欺- 生活",
+     "u": "https://www.chinatimes.com/realtimenews/20270101000999-260405",
+     "s": "中時新聞網"
     },
     {
-     "t": "台達電創辦人鄭崇華辭世，享壽 92 歲：他寧可接不到訂單，也不准員工拿回扣、跑聲色場所",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LbTNnMG1GOHY4czJ6ZE9RY2FQRUh6N1VhcmtabDkyTk5qR0d5am9zNjEwd0F6VF9QdHdmUzJGcnVZa0xUUVRIYlF5a0pCMmlIQVFSZzJxblVVbC1MbUFLWQ?oc=5",
-     "s": "經理人"
-    }
-   ],
-   "cat": "stock",
-   "label": "台達電",
-   "q": "台達電",
-   "nt": "2026-12-31T23:25+08:00"
-  },
-  {
-   "kw": "預算",
-   "traffic": "500+",
-   "start": "2026-12-31T13:40+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "2027三大變數襲來！政治干預、政府停擺與預算緊縮夾擊 美經濟數據還能信嗎？",
-     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mUzhRN0dsZEYzcGN4WktNYVhVYkdoMjRtMmozRzBqdVBKU3ZWWkxkR3RvZW91NGljRm9DMmdaSzhtQUF0blVnanBIc1F0eFk?oc=5",
-     "s": "鉅亨網"
-    },
-    {
-     "t": "明天新年！2027總預算尚未審完 民進黨籲：照顧人民不只普發現金",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jVkxzalBaSGE4b2RkNk1hUUxtOUwxTjh0WC1xWVctbUJUN3BJVzluTkcwSFd0dEh1SC1QVTkyd0FRUGJFcjZUREwtSGpBaGU20gFWQVVfeXFMTk9KQkFpSmNUc3FKVm91MmNoY3VxNjhhcmlNUk1WT0xTVnFNam9yMEo4WTZhVEl1ZERYQlZIN3c3T3BycWlWWHFkeFA2UmFiVVRLVHRFSnc?oc=5",
-     "s": "UDN"
-    },
-    {
-     "t": "聯大通過2027年度聯合國常規預算- 國際",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTHNKcWU1aWpsVmFrcmwwUUtmb08zTzJUOWRvS1gzcDVGMzFQTktIUVdKUlFQRzVxakVXU3BSUXZBZzJ5N01ya2dIdC14TE44Y2ZabEZTN3QzVUlRWFVjMHA5OGEtZnQ0VEpvVUZzcXlZb3RVbXhz?oc=5",
-     "s": "香港文匯報"
+     "t": "家人冒用愛心卡嗆「免費就是爽」 北捷：已報警",
+     "u": "https://news.ebc.net.tw/news/society/588635",
+     "s": "東森新聞"
     }
    ],
    "cat": "",
-   "label": "預算",
-   "q": "預算",
-   "nt": "2026-12-31T14:45+08:00"
+   "label": "臺北捷運",
+   "q": "臺北捷運"
   },
   {
-   "kw": "布蘭登·威廉斯",
-   "traffic": "500+",
-   "start": "2026-12-31T13:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEf-ZcAB5zaL_MwrGu-DbxQLR97N2QWRDuL9cNjiCH4ZuiILelGt0YFsbbEmU",
+   "kw": "姜厚任",
+   "traffic": "200+",
+   "start": "2027-01-01T18:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyGvUTyFrHQfchzaB6wKcBQsWJ-2NTtGtrwDDTA9kmGnLqgurkK6ehAZ2pGRc",
    "news": [
     {
-     "t": "[流言板]布克本赛季12月份10次30+分，追平个人生涯最多纪录",
-     "u": "https://m.hupu.com/bbs/645052533",
-     "s": "虎扑体育网"
+     "t": "姜厚任小24歲女友捲千萬借款風暴！昔恩師班鐵翔不忍發聲：欠錢還錢",
+     "u": "https://tw.news.yahoo.com/%E5%A7%9C%E5%8E%9A%E4%BB%BB%E5%B0%8F24%E6%AD%B2%E5%A5%B3%E5%8F%8B%E6%8D%B2%E5%8D%83%E8%90%AC%E5%80%9F%E6%AC%BE%E9%A2%A8%E6%9A%B4-%E6%98%94%E6%81%A9%E5%B8%AB%E7%8F%AD%E9%90%B5%E7%BF%94%E4%B8%8D%E5%BF%8D%E7%99%BC%E8%81%B2-%E6%AC%A0%E9%8C%A2%E9%82%84%E9%8C%A2-072200863.html",
+     "s": "Yahoo新聞"
     },
     {
-     "t": "勇士逆转未果，近九战七负连跌至西部第十一！未来七连主场寄希望于库里复出",
-     "u": "https://m.sohu.com/a/1122009514_121672186?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "s": "搜狐网"
+     "t": "班鐵翔桃李滿天下學生都出事！　王大陸逃兵、陳苡儷陷千萬糾紛",
+     "u": "https://stars.udn.com/star/story/10091/9975045",
+     "s": "噓！星聞"
     },
     {
-     "t": "布克：抓痕显眼只因我皮肤白 穆雷今天表现就是我们所期待的水准",
-     "u": "https://www.qie.tv/news/detail/20260397221701",
-     "s": "企鹅体育"
+     "t": "王大陸爆閃兵後斷聯！昔日恩師曝光「王爸私訊」 心軟喊話：人非聖賢孰能無過",
+     "u": "https://ent.ltn.com.tw/news/breakingnews/5689786",
+     "s": "自由娛樂"
     }
    ],
    "cat": "",
-   "label": "布蘭登·威廉斯",
-   "q": "布蘭登·威廉斯"
+   "label": "姜厚任",
+   "q": "姜厚任"
+  },
+  {
+   "kw": "算命",
+   "traffic": "200+",
+   "start": "2027-01-01T18:20+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAVcXr6ye5Y9mbHXJx00pVxPjBhrb2M0kqNNJqC5my4WKwB4qwxWcGigLIeOM",
+   "news": [
+    {
+     "t": "2027年1月週末靈感清單！全台最大算命市集「命運情報局」、原創設計「文具小集」，新年精彩活動一次安排",
+     "u": "https://www.vogue.com.tw/article/weekend-culture-market-2027-jan",
+     "s": "Vogue Taiwan"
+    },
+    {
+     "t": "台北六福萬怡命運情報局算命市集！敘日Buffet四人同行一人免費、抽2萬元住宿券",
+     "u": "https://travel.yam.com/article/142027",
+     "s": "輕旅行"
+    },
+    {
+     "t": "進駐算命市集《命運情報局FIA》 台北六福萬怡推三重開運體驗",
+     "u": "https://cnews.com.tw/204261223a01/",
+     "s": "匯流新聞網"
+    }
+   ],
+   "cat": "",
+   "label": "算命",
+   "q": "算命"
+  },
+  {
+   "kw": "晚餐",
+   "traffic": "200+",
+   "start": "2027-01-01T17:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqd9p2qZHGN9qTZnQh1IKk6t-ISBKE_WqV8mMFYKjQn4KP2BTPeaodHa9LieA",
+   "news": [
+    {
+     "t": "同框苗博雅吃晚餐！秦慧珠驚喊：某些議題上出現「意想不到的共識」",
+     "u": "https://tw.news.yahoo.com/%E5%90%8C%E6%A1%86%E8%8B%97%E5%8D%9A%E9%9B%85%E5%90%83%E6%99%9A%E9%A4%90-%E7%A7%A6%E6%85%A7%E7%8F%A0%E9%A9%9A%E5%96%8A-%E6%9F%90%E4%BA%9B%E8%AD%B0%E9%A1%8C%E4%B8%8A%E5%87%BA%E7%8F%BE-%E6%84%8F%E6%83%B3%E4%B8%8D%E5%88%B0%E7%9A%84%E5%85%B1%E8%AD%98-081100949.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "若重來一次還會選擇嚴格監督北市府嗎？秦慧珠吐大白話- 政治",
+     "u": "https://www.chinatimes.com/realtimenews/20261231004809-260407",
+     "s": "中時新聞網"
+    },
+    {
+     "t": "和苗博雅共進晚餐！秦慧珠曝：某些議題上有意想不到共識",
+     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5689795",
+     "s": "自由時報"
+    }
+   ],
+   "cat": "",
+   "label": "晚餐",
+   "q": "晚餐"
+  },
+  {
+   "kw": "請告訴我世界棒壘球總會最新年終排名的詳細積分與中華隊表現。",
+   "traffic": "200+",
+   "start": "2027-01-01T17:40+08:00",
+   "pic": "",
+   "news": [],
+   "cat": "",
+   "ask": 1,
+   "label": "世界棒壘球總會最新年終排名的詳細積分與中華隊表現",
+   "q": "世界棒壘球總會最新年終排名的詳細積分與中華隊表現",
+   "nt": "2027-01-01T19:22+08:00"
+  },
+  {
+   "kw": "新社火災",
+   "traffic": "200+",
+   "start": "2027-01-01T17:00+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMAXVqjFVRpERTv4I3yKs_j0h_N4EdyetsWuTUy6Kmyk3uQ6puu-8jY84q_IA",
+   "news": [
+    {
+     "t": "台中新社香菇寮元旦陷火海！濃煙竄天伴爆裂巨響 「香菇街」急封路救災",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%96%B0%E7%A4%BE%E9%A6%99%E8%8F%87%E5%AF%AE%E5%85%83%E6%97%A6%E9%99%B7%E7%81%AB%E6%B5%B7-%E6%BF%83%E7%85%99%E7%AB%84%E5%A4%A9%E4%BC%B4%E7%88%86%E8%A3%82%E5%B7%A8%E9%9F%BF-%E9%A6%99%E8%8F%87%E8%A1%97-%E6%80%A5%E5%B0%81%E8%B7%AF%E6%95%91%E7%81%BD-082300536.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "彰縣芳苑工廠下午大火濃煙擴散封路灌救無傷亡| 社會",
+     "u": "https://www.cna.com.tw/news/asoc/202701010169.aspx",
+     "s": "中央社 CNA"
+    },
+    {
+     "t": "元旦連傳兩起火燒菇寮！芳苑千坪鐵皮陷火海 新社草莓園旁竄濃煙 | 社會司法 | 要聞",
+     "u": "https://www.nownews.com/news/6905417",
+     "s": "NOWnews今日新聞"
+    }
+   ],
+   "cat": "",
+   "label": "新社火災",
+   "q": "新社火災"
   },
   {
    "kw": "吳明鴻",
@@ -684,87 +755,6 @@
    "cat": "",
    "label": "日本跨年",
    "q": "日本跨年"
-  },
-  {
-   "kw": "張文綺",
-   "traffic": "200+",
-   "start": "2026-12-31T21:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "李雅英怒吼搭檔！檸檬主持一半尷尬笑場 張文綺看不下去",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55STQ0UXQ5ZkhVTm5Kd2g5VjdfQzRpYzAzaUlxRlk5M284T193XzZNR0EwamNRb296MFl0VmRnVk9jWUFPRDF0X1NEazFNaUhvanNibXZKMDNmNjZINldhbjNFbmM?oc=5",
-     "s": "TVBS新聞"
-    },
-    {
-     "t": "李雅英高八度怒吼搭檔檸檬！苗栗肌肉帥哥竟然是大閘蟹！",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GaktLbGRXRURiQ2UwQTZadzM0c1Z1MG8zMmJDbGNsd05VS1duQ251andzRVpZMGRCVjRQeWdkVnBfSHFUV2ZEb1RpcWg?oc=5",
-     "s": "JUKSY 街星"
-    },
-    {
-     "t": "楊繡惠外景遭假蛇突襲！崩潰喊要帶攝影師走人",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Cb3JfUDNPYUhFU0NlQ2hPZ0lOT1UwQWgxSjQzbGlPSHhVdmVpYjZQQVJjVGdZRUdmMmtKZHFxMG5jMm5GN0ZBd0xiZzRPQ3dMU25OQTVXUUJ3Z2VrQkc1YlYtckVJZw?oc=5",
-     "s": "鏡週刊Mirror Media"
-    }
-   ],
-   "cat": "",
-   "label": "張文綺",
-   "q": "張文綺",
-   "nt": "2026-12-31T23:25+08:00"
-  },
-  {
-   "kw": "演員吳子霏宣布已婚的最新消息,她與園藝設計師男友alex登記結婚的細節是什麼?",
-   "traffic": "200+",
-   "start": "2026-12-31T14:30+08:00",
-   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfD0KYyR_OXnf1SvTPty9ZJ7OOGPyXyrSmy6xKGXDjPS9c4A6_ybma8lsaRQg",
-   "news": [
-    {
-     "t": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光",
-     "u": "https://tw.news.yahoo.com/33%E6%AD%B2%E5%90%B3%E5%AD%90%E9%9C%8F%E6%9B%AC%E5%A9%9A%E6%88%92%E5%AE%A3%E5%B8%83%E7%B5%90%E5%A9%9A-%E4%BD%8E%E8%AA%BF%E7%95%B6%E4%BA%BA%E5%A6%BB%E8%BF%91%E5%8D%8A%E5%B9%B4-%E6%B5%AA%E6%BC%AB%E6%B1%82%E5%A9%9A%E9%81%8E%E7%A8%8B%E6%9B%9D%E5%85%89-043700694.html",
-     "s": "Yahoo新聞"
-    },
-    {
-     "t": "吳子霏跨年前夕宣布成人妻！秘婚5個月「套牢園藝師男友」 曬婚戒報喜",
-     "u": "https://ent.ltn.com.tw/news/breakingnews/5688907",
-     "s": "自由娛樂"
-    },
-    {
-     "t": "吳子霏2026最後一天宣布嫁了！秘婚4個月深情告白圈外尪：此生有幸",
-     "u": "https://stars.udn.com/star/story/10089/9972834",
-     "s": "噓！星聞"
-    }
-   ],
-   "cat": "",
-   "ask": 1,
-   "label": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光",
-   "q": "33歲吳子霏曬婚戒宣布結婚！低調當人妻近半年 浪漫求婚過程曝光"
-  },
-  {
-   "kw": "3481",
-   "traffic": "200+",
-   "start": "2026-12-31T14:30+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "「人類真愚蠢」 Meta AI負責人道歉了",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMeVZFOVhOd3h0blZUR24tVHBvWFhBeEEwYjdfRkJuc002bVR5aW9ZZ2hzSW1hbHlaOWJ4WWdKWm9RUGV1RXotaWtlR2lRSklhWUdXdEYtakw?oc=5",
-     "s": "CMoney"
-    },
-    {
-     "t": "Yahoo 公布兩大股市榜單！揭 2026 年度「十大熱門台股榜」、「五大熱門 ETF 榜」",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTE4xOGFQdDh6RzlSUkNNTV9XUFI0N0t4Ni1iQ3BPMXo1NEJIRTk5cFZITk52V2p4bm02RzJjTTF3V3p3X3hNUkFJQU1aU0Jvc0E?oc=5",
-     "s": "中華新聞雲／中華日報"
-    },
-    {
-     "t": "3481群創｜量縮整理、站穩控盤均價",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjQ21mS1VhRWhvcFhkbmt6Yk96RXVHcWVhanpjRjZVbndDZWtGakNzMS1RYmNxazZlU2ktcUN6enRFNjBjazRqVk9VaVdWT3lkd0xOc21Kc0U?oc=5",
-     "s": "CMoney"
-    }
-   ],
-   "cat": "stock",
-   "label": "群創 3481",
-   "q": "3481",
-   "nt": "2026-12-31T14:45+08:00"
   }
  ],
  "history": {
@@ -810,6 +800,16 @@
     "traffic": "500+"
    },
    {
+    "kw": "7 11 咖啡",
+    "label": "7 11 咖啡",
+    "traffic": "500+"
+   },
+   {
+    "kw": "夜市",
+    "label": "夜市",
+    "traffic": "500+"
+   },
+   {
     "kw": "台中市政府",
     "label": "台中市政府",
     "traffic": "200+"
@@ -847,6 +847,16 @@
    {
     "kw": "kawasaki",
     "label": "kawasaki",
+    "traffic": "200+"
+   },
+   {
+    "kw": "臺北捷運",
+    "label": "臺北捷運",
+    "traffic": "200+"
+   },
+   {
+    "kw": "姜厚任",
+    "label": "姜厚任",
     "traffic": "200+"
    }
   ],
@@ -1466,34 +1476,34 @@
  "daily": {
   "2027-01-02": [
    [
-    "跨年夜",
-    "10000+",
-    "證券",
+    "侯漢廷",
+    "1000+",
+    "姜厚任",
     "200+"
    ],
    [
-    "侯漢廷",
-    "1000+",
-    "安心亞",
-    "5000+"
-   ],
-   [
-    "黃蜂 vs 馬刺",
-    "2000+",
-    "布蘭登·威廉斯",
-    "500+"
-   ],
-   [
-    "空氣品質",
-    "200+",
     "雷霆 vs 熱火",
-    "500+"
+    "500+",
+    "合作金库商业银行",
+    "200+"
    ],
    [
-    "輝達",
-    "1000+",
-    "川普",
-    "2000+"
+    "夜市",
+    "500+",
+    "灰狼 vs 金塊",
+    "200+"
+   ],
+   [
+    "太陽 vs 尼克",
+    "500+",
+    "臺北捷運",
+    "200+"
+   ],
+   [
+    "7 11 咖啡",
+    "500+",
+    "吳明鴻",
+    "200+"
    ]
   ],
   "2027-01-01": [
@@ -1722,6 +1732,7 @@
   ]
  },
  "cards": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",

@@ -42,6 +42,16 @@
     "traffic": "500+"
    },
    {
+    "kw": "7 11 咖啡",
+    "label": "7 11 咖啡",
+    "traffic": "500+"
+   },
+   {
+    "kw": "夜市",
+    "label": "夜市",
+    "traffic": "500+"
+   },
+   {
     "kw": "台中市政府",
     "label": "台中市政府",
     "traffic": "200+"
@@ -79,6 +89,16 @@
    {
     "kw": "kawasaki",
     "label": "kawasaki",
+    "traffic": "200+"
+   },
+   {
+    "kw": "臺北捷運",
+    "label": "臺北捷運",
+    "traffic": "200+"
+   },
+   {
+    "kw": "姜厚任",
+    "label": "姜厚任",
     "traffic": "200+"
    }
   ],
