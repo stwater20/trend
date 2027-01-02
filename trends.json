@@ -1,7 +1,61 @@
 {
- "updated": "2027-01-02 03:59",
- "updated_iso": "2027-01-02T03:59+08:00",
+ "updated": "2027-01-02 09:15",
+ "updated_iso": "2027-01-02T09:15+08:00",
  "items": [
+  {
+   "kw": "暫停 交易",
+   "traffic": "2000+",
+   "start": "2027-01-02T08:00+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "股民注意了！「這大廠」1月4日起暫停交易 重大事項待公布",
+     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQOE1mQ0JBQk44c2ZrRkVESnJGcHpiWWhMY2RZeVJ3ZDJicGJmYjFvYWRjZ0t4YnRtLTdYWTVLVzFXLWdHaGZiWUNtMTg2Z254UlFRa2gzalh1Y0h5UGpKYjZLUklQcnJvdUM1SHhoaGF0SnItWGE1cHpUa1VnNGpVb0NVQW14TGE3QjVyb3RodjdOZWtXMU5vMEFjNTZNelZmczFlS2llMWJjRXpnNFZoUXBOcXN0TFdNTDMydWl5TG9MYkRZU3BBelZxQUp2UUZxQ1liYmk3bDd2dVFrc1dpU1FqU3UwcGtiX3paN0ZJVktQSklQc3JBWnh3bDNydGVjZ081MG1rZDhCMk9QOXZRVjN6V0QzY3NPTGxLUUhzQk92eEh6U3gyTGIxT0NRd1NmazJOZnIxMExPVUNzaF90aHdRMWg5Q3c2M2VSWmpZR2VyRHBsSWx6cEJ1ZTdKRVdob3c?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "股民注意了！「這大廠」1月4日起暫停交易　重大事項待公布",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YUlZQZnlFYzUtMm1ERjlGbU9hRVd1SDNfWWIzcXQ2QnNCRElBVy0tYU5DalEyOXY4S1dIeWxwM0d0MHVXQ2ZvVdIBTEFVX3lxTE43Q0d1ZlJwT1FNUEFKdUJBNXN6OUhiUS1OWnZKWmpJVnA3aUFicWs4VW9oQ2VRTXZ5X0V2bGhvVk9hWDdxSHhNTm9sUGk?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "百聿數碼4日起暫停交易 重大事項待公布",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNUc2eGloTU1FclNNUzkybHF1Zlo1dGVKWEo0R0N5WVhLdFhFT2xOSnR0TjVHdndiY3RDV3Jqa3AzTHBkT21jMXphN3JJT1h2bWstd2VvaGZQMnNx?oc=5",
+     "s": "鏡週刊Mirror Media"
+    }
+   ],
+   "cat": "",
+   "label": "暫停交易",
+   "q": "暫停交易",
+   "nt": "2027-01-02T09:15+08:00"
+  },
+  {
+   "kw": "請告訴我今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
+   "traffic": "2000+",
+   "start": "2027-01-02T07:30+08:00",
+   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkpfM1M1ImP4VXcBuWbAgCZp7fqnjKDBo8CbaRsrhfCYJE2sl-CZv30TKBD_Q",
+   "news": [
+    {
+     "t": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級",
+     "u": "https://udn.com/news/story/7266/9975616",
+     "s": "UDN"
+    },
+    {
+     "t": "台灣東部海域清晨規模4.9地震！最大震度2級 13縣市有感",
+     "u": "https://news.tvbs.com.tw/life/4074080",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "台灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5690036",
+     "s": "自由時報"
+    }
+   ],
+   "cat": "",
+   "ask": 1,
+   "label": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級",
+   "q": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級"
+  },
   {
    "kw": "強烈大陸冷氣團與下週冷空氣的最新天氣預報與低溫特報資訊",
    "traffic": "2000+",
@@ -58,6 +112,32 @@
    "q": "嘉義元旦晚間突搖晃！規模3.3震央就在市區 民眾嚇一跳"
   },
   {
+   "kw": "香格里拉墜樓",
+   "traffic": "1000+",
+   "start": "2027-01-02T07:40+08:00",
+   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs1_O_bVhOuaznKQamh3WmIx3x3p2hRy9fdEltV7s7RepYEExPmqYAiOY4sqs",
+   "news": [
+    {
+     "t": "台南五星餐廳天降人體！ 死者生前行蹤曝光",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E4%BA%94%E6%98%9F%E9%A4%90%E5%BB%B3%E5%A4%A9%E9%99%8D%E4%BA%BA%E9%AB%94-%E6%AD%BB%E8%80%85%E7%94%9F%E5%89%8D%E8%A1%8C%E8%B9%A4%E6%9B%9D%E5%85%89-221803890.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台南五星級飯店驚悚意外！1男墜餐廳「頭部重創」當場死亡",
+     "u": "https://news.tvbs.com.tw/local/4074026",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "台南東區飯店男子墜樓身亡落10樓自助餐廳| 社會萬象| 社會",
+     "u": "https://udn.com/news/story/7320/9975315",
+     "s": "UDN"
+    }
+   ],
+   "cat": "",
+   "label": "香格里拉墜樓",
+   "q": "香格里拉墜樓"
+  },
+  {
    "kw": "侯漢廷",
    "traffic": "1000+",
    "start": "2027-01-01T10:30+08:00",
@@ -82,6 +162,32 @@
    "cat": "",
    "label": "侯漢廷",
    "q": "侯漢廷"
+  },
+  {
+   "kw": "公鹿 對 76人",
+   "traffic": "500+",
+   "start": "2027-01-02T08:20+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ty6djAkCpjKKbQLS51b9pSetw8160EvIZJai0hrj_dQevsmIO44zTqMiFLY",
+   "news": [
+    {
+     "t": "NBA 1/2賽程》連假必看詹皇復出秀！76人客場vs公鹿期盼中止連敗 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6905413",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "NBA運彩分析》近況普通的76人戰墊底的公鹿 雙方進攻比拚？",
+     "u": "https://tsna.com/article/207763",
+     "s": "TSNA體育新聞團隊"
+    },
+    {
+     "t": "【76 人 vs 國王】NBA 直播 LIVE 線上看，12/30 美國職籃線上轉播",
+     "u": "https://applealmond.com/posts/338041",
+     "s": "蘋果仁"
+    }
+   ],
+   "cat": "sports",
+   "label": "公鹿 vs 76人",
+   "q": "公鹿 vs 76人"
   },
   {
    "kw": "陳淑樺",
@@ -241,83 +347,110 @@
    "q": "太陽 vs 尼克"
   },
   {
-   "kw": "消费券",
-   "traffic": "500+",
-   "start": "2027-01-01T09:10+08:00",
-   "pic": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROhggXA-AD8bgdHHjbhaan0FxpBy5yfpzERDPkUnUQ9SDMeD-2j_7OSx5mM3Q",
+   "kw": "火箭 對 獨行俠",
+   "traffic": "200+",
+   "start": "2027-01-02T08:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVuvutLG2mkQ9EGwxM1b3lM2Dd0iEgbI_wfJJLU0IPTafWJCcn2l3dUDYhiUo",
    "news": [
     {
-     "t": "經濟成長13.5％，誰真正分享了繁榮？",
-     "u": "https://pchome.megatime.com.tw/news/cat1/20261229/79853449436710353001.html",
-     "s": "PChome Online 股市"
+     "t": "NBA運彩分析》1/2 獨行俠傷兵滿營 火箭能否強勢終結3連敗？",
+     "u": "https://tw.sports.yahoo.com/news/nba%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B12-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E5%82%B7%E5%85%B5%E6%BB%BF%E7%87%9F-%E7%81%AB%E7%AE%AD%E8%83%BD%E5%90%A6%E5%BC%B7%E5%8B%A2%E7%B5%82%E7%B5%903%E9%80%A3%E6%95%97%EF%BC%9F-091601023.html",
+     "s": "Yahoo運動"
     },
     {
-     "t": "出席商業領袖座談　卓榮泰掛保證：普發1萬農曆春節前絕對可以順利發放",
-     "u": "https://www.setn.com/news/1963447",
-     "s": "三立新聞"
+     "t": "獨行俠交手火箭拚連勝 新星Cooper Flagg右臂受傷出戰成疑 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/MLG19Oz",
+     "s": "LINE TODAY"
     },
     {
-     "t": "民進黨莊瑞雄：現金就真的好用- 日報",
-     "u": "https://www.ctee.com.tw/news/20261231700145-439901",
-     "s": "工商時報"
-    }
-   ],
-   "cat": "",
-   "label": "消费券",
-   "q": "消费券"
-  },
-  {
-   "kw": "雷霆 對 熱火",
-   "traffic": "500+",
-   "start": "2027-01-01T08:50+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "【熱火 vs 雷霆】NBA 直播 LIVE 線上看，1/1 美國職籃線上轉播",
-     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kSXcxaTB6cGJRcWtnY2FNeVB1TWNjb0FiMVNkRW9LTmhMcW9XT1NQUWliX2VEaFpReXNBQzZFSEhMZ2tmc3FNd2dzRmE?oc=5",
-     "s": "蘋果仁"
-    },
-    {
-     "t": "斯基拉：登貝萊即將與巴黎聖日耳曼續約至2030年",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85ZDMwQ2V1T3VxSXVRX1Fja2o5ZHA5WENrX1BEZVh0MlBQWTZINDQwV0p4dkxFcUt0c0V0XzFjMnczcUJuaHZMNl95X3RLbmp5RHctdEF5V2VuNlE?oc=5",
-     "s": "懂球帝"
-    },
-    {
-     "t": "塞爾提克vs爵士傷病報告：泰托姆出戰成疑，努爾基奇無法出戰",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1heVVhSzVMclA5c2l0b0YwU1NadlBNTElYZTN6TzN5SDE2alAzaXRaV0t6YkNFN0RwanRkV2FXaUFhWG1BcWZ5OUhQZjhOd05wM0pLOWVldGJFZVU?oc=5",
+     "t": "獨行俠官方：弗拉格因右手臂拉傷明日對陣老鷹無法出戰",
+     "u": "https://m.dongqiudi.com/tw/article/6802254.html",
      "s": "懂球帝"
     }
    ],
    "cat": "sports",
-   "label": "雷霆 vs 熱火",
-   "q": "雷霆 vs 熱火",
-   "nt": "2027-01-01T10:50+08:00"
+   "label": "火箭 vs 獨行俠",
+   "q": "火箭 vs 獨行俠"
   },
   {
-   "kw": "grok",
-   "traffic": "500+",
-   "start": "2027-01-01T05:20+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI",
+   "kw": "活塞 對 魔術",
+   "traffic": "200+",
+   "start": "2027-01-02T08:50+08:00",
+   "pic": "",
    "news": [
     {
-     "t": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-     "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "s": "The New York Times"
+     "t": "奧蘭多 魔術 @ 底特律 活塞：即時賽事更新、統計資料、逐球紀錄",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NVkFlYmxUWGJod1JHREZlQWhMQ3RVY0RkV1VaSGhIaElWVTFING43Y2RCRTZZRVl2aFdVbnEwck5RdEE4ampfYl9HN0NoVHQxSVEwVS02U2RDUHZzdWtqX1U1ZkJwZm9oUEpicXFxUC1qZ2xySGh1U2QzLUMwQQ?oc=5",
+     "s": "Yahoo運動"
     },
     {
-     "t": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
-     "u": "https://finance.yahoo.com/technology/ai/articles/spcx-ant-stocks-spotlight-futurum-041704369.html",
-     "s": "Yahoo Finance"
+     "t": "NBA活塞迎中鋒杜倫強勢回歸 元旦主場迎戰魔術拚四連勝",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zVWZSZk0xb3BsQ09ud2t5THFxU2FZOXpGUDZWdjlWZjI3NUhDRlZHM3BPaUZTZmh5LU13akRMR1lpZ3A4MlNwMTlLRVlJZmZlOFZ0Y2d6UFBmT1JPV0Q3ZE1kYw?oc=5",
+     "s": "民視運動網"
     },
     {
-     "t": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
-     "u": "https://www.barrons.com/articles/spacex-stock-anthropic-claude-grok-ai-3da96430",
-     "s": "Barron's"
+     "t": "班凱羅與華格納預計下週復出，魔術迎三連主場",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFc0p1RThVdE5fVlVmSnJxOHBaTl9RcWJkdjdvTmg0TnM0VzRRbnRkOTdLZUVfOGVVX2xhUFdYeW5VQTNoLUs0UWczZEZyME9jZ2tMVk1yLVhsUzQ?oc=5",
+     "s": "懂球帝"
+    }
+   ],
+   "cat": "sports",
+   "label": "活塞 vs 魔術",
+   "q": "活塞 vs 魔術",
+   "nt": "2027-01-02T09:15+08:00"
+  },
+  {
+   "kw": "暴龍 對 快艇",
+   "traffic": "200+",
+   "start": "2027-01-02T08:30+08:00",
+   "pic": "",
+   "news": [
+    {
+     "t": "NBA 文字直播 快艇 和 暴龍 在 2027-01-02 的 play by play",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0JxdkFWTUI5cVB1cHIzeU9vYWJhUl8yWTNmdlN2TzRCeG04cVlkZ0VES0ktVklSVXpEYnFDc1M0dTRtem4tS2NydnVsMjdmNHpneVRaQi1CNVJpSnRWNVcteG1zdkRjMGVkNlMtWTlsWmg1UnhXZlhiNTNJY05EOTlB?oc=5",
+     "s": "udn NBA"
+    },
+    {
+     "t": "加蘭左腳踝扭傷，缺席快艇背靠背對陣暴龍",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LRW5sVGlwZlR4em54b3ZUX3R4UEp5TFJGaVlOVDVvLVRUQmh4cWE5VnczNUlnV1NoZDdsQWxaTDhIbm1wVUlqX216TGVDNlBLVDhWbmd4ZmxubTA?oc=5",
+     "s": "懂球帝"
+    },
+    {
+     "t": "莫布里13投10中砍21分10籃板 騎士135-123勝快艇",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBad1Z4S2w5UnBPRFFZc2JaLTB6ZnNWR3JoT3hCNWh3dGhqWFFTOUZKWVdDZkFuTWhjY2M0S3lfTU9Fd1pPVVY0eDlpa1BXYTRvM0E?oc=5",
+     "s": "懂球帝"
+    }
+   ],
+   "cat": "sports",
+   "label": "暴龍 vs 快艇",
+   "q": "暴龍 vs 快艇",
+   "nt": "2027-01-02T09:15+08:00"
+  },
+  {
+   "kw": "水冷",
+   "traffic": "200+",
+   "start": "2027-01-02T07:50+08:00",
+   "pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pfMysFaQEYS85vVJLRMHOyk2L6ZiNePAVU2ej5SbAc888PVt_-g0hFPC7pI",
+   "news": [
+    {
+     "t": "九州風神 LT360 VISION ARGB 大螢幕水冷散熱器",
+     "u": "https://m.eprice.com.tw/tech/talk/1184/5736918/1",
+     "s": "ePrice.TW"
+    },
+    {
+     "t": "明年ASIC營收貢獻有望超越GPU！「散熱大廠」11月營收年增71.32%創歷史新高VR200水冷產品拚放量",
+     "u": "https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B4asic%E7%87%9F%E6%94%B6%E8%B2%A2%E7%8D%BB%E6%9C%89%E6%9C%9B%E8%B6%85%E8%B6%8Agpu-%E6%95%A3%E7%86%B1%E5%A4%A7%E5%BB%A0-11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E71-32-%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-232000822.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "鑽石導熱是銅5倍！它搶進AI散熱商機",
+     "u": "https://www.mirrormedia.mg/external/setn_1964507",
+     "s": "鏡週刊Mirror Media"
     }
    ],
    "cat": "",
-   "label": "grok",
-   "q": "grok"
+   "label": "水冷",
+   "q": "水冷"
   },
   {
    "kw": "台南香格里拉",
@@ -583,109 +716,41 @@
    "q": "合作金库商业银行"
   },
   {
-   "kw": "自由球員",
-   "traffic": "200+",
-   "start": "2027-01-01T09:10+08:00",
+   "kw": "ja'kobi gillespie",
+   "traffic": "100+",
+   "start": "2027-01-02T08:50+08:00",
+   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A",
+   "news": [
+    {
+     "t": "Spurs' Ja'Kobi Gillespie: Starting Friday in Washington",
+     "u": "https://www.cbssports.com/fantasy/basketball/news/spurs-jakobi-gillespie-starting-friday-in-washington/",
+     "s": "CBS Sports"
+    },
+    {
+     "t": "Victor Wembanyama Just Broke NBA With Defensive Stat Nobody Saw Coming",
+     "u": "https://sports.yahoo.com/nba/articles/victor-wembanyama-just-broke-nba-072001613.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "What We Learned from the Spurs win over the Grizzlies",
+     "u": "https://www.poundingtherock.com/spurs-analysis/112987/what-we-learned-from-the-spurs-win-over-the-grizzlies",
+     "s": "Pounding The Rock"
+    }
+   ],
+   "cat": "",
+   "label": "ja'kobi gillespie",
+   "q": "ja'kobi gillespie"
+  },
+  {
+   "kw": "莒光乡",
+   "traffic": "100+",
+   "start": "2027-01-02T07:50+08:00",
    "pic": "",
-   "news": [
-    {
-     "t": "【體談專欄】1260萬買一個自由？王威晨成今年唯一宣告的自由球員 中職補償制度該改了嗎？",
-     "u": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOME5yV1QxUmh1VjNpd1gxZEVySkVtU1hLa2lncXBPcHN0T250YU1yM2FGVkI1TnJyd2dtNjFrcGltTlNwUTZKU095bWZVcGppeEtGbE9LUU1wdmw2MkRuUkJwam50S21mdjR1LXlkRWNpT1d2RXlNN2NxMHA2ellaQ3ZQY1hKb3ZOUXZRRDFOQmExYUpOUEpYZHV2V0tUUkduLTFOSDNHTHpGXzJ4RDRIcV9FbXVTRW1LMkozemNhb0ZaRWJBb0U2aUxDTmdMTERtMndFVjdaQ05Fd0d6b3hWcjFzaHJxN205a0dFeExPcnlfeXFTME9nYnJjZDYwTFpiRzZfWUVTS1Y0MWlHVnFaYkZ4SWttUHhoLXBLMmo5Ull0QldQZFExSXlLZTFidGVLSUc5QlFNUHp2LV9Oa0oxd0t0MVJZLUZoRUN2TVlxaXZVZjNwZFBDZUwtd1M4RVJtMFJjTFhHTzFhMk5ZWjk3RXI0a0E1N0tYX3R3?oc=5",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "韓國職業棒球自由球員市場年度總額首次突破1000億韓元| 東亞日報",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2OTk3SGlmZ2R3amVBZXdhMGh0TmI1c3pEcVRFZC1VVDh0ZFJoeV9OR2M2VEdWbGNlNTMzcmJaOXF1VmVVRWZSNk96WTV5aHIwNDFVR25xN0taVzFHdHF1djA5M2lQUQ?oc=5",
-     "s": "동아일보"
-    },
-    {
-     "t": "MLB｜大谷翔平獲選近5年最佳自由球員簽約 延遲支付改寫現代棒球操盤邏輯",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sd3JWSlUwLW4zOGRyOE00RUFja3BCYk1qSlVmYnI5TW95NUx4U0d6RlBnZVp5bUNyX3JuN0QyeG1yZXBiZUxGS25SV2dxbU9BRzZEdmVIN0FuV08yaGRCZnlybWxKRVJjMnFBMWhkZw?oc=5",
-     "s": "知新聞"
-    }
-   ],
+   "news": [],
    "cat": "",
-   "label": "自由球員",
-   "q": "自由球員",
-   "nt": "2027-01-01T10:50+08:00"
-  },
-  {
-   "kw": "kawasaki",
-   "traffic": "200+",
-   "start": "2027-01-01T08:30+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScA4t91gi_IGWnPG49zBUYCXv6-dnCHth4QXxR0KjjEuoWqGq_q8rswgemphw",
-   "news": [
-    {
-     "t": "Kawasaki Zx-14 vs. Suzuki Hayabusa",
-     "u": "https://www.cycleworld.com/kawasaki-zx-14-vs-suzuki-hayabusa/",
-     "s": "Cycle World"
-    },
-    {
-     "t": "Carson Brown vs Ryan Villopoto and Drew Adams on the NEW Kawasaki KX327 Two-Stroke",
-     "u": "https://www.vurbmoto.com/carson-brown-vs-ryan-villopoto-and-drew-adams-on-the-new-kawasaki-kx327-two-stroke/",
-     "s": "Vurbmoto"
-    },
-    {
-     "t": "THURSDAY THEATRE: CARSON BROWN’S KX327, VICKI GOLDEN & MORE",
-     "u": "https://motocrossactionmag.com/thursday-theatre-carson-browns-kx327-vicki-golden-more/",
-     "s": "Motocross Action Magazine"
-    }
-   ],
-   "cat": "",
-   "label": "kawasaki",
-   "q": "kawasaki"
-  },
-  {
-   "kw": "台中市政府",
-   "traffic": "200+",
-   "start": "2027-01-01T05:30+08:00",
-   "pic": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY1lDVE4XmgddAWZzqgg11AUHUJscMKFW7xIvKo0cqxl0GuYs2kWTUo_OL41U",
-   "news": [
-    {
-     "t": "「漾台中」掰了！中市府臉書粉專更名 網：現在才知道有",
-     "u": "https://news.tvbs.com.tw/life/4073078",
-     "s": "TVBS新聞"
-    },
-    {
-     "t": "台中市府官方臉書粉專正名「台中市政府」前市府團隊封鎖市民引熱議",
-     "u": "https://news.ltn.com.tw/news/politics/breakingnews/5688756",
-     "s": "自由時報"
-    },
-    {
-     "t": "市民敲碗成功！中市府臉書「漾台中」確定改名　一票網讚速度好快",
-     "u": "https://www.setn.com/news/1964227",
-     "s": "三立新聞"
-    }
-   ],
-   "cat": "",
-   "label": "台中市政府",
-   "q": "台中市政府"
-  },
-  {
-   "kw": "灰狼 對 金塊",
-   "traffic": "200+",
-   "start": "2027-01-01T04:50+08:00",
-   "pic": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvvFOklbXxixVh8CGZIethx1KV0psSvgs78mOwfNY656Hjx56BXIailsedKlk",
-   "news": [
-    {
-     "t": "【緯來運動STUDIO LIVE】小丑難拖雷隊友灰狼大口咬定金塊｜綠衫軍強拉12連勝書僮率太陽西區前十2026.12.29",
-     "u": "https://tw.sports.yahoo.com/video/%E7%B7%AF%E4%BE%86%E9%81%8B%E5%8B%95-studio-live-%E5%B0%8F%E4%B8%91%E9%9B%A3%E6%8B%96%E9%9B%B7%E9%9A%8A%E5%8F%8B-%E7%81%B0%E7%8B%BC%E5%A4%A7%E5%8F%A3%E5%92%AC%E5%AE%9A%E9%87%91%E5%A1%8A-120009352.html",
-     "s": "Yahoo運動"
-    },
-    {
-     "t": "NBA 文字直播 灰狼 和 金塊 在 2026-12-29 的 play by play",
-     "u": "https://tw-nba.udn.com/nba/play_by_play/370cb0c2-2302-47b5-a0fc-06ba9ab8ffe0",
-     "s": "udn NBA"
-    },
-    {
-     "t": "糗大！戈貝爾NBA生涯首記三分球「飛了」　右腳踩線慘遭沒收",
-     "u": "https://sports.ettoday.net/news/3296586",
-     "s": "ETtoday運動雲"
-    }
-   ],
-   "cat": "sports",
-   "label": "灰狼 vs 金塊",
-   "q": "灰狼 vs 金塊"
+   "label": "莒光乡",
+   "q": "莒光乡",
+   "nt": "2027-01-02T09:15+08:00"
   },
   {
    "kw": "burberry",
@@ -712,67 +777,33 @@
    "cat": "",
    "label": "burberry",
    "q": "burberry"
-  },
-  {
-   "kw": "中華人民共和國軍力報告",
-   "traffic": "100+",
-   "start": "2027-01-01T23:00+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "美國軍力報告揭中共野心！吳釗燮點名「豪豬法案」：台灣決心捍衛自由",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43dm1nTEZwR1QwMmdDbjJCWnBVRDRLd1pnUEFTUVJBZWd0UlNWUEZ2dHdvamZzSmxJU1F2SlFrM3hGNGU0RkNIMNIBTEFVX3lxTFB5SmZQUWRld1pZZ1NhMHNLNDEya25PVVZnTTlaZExfVXFGaDNxMExwaGxnM2JvX0k4NGNkR0VPMXFPcHNpTFFUaUhWc0I?oc=5",
-     "s": "三立新聞"
-    },
-    {
-     "t": "中共擴張野心升溫 吳釗燮點名美豪豬法案",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtdDN4OHdPUGJjMm5oSmpnMVAybTlvQlRXTjdvLTJ2d3pBX1ZkWUZ3X3NrTlpHeW9JVnVnOG9JMFNtOVYtc2dWbWJYUzQyaW5zUEtQT3J5eXlQYkFQdGc?oc=5",
-     "s": "鏡週刊Mirror Media"
-    },
-    {
-     "t": "學者：中國擴張海上軍力 不僅針對台灣",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNTVBN1BKQzNYRmFZQ3NLMVN3V0JITklwZUFUV0t3NVB6ZUtRY1Y2b05QaXVWQ0pqbnhGcTQzVVh2WWVkTXNkZnRKc3pZaEFuRjIzMVZON1F0c1hXS1E0UdIBZkFVX3lxTE9fQ1FxbjlsUHQ0VUdlYkVVMjZid2ZtQm1kXzFtQ1NUcURLLTNxSU44cnViMlpHT2NEeG5JTlJiR0pXamVIekRkMWl6WXFvcUNUMFdJMU13OEtTNEFaLTd0bHJZYVJEZw?oc=5",
-     "s": "自由時報"
-    }
-   ],
-   "cat": "",
-   "label": "中華人民共和國軍力報告",
-   "q": "中華人民共和國軍力報告",
-   "nt": "2027-01-02T03:59+08:00"
-  },
-  {
-   "kw": "美麗佳人",
-   "traffic": "100+",
-   "start": "2027-01-01T22:20+08:00",
-   "pic": "",
-   "news": [
-    {
-     "t": "河智苑48歲維持緊實身材！「懲罰肌肉」運動法公開 每天15分鐘只練1動作",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zTDdDblh4ZWJZZTg1U0t1WDJfMFFaNk5OQkNWQnh6N3BPSmJDWDdLcEtRZFY4ODRlTG5HNzMyeElWUE1GNmJ6YTl6LXpYNWoyZnc?oc=5",
-     "s": "ETtoday新聞雲"
-    },
-    {
-     "t": "Change Maker｜蘿倫Lauren：「美的定義就是，你自己喜歡就好。自己喜歡的風格，就是最美的風格。」",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbW9QM1NQTEZ6TnR4dHVpQlR1RjN1cGM4OVVtMUZMX050cE10MkJWQS00MFp1WHhXT1JrS2hOWjdxb3lhUkZ0dmtwMUxzY3VLN3pFaF83MllaQXFMLTBpdWRoMU9XWTQ?oc=5",
-     "s": "Marie Claire 美麗佳人"
-    },
-    {
-     "t": "42歲申敏兒坦言「以前的褲子穿不下」！公開體態管理祕訣：早餐先吃這2樣、愛喝「魔女湯」",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mVTdJSlRuejBUUTdQLVQ0YXJleXNwSE5kSF9sdHMzRFJJbm9TY1p6eERld2ZyM3VaSVdZOTFMVVhCSUYtOW9DdW5QeTB4RkN3WDNlRlZ0SFJxQdIBX0FVX3lxTE5QRE4zcFBEYlRLU0hBTDFYT0NXVWh3YVdaT01zbGxoWnVSNlZnaWNpYjFzNUdlaUhaZ2dTS1hQRmR6R0ExWHI3UzBfZE5IN0l3LWk1X2hGVnRXdUdyazlz?oc=5",
-     "s": "udnSTYLE"
-    }
-   ],
-   "cat": "",
-   "label": "美麗佳人",
-   "q": "美麗佳人",
-   "nt": "2027-01-02T03:59+08:00"
   }
  ],
  "history": {
   "2027-01-02": [
    {
+    "kw": "暫停 交易",
+    "label": "暫停交易",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "請告訴我今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
+    "label": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "香格里拉墜樓",
+    "label": "香格里拉墜樓",
+    "traffic": "1000+"
+   },
+   {
     "kw": "陳淑樺",
     "label": "陳淑樺",
+    "traffic": "500+"
+   },
+   {
+    "kw": "公鹿 對 76人",
+    "label": "公鹿 vs 76人",
     "traffic": "500+"
    },
    {
@@ -781,8 +812,38 @@
     "traffic": "200+"
    },
    {
+    "kw": "火箭 對 獨行俠",
+    "label": "火箭 vs 獨行俠",
+    "traffic": "200+"
+   },
+   {
+    "kw": "活塞 對 魔術",
+    "label": "活塞 vs 魔術",
+    "traffic": "200+"
+   },
+   {
+    "kw": "暴龍 對 快艇",
+    "label": "暴龍 vs 快艇",
+    "traffic": "200+"
+   },
+   {
+    "kw": "水冷",
+    "label": "水冷",
+    "traffic": "200+"
+   },
+   {
     "kw": "burberry",
     "label": "burberry",
+    "traffic": "100+"
+   },
+   {
+    "kw": "ja'kobi gillespie",
+    "label": "ja'kobi gillespie",
+    "traffic": "100+"
+   },
+   {
+    "kw": "莒光乡",
+    "label": "莒光乡",
     "traffic": "100+"
    }
   ],
@@ -1402,34 +1463,34 @@
  "daily": {
   "2027-01-03": [
    [
-    "黃蜂 vs 馬刺",
-    "2000+",
     "太陽 vs 尼克",
-    "500+"
-   ],
-   [
-    "吳明鴻",
-    "200+",
-    "消费券",
-    "500+"
-   ],
-   [
-    "陳淑樺",
     "500+",
-    "灰狼 vs 金塊",
+    "莒光乡",
+    "100+"
+   ],
+   [
+    "夜市",
+    "500+",
+    "暴龍 vs 快艇",
     "200+"
    ],
    [
     "台南香格里拉",
     "200+",
-    "雷霆 vs 熱火",
+    "復仇者聯盟末日崛起",
     "500+"
    ],
    [
-    "復仇者聯盟末日崛起",
+    "雷霆 vs 熱火",
     "500+",
     "侯漢廷",
     "1000+"
+   ],
+   [
+    "香格里拉墜樓",
+    "1000+",
+    "7 11 咖啡",
+    "500+"
    ]
   ],
   "2027-01-02": [

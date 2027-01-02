@@ -1,6 +1,79 @@
 {
  "items": [
   {
+   "kw": "請告訴我今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
+   "label": "今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
+   "traffic": "2000+",
+   "start": "2027-01-02T07:30+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級",
+     "u": "https://udn.com/news/story/7266/9975616",
+     "s": "UDN"
+    },
+    {
+     "t": "台灣東部海域清晨規模4.9地震！最大震度2級 13縣市有感",
+     "u": "https://news.tvbs.com.tw/life/4074080",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "台灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
+     "u": "https://news.ltn.com.tw/news/life/breakingnews/5690036",
+     "s": "自由時報"
+    }
+   ],
+   "ask": 1
+  },
+  {
+   "kw": "暫停 交易",
+   "label": "暫停交易",
+   "traffic": "2000+",
+   "start": "2027-01-02T08:00+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "股民注意了！「這大廠」1月4日起暫停交易 重大事項待公布",
+     "u": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQOE1mQ0JBQk44c2ZrRkVESnJGcHpiWWhMY2RZeVJ3ZDJicGJmYjFvYWRjZ0t4YnRtLTdYWTVLVzFXLWdHaGZiWUNtMTg2Z254UlFRa2gzalh1Y0h5UGpKYjZLUklQcnJvdUM1SHhoaGF0SnItWGE1cHpUa1VnNGpVb0NVQW14TGE3QjVyb3RodjdOZWtXMU5vMEFjNTZNelZmczFlS2llMWJjRXpnNFZoUXBOcXN0TFdNTDMydWl5TG9MYkRZU3BBelZxQUp2UUZxQ1liYmk3bDd2dVFrc1dpU1FqU3UwcGtiX3paN0ZJVktQSklQc3JBWnh3bDNydGVjZ081MG1rZDhCMk9QOXZRVjN6V0QzY3NPTGxLUUhzQk92eEh6U3gyTGIxT0NRd1NmazJOZnIxMExPVUNzaF90aHdRMWg5Q3c2M2VSWmpZR2VyRHBsSWx6cEJ1ZTdKRVdob3c?oc=5",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "股民注意了！「這大廠」1月4日起暫停交易　重大事項待公布",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YUlZQZnlFYzUtMm1ERjlGbU9hRVd1SDNfWWIzcXQ2QnNCRElBVy0tYU5DalEyOXY4S1dIeWxwM0d0MHVXQ2ZvVdIBTEFVX3lxTE43Q0d1ZlJwT1FNUEFKdUJBNXN6OUhiUS1OWnZKWmpJVnA3aUFicWs4VW9oQ2VRTXZ5X0V2bGhvVk9hWDdxSHhNTm9sUGk?oc=5",
+     "s": "三立新聞"
+    },
+    {
+     "t": "百聿數碼4日起暫停交易 重大事項待公布",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNUc2eGloTU1FclNNUzkybHF1Zlo1dGVKWEo0R0N5WVhLdFhFT2xOSnR0TjVHdndiY3RDV3Jqa3AzTHBkT21jMXphN3JJT1h2bWstd2VvaGZQMnNx?oc=5",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "香格里拉墜樓",
+   "label": "香格里拉墜樓",
+   "traffic": "1000+",
+   "start": "2027-01-02T07:40+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "台南五星餐廳天降人體！ 死者生前行蹤曝光",
+     "u": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E4%BA%94%E6%98%9F%E9%A4%90%E5%BB%B3%E5%A4%A9%E9%99%8D%E4%BA%BA%E9%AB%94-%E6%AD%BB%E8%80%85%E7%94%9F%E5%89%8D%E8%A1%8C%E8%B9%A4%E6%9B%9D%E5%85%89-221803890.html",
+     "s": "Yahoo新聞"
+    },
+    {
+     "t": "台南五星級飯店驚悚意外！1男墜餐廳「頭部重創」當場死亡",
+     "u": "https://news.tvbs.com.tw/local/4074026",
+     "s": "TVBS新聞"
+    },
+    {
+     "t": "台南東區飯店男子墜樓身亡落10樓自助餐廳| 社會萬象| 社會",
+     "u": "https://udn.com/news/story/7320/9975315",
+     "s": "UDN"
+    }
+   ]
+  },
+  {
    "kw": "陳淑樺",
    "label": "陳淑樺",
    "traffic": "500+",
@@ -21,6 +94,30 @@
      "t": "歌壇傳奇陳淑樺還會回來嗎？ 父親罕見鬆口吐實情",
      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUVVTcjBOaWJpVUZFRjB6ZjRTX3A0ZWplcGJSb1pqN3hXRGZzdFQ4ZWFmZzFhclkzRDhXLUhtZUZ6ajV2YXJYSmdHd3pSRnktaENLeXFiQ2ZTOUZ40gFiQVVfeXFMTlUtbXloYWd5a0FaWGtpTXRrUGxkazZjUzFmczUyd0w5Uk5jMUJ0cmNkQlZhOGM3ZmNyLVdoN0hUa0NaX1d6SnZwQV9oMC1pdEJxVjlWVmNGRFNDLXpxM1p1R2c?oc=5",
      "s": "自由娛樂"
+    }
+   ]
+  },
+  {
+   "kw": "公鹿 對 76人",
+   "label": "公鹿 vs 76人",
+   "traffic": "500+",
+   "start": "2027-01-02T08:20+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA 1/2賽程》連假必看詹皇復出秀！76人客場vs公鹿期盼中止連敗 | NBA | 運動",
+     "u": "https://www.nownews.com/news/6905413",
+     "s": "NOWnews今日新聞"
+    },
+    {
+     "t": "NBA運彩分析》近況普通的76人戰墊底的公鹿 雙方進攻比拚？",
+     "u": "https://tsna.com/article/207763",
+     "s": "TSNA體育新聞團隊"
+    },
+    {
+     "t": "【76 人 vs 國王】NBA 直播 LIVE 線上看，12/30 美國職籃線上轉播",
+     "u": "https://applealmond.com/posts/338041",
+     "s": "蘋果仁"
     }
    ]
   },
@@ -49,6 +146,102 @@
    ]
   },
   {
+   "kw": "水冷",
+   "label": "水冷",
+   "traffic": "200+",
+   "start": "2027-01-02T07:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "九州風神 LT360 VISION ARGB 大螢幕水冷散熱器",
+     "u": "https://m.eprice.com.tw/tech/talk/1184/5736918/1",
+     "s": "ePrice.TW"
+    },
+    {
+     "t": "明年ASIC營收貢獻有望超越GPU！「散熱大廠」11月營收年增71.32%創歷史新高VR200水冷產品拚放量",
+     "u": "https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B4asic%E7%87%9F%E6%94%B6%E8%B2%A2%E7%8D%BB%E6%9C%89%E6%9C%9B%E8%B6%85%E8%B6%8Agpu-%E6%95%A3%E7%86%B1%E5%A4%A7%E5%BB%A0-11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E71-32-%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-232000822.html",
+     "s": "Yahoo股市"
+    },
+    {
+     "t": "鑽石導熱是銅5倍！它搶進AI散熱商機",
+     "u": "https://www.mirrormedia.mg/external/setn_1964507",
+     "s": "鏡週刊Mirror Media"
+    }
+   ]
+  },
+  {
+   "kw": "暴龍 對 快艇",
+   "label": "暴龍 vs 快艇",
+   "traffic": "200+",
+   "start": "2027-01-02T08:30+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA 文字直播 快艇 和 暴龍 在 2027-01-02 的 play by play",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0JxdkFWTUI5cVB1cHIzeU9vYWJhUl8yWTNmdlN2TzRCeG04cVlkZ0VES0ktVklSVXpEYnFDc1M0dTRtem4tS2NydnVsMjdmNHpneVRaQi1CNVJpSnRWNVcteG1zdkRjMGVkNlMtWTlsWmg1UnhXZlhiNTNJY05EOTlB?oc=5",
+     "s": "udn NBA"
+    },
+    {
+     "t": "加蘭左腳踝扭傷，缺席快艇背靠背對陣暴龍",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LRW5sVGlwZlR4em54b3ZUX3R4UEp5TFJGaVlOVDVvLVRUQmh4cWE5VnczNUlnV1NoZDdsQWxaTDhIbm1wVUlqX216TGVDNlBLVDhWbmd4ZmxubTA?oc=5",
+     "s": "懂球帝"
+    },
+    {
+     "t": "莫布里13投10中砍21分10籃板 騎士135-123勝快艇",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBad1Z4S2w5UnBPRFFZc2JaLTB6ZnNWR3JoT3hCNWh3dGhqWFFTOUZKWVdDZkFuTWhjY2M0S3lfTU9Fd1pPVVY0eDlpa1BXYTRvM0E?oc=5",
+     "s": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "活塞 對 魔術",
+   "label": "活塞 vs 魔術",
+   "traffic": "200+",
+   "start": "2027-01-02T08:50+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "奧蘭多 魔術 @ 底特律 活塞：即時賽事更新、統計資料、逐球紀錄",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NVkFlYmxUWGJod1JHREZlQWhMQ3RVY0RkV1VaSGhIaElWVTFING43Y2RCRTZZRVl2aFdVbnEwck5RdEE4ampfYl9HN0NoVHQxSVEwVS02U2RDUHZzdWtqX1U1ZkJwZm9oUEpicXFxUC1qZ2xySGh1U2QzLUMwQQ?oc=5",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "NBA活塞迎中鋒杜倫強勢回歸 元旦主場迎戰魔術拚四連勝",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zVWZSZk0xb3BsQ09ud2t5THFxU2FZOXpGUDZWdjlWZjI3NUhDRlZHM3BPaUZTZmh5LU13akRMR1lpZ3A4MlNwMTlLRVlJZmZlOFZ0Y2d6UFBmT1JPV0Q3ZE1kYw?oc=5",
+     "s": "民視運動網"
+    },
+    {
+     "t": "班凱羅與華格納預計下週復出，魔術迎三連主場",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFc0p1RThVdE5fVlVmSnJxOHBaTl9RcWJkdjdvTmg0TnM0VzRRbnRkOTdLZUVfOGVVX2xhUFdYeW5VQTNoLUs0UWczZEZyME9jZ2tMVk1yLVhsUzQ?oc=5",
+     "s": "懂球帝"
+    }
+   ]
+  },
+  {
+   "kw": "火箭 對 獨行俠",
+   "label": "火箭 vs 獨行俠",
+   "traffic": "200+",
+   "start": "2027-01-02T08:50+08:00",
+   "cat": "sports",
+   "news": [
+    {
+     "t": "NBA運彩分析》1/2 獨行俠傷兵滿營 火箭能否強勢終結3連敗？",
+     "u": "https://tw.sports.yahoo.com/news/nba%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B12-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E5%82%B7%E5%85%B5%E6%BB%BF%E7%87%9F-%E7%81%AB%E7%AE%AD%E8%83%BD%E5%90%A6%E5%BC%B7%E5%8B%A2%E7%B5%82%E7%B5%903%E9%80%A3%E6%95%97%EF%BC%9F-091601023.html",
+     "s": "Yahoo運動"
+    },
+    {
+     "t": "獨行俠交手火箭拚連勝 新星Cooper Flagg右臂受傷出戰成疑 | 民視新聞網",
+     "u": "https://today.line.me/tw/v3/article/MLG19Oz",
+     "s": "LINE TODAY"
+    },
+    {
+     "t": "獨行俠官方：弗拉格因右手臂拉傷明日對陣老鷹無法出戰",
+     "u": "https://m.dongqiudi.com/tw/article/6802254.html",
+     "s": "懂球帝"
+    }
+   ]
+  },
+  {
    "kw": "burberry",
    "label": "burberry",
    "traffic": "100+",
@@ -71,7 +264,39 @@
      "s": "MSN"
     }
    ]
+  },
+  {
+   "kw": "莒光乡",
+   "label": "莒光乡",
+   "traffic": "100+",
+   "start": "2027-01-02T07:50+08:00",
+   "cat": "",
+   "news": []
+  },
+  {
+   "kw": "ja'kobi gillespie",
+   "label": "ja'kobi gillespie",
+   "traffic": "100+",
+   "start": "2027-01-02T08:50+08:00",
+   "cat": "",
+   "news": [
+    {
+     "t": "Spurs' Ja'Kobi Gillespie: Starting Friday in Washington",
+     "u": "https://www.cbssports.com/fantasy/basketball/news/spurs-jakobi-gillespie-starting-friday-in-washington/",
+     "s": "CBS Sports"
+    },
+    {
+     "t": "Victor Wembanyama Just Broke NBA With Defensive Stat Nobody Saw Coming",
+     "u": "https://sports.yahoo.com/nba/articles/victor-wembanyama-just-broke-nba-072001613.html",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "What We Learned from the Spurs win over the Grizzlies",
+     "u": "https://www.poundingtherock.com/spurs-analysis/112987/what-we-learned-from-the-spurs-win-over-the-grizzlies",
+     "s": "Pounding The Rock"
+    }
+   ]
   }
  ],
- "updated": "2027-01-02T03:59+08:00"
+ "updated": "2027-01-02T09:15+08:00"
 }

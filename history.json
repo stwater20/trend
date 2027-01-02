@@ -2,8 +2,28 @@
  "days": {
   "2027-01-02": [
    {
+    "kw": "暫停 交易",
+    "label": "暫停交易",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "請告訴我今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
+    "label": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級",
+    "traffic": "2000+"
+   },
+   {
+    "kw": "香格里拉墜樓",
+    "label": "香格里拉墜樓",
+    "traffic": "1000+"
+   },
+   {
     "kw": "陳淑樺",
     "label": "陳淑樺",
+    "traffic": "500+"
+   },
+   {
+    "kw": "公鹿 對 76人",
+    "label": "公鹿 vs 76人",
     "traffic": "500+"
    },
    {
@@ -12,8 +32,38 @@
     "traffic": "200+"
    },
    {
+    "kw": "火箭 對 獨行俠",
+    "label": "火箭 vs 獨行俠",
+    "traffic": "200+"
+   },
+   {
+    "kw": "活塞 對 魔術",
+    "label": "活塞 vs 魔術",
+    "traffic": "200+"
+   },
+   {
+    "kw": "暴龍 對 快艇",
+    "label": "暴龍 vs 快艇",
+    "traffic": "200+"
+   },
+   {
+    "kw": "水冷",
+    "label": "水冷",
+    "traffic": "200+"
+   },
+   {
     "kw": "burberry",
     "label": "burberry",
+    "traffic": "100+"
+   },
+   {
+    "kw": "ja'kobi gillespie",
+    "label": "ja'kobi gillespie",
+    "traffic": "100+"
+   },
+   {
+    "kw": "莒光乡",
+    "label": "莒光乡",
     "traffic": "100+"
    }
   ],
